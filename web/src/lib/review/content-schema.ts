@@ -189,6 +189,7 @@ export type GuidedQuestion = Omit<ChoiceQuestion, 'choices' | 'hint'> & {
   hint: string
   relationship?: RelationshipKind
   reviewsChoices?: string[]
+  reviewsQuestionId?: string
   choices: (ChoiceQuestion['choices'][number] & { followUp?: ChoiceQuestion })[]
 }
 
@@ -565,6 +566,15 @@ export function validateConceptCatalog(catalog: ConceptCatalog, cards?: ReviewCa
       if (lesson.figureCheck.choices.some((choice) => !choice.feedback?.trim())) errors.push(prefix + ': missing figure choice feedback')
     } else errors.push(prefix + ': missing figure check')
     validateGuidedPractice(lesson.practice, prefix, errors, true)
+    if (cards) {
+      for (const question of lesson.practice) {
+        if (!question.reviewsQuestionId) continue
+        const target = cards.find(card => card.questionId === question.reviewsQuestionId)
+        if (!target || target.lesson?.practice || conceptLessonFor(target, catalog) !== lesson) {
+          errors.push(`${prefix}: transfer question cannot reach ${question.reviewsQuestionId}`)
+        }
+      }
+    }
     if (lesson.map) validatePracticeMapReferences(lesson.practice, new Set([lesson.map.id]), prefix, errors)
     checkNoPersonalName(lesson, prefix, errors)
   }

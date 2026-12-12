@@ -2,7 +2,7 @@
   {
     "questionId": "2003-Q06",
     "chapterNumber": 23,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "c6e6326a4885",
     "status": "verified",
     "responseFormat": "single",
@@ -12,7 +12,7 @@
     "takeaway": "Affected recessives are q^2: q^2 = 1/4 gives q = 1/2, p = 1/2, so carriers are 2pq = 50%.",
     "diagramSpecId": "evo-hardy-weinberg",
     "verifySteps": {
-      "askedFor": "Frequency of heterozygous carriers (2pq) when the affected aa frequency (q^2) is 1/4.",
+      "askedFor": "A recessive phenotype occurs in one quarter of the population. Under random mating that fraction represents two recessive copies, so the allele frequency is one half. Count both possible parental orders for a heterozygote.",
       "entities": ["affected aa individuals (q^2)", "recessive allele frequency q", "dominant allele frequency p = 1 - q", "heterozygous carriers (2pq)"]
     },
     "options": [
@@ -128,7 +128,7 @@
   {
     "questionId": "2003-Q15",
     "chapterNumber": 23,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "f65915149b67",
     "status": "verified",
     "responseFormat": "single",
@@ -143,7 +143,7 @@
     "takeaway": "Three modes describe how selection reshapes a trait distribution; sexual selection is selection on mating success, not a mode.",
     "diagramSpecId": "evo-selection-drift-flow",
     "verifySteps": {
-      "askedFor": "Which term is NOT one of the three classic modes describing how selection shifts a phenotype distribution?",
+      "askedFor": "A trait distribution can move toward one extreme, narrow around the average or split toward both extremes. These describe outcomes. A difference in mating success describes a cause that can produce one of those outcomes.",
       "entities": ["directional selection", "stabilizing selection", "disruptive (diversifying) selection", "sexual selection"]
     },
     "options": [
@@ -252,7 +252,7 @@
   {
     "questionId": "2004-Q21",
     "chapterNumber": 23,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "566285be6e4c",
     "status": "verified",
     "responseFormat": "single",
@@ -262,7 +262,7 @@
     "takeaway": "Dominance describes heterozygote phenotype, not allele abundance; Hardy-Weinberg never assumes dominant alleles are commoner.",
     "diagramSpecId": "evo-hardy-weinberg",
     "verifySteps": {
-      "askedFor": "Which statement is NOT an assumption or consequence of the Hardy-Weinberg principle?",
+      "askedFor": "Dominance tells you what a heterozygote looks like. It gives no count of how often the allele occurs. A rare dominant allele can be expressed in every carrier and still be rare in the population.",
       "entities": ["allele frequencies p and q", "genotype frequencies p^2, 2pq, q^2", "Mendelian segregation and recombination", "dominance"]
     },
     "options": [
@@ -383,7 +383,7 @@
   {
     "questionId": "2004-Q46",
     "chapterNumber": 23,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "86b22186bc57",
     "status": "verified",
     "responseFormat": "single",
@@ -393,7 +393,7 @@
     "takeaway": "Count alleles, not people: a = (25 Aa + 2 × 10 aa) / (2 × 50) = 45/100 = 0.45.",
     "diagramSpecId": "evo-hardy-weinberg",
     "verifySteps": {
-      "askedFor": "Frequency of the a allele among all 100 alleles carried by 50 diploid individuals.",
+      "askedFor": "Make two columns for copies of each allele. Twenty-five heterozygotes contribute one a each, and ten aa individuals contribute two each. Divide the resulting 45 copies by the 100 copies in fifty diploid individuals.",
       "entities": ["15 AA (0 a alleles each)", "25 Aa (1 a allele each)", "10 aa (2 a alleles each)", "100 total alleles"]
     },
     "options": [
@@ -530,7 +530,7 @@
   {
     "questionId": "2005-Q02",
     "chapterNumber": 23,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "12f8b276d36b",
     "status": "verified",
     "responseFormat": "single",
@@ -540,7 +540,7 @@
     "takeaway": "Black (aa) = q^2 = 0.49, so q = 0.7, p = 0.3, and heterozygotes 2pq = 0.42.",
     "diagramSpecId": "evo-hardy-weinberg",
     "verifySteps": {
-      "askedFor": "Percentage of Aa heterozygotes given 49% black (aa) rats in a randomly mating population.",
+      "askedFor": "Black animals carry two recessive alleles. The square root of 0.49 gives the frequency of one recessive copy. Multiply it by the other allele frequency and count both parental orders to get carriers.",
       "entities": ["black aa rats (q^2 = 0.49)", "q = 0.7", "p = 0.3", "Aa heterozygotes (2pq)"]
     },
     "options": [
@@ -678,7 +678,7 @@
   {
     "questionId": "2005-Q48",
     "chapterNumber": 23,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "d35e9f544f83",
     "status": "verified",
     "responseFormat": "single",
@@ -688,7 +688,7 @@
     "takeaway": "Meiosis and fertilization reshuffle existing alleles into new genotypes; only selection, drift, mutation, and gene flow change allele frequencies.",
     "diagramSpecId": "evo-hardy-weinberg",
     "verifySteps": {
-      "askedFor": "The direct effect of meiosis and fertilization themselves on allele frequencies in a gene pool.",
+      "askedFor": "Distinguish a new combination from a new allele. Meiosis can put existing variants together in ways neither parent carried. A change to the sequence itself can introduce a new variant.",
       "entities": ["meiosis (segregation, independent assortment, crossing over)", "fertilization", "allele frequencies", "evolutionary agents: selection, drift, mutation, gene flow"]
     },
     "options": [
@@ -825,7 +825,7 @@
   {
     "questionId": "2006-Q13",
     "chapterNumber": 23,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "90c33cdbd201",
     "status": "verified",
     "responseFormat": "single",
@@ -835,7 +835,7 @@
     "takeaway": "Start from the recessive class: white = 448/2800 = 0.16 = q^2, so q = 0.4, p = 0.6, 2pq = 0.48.",
     "diagramSpecId": "evo-hardy-weinberg",
     "verifySteps": {
-      "askedFor": "Heterozygote (Rr) frequency in a population of 2800 flowers with 2352 red, in Hardy-Weinberg equilibrium.",
+      "askedFor": "The white class gives 448 out of 2,800, or 0.16. Under the stated recessive model that is the probability of drawing two recessive copies. Solve for one copy first, then work out the requested genotype.",
       "entities": ["448 white rr flowers (q^2)", "2352 red RR + Rr flowers (p^2 + 2pq)", "q = 0.4, p = 0.6", "Rr heterozygotes (2pq)"]
     },
     "options": [
@@ -972,7 +972,7 @@
   {
     "questionId": "2006-Q22",
     "chapterNumber": 23,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "040cff5eaad4",
     "status": "verified",
     "responseFormat": "single",
@@ -982,7 +982,7 @@
     "takeaway": "Cold favors one extreme, thicker coats, so directional selection; drift and bottlenecks are random, not adaptive.",
     "diagramSpecId": "evo-selection-drift-flow",
     "verifySteps": {
-      "askedFor": "The evolutionary process most likely to produce an adaptive thicker coat in colder mountain goats.",
+      "askedFor": "Imagine plotting coat thickness before and after several cold winters. A survival advantage that consistently favors the thickest coats moves the distribution toward one end. Random sampling need not have that direction.",
       "entities": ["coat thickness distribution", "cold mountain climate as selective agent", "directional selection", "genetic drift and bottleneck effect"]
     },
     "options": [
@@ -1119,7 +1119,7 @@
   {
     "questionId": "2007-Q02",
     "chapterNumber": 23,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "660ad96ed1a8",
     "status": "verified",
     "responseFormat": "single",
@@ -1129,7 +1129,7 @@
     "takeaway": "Recessive phenotype gives q^2 directly: 0.49 means q = 0.7, p = 0.3, heterozygotes 2pq = 42%.",
     "diagramSpecId": "evo-hardy-weinberg",
     "verifySteps": {
-      "askedFor": "Percentage of Aa heterozygotes when 49% of rats show the recessive black phenotype.",
+      "askedFor": "Use a population of one hundred as a check. Forty-nine are recessive homozygotes. If the recessive allele frequency is 0.7, the other homozygotes account for nine more. The remaining forty-two are heterozygotes.",
       "entities": ["black aa rats (q^2 = 0.49)", "a allele frequency q = 0.7", "A allele frequency p = 0.3", "agouti Aa heterozygotes (2pq)"]
     },
     "options": [
@@ -1267,7 +1267,7 @@
   {
     "questionId": "2007-Q34",
     "chapterNumber": 23,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "6e343e8302a9",
     "status": "verified",
     "responseFormat": "single",
@@ -1277,7 +1277,7 @@
     "takeaway": "In a large, closed population, a phenotype declines when its relative fitness falls; dominance alone never raises allele frequency.",
     "diagramSpecId": "evo-selection-drift-flow",
     "verifySteps": {
-      "askedFor": "Best explanation for white rabbits becoming rarer and black rabbits commoner over 10 years in a large, contained population.",
+      "askedFor": "A phenotype can decline even as total population size rises. Compare the reproductive contribution of individuals bearing that phenotype with the contribution of the others. The stem’s assumptions help separate selection from immigration and chance.",
       "entities": ["white-fur phenotype", "black-fur phenotype", "relative fitness", "large contained population (little drift, no gene flow)"]
     },
     "options": [
@@ -1415,7 +1415,7 @@
   {
     "questionId": "2008-Q17",
     "chapterNumber": 23,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "ad68086ffbdc",
     "status": "verified",
     "responseFormat": "single",
@@ -1425,7 +1425,7 @@
     "takeaway": "Sex shuffles alleles into new genotypes but leaves allele frequencies unchanged; evolutionary agents change them.",
     "diagramSpecId": "evo-hardy-weinberg",
     "verifySteps": {
-      "askedFor": "What meiosis and fertilization by themselves do to allele frequencies in a population.",
+      "askedFor": "Count allele copies before and after randomly pairing gametes. Their partners can change even if the allele totals stay fixed. A process that reshuffles genotypes therefore need not shift allele frequencies.",
       "entities": ["meiosis (fair segregation)", "random fertilization", "allele frequencies p and q", "selection, drift, mutation, gene flow"]
     },
     "options": [
@@ -1562,17 +1562,17 @@
   {
     "questionId": "2008-Q32",
     "chapterNumber": 23,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "f8b120878266",
     "status": "verified",
     "responseFormat": "single",
     "acceptedChoiceSets": [["c"]],
     "polarity": "positive",
     "tactics": ["baseline-then-perturb"],
-    "takeaway": "An unchanged recessive frequency in a large random-mating population signals no fitness difference between phenotypes.",
+    "takeaway": "A steady recessive frequency fits similar fitness in this model. Strong opposing forces could also balance.",
     "diagramSpecId": "evo-hardy-weinberg",
     "verifySteps": {
-      "askedFor": "The most reasonable conclusion from a constant 49% black (recessive) frequency in a large, randomly breeding lab rat population.",
+      "askedFor": "The proportion of black rats is stable across generations. Under the simple model, a strong advantage to one phenotype would shift that proportion. Similar reproductive success is the most economical explanation here, although a stable frequency alone cannot rule out balancing forces.",
       "entities": ["black aa phenotype held at 49%", "agouti AA and Aa phenotypes", "relative fitness", "drift, mutation, sexual selection"]
     },
     "options": [
@@ -1625,19 +1625,18 @@
         "claims": [
           {
             "id": "c1",
-            "subject": "A constant black frequency in a large random-mating population",
-            "relation": "indicates no detectable selection between",
-            "object": "black and agouti phenotypes",
+            "subject": "A stable recessive frequency",
+            "relation": "is consistent with",
+            "object": "similar reproductive success of the two phenotypes",
             "kind": "logical",
-            "truth": "true_with_condition",
-            "condition": "Holds when other agents (drift, mutation, gene flow) are negligible, as in a large closed lab colony.",
+            "truth": "true",
             "source": "ch23/gene-pools-and-hardy-weinberg"
           }
         ],
         "decisiveClaimId": "c1",
         "statementTruth": true,
         "isKeyChoice": true,
-        "rowSummary": "Correct: with drift and gene flow negligible, a steady phenotype frequency means equal relative fitness in the lab.",
+        "rowSummary": "Similar reproductive success fits the stable proportion. The observation alone cannot exclude selection balanced by other forces.",
         "diagramFocus": "assumptions"
       },
       {
@@ -1688,7 +1687,7 @@
     "justification": {
       "prompt": "Which reasoning proves option C?",
       "choices": [
-        { "id": "j1", "text": "In a large closed colony, only fitness differences could shift the frequency; none occurred, so phenotypes are equally fit.", "kind": "proves" },
+        { "id": "j1", "text": "Black rats remain at 49%. With random mating and no evidence for opposing forces, similar reproductive success best explains the stable proportion.", "kind": "proves" },
         { "id": "j2", "text": "Agouti heterozygotes hide the recessive a allele from selection.", "kind": "related_not_proving" },
         { "id": "j3", "text": "Hardy-Weinberg equilibrium describes a population that is not evolving at a locus.", "kind": "true_insufficient" },
         { "id": "j4", "text": "A constant recessive frequency proves the recessive phenotype is favored by selection.", "kind": "false" }
@@ -1701,7 +1700,7 @@
   {
     "questionId": "2008-Q33",
     "chapterNumber": 23,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "d430483bb70f",
     "status": "verified",
     "responseFormat": "single",
@@ -1711,7 +1710,7 @@
     "takeaway": "Recessive phenotype frequency is q^2, not q: sqrt(0.49) = 0.7 is the a allele frequency.",
     "diagramSpecId": "evo-hardy-weinberg",
     "verifySteps": {
-      "askedFor": "Estimated frequency q of the recessive a allele when 49% of rats are black (aa).",
+      "askedFor": "Of every 100 rats, 49 show the recessive trait. That counts animals carrying two copies of a. Under random mating, what allele frequency multiplied by itself gives 0.49? Once you find it, label the other allele and the heterozygotes separately.",
       "entities": ["black aa rats (q^2 = 0.49)", "a allele frequency q", "A allele frequency p", "heterozygotes 2pq"]
     },
     "options": [
@@ -1734,7 +1733,7 @@
         "statementTruth": false,
         "isKeyChoice": false,
         "trap": "skipped_step",
-        "rowSummary": "Decimal slip: the square root of 0.49 is 0.7, not 0.07.",
+        "rowSummary": "Square 0.07 to check it. That predicts 0.49% black rats, far below the observed 49%.",
         "diagramFocus": "alleles"
       },
       {
@@ -1756,7 +1755,7 @@
         "statementTruth": false,
         "isKeyChoice": false,
         "trap": "polarity_slip",
-        "rowSummary": "Wrong allele: 0.3 is p for A, found only after q = 0.7 is known.",
+        "rowSummary": "0.3 is the frequency of A. The question asks for a, the allele present twice in a black rat.",
         "diagramFocus": "alleles"
       },
       {
@@ -1778,7 +1777,7 @@
         "statementTruth": false,
         "isKeyChoice": false,
         "trap": "wrong_category",
-        "rowSummary": "Genotype, not allele: 0.42 is 2pq, the heterozygote frequency.",
+        "rowSummary": "0.42 is the heterozygote fraction, obtained by multiplying 2 × 0.3 × 0.7. This counts rats with one copy.",
         "diagramFocus": "genotypes"
       },
       {
@@ -1800,7 +1799,7 @@
         "statementTruth": false,
         "isKeyChoice": false,
         "trap": "wrong_category",
-        "rowSummary": "Genotype, not allele: 0.49 is q^2 for aa rats; take the square root to get q.",
+        "rowSummary": "0.49 counts rats with two copies of a. The question asks for the proportion of individual allele copies.",
         "diagramFocus": "genotypes"
       },
       {
@@ -1820,7 +1819,7 @@
         "decisiveClaimId": "e1",
         "statementTruth": true,
         "isKeyChoice": true,
-        "rowSummary": "Correct: aa frequency is q^2 = 0.49, so q = 0.7 under random mating.",
+        "rowSummary": "Two independent draws must both give a. Since 0.7 × 0.7 = 0.49, the frequency of a is 0.7.",
         "diagramFocus": "alleles"
       }
     ],
@@ -1840,7 +1839,7 @@
   {
     "questionId": "2008-Q34",
     "chapterNumber": 23,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "f250963fb4f4",
     "status": "verified",
     "responseFormat": "single",
@@ -1855,7 +1854,7 @@
     "takeaway": "With q = 0.7 and p = 0.3, heterozygotes are 2pq = 0.42, meaning 42% of rats.",
     "diagramSpecId": "evo-hardy-weinberg",
     "verifySteps": {
-      "askedFor": "Proportion of Aa heterozygotes in the rat population with 49% black (aa).",
+      "askedFor": "Start with 49 black rats per 100. Under Hardy–Weinberg assumptions that gives an allele frequency of 0.7. Heterozygotes can inherit a from either parent, so count both orders. The resulting proportion is 0.42, which means 42 per 100. The printed percent signs are misleading.",
       "entities": ["q^2 = 0.49 black rats", "q = 0.7", "p = 0.3", "Aa heterozygotes 2pq"]
     },
     "options": [
@@ -1993,17 +1992,17 @@
   {
     "questionId": "2009-Q48",
     "chapterNumber": 23,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "441b648a78b4",
     "status": "verified",
     "responseFormat": "single",
     "acceptedChoiceSets": [["d"]],
     "polarity": "positive",
     "tactics": ["read-question-first", "baseline-then-perturb"],
-    "takeaway": "aa rising over generations means allele a gained relative fitness; population size and mutation rate do not explain it.",
+    "takeaway": "A rise in aa can reflect greater reproductive success. Population size alone does not predict which phenotype increases.",
     "diagramSpecId": "evo-selection-drift-flow",
     "verifySteps": {
-      "askedFor": "Probable explanation for the aa phenotype becoming more frequent over 10 generations in an insect population.",
+      "askedFor": "The graph tracks proportions over generations. A rising aa proportion is consistent with a reproductive advantage under the simple model. The graph cannot establish that advantage by itself, because mating patterns and chance can also shift genotype proportions.",
       "entities": ["aa phenotype frequency", "allele a", "relative fitness (adaptive value)", "population size N"]
     },
     "options": [
@@ -2118,7 +2117,7 @@
     "justification": {
       "prompt": "Which reasoning proves option D?",
       "choices": [
-        { "id": "j1", "text": "A consistent rise of aa over generations means aa individuals out-reproduced others, so allele a gained relative fitness.", "kind": "proves" },
+        { "id": "j1", "text": "An advantage to individuals carrying a could raise its frequency and produce more aa offspring. A change in population size alone gives no directional prediction.", "kind": "proves" },
         { "id": "j2", "text": "Insect generations are short, so evolution can be observed over a few years.", "kind": "related_not_proving" },
         { "id": "j3", "text": "Evolution is a change in allele frequencies across generations.", "kind": "true_insufficient" },
         { "id": "j4", "text": "Traits become common because they benefit the species as a whole, regardless of individual reproduction.", "kind": "false" }
@@ -2131,7 +2130,7 @@
   {
     "questionId": "2010-Q02",
     "chapterNumber": 23,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "ac38693c9a04",
     "status": "verified",
     "responseFormat": "single",
@@ -2141,7 +2140,7 @@
     "takeaway": "Hardy-Weinberg equilibrium means stable allele and genotype frequencies; it says nothing about population size or purging harmful alleles.",
     "diagramSpecId": "evo-hardy-weinberg",
     "verifySteps": {
-      "askedFor": "Which property holds for a population in Hardy-Weinberg equilibrium?",
+      "askedFor": "Equilibrium is a statement about frequencies from generation to generation. A population can contain abundant genetic variation while the proportions stay constant. Compare each proposed observation with that definition.",
       "entities": ["allele frequencies p, q", "genotype frequencies p^2, 2pq, q^2", "population size N", "mutation and selection"]
     },
     "options": [
@@ -2270,7 +2269,7 @@
   {
     "questionId": "2010-Q17",
     "chapterNumber": 23,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "1fa96eac1c14",
     "status": "verified",
     "responseFormat": "single",
@@ -2280,7 +2279,7 @@
     "takeaway": "Genetic drift is chance change in allele frequencies; it has no purpose and need not benefit anyone.",
     "diagramSpecId": "evo-selection-drift-flow",
     "verifySteps": {
-      "askedFor": "The best definition of genetic drift.",
+      "askedFor": "Imagine a few individuals founding a population by chance. Their alleles can be unrepresentative even if all genotypes reproduce equally well. That sampling effect is strongest when few individuals contribute.",
       "entities": ["genetic drift", "random sampling of gametes and survivors", "natural selection", "small population size"]
     },
     "options": [
@@ -2426,7 +2425,7 @@
   {
     "questionId": "2011-Q35",
     "chapterNumber": 23,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "f2cdfe7ff746",
     "status": "verified",
     "responseFormat": "single",
@@ -2436,7 +2435,7 @@
     "takeaway": "Heterozygotes = 1 - sum of p_i^2 = 1 - (1/4 + 1/(4n)) = (3n - 1)/(4n).",
     "diagramSpecId": "evo-hardy-weinberg",
     "verifySteps": {
-      "askedFor": "Total heterozygote frequency at a locus with one allele at 1/2 and n alleles each at 1/(2n).",
+      "askedFor": "It is easier to count matching pairs first. Square the frequency of the common allele, then add the squared frequencies of all n rarer alleles. Subtract their sum from one to count all unlike pairs.",
       "entities": ["allele 1 frequency 1/2", "n alleles each at 1/(2n)", "homozygote total = sum of p_i^2", "heterozygote total = 1 - sum of p_i^2"]
     },
     "options": [
@@ -2574,7 +2573,7 @@
   {
     "questionId": "2011-Q36",
     "chapterNumber": 23,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "25dc547fbdad",
     "status": "verified",
     "responseFormat": "single",
@@ -2589,7 +2588,7 @@
     "takeaway": "Drift and gene flow also change allele frequencies; only selection consistently increases mean fitness, producing adaptation.",
     "diagramSpecId": "evo-selection-drift-flow",
     "verifySteps": {
-      "askedFor": "The property that makes natural selection uniquely effective as an adaptive evolutionary process.",
+      "askedFor": "Several mechanisms change allele frequencies. To identify selection, look for a systematic link between a heritable difference and reproductive success. Migration and sampling can change frequencies without that link.",
       "entities": ["natural selection", "genetic drift and gene flow", "allele and genotype frequencies", "mean population fitness"]
     },
     "options": [
@@ -2754,7 +2753,7 @@
   {
     "questionId": "2011-Q37",
     "chapterNumber": 23,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "ee313fb53543",
     "status": "verified",
     "responseFormat": "single",
@@ -2764,7 +2763,7 @@
     "takeaway": "Closest to Hardy-Weinberg: very large (little drift), isolated (no gene flow), stable habitat (little selection), random mating.",
     "diagramSpecId": "evo-hardy-weinberg",
     "verifySteps": {
-      "askedFor": "Which population best satisfies the Hardy-Weinberg assumptions?",
+      "askedFor": "Check each equilibrium assumption separately. A large population limits sampling noise. Isolation limits gene flow. Neither fact alone guarantees random mating or equal reproductive success.",
       "entities": ["population size (drift)", "nearby populations (gene flow)", "environmental stability (selection)", "mating pattern"]
     },
     "options": [
@@ -2911,7 +2910,7 @@
   {
     "questionId": "2012-Q40",
     "chapterNumber": 23,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "c815d0b442ef",
     "status": "verified",
     "responseFormat": "single",
@@ -2921,7 +2920,7 @@
     "takeaway": "Drift makes allele frequencies fluctuate randomly, can fix harmful alleles, and erodes variation, especially in small populations.",
     "diagramSpecId": "evo-selection-drift-flow",
     "verifySteps": {
-      "askedFor": "Which statement about genetic drift is NOT true?",
+      "askedFor": "A random sample can overrepresent an allele in one generation and underrepresent it in the next. Even a mildly harmful allele can become common by chance in a small population. Distinguish that possibility from a consistent fitness advantage.",
       "entities": ["genetic drift", "small population size", "fixation and loss of alleles", "genetic variation"]
     },
     "options": [
@@ -3040,7 +3039,7 @@
   {
     "questionId": "2013-Q41",
     "chapterNumber": 23,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "624176cf1eab",
     "status": "verified",
     "responseFormat": "single",
@@ -3050,7 +3049,7 @@
     "takeaway": "Allele frequencies given directly: p = 0.9, q = 0.1, so heterozygotes 2pq = 0.18 = 18%.",
     "diagramSpecId": "evo-hardy-weinberg",
     "verifySteps": {
-      "askedFor": "Percentage of heterozygous squirrels when 10% of alleles are albino and 90% are gray.",
+      "askedFor": "The question gives frequencies of individual alleles directly. Use 0.9 and 0.1 as the two factors and count both parental orders. Taking a square root here would treat allele frequencies as genotype frequencies.",
       "entities": ["gray allele p = 0.9", "albino allele q = 0.1", "gray homozygotes p^2 = 0.81", "heterozygotes 2pq", "albino homozygotes q^2 = 0.01"]
     },
     "options": [

@@ -61,6 +61,25 @@ describe('computeTrapMetrics', () => {
     expect(computeTrapMetrics([pass], cards).traps.partial_truth.evidenceState).toBe('no_selections')
   })
 
+  it('separates new work, repeat attempts, confidence and omitted choices', () => {
+    const cards = {
+      a: { ...card('a', 43, 'verified', 'partial_truth'), responseFormat: 'select_all' as const, acceptedChoiceSets: [['b', 'c']] },
+      b: card('b', 43, 'flagged', 'partial_truth'),
+    }
+    const attempt: ReviewMetricEvent = {
+      eventType: 'card_attempt', questionId: 'a', selectedChoiceIds: ['a', 'b'], correct: false, independent: true, confidence: 'sure',
+    }
+    const summary = computeTrapMetrics([
+      { ...attempt, independent: false }, { ...attempt, questionId: 'b' }, attempt,
+      { ...attempt, selectedChoiceIds: ['a', 'b', 'c'], confidence: 'unsure' },
+      { ...attempt, selectedChoiceIds: ['b', 'c'], correct: true },
+    ], cards)
+    expect(summary.firstAttempts).toEqual({ correct: 0, total: 1 })
+    expect(summary.repeatAttempts).toEqual({ correct: 1, total: 2 })
+    expect(summary.sureAttempts).toEqual({ correct: 1, total: 2 })
+    expect(summary.selectAll).toEqual({ correct: 1, total: 3, omissions: 1 })
+  })
+
   it('computes trap rates, verify step 4 accuracy, justification rates, and excludes flagged keys', () => {
     const cards = {
       '2022-Q27': card('2022-Q27', 43, 'verified', 'partial_truth'),

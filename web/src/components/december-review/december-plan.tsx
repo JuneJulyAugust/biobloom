@@ -63,12 +63,10 @@ export function DecemberPlan({ selectedDate, states, events, cardsById, onSelect
   const learning = guided.filter(state => state.status === 'learning')
   const needsReason = learning.filter(needsMasteryReason)
   const repeated = learning.filter(state => new Set(state.independentSuccessDates.filter(day => !state.lastMissDate || day > state.lastMissDate)).size >= 2)
-  const guidedAttempts = events.filter(event => event.eventType === 'card_attempt' && event.independent &&
-    cardsById[event.questionId]?.status === 'verified' && cardsById[event.questionId]?.keyAudit?.disposition !== 'flagged')
-  const correct = guidedAttempts.filter(event => event.correct).length
   const statusCounts = new Map<ReviewStateStatus, number>()
   for (const state of guided) statusCounts.set(state.status, (statusCounts.get(state.status) ?? 0) + 1)
   const metrics = computeTrapMetrics(events, cardsById)
+  const { firstAttempts, repeatAttempts, sureAttempts, selectAll } = metrics
   const seenTraps = TRAP_TAGS.filter((tag) => metrics.traps[tag].exposed > 0)
     .sort((a, b) => metrics.traps[b].selected - metrics.traps[a].selected)
   const stateLabels = { repair: 'Needs repair', reopened: 'Needs another check', learning: 'Learning', mastered: 'Mastered', flagged: 'Key under review' }
@@ -135,7 +133,16 @@ export function DecemberPlan({ selectedDate, states, events, cardsById, onSelect
         <section className="prepSurface decemberPlanSection">
           <h3>Mastery</h3>
           {statusCounts.size ? <>
-            <p className="decemberPlanTotals">{guided.length} distinct guided questions · {correct} correct in {guidedAttempts.length} independent attempts</p>
+            <p className="decemberPlanTotals">{firstAttempts.total} distinct guided questions · {firstAttempts.correct + repeatAttempts.correct} correct in {firstAttempts.total + repeatAttempts.total} independent attempts</p>
+            <dl className="decemberStatusCounts" aria-label="Correct answers by attempt type">
+              <div><dt>First try</dt><dd>{firstAttempts.correct}/{firstAttempts.total}</dd></div>
+              {repeatAttempts.total > 0 && <div><dt>Repeat tries</dt><dd>{repeatAttempts.correct}/{repeatAttempts.total}</dd></div>}
+              {sureAttempts.total > 0 && <div><dt>Marked sure</dt><dd>{sureAttempts.correct}/{sureAttempts.total}</dd></div>}
+              {selectAll.total > 0 && <div><dt>Select all</dt><dd>{selectAll.correct}/{selectAll.total}</dd></div>}
+            </dl>
+            <p className="decemberPlanTotals">Each fraction shows correct answers out of attempts across all days. First try means the first independent answer in Today. The confidence and format counts include repeats.</p>
+            {selectAll.omissions > 0 && <p className="decemberPlanTotals">You left out a correct choice in {selectAll.omissions} of {selectAll.total - selectAll.correct} select-all misses. Give each unchecked option one final test before submitting.</p>}
+            <h4>Latest status by question</h4>
             <dl className="decemberStatusCounts">
               {STATUS_ORDER.filter((status) => statusCounts.has(status) || status === 'mastered').map((status) => (
                 <div key={status}><dt>{stateLabels[status]}</dt><dd>{statusCounts.get(status) ?? 0}</dd></div>

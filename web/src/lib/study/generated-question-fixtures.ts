@@ -5334,8 +5334,8 @@ export const ch05OfficialQuestions: StudyQuestion[] = [
     "id": "2016-Q07",
     "kind": "official",
     "title": "2016 Q07: Compound C is a single organic biomolecule with an important role in pla",
-    "prompt": "Compound C is a single organic biomolecule with an important role in plant metabolism. Solutions of C in four separate test tubes yield the following results when combined with the reagents listed: Ninhydrin - Blue Biuret reagent - Blue Tollens' reagent - Clear Lugol's solution - Brown Addition of a hydrolytic enzyme to a fresh tube of compound C results in a solution that, when combined with Tollen's reagent, forms a silvery precipitate. Which of the following is a possible identity for Compound C?",
-    "promptMarkdown": "Compound C is a single organic biomolecule with an important role in plant metabolism.\n\nSolutions of C in four separate test tubes yield the following results when combined with the reagents listed: Ninhydrin - Blue Biuret reagent - Blue Tollens' reagent - Clear Lugol's solution - Brown Addition of a hydrolytic enzyme to a fresh tube of compound C results in a solution that, when combined with Tollen's reagent, forms a silvery precipitate. Which of the following is a possible identity for Compound C?",
+    "prompt": "Compound C is a single organic biomolecule with an important role in plant metabolism. Solutions of C in four separate test tubes yield the following results when combined with the reagents listed: - Ninhydrin — Blue - Biuret reagent — Blue - Tollens’ reagent — Clear - Lugol’s solution — Brown Addition of a hydrolytic enzyme to a fresh tube of compound C results in a solution that, when combined with Tollen's reagent, forms a silvery precipitate. Which of the following is a possible identity for Compound C?",
+    "promptMarkdown": "Compound C is a single organic biomolecule with an important role in plant metabolism.\n\nSolutions of C in four separate test tubes yield the following results when combined with the reagents listed:\n\n- Ninhydrin — Blue\n\n- Biuret reagent — Blue\n\n- Tollens’ reagent — Clear\n\n- Lugol’s solution — Brown\n\nAddition of a hydrolytic enzyme to a fresh tube of compound C results in a solution that, when combined with Tollen's reagent, forms a silvery precipitate. Which of the following is a possible identity for Compound C?",
     "choices": [
       {
         "id": "a",
@@ -5379,17 +5379,17 @@ export const ch05OfficialQuestions: StudyQuestion[] = [
     "hints": [
       {
         "title": "Orient",
-        "body": "use the first tests to eliminate molecule classes, then use the hydrolysis result."
+        "body": "compare the results from the same reagent before and after hydrolysis."
       },
       {
         "title": "Concept",
-        "body": "sucrose is nonreducing before hydrolysis but yields reducing monosaccharides after hydrolysis."
+        "body": "a bond can mask a reducing end until the molecule is split."
       }
     ],
     "explanation": {
-      "plainWords": "Chemical tests show the compound is not an amino acid, peptide, reducing sugar, or starch, but hydrolysis releases reducing sugar. What could it be?",
+      "plainWords": "Which compound could give a negative silver test at first and a positive one after hydrolysis?",
       "coreRule": "Sucrose is nonreducing before hydrolysis but yields reducing monosaccharides after hydrolysis.",
-      "answer": "Compound C could be sucrose, a nonreducing disaccharide that releases reducing monosaccharides after hydrolysis (ch05, book_page 71).",
+      "answer": "The paper reports a blue ninhydrin result. A blue-violet reaction can indicate a free amino group, which sucrose lacks. Treat this color as ambiguous. The change in the silver test after hydrolysis and the brown iodine test support D most directly.",
       "readMore": [
         "ch05/carbohydrates",
         "ch05/macromolecules-and-polymers"
@@ -5397,8 +5397,6 @@ export const ch05OfficialQuestions: StudyQuestion[] = [
     },
     "analysis": {
       "whatYouNeedToKnow": [
-        "Broader Concept: This question belongs to the larger topic of Carbohydrates / Macromolecules and Polymers. In that larger system, the key move is: Sucrose is nonreducing before hydrolysis but yields reducing monosaccharides after hydrolysis.",
-        "Rule: Sucrose is nonreducing before hydrolysis but yields reducing monosaccharides after hydrolysis.",
         "Carbohydrate — sugar or sugar polymer; monosaccharides and disaccharides are common small carbohydrates (ch05, book_page 68).",
         "Hydrolysis — breaking a bond by adding water; digestive enzymes often hydrolyze polymers or disaccharides (ch05, book_page 68).",
         "Reducing sugar — a sugar that can reduce reagents such as Tollens' reagent, often because it has a free anomeric carbon.",
@@ -5421,29 +5419,15 @@ export const ch05OfficialQuestions: StudyQuestion[] = [
         "It is hard because the question rewards matching the exact rule to the wording, not relying on a familiar-looking term."
       ],
       "reasoningWalkthrough": [
-        "Deconstruct the stem: Chemical tests show the compound is not an amino acid, peptide, reducing sugar, or starch, but hydrolysis releases reducing sugar. What could it be?",
-        "Identify the biological principle: Sucrose is nonreducing before hydrolysis but yields reducing monosaccharides after hydrolysis.",
-        "Evaluate the options/statements: Work through the key evidence or calculation:",
-        "Ninhydrin blue and biuret blue mean no strong amino-acid or peptide signal.",
-        "Tollens' reagent is initially clear, so the intact compound is not a reducing sugar.",
-        "Lugol's solution remains brown, so the compound is not starch/amylose.",
-        "After hydrolysis, Tollens' reagent forms a silver precipitate, showing reducing sugars have been released.",
-        "A nonreducing disaccharide such as sucrose fits this pattern.",
-        "Then compare that result with the choices:",
-        "A. Amino acid; serine — would be ninhydrin-positive for amino groups, not the best fit.",
-        "B. Monosaccharide; glucose — glucose is already a reducing sugar and should give Tollens' silver precipitate before hydrolysis.",
-        "C. Peptide; glutathione — peptide bonds would be tested by biuret chemistry and hydrolysis would release amino acids, not reducing sugars.",
-        "D. Disaccharide; sucrose — correct.",
-        "E. Polysaccharide; amylose — amylose is starch and should react with iodine/Lugol's solution.",
-        "Identify pitfalls: The question rewards matching the exact rule to the wording, not relying on a familiar-looking term.",
-        "Conclude: Therefore, the answer is D."
+        "Which candidate explains the change between the two silver tests?",
+        "Worked solution. A free reducing sugar would have reacted from the start. The iodine stayed brown, which argues against amylose. A disaccharide with both anomeric carbons tied up in its bond explains why silver appears only after cleavage."
       ],
       "optionAnalysis": [
-        "A. Amino acid; serine — would be ninhydrin-positive for amino groups, not the best fit.",
-        "B. Monosaccharide; glucose — glucose is already a reducing sugar and should give Tollens' silver precipitate before hydrolysis.",
-        "C. Peptide; glutathione — peptide bonds would be tested by biuret chemistry and hydrolysis would release amino acids, not reducing sugars.",
-        "D. Disaccharide; sucrose — correct.",
-        "E. Polysaccharide; amylose — amylose is starch and should react with iodine/Lugol's solution."
+        "A. Serine can produce a blue-violet ninhydrin reaction. As a single amino acid it cannot split into two reducing sugars. Compare both silver tests.",
+        "B. Glucose is already a reducing sugar. It would give a positive silver test in the first tube.",
+        "C. Glutathione contains peptide bonds. Its hydrolysis releases amino acids, which fails to explain the new reducing sugars.",
+        "D. Both anomeric carbons participate in the sucrose bond. Cleavage frees reducing sugars and explains why only the second test gives silver.",
+        "E. Amylose can yield glucose, but intact amylose would color the iodine solution dark blue. The reported brown color rules it out."
       ],
       "gapCheck": [
         "You needed to know: reagent tests and reducing vs nonreducing carbohydrates.",
@@ -10307,7 +10291,7 @@ export const ch15OfficialQuestions: StudyQuestion[] = [
     "kind": "official",
     "title": "2006 Q19: The above pedigree results from a rare SEX-LINKED disease",
     "prompt": "The above pedigree results from a rare SEX-LINKED disease. If individual 1 and 2 have a baby, what is the likelihood that the child, noted with a ?, will have the disease?",
-    "promptMarkdown": "The above pedigree results from a rare SEX-LINKED disease. If individual 1 and 2 have a baby, what is the likelihood that the child, noted with a ?, will have the disease?",
+    "promptMarkdown": "![Pedigree for individuals 1 and 2](/api/content-assets/raw/usabo-open-exam/markdown/2006/images/page05_image01.png)\n\nThe above pedigree results from a rare SEX-LINKED disease. If individual 1 and 2 have a baby, what is the likelihood that the child, noted with a ?, will have the disease?",
     "choices": [
       {
         "id": "a",
@@ -10655,7 +10639,7 @@ export const ch15OfficialQuestions: StudyQuestion[] = [
     "kind": "official",
     "title": "2009 Q50: The above pedigree results from a rare SEX-LINKED disease",
     "prompt": "The above pedigree results from a rare SEX-LINKED disease. If individual 1 and 2 have a baby, what is the likelihood that the child denoted by “?”, will have the disease?",
-    "promptMarkdown": "The above pedigree results from a rare SEX-LINKED disease. If individual 1 and 2 have a baby, what is the likelihood that the child denoted by “?”, will have the disease?",
+    "promptMarkdown": "![Pedigree for individuals 1 and 2](/api/content-assets/raw/usabo-open-exam/markdown/2009/images/page14_image01.png)\n\nThe above pedigree results from a rare SEX-LINKED disease. If individual 1 and 2 have a baby, what is the likelihood that the child denoted by “?”, will have the disease?",
     "choices": [
       {
         "id": "a",

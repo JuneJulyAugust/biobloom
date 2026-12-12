@@ -38,6 +38,7 @@ export function isAnswerRevealingItem(item: string): boolean {
   return (
     /^[A-E][.)]\s+/i.test(normalized) ||
     /^Choice\s+[A-E]\b/i.test(normalized) ||
+    /^(?:Worked solution\.|Official[- ]key caveat\b)/i.test(normalized) ||
     /\bcorrect answer\b/i.test(normalized)
   )
 }

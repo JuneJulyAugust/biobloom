@@ -104,6 +104,7 @@ type EventRow = {
   event_type: string
   question_id: string | null
   selected_choice_ids: string[]
+  confidence: 'sure' | 'unsure' | null
   correct: boolean
   independent: boolean
   relationship_kind: string | null
@@ -182,6 +183,7 @@ export async function loadStudentReviewSnapshot(
           event_type,
           question_id,
           selected_choice_ids,
+          confidence,
           correct,
           independent,
           relationship_kind,
@@ -228,6 +230,7 @@ export async function loadStudentReviewSnapshot(
         questionId: row.question_id ?? '',
         localDate: row.local_date,
         selectedChoiceIds: row.selected_choice_ids ?? [],
+        confidence: row.confidence ?? undefined,
         correct: row.correct,
         independent: row.independent,
         relationship: (row.relationship_kind as RelationshipKind | null) ?? undefined,

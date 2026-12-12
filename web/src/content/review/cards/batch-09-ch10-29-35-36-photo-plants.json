@@ -2,7 +2,7 @@
   {
     "questionId": "2003-Q26",
     "chapterNumber": 36,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "f73a40515a83",
     "status": "verified",
     "responseFormat": "single",
@@ -12,7 +12,7 @@
     "takeaway": "Transpiration from leaves creates tension that pulls a cohesive water column up xylem; phloem, not xylem, carries sucrose.",
     "diagramSpecId": "plant-water-phloem-transport",
     "verifySteps": {
-      "askedFor": "Which statement correctly names the main driving force or cargo of long-distance xylem transport?",
+      "askedFor": "Water evaporates from wet cell walls in the leaf. The resulting tension pulls on a continuous column of water in the xylem. Compare that pulling force with the positive pressure that moves sugar-rich phloem sap.",
       "entities": ["xylem sap", "transpiration", "cohesion-tension", "root pressure", "phloem sucrose"]
     },
     "options": [
@@ -79,7 +79,7 @@
   {
     "questionId": "2003-Q33",
     "chapterNumber": 10,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "f130c4547132",
     "status": "verified",
     "responseFormat": "single",
@@ -89,7 +89,7 @@
     "takeaway": "Rubisco carboxylates RuBP in the stroma; the six-carbon intermediate splits into two 3-PGA during the Calvin cycle.",
     "diagramSpecId": "photo-light-reactions-calvin",
     "verifySteps": {
-      "askedFor": "Which pathway both consumes RuBP and forms 3-phosphoglycerate (PGA)?",
+      "askedFor": "Start with a five-carbon acceptor in the chloroplast stroma. Rubisco adds one carbon from carbon dioxide. The unstable six-carbon intermediate splits into two three-carbon molecules. Count carbons before choosing the first stable product.",
       "entities": ["ribulose bisphosphate (RuBP)", "3-phosphoglycerate (PGA)", "rubisco", "Calvin cycle", "glycolysis"]
     },
     "options": [
@@ -156,7 +156,7 @@
   {
     "questionId": "2004-Q30",
     "chapterNumber": 10,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "a60ee7cc738e",
     "status": "verified",
     "responseFormat": "single",
@@ -166,7 +166,7 @@
     "takeaway": "Calvin reduction (3-PGA to G3P using ATP and NADPH) reverses glycolysis payoff (G3P to 3-phosphoglycerate making NADH and ATP).",
     "diagramSpecId": "photo-light-reactions-calvin",
     "verifySteps": {
-      "askedFor": "Which process, run backward, matches the Calvin cycle reduction phase steps between 3-PGA and G3P?",
+      "askedFor": "Follow the same three-carbon skeleton in opposite directions. Glycolysis oxidizes glyceraldehyde 3-phosphate and captures energy. The Calvin cycle spends ATP and uses NADPH to reduce 3-phosphoglycerate back toward sugar. The two pathways use different electron carriers.",
       "entities": ["3-phosphoglycerate", "1,3-bisphosphoglycerate", "glyceraldehyde 3-phosphate (G3P)", "NADPH", "glycolysis payoff phase"]
     },
     "options": [
@@ -245,7 +245,7 @@
   {
     "questionId": "2005-Q08",
     "chapterNumber": 35,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "b068b37d5e58",
     "status": "verified",
     "responseFormat": "single",
@@ -255,7 +255,7 @@
     "takeaway": "Without C, A expands into inner whorls: whorl 3 becomes A+B petals and whorl 4 becomes A-only sepals.",
     "diagramSpecId": "plant-anatomy-meristems",
     "verifySteps": {
-      "askedFor": "Which organ identities form in the four floral whorls when gene C is not expressed?",
+      "askedFor": "Write the usual whorls from outside in as A, AB, BC and C. When C function disappears, A expands inward in the classical model. Keep B where it was and read the new combinations to predict organ identity.",
       "entities": ["gene A", "gene B", "gene C", "A-C mutual repression", "four floral whorls"]
     },
     "options": [
@@ -338,7 +338,7 @@
   {
     "questionId": "2006-Q44",
     "chapterNumber": 10,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "102a124ea7e3",
     "status": "verified",
     "responseFormat": "single",
@@ -348,7 +348,7 @@
     "takeaway": "Blocking ATP synthase removes the proton exit while electron transport keeps pumping, so the proton motive force builds up.",
     "diagramSpecId": "photo-light-reactions-calvin",
     "verifySteps": {
-      "askedFor": "What happens to the thylakoid proton gradient and ATP output when protons cannot exit through ATP synthase?",
+      "askedFor": "Protons enter the thylakoid lumen during light-driven electron flow and return through ATP synthase. Blocking the return route initially steepens the gradient. As the gradient builds, it also opposes further pumping, so the initial trend cannot continue indefinitely.",
       "entities": ["thylakoid lumen", "ATP synthase", "proton motive force", "cytochrome b6f complex", "stroma"]
     },
     "options": [
@@ -429,7 +429,7 @@
   {
     "questionId": "2006-Q46",
     "chapterNumber": 36,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "357ebe447ed1",
     "status": "verified",
     "responseFormat": "single",
@@ -440,7 +440,7 @@
     "takeaway": "Phloem sap flows in bulk from high-sugar, high-pressure sources to low-sugar, low-pressure sinks; water follows sugar osmotically.",
     "diagramSpecId": "plant-water-phloem-transport",
     "verifySteps": {
-      "askedFor": "Which statement fits the pressure-flow model of phloem translocation?",
+      "askedFor": "Loading sugar draws water into a source sieve tube and raises pressure. At the sink, sugar removal favors water loss and lower pressure. The pressure difference moves sap along the tube, while osmosis moves water across its walls.",
       "entities": ["source", "sink", "sieve tubes", "turgor pressure", "osmosis"]
     },
     "options": [
@@ -521,7 +521,7 @@
   {
     "questionId": "2007-Q32",
     "chapterNumber": 36,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "690cd0f80af5",
     "status": "verified",
     "responseFormat": "single",
@@ -531,7 +531,7 @@
     "takeaway": "Phloem unloads by apoplastic or symplastic routes; the endodermal Casparian strip blocks only apoplastic flow, not symplastic photosynthate movement.",
     "diagramSpecId": "plant-water-phloem-transport",
     "verifySteps": {
-      "askedFor": "Which statement about phloem unloading is NOT acceptable?",
+      "askedFor": "A sugar can move through connected cytoplasm or cross a membrane into the cell-wall space. The Casparian strip blocks the wall route at the root endodermis. It cannot be used to rule out a route through plasmodesmata.",
       "entities": ["sieve elements", "apoplastic unloading", "symplastic unloading", "plasmodesmata", "endodermis"]
     },
     "options": [
@@ -608,7 +608,7 @@
   {
     "questionId": "2009-Q37",
     "chapterNumber": 35,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "3488cd44cf6c",
     "status": "verified",
     "responseFormat": "single",
@@ -618,7 +618,7 @@
     "takeaway": "Grass leaves regrow after mowing because basal (intercalary) meristems sit below the cut and keep producing cells.",
     "diagramSpecId": "plant-anatomy-meristems",
     "verifySteps": {
-      "askedFor": "Which growth region lets mowed grass leaves elongate again?",
+      "askedFor": "Mark where the blade was cut and where new cells divide. A grass retains growing tissue near the base after the tips are removed. That location explains regrowth even when the exposed portion of the blade is gone.",
       "entities": ["basal (intercalary) meristem", "shoot apical meristem", "vascular cambium", "cork cambium", "grass leaf blade"]
     },
     "options": [
@@ -698,7 +698,7 @@
   {
     "questionId": "2010-Q28",
     "chapterNumber": 10,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "95745225af80",
     "status": "verified",
     "responseFormat": "select_all",
@@ -709,7 +709,7 @@
     "takeaway": "The photosystem II reaction center is a thylakoid membrane complex whose excited P680 passes electrons to pheophytin and plastoquinone.",
     "diagramSpecId": "photo-light-reactions-calvin",
     "verifySteps": {
-      "askedFor": "Which statements correctly describe the composition, location, and electron transfer of the photosystem II reaction center?",
+      "askedFor": "Follow the energy before following the electron. Antenna pigments transfer excitation to the reaction center. Excited chlorophyll can then donate an electron to an acceptor. Water replaces electrons lost by photosystem II.",
       "entities": ["P680 chlorophyll a", "cytochrome b559 heme", "pheophytin", "plastoquinone", "thylakoid membrane"]
     },
     "options": [
@@ -789,7 +789,7 @@
   {
     "questionId": "2011-Q12",
     "chapterNumber": 35,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "a6a5420fc4e8",
     "status": "verified",
     "responseFormat": "single",
@@ -799,7 +799,7 @@
     "takeaway": "Thin uniform walls mark parenchyma, unevenly thickened corners mark collenchyma, and thick lignified walls mark sclerenchyma.",
     "diagramSpecId": "plant-anatomy-meristems",
     "verifySteps": {
-      "askedFor": "Which tissue names match images A (thin walls), B (uneven corner thickening), and C (very thick walls)?",
+      "askedFor": "Trace the wall around each cell. Thin, uniform walls suggest parenchyma. Uneven thickening, often at corners, supports a growing organ flexibly. Thick, lignified walls give more rigid support. Use those observations to identify the tissues in order.",
       "entities": ["parenchyma", "collenchyma", "sclerenchyma", "primary cell wall", "lignified secondary wall"]
     },
     "options": [
@@ -884,7 +884,7 @@
   {
     "questionId": "2011-Q18",
     "chapterNumber": 10,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "cef387139f71",
     "status": "verified",
     "responseFormat": "single",
@@ -894,7 +894,7 @@
     "takeaway": "Wood dry mass is mostly carbohydrate whose carbon and oxygen came from atmospheric CO2 fixed by photosynthesis.",
     "diagramSpecId": "photo-light-reactions-calvin",
     "verifySteps": {
-      "askedFor": "Which source supplies most of the mass of a seasoned log?",
+      "askedFor": "Consider dry wood separately from water held in the log. The tree built cellulose and other organic molecules from sugars. Their carbon entered the leaf as atmospheric carbon dioxide, while mineral nutrients account for only a small part of dry mass.",
       "entities": ["atmospheric CO2", "cellulose and lignin", "soil water", "soil mineral nutrients", "Calvin cycle"]
     },
     "options": [
@@ -971,7 +971,7 @@
   {
     "questionId": "2015-Q14",
     "chapterNumber": 29,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "a27139c3c628",
     "status": "verified",
     "responseFormat": "single",
@@ -982,7 +982,7 @@
     "takeaway": "A trait cannot explain dominance over a clade that already has it; ferns, like all land plants, have cuticles.",
     "diagramSpecId": "plant-alternation-generations",
     "verifySteps": {
-      "askedFor": "Which trait does NOT distinguish angiosperms from the named comparison clade?",
+      "askedFor": "A trait can help a plant survive on land without explaining why one land plant group outcompetes another. Ask whether ferns already have the proposed advantage. A shared cuticle cannot by itself distinguish flowering plants from ferns.",
       "entities": ["cuticle", "stomata", "lignin", "seeds", "ferns, liverworts, mosses, conifers"]
     },
     "options": [
@@ -1056,7 +1056,7 @@
   {
     "questionId": "2015-Q18",
     "chapterNumber": 10,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "385bc7950dad",
     "status": "verified",
     "responseFormat": "single",
@@ -1067,7 +1067,7 @@
     "takeaway": "C4 pathways pay off where heat and bright light make photorespiration costly, not in cool or shaded habitats.",
     "diagramSpecId": "photo-c3-c4-cam",
     "verifySteps": {
-      "askedFor": "Which pair of habitats both favor C4 photosynthesis?",
+      "askedFor": "A C4 plant spends extra energy to raise carbon dioxide concentration near Rubisco. That expense pays off most when oxygenation would otherwise waste carbon, especially in bright, hot conditions with limited carbon dioxide inside the leaf.",
       "entities": ["C4 photosynthesis", "photorespiration", "temperature", "light intensity", "PEP carboxylase"]
     },
     "options": [
@@ -1149,7 +1149,7 @@
   {
     "questionId": "2016-Q11",
     "chapterNumber": 10,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "445ec204271f",
     "status": "verified",
     "responseFormat": "single",
@@ -1159,7 +1159,7 @@
     "takeaway": "Concentric bundle-sheath and mesophyll rings around veins (Kranz anatomy) mark C4 plants such as crabgrass.",
     "diagramSpecId": "photo-c3-c4-cam",
     "verifySteps": {
-      "askedFor": "Which listed plant most likely shows Kranz anatomy (concentric cell layers around leaf veins)?",
+      "askedFor": "Locate a vein first. A conspicuous ring of bundle sheath cells surrounded by mesophyll suggests that neighboring cells divide the work of fixing and concentrating carbon. That arrangement is the clue to typical C4 anatomy.",
       "entities": ["Kranz anatomy", "bundle-sheath cells", "mesophyll cells", "C4 grasses", "C3 eudicots"]
     },
     "options": [
@@ -1239,7 +1239,7 @@
   {
     "questionId": "2016-Q12",
     "chapterNumber": 10,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "830dc281b57c",
     "status": "verified",
     "responseFormat": "single",
@@ -1249,7 +1249,7 @@
     "takeaway": "Beta-carotene absorbs blue-green, not red, light; under red light, chlorophyll alone sets the photosynthetic rate.",
     "diagramSpecId": "photo-light-reactions-calvin",
     "verifySteps": {
-      "askedFor": "How does extra beta-carotene change photosynthetic rate when only red light is available?",
+      "askedFor": "An added pigment helps harvest light only if it absorbs the wavelengths being supplied. Beta-carotene absorbs mainly blue to blue-green light. Under the red illumination in the question, both plants still rely mainly on chlorophyll.",
       "entities": ["beta-carotene", "chlorophyll a", "chlorophyll b", "red light", "accessory pigment"]
     },
     "options": [
@@ -1332,7 +1332,7 @@
   {
     "questionId": "2017-Q12",
     "chapterNumber": 29,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "7f3352f32b7b",
     "status": "verified",
     "responseFormat": "combination",
@@ -1343,7 +1343,7 @@
     "takeaway": "Land plants and charophytes make cellulose with rosette complexes; linear complexes point to noncharophyte green algae.",
     "diagramSpecId": "plant-alternation-generations",
     "verifySteps": {
-      "askedFor": "Which organism groups could produce linear cellulose-synthesizing complexes?",
+      "askedFor": "Look at the arrangement of the cellulose-making complexes. Rosettes are typical of land plants and their close algal relatives. Linear arrays favor another algal group. A single structural observation gives limited resolution, which matters because the key accepts two alternatives.",
       "entities": ["linear cellulose-synthesizing complexes", "rosette cellulose-synthesizing complexes", "land plants", "charophytes", "noncharophyte green algae"]
     },
     "options": [
@@ -1418,24 +1418,34 @@
   {
     "questionId": "2017-Q15",
     "chapterNumber": 10,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "650568baf9b1",
     "status": "verified",
     "responseFormat": "single",
     "acceptedChoiceSets": [["d"]],
     "polarity": "positive",
     "tactics": ["baseline-then-perturb", "verify-every-clause"],
-    "takeaway": "Oxygen-18 from water appears in released gas, not dry tissue; so photosynthetic O2 comes from splitting water.",
+    "takeaway": "In this experiment, released oxygen gas carried the label from water. Splitting water supplied that gas.",
     "diagramSpecId": "photo-light-reactions-calvin",
     "verifySteps": {
-      "askedFor": "Which conclusion about photosynthesis follows from where oxygen-18 appears when water versus CO2 is labeled?",
+      "askedFor": "Compare the two labeling groups by following only the released oxygen gas. The heavy isotope appears there when the water is labeled. That observation identifies water as the source of the oxygen released in photosynthesis.",
       "entities": ["oxygen-18 labeled water", "oxygen-18 labeled CO2", "collected gas", "dried plant tissue", "photosystem II water splitting"]
     },
     "options": [
       {
         "choiceId": "a",
         "claims": [
-          {"id": "a1", "subject": "Oxygen atoms in plant organic compounds", "relation": "derive from", "object": "water", "kind": "causal", "truth": "false", "correction": "Group A (labeled water) dried tissue showed no enrichment, while Group B (labeled CO2) dried tissue was enriched; organic oxygen comes from CO2.", "trap": "reversed_direction", "source": "ch10/calvin-cycle"}
+          {
+            "id": "a1",
+            "subject": "Oxygen atoms in plant organic compounds",
+            "relation": "derive from",
+            "object": "water",
+            "kind": "causal",
+            "truth": "false",
+            "correction": "Detectable enrichment of the dried tissue occurred in the group given labeled carbon dioxide. The label from water appeared in the released gas.",
+            "trap": "reversed_direction",
+            "source": "ch10/calvin-cycle"
+          }
         ],
         "decisiveClaimId": "a1",
         "statementTruth": false,
@@ -1446,7 +1456,17 @@
       {
         "choiceId": "b",
         "claims": [
-          {"id": "b1", "subject": "This experiment", "relation": "shows that respiratory CO2 oxygen originates from", "object": "water", "kind": "logical", "truth": "false", "correction": "Collected gas was not separated into O2 and CO2, so the data cannot assign enrichment to respiratory CO2; the supported conclusion concerns O2 from water.", "trap": "scope_overreach", "source": "ch10/photosynthesis-overview-and-chloroplasts"}
+          {
+            "id": "b1",
+            "subject": "This experiment",
+            "relation": "shows that respiratory CO2 oxygen originates from",
+            "object": "water",
+            "kind": "logical",
+            "truth": "false",
+            "correction": "Collected gas was not separated into O2 and CO2, so the data cannot assign enrichment to respiratory CO2; the supported conclusion concerns O2 from water.",
+            "trap": "scope_overreach",
+            "source": "ch10/photosynthesis-overview-and-chloroplasts"
+          }
         ],
         "decisiveClaimId": "b1",
         "statementTruth": false,
@@ -1457,8 +1477,26 @@
       {
         "choiceId": "c",
         "claims": [
-          {"id": "c1", "subject": "Oxygen from labeled CO2", "relation": "is incorporated into", "object": "plant organic compounds", "kind": "causal", "truth": "true", "source": "ch10/calvin-cycle"},
-          {"id": "c2", "subject": "Oxygen from labeled CO2", "relation": "is incorporated only into", "object": "organic compounds", "kind": "logical", "truth": "false", "correction": "Overall photosynthesis also returns some CO2 oxygen as newly formed water, and wet-tissue enrichment cannot exclude that fate.", "trap": "scope_overreach", "source": "ch10/calvin-cycle"}
+          {
+            "id": "c1",
+            "subject": "Oxygen from labeled CO2",
+            "relation": "is incorporated into",
+            "object": "plant organic compounds",
+            "kind": "causal",
+            "truth": "true",
+            "source": "ch10/calvin-cycle"
+          },
+          {
+            "id": "c2",
+            "subject": "Oxygen from labeled CO2",
+            "relation": "is incorporated only into",
+            "object": "organic compounds",
+            "kind": "logical",
+            "truth": "false",
+            "correction": "Overall photosynthesis also returns some CO2 oxygen as newly formed water, and wet-tissue enrichment cannot exclude that fate.",
+            "trap": "scope_overreach",
+            "source": "ch10/calvin-cycle"
+          }
         ],
         "decisiveClaimId": "c2",
         "statementTruth": false,
@@ -1469,8 +1507,24 @@
       {
         "choiceId": "d",
         "claims": [
-          {"id": "d1", "subject": "Oxygen-18 from labeled water (Group A)", "relation": "appears in", "object": "the collected gas but not dry tissue", "kind": "logical", "truth": "true", "source": "ch10/light-reactions-and-photosystems"},
-          {"id": "d2", "subject": "Splitting of water during photosynthesis", "relation": "releases", "object": "O2 gas", "kind": "causal", "truth": "true", "source": "ch10/light-reactions-and-photosystems"}
+          {
+            "id": "d1",
+            "subject": "Oxygen-18 from labeled water (Group A)",
+            "relation": "appears in",
+            "object": "the collected gas but not dry tissue",
+            "kind": "logical",
+            "truth": "true",
+            "source": "ch10/light-reactions-and-photosystems"
+          },
+          {
+            "id": "d2",
+            "subject": "Splitting of water during photosynthesis",
+            "relation": "releases",
+            "object": "O2 gas",
+            "kind": "causal",
+            "truth": "true",
+            "source": "ch10/light-reactions-and-photosystems"
+          }
         ],
         "decisiveClaimId": "d2",
         "statementTruth": true,
@@ -1481,7 +1535,17 @@
       {
         "choiceId": "e",
         "claims": [
-          {"id": "e1", "subject": "Oxygen from labeled CO2", "relation": "is released as", "object": "O2", "kind": "causal", "truth": "false", "correction": "Group B (labeled CO2) collected gas showed no enrichment; CO2 oxygen went into tissue, not released O2.", "trap": "wrong_attribution", "source": "ch10/light-reactions-and-photosystems"}
+          {
+            "id": "e1",
+            "subject": "Oxygen from labeled CO2",
+            "relation": "is released as",
+            "object": "O2",
+            "kind": "causal",
+            "truth": "false",
+            "correction": "Group B (labeled CO2) collected gas showed no enrichment; CO2 oxygen went into tissue, not released O2.",
+            "trap": "wrong_attribution",
+            "source": "ch10/light-reactions-and-photosystems"
+          }
         ],
         "decisiveClaimId": "e1",
         "statementTruth": false,
@@ -1506,7 +1570,7 @@
   {
     "questionId": "2017-Q16",
     "chapterNumber": 10,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "aecc958e9f9d",
     "status": "verified",
     "responseFormat": "select_all",
@@ -1517,7 +1581,7 @@
     "takeaway": "Proton pumping acidifies the thylakoid lumen and alkalinizes the stroma and matrix; cytosol sits near neutral between them.",
     "diagramSpecId": "photo-light-reactions-calvin",
     "verifySteps": {
-      "askedFor": "Which two compartments are acidic enough to bind an acid-binding dye?",
+      "askedFor": "First locate the protons. In light, protons accumulate in the thylakoid lumen while the stroma becomes alkaline. The cytosol is less alkaline than the stroma, but the dye’s unspecified threshold makes that second choice less certain.",
       "entities": ["thylakoid lumen", "chloroplast stroma", "cytosol", "mitochondrial matrix", "proton pumping"]
     },
     "options": [
@@ -1582,7 +1646,7 @@
   {
     "questionId": "2020-Q15",
     "chapterNumber": 35,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "c6cf79cac685",
     "status": "verified",
     "responseFormat": "single",
@@ -1592,7 +1656,7 @@
     "takeaway": "Cambial initials self-renew to widen the cambium and divide to give an initial plus a xylem or phloem derivative.",
     "diagramSpecId": "plant-anatomy-meristems",
     "verifySteps": {
-      "askedFor": "What cells does one labeled cambial initial produce, and how do they build secondary growth?",
+      "askedFor": "A growing trunk must add conducting tissue and keep its ring of dividing cells wide enough to encircle the trunk. One division orientation adds cells around the ring. Another supplies derivatives toward the wood or the bark while retaining an initial.",
       "entities": ["cambial initial", "anticlinal division", "periclinal division", "secondary xylem", "secondary phloem"]
     },
     "options": [
@@ -1676,7 +1740,7 @@
   {
     "questionId": "2020-Q19",
     "chapterNumber": 10,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "57c0df5cfce5",
     "status": "verified",
     "responseFormat": "combination",
@@ -1687,7 +1751,7 @@
     "takeaway": "C4 leaves wrap mesophyll around a bundle-sheath ring and space veins closely so every mesophyll cell neighbors a bundle sheath.",
     "diagramSpecId": "photo-c3-c4-cam",
     "verifySteps": {
-      "askedFor": "Which combination of numbered traits does the key accept as C4 anatomical adaptations?",
+      "askedFor": "Start at the outer ring of mesophyll cells and follow a four-carbon compound inward to the bundle sheath. Short distances between veins help keep these two groups of cells close enough to exchange metabolites.",
       "entities": ["Kranz anatomy", "bundle-sheath cells", "mesophyll cells", "interveinal distance", "succulent water storage"]
     },
     "options": [
@@ -1769,7 +1833,7 @@
   {
     "questionId": "2021-Q12",
     "chapterNumber": 10,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "75978e8b337a",
     "status": "verified",
     "responseFormat": "single",
@@ -1779,7 +1843,7 @@
     "takeaway": "Blocking photosystem II stops lumen proton loading while protons drain back to the stroma: lumen pH rises, stroma pH falls.",
     "diagramSpecId": "photo-light-reactions-calvin",
     "verifySteps": {
-      "askedFor": "How do stroma and thylakoid-lumen pH change right after electron flow from photosystem II to plastoquinone stops?",
+      "askedFor": "The lumen normally gains protons from water oxidation and electron transport. Inhibiting photosystem II reduces that input while protons can still return to the stroma. In the initial response, fewer lumen protons mean a higher lumen pH.",
       "entities": ["photosystem II D1 protein", "plastoquinone", "cytochrome b6f complex", "thylakoid lumen", "stroma"]
     },
     "options": [
@@ -1863,73 +1927,129 @@
   {
     "questionId": "2021-Q16",
     "chapterNumber": 10,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "463a2caa82b9",
     "status": "verified",
     "responseFormat": "combination",
     "acceptedChoiceSets": [["b"]],
-    "keyAudit": {"storedKey": ["b"], "disposition": "intended_answer_with_caveat", "note": "Official key B (I, II, IV) is preserved. The images are not available here, so statement judgments follow the key: Kranz anatomy (I), monocot leaf features (II), and a thick cuticle (IV). Statement III is excluded because structure A is not correctly labeled parenchyma; large thin-walled cells that lose turgor in grass leaves are typically epidermal bulliform cells. Option C text was lost in extraction."},
+    "keyAudit": {"storedKey": ["b"], "disposition": "intended_answer_with_caveat", "note": "B includes I, II and III. The exam calls A parenchyma. More precisely, grass bulliform cells are specialized epidermal cells. They lose turgor when water moves out toward a lower water potential."},
     "polarity": "positive",
     "tactics": ["judge-each-statement"],
-    "takeaway": "The specimen is a C4 monocot with a thick cuticle; structure A is mislabeled as parenchyma in statement III.",
+    "takeaway": "Bundle sheaths, stomatal arrangement and cell turgor each support a separate inference. Climate needs more evidence.",
     "diagramSpecId": "photo-c3-c4-cam",
     "verifySteps": {
-      "askedFor": "Which combination of statements about the imaged leaf (C4, monocot, structure A, cuticle) is true?",
+      "askedFor": "Look for three independent clues. The sheaths around the veins suggest C4 anatomy, the aligned stomata suggest a grass, and the large cells at A can lose turgor as water leaves. The photographs alone give little evidence about the climate where the plant grew.",
       "entities": ["Kranz anatomy", "monocot leaf", "structure A", "bulliform cells", "cuticle"]
     },
     "options": [
       {
         "choiceId": "a",
         "claims": [
-          {"id": "a1", "subject": "Structure A", "relation": "is", "object": "thin-walled parenchyma", "kind": "classification", "truth": "false", "correction": "Per the key, structure A is misidentified; large thin-walled cells that collapse under water stress in grass leaves are epidermal bulliform cells.", "trap": "wrong_category", "source": "ch10/photorespiration-c4-cam"}
+          {
+            "id": "a1",
+            "subject": "Aligned grass stomata",
+            "relation": "rule out",
+            "object": "a monocot leaf",
+            "kind": "classification",
+            "truth": "false",
+            "correction": "A omits II. The rows of grass-like stomata support the monocot interpretation even though they tell us little about water stress.",
+            "trap": "wrong_category",
+            "source": "ch10/photorespiration-c4-cam"
+          }
         ],
         "decisiveClaimId": "a1",
         "statementTruth": false,
         "isKeyChoice": false,
         "trap": "wrong_category",
-        "rowSummary": "Includes III, whose tissue label for structure A is wrong, and omits the true cuticle statement IV."
+        "rowSummary": "A omits II. The rows of grass-like stomata support the monocot interpretation even though they tell us little about water stress."
       },
       {
         "choiceId": "b",
         "claims": [
-          {"id": "b1", "subject": "The specimen leaf", "relation": "shows Kranz anatomy of", "object": "a C4 plant", "kind": "classification", "truth": "true", "source": "ch10/photorespiration-c4-cam"},
-          {"id": "b2", "subject": "The specimen", "relation": "is", "object": "a monocot", "kind": "classification", "truth": "true", "source": "ch10/photorespiration-c4-cam"},
-          {"id": "b3", "subject": "The specimen's thick cuticle", "relation": "adapts it to", "object": "arid climates", "kind": "functional", "truth": "true", "source": "ch10/photorespiration-c4-cam"}
+          {
+            "id": "b1",
+            "subject": "Water leaving a bulliform cell",
+            "relation": "lowers",
+            "object": "its turgor pressure",
+            "kind": "classification",
+            "truth": "true",
+            "source": "ch10/photorespiration-c4-cam"
+          }
         ],
         "decisiveClaimId": "b1",
         "statementTruth": true,
         "isKeyChoice": true,
-        "rowSummary": "Keyed answer: Kranz anatomy, monocot features, and a thick cuticle are all supported by the images.",
+        "rowSummary": "B combines three clues. The rings suggest C4 anatomy, the stomata suggest a grass and the cells at A lose turgor as water leaves.",
         "diagramFocus": "c4"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "A lower external water potential",
+            "relation": "drives water into",
+            "object": "the cells at A",
+            "kind": "classification",
+            "truth": "false",
+            "correction": "C substitutes IV for III. Water can leave the large cells at A. A cross section alone gives weak evidence for an arid habitat.",
+            "trap": "wrong_category",
+            "source": "ch10/photorespiration-c4-cam"
+          }
+        ],
+        "decisiveClaimId": "c1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_category",
+        "rowSummary": "C substitutes IV for III. Water can leave the large cells at A. A cross section alone gives weak evidence for an arid habitat."
       },
       {
         "choiceId": "d",
         "claims": [
-          {"id": "d1", "subject": "The specimen leaf", "relation": "lacks", "object": "C4 Kranz anatomy", "kind": "classification", "truth": "false", "correction": "The key treats statement I as true: the leaf shows bundle sheaths ringed by mesophyll, marking a C4 plant.", "trap": "partial_truth", "source": "ch10/photorespiration-c4-cam"},
-          {"id": "d2", "subject": "Structure A", "relation": "is", "object": "thin-walled parenchyma", "kind": "classification", "truth": "false", "correction": "Structure A is misidentified in statement III; such cells in grass leaves are epidermal bulliform cells.", "trap": "wrong_category", "source": "ch10/photorespiration-c4-cam"}
+          {
+            "id": "d1",
+            "subject": "A ring of large bundle sheath cells",
+            "relation": "argues against",
+            "object": "Kranz anatomy",
+            "kind": "classification",
+            "truth": "false",
+            "correction": "D drops I. The ring of conspicuous bundle sheath cells around each vein supports a C4 interpretation.",
+            "trap": "partial_truth",
+            "source": "ch10/photorespiration-c4-cam"
+          }
         ],
         "decisiveClaimId": "d1",
         "statementTruth": false,
         "isKeyChoice": false,
         "trap": "partial_truth",
-        "rowSummary": "Drops true statement I (C4) and adds statement III with the wrong tissue label."
+        "rowSummary": "D drops I. The ring of conspicuous bundle sheath cells around each vein supports a C4 interpretation."
       },
       {
         "choiceId": "e",
         "claims": [
-          {"id": "e1", "subject": "Structure A", "relation": "is", "object": "thin-walled parenchyma", "kind": "classification", "truth": "false", "correction": "Statement III mislabels structure A; the key excludes it, leaving I, II, and IV.", "trap": "scope_overreach", "source": "ch10/photorespiration-c4-cam"}
+          {
+            "id": "e1",
+            "subject": "Kranz anatomy alone",
+            "relation": "establishes",
+            "object": "adaptation to an arid climate",
+            "kind": "classification",
+            "truth": "false",
+            "correction": "E adds IV. Even a thick cuticle would reduce water loss without proving that the plant is adapted to an arid climate.",
+            "trap": "scope_overreach",
+            "source": "ch10/photorespiration-c4-cam"
+          }
         ],
         "decisiveClaimId": "e1",
         "statementTruth": false,
         "isKeyChoice": false,
         "trap": "scope_overreach",
-        "rowSummary": "Accepting all four includes statement III, whose identity label for structure A is wrong."
+        "rowSummary": "E adds IV. Even a thick cuticle would reduce water loss without proving that the plant is adapted to an arid climate."
       }
     ],
     "justification": {
       "prompt": "Which reasoning proves option B?",
       "choices": [
-        {"id": "j1", "text": "Kranz rings mark C4, the leaf anatomy is monocot, the cuticle is thick, and statement III mislabels structure A, leaving I, II, and IV.", "kind": "proves"},
+        {"id": "j1", "text": "The rings support I, grass stomata support II, and water loss explains III. The images do not establish both claims in IV.", "kind": "proves"},
         {"id": "j2", "text": "Thin-walled cells lose turgor when external water potential drops.", "kind": "related_not_proving"},
         {"id": "j3", "text": "Many grasses are C4 monocots.", "kind": "true_insufficient"},
         {"id": "j4", "text": "A thick cuticle means the plant must use CAM rather than C4 photosynthesis.", "kind": "false"}
@@ -1942,7 +2062,7 @@
   {
     "questionId": "2021-Q18",
     "chapterNumber": 35,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "16c65591a8a6",
     "status": "verified",
     "responseFormat": "single",
@@ -1952,7 +2072,7 @@
     "takeaway": "Living, turgid support cells with moderate photosynthesis but little starch or sugar identify collenchyma.",
     "diagramSpecId": "plant-anatomy-meristems",
     "verifySteps": {
-      "askedFor": "Which tissue matches profile III: positive pressure potential, moderate sugar, low starch, moderate O2 production?",
+      "askedFor": "Ask which cell can still change shape while supporting a growing organ. A living cell with unevenly thickened primary walls can bend without breaking. Low starch storage and a support role make collenchyma a better fit than typical storage parenchyma.",
       "entities": ["collenchyma", "parenchyma", "phloem", "xylem", "sclerenchyma"]
     },
     "options": [
@@ -2032,7 +2152,7 @@
   {
     "questionId": "2023-Q15",
     "chapterNumber": 36,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "c4ee964eff69",
     "status": "verified",
     "responseFormat": "single",
@@ -2042,7 +2162,7 @@
     "takeaway": "Actively loaded sugar lowers source sieve-tube water potential; water enters osmotically, building the turgor that pushes sap to sinks.",
     "diagramSpecId": "plant-water-phloem-transport",
     "verifySteps": {
-      "askedFor": "What creates the turgor pressure that drives phloem bulk flow under the pressure-flow model?",
+      "askedFor": "Adding sucrose makes the solute component of water potential more negative at the source. Water then enters from nearby xylem, raising pressure in the sieve tube. This explains how local active loading can drive long-distance bulk flow.",
       "entities": ["source sieve tube", "sucrose loading", "osmosis", "turgor pressure", "sink unloading"]
     },
     "options": [
@@ -2122,7 +2242,7 @@
   {
     "questionId": "2024-Q13",
     "chapterNumber": 29,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "f9ff6c95c91d",
     "status": "verified",
     "responseFormat": "single",
@@ -2132,7 +2252,7 @@
     "takeaway": "The fern indusium covers sori of sporangia; keeping them moist and protected supports spore-based reproduction.",
     "diagramSpecId": "plant-alternation-generations",
     "verifySteps": {
-      "askedFor": "Which plant process does a water-retaining indusium on the fern leaf underside most likely support?",
+      "askedFor": "Turn over a fern frond. The small clusters are sori, each containing sporangia that produce spores. A flap covering a developing cluster can shield it from drying or damage. Fern reproduction does not require pollen or fruit.",
       "entities": ["indusium", "sorus", "sporangia", "spores", "fern sporophyte"]
     },
     "options": [
@@ -2213,7 +2333,7 @@
   {
     "questionId": "2024-Q17",
     "chapterNumber": 35,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "9f3767dd0fcf",
     "status": "verified",
     "responseFormat": "single",
@@ -2223,7 +2343,7 @@
     "takeaway": "Dense dark latewood is most durable; the youngest xylem and phloem lie directly beside the vascular cambium.",
     "diagramSpecId": "plant-anatomy-meristems",
     "verifySteps": {
-      "askedFor": "Which layer is most durable, and which layers are youngest relative to the vascular cambium?",
+      "askedFor": "Use the cambium as the time reference. It adds xylem inward and phloem outward, so the youngest cells on both sides touch it. Within a growth ring, dense latewood has thicker walls and smaller lumens than earlywood.",
       "entities": ["earlywood", "latewood", "vascular cambium", "secondary xylem", "secondary phloem"]
     },
     "options": [

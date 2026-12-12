@@ -515,6 +515,9 @@ export function ReviewQuestion({ question, chapter, status, incorrectAttempt, ye
       <MarkdownContent markdown={question.promptMarkdown} />
       <fieldset className="prepChoices" disabled={revealed}>
         <legend>{isMultiAnswer ? 'Choose all that apply' : 'Choose one answer'}</legend>
+        {!revealed && <p className="decemberQuestionTask">{isMultiAnswer
+          ? 'Check each choice on its own. Give a reason for each box you left empty.'
+          : 'What does the question ask you to find? Pick a clue that rules out the closest alternative.'}</p>}
         {question.choices.map((choice) => {
           const selected = selectedChoiceIds.includes(choice.id)
           const correct = revealed && question.correctChoiceIds.includes(choice.id)
@@ -557,7 +560,7 @@ export function ReviewQuestion({ question, chapter, status, incorrectAttempt, ye
             </details>
           )}
           {question.analysis.optionAnalysis.length > 0 && (
-            <details>
+            <details open>
               <summary>Answer choices explained</summary>
               <MarkdownContent markdown={question.analysis.optionAnalysis.map((line) => `- ${line}`).join('\n')} />
             </details>

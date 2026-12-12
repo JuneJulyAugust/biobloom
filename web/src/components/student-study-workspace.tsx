@@ -1476,7 +1476,7 @@ function QuestionPracticeCard({
     { title: 'Why this question is hard', items: question.analysis.whyThisQuestionIsHard },
   ]
   const guidedAnalysisSections = [
-    { title: 'What you need to know', items: question.analysis.whatYouNeedToKnow },
+    { title: 'What you need to know', items: filterGuidedAnalysisItems(question.analysis.whatYouNeedToKnow) },
     { title: 'Word roots / memory hooks', items: question.analysis.memoryHooks },
     { title: 'Try it yourself', items: question.analysis.tryItYourself },
     {
