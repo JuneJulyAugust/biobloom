@@ -11,6 +11,7 @@ const profiles = {
   },
 }
 
+/** @param {Record<string, string | undefined>} [environment] */
 export function resolveImportProfile(environment = process.env) {
   const profile = environment.BIOBLOOM_IMPORT_PROFILE ?? 'light'
   const defaults = profiles[profile]
