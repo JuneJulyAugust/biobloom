@@ -4,6 +4,7 @@ import { afterEach, describe, expect, it, vi } from 'vitest'
 
 import { StudentStudyWorkspace } from '@/components/student-study-workspace'
 import { ch05AuthoredQuestions } from '@/lib/study/generated-question-fixtures'
+import { parseMockAttempts, updateMockAttempt } from '@/lib/study/mock-attempt-storage'
 import { mockChapters } from '@/lib/study/mock-data'
 import { buildOpenMockPapers, mockQuestionPoints, mockResult, openMockDurationMs, type MockQuestion } from '@/lib/study/open-mock'
 import type { StudyQuestion } from '@/lib/study/types'
@@ -18,6 +19,20 @@ function question(id: string, overrides: Partial<StudyQuestion> = {}): StudyQues
 }
 
 describe('USABO Open mocks', () => {
+  it('isolates an unreadable year without overwriting the damaged record', () => {
+    const damaged = { startedAt: 'unknown' }
+    let raw = JSON.stringify({ 2023: damaged })
+    vi.stubGlobal('localStorage', {
+      getItem: () => raw,
+      setItem: (_key: string, value: string) => { raw = value },
+    })
+    const start = () => ({ startedAt: 1, currentQuestionId: '2024-Q01', answers: {}, flagged: [] })
+    updateMockAttempt('mock-storage', 2024, start)
+    expect(parseMockAttempts(raw)).toEqual({ 2024: start() })
+    expect(() => updateMockAttempt('mock-storage', 2023, start)).toThrow('Invalid saved mock exam')
+    expect(JSON.parse(raw)).toEqual({ 2023: damaged, 2024: start() })
+  })
+
   it('keeps the original question order and scores explicit true/false and letter-pair choices', () => {
     const singleLetterChoices = ['a', 'b', 'c', 'd'].map((id) => ({
       id, label: id.toUpperCase(), text: id, markdown: id,
@@ -46,6 +61,8 @@ describe('USABO Open mocks', () => {
     expect(mockQuestionPoints(trueFalse, undefined)).toBe(0)
     expect(mockQuestionPoints(trueFalse, [])).toBe(0.5)
     expect(mockQuestionPoints(trueFalse, ['a'])).toBe(0.75)
+    expect(mockQuestionPoints(trueFalse, ['x'])).toBe(0)
+    expect(mockQuestionPoints(trueFalse, ['a', 'a'])).toBe(0)
     const combined = papers.find((paper) => paper.year === 2015)!.questions[0]!
     expect(combined.format).toBe('single')
     expect(combined.choices.at(-1)).toMatchObject({ id: 'ab', label: 'AB', markdown: 'Combined' })
@@ -110,7 +127,7 @@ describe('USABO Open mocks', () => {
     clock.mockReturnValue(start + 60_000)
     unmount()
     render(<StudentStudyWorkspace chapters={chapters} studentId="student-demo" initialStudyArea="mock" initialMockYear="2022" />)
-    expect(screen.getByRole('heading', { name: 'Question 2', exact: true })).toBeInTheDocument()
+    expect(screen.getByRole('heading', { name: 'Question 2' })).toBeInTheDocument()
     expect(screen.getByRole('timer')).toHaveTextContent('49:00')
 
     clock.mockReturnValue(start + openMockDurationMs)
@@ -249,10 +266,20 @@ it('keeps an explicit all-false answer distinct from a blank through submission 
   await user.click(screen.getByRole('button', { name: 'Next' }))
   await user.click(screen.getByRole('button', { name: 'Previous' }))
   expect(screen.getByRole('heading', { name: 'Question 1' })).toHaveFocus()
+  await user.click(screen.getByRole('button', { name: 'Next unanswered' }))
+  expect(screen.getByRole('heading', { name: 'Question 2' })).toBeVisible()
+  await user.click(screen.getByRole('button', { name: 'Flag question' }))
+  await user.click(screen.getByRole('button', { name: 'Question 1, answered' }))
+  await user.click(screen.getByRole('button', { name: 'Next flagged' }))
+  expect(screen.getByRole('heading', { name: 'Question 2' })).toBeVisible()
   await user.click(screen.getByRole('button', { name: 'Question 50, unanswered' }))
   const main = screen.getByRole('article')
   await user.click(within(main).getByRole('button', { name: 'Finish exam' }))
   expect(screen.getByText('49 questions are unanswered.')).toBeVisible()
+  expect(screen.getByRole('button', { name: 'Keep working' })).toHaveFocus()
+  await user.keyboard('a{ArrowLeft}')
+  expect(screen.getByRole('heading', { name: 'Question 50' })).toBeVisible()
+  expect(screen.getByRole('button', { name: 'Question 50, unanswered' })).toBeVisible()
   await user.click(screen.getByRole('button', { name: 'Keep working' }))
   expect(screen.queryByText('Submit your exam?')).toBeNull()
   await user.click(within(main).getByRole('button', { name: 'Finish exam' }))
@@ -260,9 +287,13 @@ it('keeps an explicit all-false answer distinct from a blank through submission 
   expect(screen.getByRole('heading', { name: '2014 USABO Open results' })).toBeVisible()
   const resultNav = within(screen.getByRole('navigation', { name: 'Result question navigation' }))
   expect(screen.getByRole('heading', { name: 'Question 2' })).toBeVisible()
+  await user.click(resultNav.getByRole('button', { name: 'Next to review' }))
+  expect(screen.getByRole('heading', { name: 'Question 3' })).toBeVisible()
+  await user.click(resultNav.getByRole('button', { name: 'Next flagged' }))
   await user.click(resultNav.getByRole('button', { name: 'Previous' }))
   expect(screen.getByRole('heading', { name: 'Question 1' })).toHaveFocus()
   expect(screen.getByText('All false')).toBeVisible()
+  expect(screen.getAllByText(/You marked false · Key false · 0.25 point/)).toHaveLength(4)
   await user.click(within(screen.getByRole('complementary', { name: 'Answer breakdown' })).getByRole('button', { name: /Question 1,/ }))
   await user.click(resultNav.getByRole('button', { name: 'Next' }))
   expect(screen.getByRole('heading', { name: 'Question 2' })).toHaveFocus()

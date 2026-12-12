@@ -1,6 +1,7 @@
 import { describe, expect, it } from 'vitest'
 
 import {
+  applyJustification,
   buildDailyDeck,
   decemberCalendarDays,
   decemberDayPlan,
@@ -23,9 +24,9 @@ function candidate(overrides: Partial<QuestionScheduleCandidate> & { questionId:
 }
 
 describe('December 2026 review scheduler', () => {
-  it('plans review through Dec 25, then reserves the mock day and class handoff', () => {
+  it('plans review through Dec 23, then reserves the mock day and class handoff', () => {
     const days = decemberCalendarDays()
-    expect(days).toHaveLength(26)
+    expect(days).toHaveLength(24)
     expect(days[0]).toMatchObject({
       localDate: '2026-11-30',
       dayNumber: 30,
@@ -46,17 +47,51 @@ describe('December 2026 review scheduler', () => {
     })
     const totalEncounters = days.reduce((sum, day) => sum + day.targetEncounters, 0)
     expect(days.filter((day) => day.dayType === 'weekday').map((day) => day.targetEncounters))
-      .toEqual(Array(20).fill(16))
+      .toEqual([...Array(10).fill(16), ...Array(8).fill(18)])
     expect(days.filter((day) => day.dayType === 'weekend').map((day) => day.targetEncounters))
-      .toEqual([32, 32, 32, 32, 31, 31])
+      .toEqual([32, 32, 36, 36, 35, 35])
     expect(totalEncounters).toBe(510)
     expect(days.reduce((sum, day) => sum + day.targetLabs, 0)).toBe(32)
     expect(days.filter((day) => day.dayOfWeek === 'Mon').map(({ localDate, week }) => [localDate, week])).toEqual([
       ['2026-11-30', 1], ['2026-12-07', 2], ['2026-12-14', 3], ['2026-12-21', 4],
     ])
-    expect(days.at(-1)).toMatchObject({ localDate: '2026-12-25', targetEncounters: 16, targetLabs: 1 })
+    expect(days.at(-1)).toMatchObject({ localDate: '2026-12-23', targetEncounters: 18, targetLabs: 1 })
     expect(decemberDayPlan('2026-12-26')).toMatchObject({ focusTitle: 'Timed Open mocks', targetEncounters: 0, targetLabs: 0 })
     expect(decemberDayPlan('2026-12-27')).toMatchObject({ targetEncounters: 0, targetLabs: 0 })
+  })
+
+  it('keeps saved decks, distributes the remaining budget and schedules every remaining lab once', () => {
+    const earlier = decemberCalendarDays().slice(0, 12)
+    const sizes = [16, 16, 16, 16, 16, 32, 25, 13, 11, 11, 10, 10]
+    const saved = Object.fromEntries(earlier.map((day, i) => [day.localDate, sizes[i]!]))
+    const days = decemberCalendarDays(saved)
+    expect(days.slice(0, 12)).toEqual(earlier)
+    const revised = days.slice(12)
+    expect(revised.map(day => day.targetEncounters)).toEqual([40, 40, 20, 20, 20, 20, 20, 39, 39, 20, 20, 20])
+    expect(revised.flatMap(day => day.labNumbers!).sort((a, b) => a - b)).toEqual(Array.from({ length: 18 }, (_, i) => i + 13))
+    expect(revised.slice(0, 9).map(day => day.labNumbers![0])).toEqual([22, 23, 24, 25, 26, 27, 28, 29, 30])
+    const deck = buildDailyDeck({
+      localDate: '2026-12-12', savedSizes: saved, states: {}, transferProbes: [],
+      availableLabs: [22, 13].map(number => ({ id: String(number), number, week: 2, conceptIds: [], completed: number === 13 })),
+      candidates: Array.from({ length: 50 }, (_, i) => candidate({ questionId: String(i) })),
+      chapterPractice: Array.from({ length: 64 }, (_, i) => ({
+        questionId: 'practice' + i, chapterNumber: 1, status: 'corrected', conceptKey: 'one',
+      })),
+    })
+    expect(deck.recommendedLabIds).toEqual(['22'])
+    expect(deck.items).toHaveLength(40)
+    expect(deck.items.filter(item => item.kind === 'chapter')).toHaveLength(9)
+  })
+
+  it('credits a proving reason immediately and discards successes before a miss', () => {
+    const state: ReviewState = {
+      status: 'learning', questionId: 'one', dueOn: '2026-12-22', intervalDays: 7,
+      justified: false, lastEventAt: '', independentSuccessDates: ['2026-12-08', '2026-12-15'],
+    }
+    expect(applyJustification(state, true, '2026-12-15')).toMatchObject({ status: 'mastered', justified: true })
+    expect(applyJustification(state, false, '2026-12-15')).toEqual(state)
+    expect(applyJustification({ ...state, lastMissDate: '2026-12-08' }, true, '2026-12-15').status).toBe('learning')
+    expect(applyJustification(state, true, '2026-12-16')).toEqual(state)
   })
 
   it('makes plant cards eligible on opening day and skips regular workloads on mock and class days', () => {
@@ -71,7 +106,7 @@ describe('December 2026 review scheduler', () => {
     }
     expect(buildDailyDeck({ ...input, localDate: '2026-11-30' }).items.map(({ id }) => id))
       .toEqual(['2021-Q10', '2020-Q10'])
-    for (const localDate of ['2026-11-29', '2026-12-26', '2026-12-27', '2026-12-31']) {
+    for (const localDate of ['2026-11-29', '2026-12-24', '2026-12-25', '2026-12-26', '2026-12-27', '2026-12-31']) {
       expect(buildDailyDeck({ ...input, localDate, targetOverride: 30 })).toMatchObject({
         localDate, items: [], recommendedLabIds: [],
       })
@@ -85,7 +120,7 @@ describe('December 2026 review scheduler', () => {
     for (const [localDate, total, repairAndRetention] of [
       ['2026-11-30', 16, 8],
       ['2026-12-05', 32, 20],
-      ['2026-12-19', 31, 19],
+      ['2026-12-19', 35, 23],
     ] as const) {
       const { items } = buildDailyDeck({ localDate, candidates, states: {}, transferProbes: [], availableLabs: [] })
       expect(items).toHaveLength(total)
@@ -94,8 +129,8 @@ describe('December 2026 review scheduler', () => {
   })
 
   it.each([
-    ['2026-12-14', 16],
-    ['2026-12-20', 31],
+    ['2026-12-14', 18],
+    ['2026-12-20', 35],
   ] as const)('fills the %s deck after the unsubmitted pool runs out', (localDate, target) => {
     const candidates = [
       ...Array.from({ length: 6 }, (_, index) => candidate({ questionId: `incorrect-${index}` })),
@@ -123,10 +158,10 @@ describe('December 2026 review scheduler', () => {
     ]))
     const { items } = buildDailyDeck({ localDate, candidates: [...due, ...fresh, blank], states,
       transferProbes: [{ id: 'delayed', conceptIds: [], dueOn: localDate }], availableLabs: [] })
-    expect(items).toHaveLength(16)
+    expect(items).toHaveLength(18)
     expect(items[0]?.id).toBe('delayed')
-    expect(items.filter(item => item.reason === 'Due spaced retrieval')).toHaveLength(5)
-    expect(items.filter(item => item.id.startsWith('fresh-'))).toHaveLength(9)
+    expect(items.filter(item => item.reason === 'Due spaced retrieval')).toHaveLength(6)
+    expect(items.filter(item => item.id.startsWith('fresh-'))).toHaveLength(10)
     expect(items.find(item => item.id === 'first-pass')?.segment).toBe('coverage')
   })
 
@@ -148,6 +183,16 @@ describe('December 2026 review scheduler', () => {
     const deck = buildDailyDeck({ localDate, candidates, states, transferProbes: [], availableLabs: [], targetOverride: 4 })
     expect(deck.items.map(item => item.id)).toEqual(['due-a', 'due-b'])
     expect(deck.items.every(item => item.reason === 'Due spaced retrieval')).toBe(true)
+  })
+
+  it('finishes checks due on the final day without pulling in travel-day checks', () => {
+    const deck = buildDailyDeck({
+      localDate: '2026-12-23', candidates: [], states: {}, availableLabs: [],
+      transferProbes: Array.from({ length: 5 }, (_, i) => ({
+        id: 'probe' + i, conceptIds: [], dueOn: i === 4 ? '2026-12-24' : '2026-12-23',
+      })),
+    })
+    expect(deck.items.map(item => item.id)).toEqual(['probe0', 'probe1', 'probe2', 'probe3'])
   })
 
   it('keeps delayed probes inside the encounter limit for a shortened sitting', () => {

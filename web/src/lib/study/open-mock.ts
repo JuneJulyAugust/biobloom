@@ -1,3 +1,4 @@
+import { acceptsEitherChoice, isCorrectChoiceSet } from './answer-key'
 import type { ChapterDetail, Choice, Hint, StudyQuestion } from './types'
 
 export const openMockMinutes = 50
@@ -83,7 +84,7 @@ function mockQuestionFromStudyQuestion(question: StudyQuestion, chapterId: strin
   const hasCombinedKey = combinedKey.length > 1 && choices.some((choice) => choice.id === combinedKey)
   const correctChoiceIds = hasCombinedKey ? [combinedKey] : question.correctChoiceIds
   const trueFalse = /each correct response is valued at\s+0\.25 points/i.test(question.promptMarkdown)
-  const multiple = !hasCombinedKey && (correctChoiceIds.length > 1 || /\bselect all\b/i.test(question.promptMarkdown))
+  const multiple = !hasCombinedKey && !acceptsEitherChoice(question.id, correctChoiceIds) && (correctChoiceIds.length > 1 || /\bselect all\b/i.test(question.promptMarkdown))
 
   return {
     id: question.id,
@@ -115,6 +116,7 @@ export function mockQuestionPoints(question: MockQuestion, answer: string[] | un
   if (question.unscored) return null
   if (answer === undefined) return 0
   const selected = new Set(answer)
+  if (selected.size !== answer.length || answer.some(id => !question.choices.some(choice => choice.id === id))) return 0
   const correct = new Set(question.correctChoiceIds)
   if (question.format === 'true-false') {
     return question.choices.filter((choice) => selected.has(choice.id) === correct.has(choice.id)).length * 0.25
@@ -122,7 +124,7 @@ export function mockQuestionPoints(question: MockQuestion, answer: string[] | un
   if (question.format === 'single') {
     return Number(selected.size === 1 && [...selected].every((id) => correct.has(id)))
   }
-  return Number(selected.size === correct.size && [...correct].every((id) => selected.has(id)))
+  return Number(isCorrectChoiceSet(answer, question.correctChoiceIds))
 }
 
 export function mockResult(paper: MockPaper, attempt: MockAttempt) {

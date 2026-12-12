@@ -110,7 +110,7 @@ describe('December review plan', () => {
     await user.click(screen.getByRole('button', { name: 'January follow-up' }))
     expect(within(screen.getByRole('list', { name: 'January study plan' })).getAllByRole('listitem')).toHaveLength(5)
     await user.click(screen.getByRole('button', { name: 'Week 4' }))
-    expect(screen.getByRole('button', { name: /Fri Dec 25/ })).toBeVisible()
+    expect(screen.getByRole('button', { name: /Wed Dec 23/ })).toBeVisible()
     expect(screen.queryByRole('button', { name: /Dec 26/ })).toBeNull()
   })
 

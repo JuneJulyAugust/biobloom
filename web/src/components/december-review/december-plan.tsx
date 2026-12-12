@@ -1,10 +1,12 @@
 import { useState } from 'react'
 
-import { TRAP_LABELS, TRAP_TAGS, type ReviewCard } from '@/lib/review/content-schema'
+import { TRAP_LABELS, TRAP_TAGS, type GuidedLab, type ReviewCard } from '@/lib/review/content-schema'
 import { reviewDateLabel } from '@/lib/review/december-inputs'
 import {
   decemberCalendarDays,
+  retrievalComplete,
   REVIEW_START_DATE,
+  type SavedDeckSizes,
   type ReviewState,
   type ReviewStateStatus,
 } from '@/lib/review/scheduler'
@@ -12,12 +14,23 @@ import { computeTrapMetrics, type ReviewMetricEvent } from '@/lib/review/trap-me
 
 const EVIDENCE_LABELS = {
   unassessed: 'Not yet tested',
-  suspected: 'Suspected',
-  observed: 'Observed across chapters',
-  immediate_improvement: 'Improving',
-  delayed_verified: 'Fixed (delayed check)',
-  reopened: 'Reopened',
+  suspected: '1 chapter',
+  observed: 'Multiple chapters',
+  no_selections: 'None picked',
 } as const
+
+const patternAdvice: Record<keyof typeof TRAP_LABELS, string> = {
+  partial_truth: 'Check both halves of a claim. One true clause can hide a false one.',
+  purpose_for_mechanism: 'Trace the steps that produce the outcome. What changes first?',
+  wrong_category: 'Name the larger group, then find one member outside the smaller group.',
+  wrong_attribution: 'Match the action to the exact cell, molecule or organ that performs it.',
+  skipped_step: 'Insert the missing link between the cause and the outcome.',
+  reversed_direction: 'Label the source and destination before following the arrow.',
+  sign_flip: 'Track each increase or decrease through the feedback loop.',
+  wrong_condition: 'Identify the condition in the question that would change the result.',
+  scope_overreach: 'Look for words like “always” or “every” and try a counterexample.',
+  polarity_slip: 'Read the final line again. Does it ask for a true statement or an exception?',
+}
 
 const STATUS_ORDER = ['repair', 'reopened', 'learning', 'mastered', 'flagged'] as const satisfies readonly ReviewStateStatus[]
 
@@ -29,29 +42,35 @@ const januaryWeeks = [
   ['Jan 25–31', 'Rehearse a full Open', 'Choose an unused 50-question Open and reserve 50 uninterrupted minutes. The next day, review every miss, guess and blank. Retry the oldest unresolved concepts on Sunday and keep the ones you can explain unaided on a fresh question.'],
 ] as const
 
-export function DecemberPlan({ selectedDate, states, events, cardsById, onSelectDate }: {
+export function DecemberPlan({ selectedDate, states, events, cardsById, onSelectDate, savedSizes = {}, labs = [], labCompletionDates = {} }: {
+  savedSizes?: SavedDeckSizes
+  labs?: GuidedLab[]
+  labCompletionDates?: Record<string, string>
   selectedDate: string
   states: Record<string, ReviewState>
   events: ReviewMetricEvent[]
   cardsById: Record<string, ReviewCard>
   onSelectDate: (date: string) => void
 }) {
-  const days = decemberCalendarDays()
+  const days = decemberCalendarDays(savedSizes)
   const [week, setWeek] = useState<number | 'january'>(() => days.find((day) => day.localDate === selectedDate)?.week ?? 1)
   const weekDays = days.filter((day) => day.week === week)
   const first = weekDays[0]
   const last = weekDays.at(-1)
-  const weekday = days.find((day) => day.dayType === 'weekday')!
-  const weekendTargets = [...new Set(days.filter((day) => day.dayType === 'weekend').map((day) => day.targetEncounters))]
-    .sort((left, right) => left - right)
-  const totals = days.reduce((sum, day) => ({
-    encounters: sum.encounters + day.targetEncounters,
-    minutes: sum.minutes + day.estimatedMinutes,
-  }), { encounters: 0, minutes: 0 })
+  const total = days.reduce((sum, day) => sum + (savedSizes[day.localDate] ?? day.targetEncounters), 0)
+  const guided = Object.values(states).filter(state => state.status !== 'flagged' &&
+    cardsById[state.questionId]?.status !== 'flagged' && cardsById[state.questionId]?.keyAudit?.disposition !== 'flagged')
+  const learning = guided.filter(state => state.status === 'learning')
+  const needsReason = learning.filter(state => !state.justified && state.intervalDays === 7 &&
+    retrievalComplete(state.independentSuccessDates, state.lastMissDate))
+  const guidedAttempts = events.filter(event => event.eventType === 'card_attempt' && event.independent &&
+    cardsById[event.questionId]?.status === 'verified' && cardsById[event.questionId]?.keyAudit?.disposition !== 'flagged')
+  const correct = guidedAttempts.filter(event => event.correct).length
   const statusCounts = new Map<ReviewStateStatus, number>()
-  for (const state of Object.values(states)) statusCounts.set(state.status, (statusCounts.get(state.status) ?? 0) + 1)
+  for (const state of guided) statusCounts.set(state.status, (statusCounts.get(state.status) ?? 0) + 1)
   const metrics = computeTrapMetrics(events, cardsById)
   const seenTraps = TRAP_TAGS.filter((tag) => metrics.traps[tag].exposed > 0)
+    .sort((a, b) => metrics.traps[b].selected - metrics.traps[a].selected)
   const stateLabels = { repair: 'Needs repair', reopened: 'Needs another check', learning: 'Learning', mastered: 'Mastered', flagged: 'Key under review' }
 
   return (
@@ -94,14 +113,20 @@ export function DecemberPlan({ selectedDate, states, events, cardsById, onSelect
                     onClick={() => onSelectDate(day.localDate)}
                   >
                     <strong>{day.dayOfWeek} {reviewDateLabel(day.localDate)}</strong>
-                    <span>{day.targetEncounters} questions · {day.estimatedMinutes} min</span>
+                    <span>{savedSizes[day.localDate] ?? day.targetEncounters} items · ~{day.estimatedMinutes} min</span>
+                    {day.labNumbers?.map(number => {
+                      const lab = labs.find(entry => entry.number === number)
+                      return lab && <span key={lab.id} className="planLab" title={lab.title}>
+                        {lab.supplemental && 'Topic · '}Lab {number}{labCompletionDates[lab.id] && ' ✓'}
+                      </span>
+                    })}
                   </button>
                 ))}
               </div>
             </div>
             <details className="decemberPlanDetails">
               <summary>Workload for the full plan</summary>
-              <p>{totals.encounters} question encounters over about {Math.round(totals.minutes / 60)} hours. The plan targets {weekday.targetEncounters} questions on weekdays and {weekendTargets.join('–')} per weekend day, split into two sittings. Assigned labs appear in Today for the selected date.</p>
+              <p>{total} items through December 23, including repeat questions and delayed lab checks. Counts use saved decks where available. Labs are separate. December 24–25 are travel days.</p>
             </details>
           </>
         )}
@@ -109,46 +134,55 @@ export function DecemberPlan({ selectedDate, states, events, cardsById, onSelect
       <div className="decemberPlanOverview">
         <section className="prepSurface decemberPlanSection">
           <h3>Mastery</h3>
-          {statusCounts.size ? (
+          {statusCounts.size ? <>
+            <p className="decemberPlanTotals">{guided.length} distinct guided questions · {correct} correct in {guidedAttempts.length} independent attempts</p>
             <dl className="decemberStatusCounts">
               {STATUS_ORDER.filter((status) => statusCounts.has(status) || status === 'mastered').map((status) => (
                 <div key={status}><dt>{stateLabels[status]}</dt><dd>{statusCounts.get(status) ?? 0}</dd></div>
               ))}
             </dl>
-          ) : <p className="decemberPlanTotals">Your mastery record begins after the first daily review.</p>}
-          <details className="decemberPlanDetails">
-            <summary>How mastery works</summary>
-            <p>Answer correctly on two different days without help and give a reason that proves the answer. At least one correct answer must come seven days or more after the last miss.</p>
-          </details>
+            <p className="decemberPlanTotals">Needs repair means the latest attempt needs another try. Learning means you have a correct answer and still need a spaced check or a reason.</p>
+            {needsReason.length > 0 && <p className="decemberPlanTotals">{needsReason.length} met the spacing rule and still need a proving reason on a correct retry. {needsReason.map(state => state.questionId).join(', ')}</p>}
+          </> : <p className="decemberPlanTotals">Your mastery record begins after the first daily review.</p>}
+          <h4>How to master a question</h4>
+          <p className="decemberPlanTotals">Answer independently on two different days after a miss. Get a confident answer at least seven days after the miss, or seven days after the first success if you never missed it. Choose a reason that proves the answer.</p>
+          <p className="decemberPlanTotals">Only guided questions in Today count. Chapter practice, browser practice, lab checks and disputed keys are separate.</p>
+          <dl className="decemberStatusCounts">
+            <div><dt>Justified answers</dt><dd>{metrics.justification.proves}/{metrics.justification.total}</dd></div>
+            <div><dt>Delayed checks correct</dt><dd>{metrics.transferAccuracy.correct}/{metrics.transferAccuracy.total}</dd></div>
+          </dl>
+          <p className="decemberPlanTotals">These fractions count correct reasons out of reason checks answered, and correct delayed lab questions out of those attempted.</p>
         </section>
         <section className="prepSurface decemberPlanSection">
           <h3>Reasoning patterns</h3>
-          {seenTraps.length ? <div className="decemberTrapTableScroll">
+          {seenTraps.length ? <>
+          <p className="decemberPlanTotals">Offered counts independent attempts with this type of wrong option. Picked counts attempts where you chose it. One question can appear in several rows. The labels describe answer choices. Only you can explain why you picked one.</p>
+          <div className="decemberTrapTableScroll">
           <table className="decemberTrapTable">
             <thead>
-              <tr><th scope="col">Pattern</th><th scope="col">Seen</th><th scope="col">Misses</th><th scope="col">Evidence</th></tr>
+              <tr><th scope="col">Pattern</th><th scope="col">Offered</th><th scope="col">Picked</th><th scope="col">Where picked</th></tr>
             </thead>
             <tbody>
               {seenTraps.map((tag) => {
                 const trap = metrics.traps[tag]
                 return (
                   <tr key={tag}>
-                    <td>{TRAP_LABELS[tag]}</td>
+                    <td>{trap.questionIds.length ? <details>
+                      <summary>{TRAP_LABELS[tag]}</summary>
+                      <small>{patternAdvice[tag]}</small>
+                      <small>{trap.questionIds.join(', ')}</small>
+                    </details> : TRAP_LABELS[tag]}</td>
                     <td>{trap.exposed}</td>
                     <td>{trap.selectionRate === null ? '—' : `${trap.selected} (${Math.round(trap.selectionRate * 100)}%)`}</td>
-                    <td>{EVIDENCE_LABELS[trap.evidenceState]}</td>
+                    <td>{trap.distinctChapters > 1 ? trap.distinctChapters + ' chapters' : EVIDENCE_LABELS[trap.evidenceState]}</td>
                   </tr>
                 )
               })}
             </tbody>
           </table>
-          </div> : <p className="decemberPlanTotals">Patterns appear after you answer questions in Today.</p>}
-          {(metrics.justification.total > 0 || metrics.transferAccuracy.total > 0) && (
-            <dl className="decemberStatusCounts">
-              {metrics.justification.total > 0 && <div><dt>Justified answers</dt><dd>{metrics.justification.proves}/{metrics.justification.total}</dd></div>}
-              {metrics.transferAccuracy.total > 0 && <div><dt>Delayed checks correct</dt><dd>{metrics.transferAccuracy.correct}/{metrics.transferAccuracy.total}</dd></div>}
-            </dl>
-          )}
+          </div>
+          <p className="decemberPlanTotals">Select a pattern for a strategy and the question IDs. Search for an ID in Question browser to revisit its options.</p>
+          </> : <p className="decemberPlanTotals">Patterns appear after you answer questions in Today.</p>}
         </section>
       </div>
     </div>
