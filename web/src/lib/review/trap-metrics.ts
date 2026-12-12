@@ -14,9 +14,10 @@ export type PatternEvidenceState =
   | 'no_selections'
 
 export type ReviewMetricEvent = {
-  eventType: 'card_attempt' | 'chapter_attempt' | 'browser_attempt' | 'verify_claim' | 'justification_probe' | 'lab_step' | 'transfer_probe'
+  eventType: 'card_attempt' | 'post_transfer' | 'chapter_attempt' | 'browser_attempt' | 'browser_recheck' | 'verify_claim' | 'justification_probe' | 'lab_step' | 'transfer_probe'
   questionId: string
   localDate?: string
+  studyDate?: string
   selectedChoiceIds?: string[]
   confidence?: 'sure' | 'unsure'
   correct: boolean
@@ -35,6 +36,8 @@ export type TrapMetricSummary = {
 }
 
 export type ReviewMetricsReport = {
+  afterPractice: { corrected: number; missed: number; stayedCorrect: number; initiallyCorrect: number; stillMissed: string[] }
+  laterRecall: { correct: number; total: number }
   firstAttempts: { correct: number; total: number }
   repeatAttempts: { correct: number; total: number }
   sureAttempts: { correct: number; total: number }
@@ -85,6 +88,11 @@ export function computeTrapMetrics(
   ) as Record<RelationshipKind, { correct: number; total: number }>
 
   const seen = new Set<string>()
+  const beforePractice = new Map<string, boolean>()
+  const afterPractice = { corrected: 0, missed: 0, stayedCorrect: 0, initiallyCorrect: 0, stillMissed: [] as string[] }
+  const unresolved = new Set<string>()
+  const correctedOn = new Map<string, string>()
+  const laterRecall = { correct: 0, total: 0 }
   const firstAttempts = { correct: 0, total: 0 }
   const repeatAttempts = { correct: 0, total: 0 }
   const sureAttempts = { correct: 0, total: 0 }
@@ -98,7 +106,33 @@ export function computeTrapMetrics(
     const isFlagged = card && (card.status === 'flagged' || card.keyAudit?.disposition === 'flagged')
     if (isFlagged) continue
 
-    if (event.eventType === 'card_attempt' && event.independent && card?.status === 'verified') {
+    // A guided question has one independent answer per daily deck. Pair only within that deck.
+    const slot = event.localDate && event.localDate + '/' + event.questionId
+    if (event.eventType === 'post_transfer' && !event.independent && slot && beforePractice.has(slot)) {
+      if (beforePractice.get(slot)) {
+        afterPractice.initiallyCorrect++
+        if (event.correct) afterPractice.stayedCorrect++
+      } else {
+        afterPractice.missed++
+        if (event.correct) {
+          afterPractice.corrected++
+          if (event.studyDate) correctedOn.set(event.questionId, event.studyDate)
+        }
+      }
+      if (!event.correct) unresolved.add(event.questionId)
+      else unresolved.delete(event.questionId)
+      beforePractice.delete(slot)
+    } else if (event.eventType === 'card_attempt' && event.independent && card?.status === 'verified') {
+      if (slot) beforePractice.set(slot, event.correct)
+      // Use the first independent try on a later study day, even when working ahead in the calendar.
+      const corrected = correctedOn.get(event.questionId)
+      if (corrected && event.studyDate && event.studyDate > corrected) {
+        laterRecall.total++
+        if (event.correct) laterRecall.correct++
+        else unresolved.add(event.questionId)
+        correctedOn.delete(event.questionId)
+      }
+      if (event.correct) unresolved.delete(event.questionId)
       const attempts = seen.has(event.questionId) ? repeatAttempts : firstAttempts
       seen.add(event.questionId)
       attempts.total++
@@ -167,7 +201,10 @@ export function computeTrapMetrics(
     }),
   ) as Record<TrapTag, TrapMetricSummary>
 
+  afterPractice.stillMissed = [...unresolved]
   return {
+    afterPractice,
+    laterRecall,
     firstAttempts,
     repeatAttempts,
     sureAttempts,

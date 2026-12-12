@@ -59,11 +59,13 @@ export type HistoricalAttempt = {
   submittedAt: string
 }
 
+export type ReviewAnswer = { correct: boolean; selectedChoiceIds: string[] }
+
 export type StudentReviewSnapshot = {
   states: Record<string, ReviewState>
   session: PersistedReviewSession | null
   events: ReviewMetricEvent[]
-  dailyAnswers: Record<string, { correct: boolean; selectedChoiceIds: string[]; reasonAnswered?: boolean }>
+  dailyAnswers: Record<string, ReviewAnswer & { reasonAnswered?: boolean; recheck?: ReviewAnswer }>
   savedSizes?: Record<string, number>
   priorLabRuns?: Record<string, LabRunState>
   attemptHistory: Record<string, HistoricalAttempt[]>
@@ -102,6 +104,7 @@ type SessionRow = {
 
 type EventRow = {
   event_type: string
+  study_date: string
   question_id: string | null
   selected_choice_ids: string[]
   confidence: 'sure' | 'unsure' | null
@@ -188,10 +191,11 @@ export async function loadStudentReviewSnapshot(
           independent,
           relationship_kind,
           justification_kind,
-          local_date
+          local_date,
+          (created_at at time zone 'America/New_York')::date::text as study_date
         from review_events
         where student_id = $1
-          and event_type in ('card_attempt', 'chapter_attempt', 'browser_attempt', 'transfer_probe', 'justification_probe', 'lab_step', 'verify_claim')
+          and event_type in ('card_attempt', 'post_transfer', 'chapter_attempt', 'browser_attempt', 'browser_recheck', 'transfer_probe', 'justification_probe', 'lab_step', 'verify_claim')
         order by created_at asc, id asc
       `,
       [studentId],
@@ -229,6 +233,7 @@ export async function loadStudentReviewSnapshot(
         eventType: row.event_type as ReviewMetricEvent['eventType'],
         questionId: row.question_id ?? '',
         localDate: row.local_date,
+        studyDate: row.study_date,
         selectedChoiceIds: row.selected_choice_ids ?? [],
         confidence: row.confidence ?? undefined,
         correct: row.correct,
@@ -266,6 +271,8 @@ export async function loadStudentReviewSnapshot(
       if (!id || row.local_date !== localDate) continue
       if (['card_attempt', 'chapter_attempt', 'transfer_probe'].includes(row.event_type)) {
         dailyAnswers[id] = { correct: row.correct, selectedChoiceIds: row.selected_choice_ids }
+      } else if (row.event_type === 'post_transfer' && dailyAnswers[id] && !row.independent) {
+        dailyAnswers[id].recheck ??= { correct: row.correct, selectedChoiceIds: row.selected_choice_ids }
       } else if (row.event_type === 'justification_probe' && dailyAnswers[id]) {
         dailyAnswers[id].reasonAnswered = true
       }
@@ -313,7 +320,8 @@ export async function recordReviewEvent(
       `,
       [
         input.studentId,
-        input.clientEventId,
+        // One recheck per question per daily deck, even if two devices submit it.
+        input.eventType === 'post_transfer' ? `post_transfer/${input.localDate}/${input.questionId}` : input.clientEventId,
         input.sessionId ?? null,
         input.questionId ?? null,
         input.labId ?? null,

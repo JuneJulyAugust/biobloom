@@ -66,7 +66,7 @@ export function DecemberPlan({ selectedDate, states, events, cardsById, onSelect
   const statusCounts = new Map<ReviewStateStatus, number>()
   for (const state of guided) statusCounts.set(state.status, (statusCounts.get(state.status) ?? 0) + 1)
   const metrics = computeTrapMetrics(events, cardsById)
-  const { firstAttempts, repeatAttempts, sureAttempts, selectAll } = metrics
+  const { firstAttempts, repeatAttempts, sureAttempts, selectAll, afterPractice, laterRecall } = metrics
   const seenTraps = TRAP_TAGS.filter((tag) => metrics.traps[tag].exposed > 0)
     .sort((a, b) => metrics.traps[b].selected - metrics.traps[a].selected)
   const stateLabels = { repair: 'Needs repair', reopened: 'Needs another check', learning: 'Learning', mastered: 'Mastered', flagged: 'Key under review' }
@@ -142,6 +142,18 @@ export function DecemberPlan({ selectedDate, states, events, cardsById, onSelect
             </dl>
             <p className="decemberPlanTotals">Each fraction shows correct answers out of attempts across all days. First try means the first independent answer in Today. The confidence and format counts include repeats.</p>
             {selectAll.omissions > 0 && <p className="decemberPlanTotals">You left out a correct choice in {selectAll.omissions} of {selectAll.total - selectAll.correct} select-all misses. Give each unchecked option one final test before submitting.</p>}
+            <h4>After transfer practice</h4>
+            {afterPractice.missed + afterPractice.initiallyCorrect ? (
+              <div className="decemberPracticeResults">
+                {afterPractice.missed > 0 && <p><strong>{afterPractice.corrected} of {afterPractice.missed}</strong> missed questions corrected on the second try.</p>}
+                {afterPractice.initiallyCorrect > 0 && <p>{afterPractice.stayedCorrect} of {afterPractice.initiallyCorrect} initially correct answers stayed correct.</p>}
+                {afterPractice.corrected > 0 && <p>{laterRecall.total
+                  ? <><strong>{laterRecall.correct} of {laterRecall.total}</strong> corrections held up on the first independent try on a later day.</>
+                  : 'No corrected questions have been tested independently on a later day yet.'}</p>}
+                {afterPractice.stillMissed.length > 0 && <p>Revisit {afterPractice.stillMissed.join(', ')}.</p>}
+                <p className="decemberPlanTotals">Only pairs answered in the same daily deck count here. The second try measures immediate understanding. A later independent answer tests recall.</p>
+              </div>
+            ) : <p className="decemberPlanTotals">Finish a transfer round in Today and answer the original question again to compare both attempts here.</p>}
             <h4>Latest status by question</h4>
             <dl className="decemberStatusCounts">
               {STATUS_ORDER.filter((status) => statusCounts.has(status) || status === 'mastered').map((status) => (

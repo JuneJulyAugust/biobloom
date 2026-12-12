@@ -227,6 +227,10 @@ export function DecemberReviewWorkspace({ chapters, studentId, questionBrowser }
   const finishedEarlier = date < REVISED_REVIEW_START && deck && deck.items.length > 0 &&
     deck.items.every(item => snapshot?.dailyAnswers[item.id])
   const cursor = finishedEarlier ? deck.items.length : session?.cursor ?? 0
+  const currentItem = deck?.items[cursor]
+  const currentCard = currentItem?.kind === 'question' && lookups?.cardsById[currentItem.id]
+  const pendingRecheck = currentCard && currentCard.status === 'verified' && results[currentCard.questionId]?.correct === false &&
+    !results[currentCard.questionId]?.recheck ? currentCard.questionId : undefined
   const viewedIndex = reviewingIndex ?? cursor
   const viewedItem = deck?.items[viewedIndex]
   const visibleLinkedLabs = viewedItem?.kind === 'question' && (viewedIndex < cursor || results[viewedItem.id])
@@ -280,14 +284,16 @@ export function DecemberReviewWorkspace({ chapters, studentId, questionBrowser }
 
   function record(details: EventDetails) {
     const { eventType } = details
+    const answeredAt = new Date()
     if (eventType !== 'skip' && eventType !== 'reveal' && eventType !== 'practice_choice' && eventType !== 'lab_prediction') {
       setNewEvents(previous => [...previous, {
-        ...details, eventType, localDate: date, questionId: details.questionId ?? '', relationship: details.relationshipKind,
+        ...details, eventType, localDate: date, studyDate: reviewDateInEasternTime(answeredAt),
+        questionId: details.questionId ?? '', relationship: details.relationshipKind,
       }])
     }
     if (isOffline) return
     const input = { ...details, studentId, clientEventId: crypto.randomUUID(), sessionId: sessionId(studentId, date),
-      localDate: date, answeredAt: new Date().toISOString() }
+      localDate: date, answeredAt: answeredAt.toISOString() }
     void saves.enqueue(input)
   }
 
@@ -320,6 +326,10 @@ export function DecemberReviewWorkspace({ chapters, studentId, questionBrowser }
           flaggedKey: card.status === 'flagged',
           contentVersion: card.version,
         })
+      },
+      onRecheck: (recheck) => {
+        setResults(previous => ({ ...previous, [questionId]: { ...previous[questionId], recheck } }))
+        record({ eventType: 'post_transfer', questionId, ...recheck, independent: false, contentVersion: card.version })
       },
       onJustify: (kind) => {
         setResults(previous => ({ ...previous, [questionId]: { ...previous[questionId], reasonAnswered: true } }))
@@ -419,7 +429,11 @@ export function DecemberReviewWorkspace({ chapters, studentId, questionBrowser }
               chapters={chapters}
               studentId={studentId}
               guided={lookups ? {
-                ...lookups, attemptHistory, events, onOpenLab: deck ? openLabFromButton : undefined,
+                ...lookups, attemptHistory, events, date, onOpenLab: deck ? openLabFromButton : undefined,
+                pendingRecheck, onResume: () => { setReviewingIndex(null); setTab('today') },
+                onRecheck: (questionId, recheck) => record({
+                  eventType: 'browser_recheck', questionId, ...recheck, independent: false,
+                }),
                 onPractice: (questionId, correct, selectedChoiceIds) => record({
                   eventType: 'browser_attempt', questionId, correct, selectedChoiceIds, independent: false,
                 }),
@@ -460,7 +474,7 @@ export function DecemberReviewWorkspace({ chapters, studentId, questionBrowser }
         <TodayHeader deck={deck} cursor={0} date={date} onSelectDate={setDate} />
       ) : (
         <>
-          <TodayHeader deck={deck} cursor={cursor + Number(Boolean(results[deck.items[cursor]?.id]))} date={date} onSelectDate={setDate}>
+          <TodayHeader deck={deck} cursor={cursor + Number(!pendingRecheck && Boolean(results[deck.items[cursor]?.id]))} date={date} onSelectDate={setDate}>
             {deck.items.length > 0 && (
               <nav ref={questionNavigator} hidden={Boolean(openLab)} className="decemberQuestionNavigator" aria-label="Today's questions">
                 <TodayQuestions deck={deck} cursor={cursor} viewedIndex={viewedIndex} results={results} onView={viewQuestion} />
@@ -521,7 +535,7 @@ export function DecemberReviewWorkspace({ chapters, studentId, questionBrowser }
               onOpen={openLabFromButton}
             />
           </div>
-          {!openLab && <TutorHandoff deck={deck} date={date} results={results} questionsById={questionsById} lookups={lookups} />}
+          {!openLab && <TutorHandoff pendingRecheck={pendingRecheck} deck={deck} date={date} results={results} questionsById={questionsById} lookups={lookups} />}
         </>
       )}
     </section>
@@ -741,6 +755,7 @@ function DayClose({ deck, date, results, states, questionsById, cardsById }: {
 }) {
   const answered = deck.items.flatMap(({ id }) => results[id] ? [[id, results[id]] as const] : [])
   const misses = answered.filter(([, result]) => !result.correct)
+  const rechecked = misses.filter(([, result]) => result.recheck)
   const trapCounts = new Map<TrapTag, number>()
   for (const [questionId, result] of misses) {
     for (const trap of pickedTraps(cardsById[questionId], result.selectedChoiceIds)) {
@@ -756,6 +771,7 @@ function DayClose({ deck, date, results, states, questionsById, cardsById }: {
         {answered.length > 0 && `${answered.length - misses.length} of ${answered.length} answered correctly. `}
         {date === reviewDateInEasternTime(new Date()) && tomorrow <= REVIEW_END_DATE && `${dueTomorrow} due tomorrow.`}
       </p>
+      {rechecked.length > 0 && <p>After transfer practice, you corrected {rechecked.filter(([, result]) => result.recheck?.correct).length} of {rechecked.length} missed questions. Your original score stays the same.</p>}
       {misses.length > 0 && (
         <ul>
           {misses.map(([questionId, result]) => {
@@ -763,6 +779,7 @@ function DayClose({ deck, date, results, states, questionsById, cardsById }: {
             return (
               <li key={questionId}>
                 <strong>{questionId}</strong> picked {question ? choiceLabels(question, result.selectedChoiceIds) : result.selectedChoiceIds.join('+')}
+                {result.recheck && question && <> → {choiceLabels(question, result.recheck.selectedChoiceIds)} after practice · {result.recheck.correct ? 'Corrected' : 'Still missed'}</>}
                 {pickedTraps(cardsById[questionId], result.selectedChoiceIds).map((trap) => ` · ${TRAP_LABELS[trap]}`).join('')}
               </li>
             )
@@ -857,7 +874,8 @@ function LabsGrid({ labs, activeWeek, labRuns, labCompletionDates, recommended, 
   )
 }
 
-function TutorHandoff({ deck, date, results, questionsById, lookups }: {
+function TutorHandoff({ deck, date, results, questionsById, lookups, pendingRecheck }: {
+  pendingRecheck?: string
   deck: DailyDeck
   date: string
   results: Record<string, DayResult>
@@ -888,7 +906,8 @@ function TutorHandoff({ deck, date, results, questionsById, lookups }: {
         stem: question.prompt,
         choices: question.choices.map((choice) => ({ label: choice.label, text: choice.text })),
         selectedChoiceLabels: question.choices.filter((choice) => selected.includes(choice.id)).map((choice) => choice.label),
-        answerRevealed: questionId in results,
+        answerRevealed: questionId in results && questionId !== pendingRecheck,
+        afterPractice: results[questionId]?.recheck?.selectedChoiceIds.map(id => id.toUpperCase()),
         openTraps: pickedTraps(card, selected),
         topic: concept?.title,
         figure: figure && { source: figure.source.label, caption: figure.caption },
@@ -900,7 +919,7 @@ function TutorHandoff({ deck, date, results, questionsById, lookups }: {
   return (
     <details className="prepSurface decemberTutor">
       <summary>Learning packet for ChatGPT</summary>
-      <p>Copy the packet to continue with the same four review steps and one short question at a time.</p>
+      <p>Continue with one question at a time. After transfer practice, try the exam question again before discussing the answer.</p>
       <button
         className="secondaryAction"
         onClick={async () => {

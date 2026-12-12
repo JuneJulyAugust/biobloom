@@ -18,7 +18,8 @@ type PracticeStage =
 type PracticeRound = { answers: CompletedItem[]; rung?: TransferAddress & { cue: string } }
 type PracticeAnswer = { stage: PracticeStage; reason?: string; smallerCheckCorrect?: boolean }
 
-export function GuidedPractice({ questions, maps, setId, canonicalQuestions = questions, practiceId = setId }: {
+export function GuidedPractice({ questions, maps, setId, canonicalQuestions = questions, practiceId = setId, onComplete }: {
+  onComplete?: () => void
   questions: GuidedQuestion[]; maps?: ConceptMap[]; setId?: string; canonicalQuestions?: GuidedQuestion[]; practiceId?: string
 }) {
   const sets = useContext(TransferCurriculum)
@@ -36,8 +37,10 @@ export function GuidedPractice({ questions, maps, setId, canonicalQuestions = qu
   const itemSetId = rung?.set_id ?? setId
 
   useEffect(() => {
-    if (!question && index > 0) summary.current?.focus()
-  }, [index, question])
+    if (question || !index) return
+    if (onComplete) onComplete()
+    else summary.current?.focus()
+  }, [index, question, onComplete])
 
   async function advance(firstPick: number, retry: number | undefined, aim: LadderAim, clearAnswer: () => void) {
     if (!question || loading) return
@@ -104,7 +107,7 @@ export function GuidedPractice({ questions, maps, setId, canonicalQuestions = qu
               {answer.retry && <span>Retry — {answer.retry}</span>}
             </li>)}
           </ol>
-          <button className="secondaryAction" type="button" onClick={() => saveRound({ answers: [] })}>Practice again</button>
+          {!onComplete && <button className="secondaryAction" type="button" onClick={() => saveRound({ answers: [] })}>Practice again</button>}
         </>
       )}
     </section>
