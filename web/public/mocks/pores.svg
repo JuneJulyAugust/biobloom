@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 324" font-family="system-ui,sans-serif" font-weight="550" stroke-linejoin="round" stroke-linecap="round">
+<title>Leaf epidermis in cross section</title>
+<defs><marker id="arr" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6 Z" fill="#163a34"/></marker></defs>
+<rect x="1" y="1" width="578" height="322" rx="10" fill="#fff" stroke="#dfe7df" stroke-width="2"/>
+<text x="151" y="34" text-anchor="middle" fill="#163a34" font-size="17">Leaf L</text>
+<text x="430" y="34" text-anchor="middle" fill="#163a34" font-size="17">Leaf R</text>
+<path d="M20 96 H122 V146 H20 Z M174 96 H276 V146 H174 Z M302 96 H385 V209 H405 V248 H349 V146 H302 Z M558 96 H475 V209 H455 V248 H511 V146 H558 Z" stroke="#127563" stroke-width="2" fill="#d0ebce" />
+<path d="M139 91 q-42 -2 -23 44 q24 17 23 -9 Z M157 91 q42 -2 23 44 q-24 17 -23 -9 Z" stroke="#127563" stroke-width="2" fill="#71b998" />
+<path d="M421 199 q-42 -2 -23 44 q24 17 23 -9 Z M439 199 q42 -2 23 44 q-24 17 -23 -9 Z" stroke="#127563" stroke-width="2" fill="#71b998" />
+<path d="M385 99 q14 -10 29 15 M475 99 q-20 10 -32 3" stroke="#127563" stroke-width="3" fill="none" />
+<path d="M385 124 q14 -10 29 15 M475 124 q-20 10 -32 3" stroke="#127563" stroke-width="3" fill="none" />
+<path d="M385 149 q14 -10 29 15 M475 149 q-20 10 -32 3" stroke="#127563" stroke-width="3" fill="none" />
+<path d="M385 174 q14 -10 29 15 M475 174 q-20 10 -32 3" stroke="#127563" stroke-width="3" fill="none" />
+<text x="148" y="193" text-anchor="middle" fill="#163a34" font-size="17">Pore</text>
+<path d="M148 169 L148 138" stroke="#163a34" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<text x="431" y="307" text-anchor="middle" fill="#163a34" font-size="17">Pore</text>
+<path d="M430 284 L430 244" stroke="#163a34" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<text x="288" y="70" text-anchor="middle" fill="#163a34" font-size="17">Air</text>
+<text x="286" y="270" text-anchor="middle" fill="#163a34" font-size="17">Leaf interior</text>
+</svg>

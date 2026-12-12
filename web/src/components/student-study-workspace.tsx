@@ -17,6 +17,7 @@ import { useRouter } from 'next/navigation'
 import { useEffect, useMemo, useRef, useState } from 'react'
 
 import { MarkdownContent } from '@/components/markdown-content'
+import { mockHref } from '@/lib/study/mock-schedule'
 import { OpenMockWorkspace } from '@/components/open-mock-workspace'
 import { DecemberReviewWorkspace } from '@/components/december-review/december-review-workspace'
 import { StudentWorkspaceLayout, type StudyArea } from '@/components/student-workspace-layout'
@@ -46,7 +47,7 @@ type StudentStudyWorkspaceProps = {
   initialGuideId?: string
   initialQuestionId?: string
   initialStudyArea?: string
-  initialMockYear?: string
+  initialMockId?: string
   mockOnlyPapers?: MockOnlyPaper[]
   studentId: string
 }
@@ -452,7 +453,7 @@ export function StudentStudyWorkspace({
   initialGuideId,
   initialQuestionId,
   initialStudyArea,
-  initialMockYear,
+  initialMockId,
   mockOnlyPapers,
   studentId,
 }: StudentStudyWorkspaceProps) {
@@ -471,7 +472,7 @@ export function StudentStudyWorkspace({
       return initialChapterId || initialQuestionId ? 'practice' : 'dashboard'
     },
   )
-  const [mockYear, setMockYear] = useState(initialMockYear ? Number(initialMockYear) : null)
+  const [mockId, setMockId] = useState(initialMockId ?? null)
   const [chapterSearch, setChapterSearch] = useState('')
   const [expandedPart, setExpandedPart] = useState<string | null>(() => {
     const partIds = new Set(chapters.map((chapter) => (studyPartForChapter(chapter.number) ?? otherStudyPart).id))
@@ -650,9 +651,10 @@ export function StudentStudyWorkspace({
     router.replace('/')
   }
 
-  function showMockYear(year: number | null, scroll = false) {
-    setMockYear(year)
-    router.replace(year ? `/?study=mock&year=${year}` : '/?study=mock', { scroll })
+  function showMock(id: string | null) {
+    setMockId(id)
+    // The papers are already loaded. Keep the URL in sync even on an immediate reload.
+    window.history.replaceState(null, '', mockHref(id))
   }
 
   function showStudyArea(area: StudyArea) {
@@ -661,7 +663,7 @@ export function StudentStudyWorkspace({
       return
     }
     setViewMode(area)
-    if (area === 'mock') showMockYear(mockYear, true)
+    if (area === 'mock') showMock(mockId)
     else router.replace('/?study=review')
   }
 
@@ -692,8 +694,8 @@ export function StudentStudyWorkspace({
             chapters={chapters}
             mockOnlyPapers={mockOnlyPapers}
             studentId={studentId}
-            year={mockYear}
-            onSelectYear={showMockYear}
+            paperId={mockId}
+            onSelectPaper={showMock}
             guideHref={studyGuideHref}
           />
         )}

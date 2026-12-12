@@ -1,6 +1,7 @@
 import { useState } from 'react'
 
 import { TRAP_LABELS, TRAP_TAGS, type GuidedLab, type ReviewCard } from '@/lib/review/content-schema'
+import { mockHref, mockSchedule, mockTitle } from '@/lib/study/mock-schedule'
 import { reviewDateLabel } from '@/lib/review/december-inputs'
 import {
   decemberCalendarDays,
@@ -35,11 +36,11 @@ const patternAdvice: Record<keyof typeof TRAP_LABELS, string> = {
 const STATUS_ORDER = ['repair', 'reopened', 'learning', 'mastered', 'flagged'] as const satisfies readonly ReviewStateStatus[]
 
 const januaryWeeks = [
-  ['Jan 1–3', 'Read the two mock exams', 'Use two 25-minute sessions to review the December 26 attempts on the 2020 and 2016 Opens. Mark misses, correct answers you marked as guesses, and blanks separately. Compare with the December class notes and choose two concepts that recur.'],
-  ['Jan 4–10', 'Repair the two recurring concepts', 'On Monday, Wednesday and Saturday, spend 25 minutes on four missed items and two fresh transfer questions. For a vocabulary mix-up, draw the family tree. For a mechanism, predict what changes when one step stops. Record the specific choice that changed your mind.'],
-  ['Jan 11–17', 'Test what lasted', 'On Monday and Thursday, retry four items from the previous week without hints. Wait at least seven days after each miss. On Saturday, try six previously unsubmitted questions, then use a matching lab for the two hardest. Record a new baseline for each blank.'],
-  ['Jan 18–24', 'Mix topics under time pressure', 'On Tuesday and Saturday, answer 20 mixed questions in 20 minutes. Mark uncertain choices before checking. After each sitting, explain one tempting distractor from each of your two weakest topics and solve a new example.'],
-  ['Jan 25–31', 'Rehearse a full Open', 'Choose an unused 50-question Open and reserve 50 uninterrupted minutes. The next day, review every miss, guess and blank. Retry the oldest unresolved concepts on Sunday and keep the ones you can explain unaided on a fresh question.'],
+  [1, 3, 'Compare the December attempts', 'Separate misses, guesses and blanks. Choose two recurring concepts to check against the first original mock.'],
+  [4, 10, 'Prepare for class', 'For each flagged question, write down the choice you almost picked and the clue that ruled it out.'],
+  [11, 17, 'Test what lasted', 'Retry four misses from last week without hints. Use the first step you cannot explain to choose a lab.'],
+  [18, 24, 'Mix topics', 'Read the units and axes before choosing an answer. For select-all questions, check each unchecked option once more.'],
+  [25, 31, 'Review the semifinals', 'Compare your work with the class key. Bring one calculation and one mechanism you still find difficult to each class.'],
 ] as const
 
 export function DecemberPlan({ selectedDate, states, events, cardsById, onSelectDate, savedSizes = {}, labs = [], labCompletionDates = {} }: {
@@ -53,7 +54,7 @@ export function DecemberPlan({ selectedDate, states, events, cardsById, onSelect
   onSelectDate: (date: string) => void
 }) {
   const days = decemberCalendarDays(savedSizes)
-  const [week, setWeek] = useState<number | 'january'>(() => days.find((day) => day.localDate === selectedDate)?.week ?? 1)
+  const [week, setWeek] = useState<number | 'january'>(() => days.find((day) => day.localDate === selectedDate)?.week ?? (selectedDate.startsWith('2027-01') ? 'january' : 1))
   const weekDays = days.filter((day) => day.week === week)
   const first = weekDays[0]
   const last = weekDays.at(-1)
@@ -86,10 +87,19 @@ export function DecemberPlan({ selectedDate, states, events, cardsById, onSelect
         </div>
         {week === 'january' ? (
           <ol className="januaryReviewWeeks" aria-label="January study plan">
-            {januaryWeeks.map(([date, title, task]) => (
-              <li key={date}>
-                <span>{date}</span>
-                <div><h4>{title}</h4><p>{task}</p></div>
+            {januaryWeeks.map(([start, end, title, task]) => (
+              <li key={start}>
+                <span>Jan {start}–{end}</span>
+                <div>
+                  <h4>{title}</h4><p>{task}</p>
+                  <div className="reviewActions">
+                    {mockSchedule.filter(({ date }) => {
+                      const day = Number(date.slice(-2))
+                      return date.startsWith('2027-01') && start <= day && day <= end
+                    })
+                      .map(({ id, date }) => <a key={id} href={mockHref(id)}>{reviewDateLabel(date)} · {mockTitle(id)}</a>)}
+                  </div>
+                </div>
               </li>
             ))}
           </ol>
@@ -128,6 +138,7 @@ export function DecemberPlan({ selectedDate, states, events, cardsById, onSelect
             </details>
           </>
         )}
+        <a href={mockHref(null)}>View all mock dates and SpringLight classes</a>
       </section>
       <div className="decemberPlanOverview">
         <section className="prepSurface decemberPlanSection">

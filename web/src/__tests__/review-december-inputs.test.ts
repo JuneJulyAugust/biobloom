@@ -64,13 +64,13 @@ describe('december review inputs', () => {
     ])
   })
 
-  it('previews Nov 30 before review and the Dec 27 handoff after review', () => {
+  it('previews Nov 30 before review and keeps the current date during SpringLight classes', () => {
     expect(defaultDecemberDate('2026-11-27')).toBe('2026-11-30')
     expect(defaultDecemberDate('2026-11-30')).toBe('2026-11-30')
     expect(defaultDecemberDate('2026-12-09')).toBe('2026-12-09')
     expect(defaultDecemberDate('2026-12-26')).toBe('2026-12-26')
     expect(defaultDecemberDate('2026-12-27')).toBe('2026-12-27')
-    expect(defaultDecemberDate('2026-12-31')).toBe('2026-12-27')
+    expect(defaultDecemberDate('2026-12-31')).toBe('2026-12-31')
   })
 
   it('uses midnight Eastern for the Nov 30 plant availability boundary', () => {

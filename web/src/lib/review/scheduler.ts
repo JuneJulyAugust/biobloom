@@ -1,3 +1,5 @@
+import { mockSchedule } from '../study/mock-schedule'
+
 export type ReviewDayType = 'weekday' | 'weekend'
 
 export type DecemberDayPlan = {
@@ -95,11 +97,8 @@ export const REVIEW_START_DATE = '2026-11-30'
 export const DECEMBER_ACTIVITY_TARGET = 510
 export const REVISED_REVIEW_START = '2026-12-12'
 export const REVIEW_END_DATE = '2026-12-23'
-export const REVIEW_MOCK_DATE = '2026-12-26'
-export const REVIEW_MOCK_YEARS = [2020, 2016] as const
-export const SPRINGLIGHT_CLASS_START_DATE = '2026-12-27'
-export const SPRINGLIGHT_CLASS_END_DATE = '2026-12-31'
-export const SPRINGLIGHT_SCHEDULE_URL = 'https://springlighteducation.com/biology-new/'
+export const REVIEW_MOCK_DATE = mockSchedule[0]!.date
+export const SPRINGLIGHT_CLASS_START_DATE = mockSchedule[0]!.classDate!
 const ACTIVE_COVERAGE_CHAPTERS = new Set([8, 15, 42])
 const EXPANSION_COVERAGE_CHAPTERS = new Set([23, 53, 54, 55])
 

@@ -36,13 +36,11 @@ import {
   REVISED_REVIEW_START,
   REVIEW_END_DATE,
   REVIEW_MOCK_DATE,
-  REVIEW_MOCK_YEARS,
-  SPRINGLIGHT_CLASS_END_DATE,
   SPRINGLIGHT_CLASS_START_DATE,
-  SPRINGLIGHT_SCHEDULE_URL,
   type DailyDeck,
   type ReviewState,
 } from '@/lib/review/scheduler'
+import { mockHref, mockSchedule, mockTitle, springLightScheduleUrl } from '@/lib/study/mock-schedule'
 import { buildDailyTutorPacket } from '@/lib/review/tutor-packet'
 import type { ChapterDetail, StudyQuestion } from '@/lib/study/types'
 
@@ -553,7 +551,9 @@ function TodayHeader({ deck, cursor, date, onSelectDate, children }: {
 }) {
   const travelDay = date > REVIEW_END_DATE && date < REVIEW_MOCK_DATE
   const mockDay = date === REVIEW_MOCK_DATE
-  const classHandoff = date === SPRINGLIGHT_CLASS_START_DATE
+  const classHandoff = date >= SPRINGLIGHT_CLASS_START_DATE
+  const practice = mockSchedule.filter(entry => entry.date === date)
+  const inClass = mockSchedule.filter(entry => entry.classDate === date)
   return (
     <section className="prepSurface decemberToday" aria-label="Today's plan">
       <div className="decemberTodayToolbar">
@@ -575,24 +575,23 @@ function TodayHeader({ deck, cursor, date, onSelectDate, children }: {
       </div>
       {travelDay ? (
         <p>Travel break · Daily review ended December 23. Use the date menu to revisit earlier work.</p>
-      ) : mockDay ? (
+      ) : mockDay || classHandoff ? (
         <div className="decemberTodaySummary">
           <div>
-            <h3>Timed Open mocks · {reviewDateLabel(REVIEW_MOCK_DATE)}</h3>
-            <p>Take both papers before the first SpringLight class.</p>
+            <h3>{mockDay ? `Timed Open mocks · ${reviewDateLabel(date)}` : 'SpringLight USABO Test Prep'}</h3>
+            {inClass.length > 0 && <p>In class today · {inClass.map(entry => mockTitle(entry.id)).join(' and ')}</p>}
+            {practice.length > 0 ? (
+              <>
+                <p>{practice[0]!.classDate ? `Practice today for the ${reviewDateLabel(practice[0]!.classDate)} class.` : 'Suggested practice today'}</p>
+                <div className="reviewActions">
+                  {practice.map(({ id }) => <a className="secondaryAction" key={id} href={mockHref(id)}>{mockTitle(id)}</a>)}
+                </div>
+              </>
+            ) : <p>No mock scheduled today. Review your flagged questions or revisit an earlier day.</p>}
             <div className="reviewActions">
-              {REVIEW_MOCK_YEARS.map((year) => (
-                <a className="secondaryAction" key={year} href={`/?study=mock&year=${year}`}>{year} Open mock</a>
-              ))}
+              <a href={mockHref(null)}>All mock exams</a>
+              <a href={springLightScheduleUrl} target="_blank" rel="noreferrer">SpringLight class schedule</a>
             </div>
-          </div>
-        </div>
-      ) : classHandoff ? (
-        <div className="decemberTodaySummary">
-          <div>
-            <h3>SpringLight USABO Test Prep</h3>
-            <p>Classes 1–5 · {reviewDateLabel(SPRINGLIGHT_CLASS_START_DATE)}–{reviewDateLabel(SPRINGLIGHT_CLASS_END_DATE)}. Daily BioBloom review stays paused during classes.</p>
-            <a href={SPRINGLIGHT_SCHEDULE_URL} target="_blank" rel="noreferrer">SpringLight class schedule</a>
           </div>
         </div>
       ) : children}

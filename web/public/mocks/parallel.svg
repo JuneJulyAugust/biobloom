@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 280" font-family="system-ui,sans-serif" font-weight="550" stroke-linejoin="round" stroke-linecap="round">
+<title>Blood flow through parallel beds</title>
+<defs><marker id="arr" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6 Z" fill="#163a34"/></marker></defs>
+<rect x="1" y="1" width="578" height="278" rx="10" fill="#fff" stroke="#dfe7df" stroke-width="2"/>
+<path d="M47 125 H136 V56 H446 V194 H136 V125 M446 125 H532" stroke="#385fa1" stroke-width="10" fill="none" />
+<path d="M175 56 L227 56" stroke="#163a34" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M175 194 L227 194" stroke="#163a34" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<rect x="244" y="33" width="111" height="47" rx="10" fill="#f1f5ff" stroke="#385fa1" stroke-width="2"/>
+<text x="299" y="62" text-anchor="middle" fill="#163a34" font-size="17">X  •  3</text>
+<rect x="244" y="170" width="111" height="47" rx="10" fill="#f1f5ff" stroke="#385fa1" stroke-width="2"/>
+<text x="299" y="200" text-anchor="middle" fill="#163a34" font-size="17">Y  •  6</text>
+<circle cx="56" cy="125" r="18" fill="#385fa1" stroke="none" stroke-width="2"/>
+<circle cx="526" cy="125" r="18" fill="#385fa1" stroke="none" stroke-width="2"/>
+<text x="58" y="165" text-anchor="middle" fill="#163a34" font-size="17">Arterial</text>
+<text x="523" y="165" text-anchor="middle" fill="#163a34" font-size="17">Venous</text>
+<text x="296" y="257" text-anchor="middle" fill="#163a34" font-size="17">Initial resistance (relative units)</text>
+</svg>

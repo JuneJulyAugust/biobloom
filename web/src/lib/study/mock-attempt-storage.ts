@@ -55,20 +55,20 @@ function isMockAttempt(value: unknown): value is MockAttempt {
 
 export function updateMockAttempt(
   studentId: string,
-  year: number,
+  paperId: string | number,
   update: (current: MockAttempt | undefined, changedAt: number) => MockAttempt | undefined,
 ) {
   const key = storageKey(studentId)
   const raw = window.localStorage.getItem(key) ?? emptySnapshot
-  // Preserve every other year's original record, even if the reader couldn't load it.
+  // Preserve every other paper’s original record, even if the reader couldn't load it.
   const stored: unknown = JSON.parse(raw)
   if (!stored || typeof stored !== 'object' || Array.isArray(stored)) throw new Error('Invalid saved mock exams')
-  const current = (stored as Record<string, unknown>)[year]
+  const current = (stored as Record<string, unknown>)[paperId]
   if (current !== undefined && !isMockAttempt(current)) throw new Error('Invalid saved mock exam')
   const changedAt = Date.now()
   const next = update(current, changedAt)
   if (next && next !== current) {
-    window.localStorage.setItem(key, JSON.stringify({ ...stored, [year]: next }))
+    window.localStorage.setItem(key, JSON.stringify({ ...stored, [paperId]: next }))
     window.dispatchEvent(new Event(changeEvent))
   }
   return changedAt

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 270" font-family="system-ui,sans-serif" font-weight="550" stroke-linejoin="round" stroke-linecap="round">
+<title>Carbon exchange between leaf cells</title>
+<defs><marker id="arr" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6 Z" fill="#163a34"/></marker></defs>
+<rect x="1" y="1" width="578" height="268" rx="10" fill="#fff" stroke="#dfe7df" stroke-width="2"/>
+<rect x="20" y="26" width="245" height="220" rx="20" fill="#ecf6ea" stroke="#127563" stroke-width="2"/>
+<rect x="317" y="26" width="242" height="220" rx="20" fill="#f3f0fc" stroke="#385fa1" stroke-width="2"/>
+<text x="144" y="60" text-anchor="middle" fill="#127563" font-size="17">Mesophyll</text>
+<text x="438" y="60" text-anchor="middle" fill="#385fa1" font-size="17">Bundle sheath</text>
+<text x="145" y="113" text-anchor="middle" fill="#163a34" font-size="17">4-carbon acid</text>
+<path d="M222 108 L381 108" stroke="#163a34" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<text x="410" y="115" text-anchor="middle" fill="#b64930" font-size="17">X</text>
+<path d="M410 124 L410 181" stroke="#163a34" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M398 196 L233 196" stroke="#163a34" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<text x="143" y="202" text-anchor="middle" fill="#163a34" font-size="17">3-carbon product</text>
+<path d="M431 110 L477 110" stroke="#163a34" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<text x="503" y="116" text-anchor="middle" fill="#163a34" font-size="17">?</text>
+<text x="502" y="155" text-anchor="middle" fill="#385fa1" font-size="17">Rubisco</text>
+</svg>

@@ -4,7 +4,6 @@ import type { ReviewMetricEvent } from './trap-metrics'
 import type { HistoricalAttempt } from './postgres-review'
 import {
   REVIEW_START_DATE,
-  SPRINGLIGHT_CLASS_START_DATE,
   addCalendarDays,
   type ChapterPractice,
   type QuestionScheduleCandidate,
@@ -102,8 +101,7 @@ export function scheduledTransferProbes(
 }
 
 export function defaultDecemberDate(today: string): string {
-  if (today < REVIEW_START_DATE) return REVIEW_START_DATE
-  return today > SPRINGLIGHT_CLASS_START_DATE ? SPRINGLIGHT_CLASS_START_DATE : today
+  return today < REVIEW_START_DATE ? REVIEW_START_DATE : today
 }
 
 export function reviewDateInEasternTime(now: Date): string {
