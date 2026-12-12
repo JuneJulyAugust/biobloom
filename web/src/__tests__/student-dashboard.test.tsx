@@ -86,6 +86,7 @@ function studyGuide(): ChapterStudyGuide {
     essentials: {
       id: 'ch05/essentials',
       kind: 'essentials',
+      position: 1,
       markdown: '# Essential Rules\n\nAlpha controls the result.',
       summary: 'Alpha controls the result.',
       title: 'Essential Rules',
@@ -94,6 +95,7 @@ function studyGuide(): ChapterStudyGuide {
       {
         id: 'ch05/protein-structure-levels',
         kind: 'concept',
+        position: 2,
         markdown: '# Protein Structure Levels\n\nShape follows bonds.',
         summary: 'Shape follows bonds.',
         title: 'Protein Structure Levels',
@@ -102,6 +104,7 @@ function studyGuide(): ChapterStudyGuide {
     misconceptions: {
       id: 'ch05/misconceptions',
       kind: 'misconceptions',
+      position: 3,
       markdown: '# Common Mixups\n\nDo not merge monomers.',
       summary: 'Do not merge monomers.',
       title: 'Common Mixups',
@@ -117,8 +120,8 @@ describe('student chapter dashboard', () => {
     expect(screen.getByRole('region', { name: 'Chapter dashboard' })).toBeInTheDocument()
     expect(screen.queryByRole('navigation', { name: 'Question navigator' })).not.toBeInTheDocument()
     expect(screen.queryByRole('region', { name: 'Question workspace' })).not.toBeInTheDocument()
-    const cellBiology = screen.getByRole('button', { name: 'Cell biology', exact: true })
-    const genetics = screen.getByRole('button', { name: 'Genetics', exact: true })
+    const cellBiology = screen.getByRole('button', { name: 'Cell biology' })
+    const genetics = screen.getByRole('button', { name: 'Genetics' })
     expect(cellBiology).toHaveAttribute('aria-expanded', 'false')
     expect(screen.queryByRole('table')).not.toBeInTheDocument()
     await user.click(cellBiology)
@@ -144,7 +147,7 @@ describe('student chapter dashboard', () => {
     const user = userEvent.setup()
     render(<StudentStudyWorkspace chapters={dashboardChapters} studentId="student-demo" />)
 
-    await user.click(screen.getByRole('button', { name: 'Cell biology', exact: true }))
+    await user.click(screen.getByRole('button', { name: 'Cell biology' }))
     await user.click(screen.getByRole('button', { name: 'Continue Chapter 5' }))
 
     expect(screen.getByRole('region', { name: 'Question workspace' })).toBeInTheDocument()
@@ -156,14 +159,14 @@ describe('student chapter dashboard', () => {
 
     expect(screen.getByRole('region', { name: 'Chapter dashboard' })).toBeInTheDocument()
     expect(screen.queryByRole('heading', { name: /^Question 1 of / })).not.toBeInTheDocument()
-    expect(screen.getByRole('button', { name: 'Cell biology', exact: true })).toHaveAttribute('aria-expanded', 'true')
+    expect(screen.getByRole('button', { name: 'Cell biology' })).toHaveAttribute('aria-expanded', 'true')
   })
 
   it('opens a chapter study guide from the dashboard row', async () => {
     const user = userEvent.setup()
     render(<StudentStudyWorkspace chapters={dashboardChapters} studentId="student-demo" />)
 
-    await user.click(screen.getByRole('button', { name: 'Cell biology', exact: true }))
+    await user.click(screen.getByRole('button', { name: 'Cell biology' }))
     await user.click(screen.getByRole('button', { name: 'Study guide Chapter 5' }))
 
     expect(screen.getByRole('heading', { name: 'Chapter 5 Study Guide' })).toBeInTheDocument()
@@ -246,13 +249,13 @@ describe('student chapter dashboard', () => {
       />,
     )
 
-    await user.click(screen.getByRole('button', { name: 'Cell biology', exact: true }))
+    await user.click(screen.getByRole('button', { name: 'Cell biology' }))
     expect(
       screen.getByRole('row', {
         name: /Chapter 5.*3 \/ 3 submitted.*2 correct.*1 wrong.*Review ready/i,
       }),
     ).toBeInTheDocument()
-    await user.click(screen.getByRole('button', { name: 'Genetics', exact: true }))
+    await user.click(screen.getByRole('button', { name: 'Genetics' }))
     expect(
       screen.getByRole('row', {
         name: /Chapter 15.*2 \/ 2 submitted.*2 correct.*0 wrong.*Done/i,

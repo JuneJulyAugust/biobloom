@@ -1,12 +1,13 @@
 import { useContext, useEffect, useRef, useState } from 'react'
 
+import { ReviewDrafts, useReviewDraft } from './review-drafts'
 import { TransferCurriculum, TransferReason, TransferTutorLink } from './transfer-reason'
 import { ConceptStructure } from '@/components/december-review/concept-structure'
 import type { ChoiceQuestion, ConceptMap, GuidedQuestion } from '@/lib/review/content-schema'
 
 import type { TransferAddress, LadderAim } from '@/lib/review/transfer-ladder'
 
-type CompletedItem = TransferAddress & { prompt: string; correct: boolean }
+type CompletedItem = TransferAddress & { prompt: string; correct: boolean; firstChoice: string; retry?: string }
 type PracticeStage =
   | { kind: 'first' }
   | { kind: 'reason'; firstPick: number }
@@ -14,15 +15,19 @@ type PracticeStage =
   | { kind: 'retry'; firstPick: number }
   | { kind: 'reviewed'; firstPick: number; picked: number }
 
-export function GuidedPractice({ questions, maps, setId, canonicalQuestions = questions }: {
-  questions: GuidedQuestion[]; maps?: ConceptMap[]; setId?: string; canonicalQuestions?: GuidedQuestion[]
+type PracticeRound = { answers: CompletedItem[]; rung?: TransferAddress & { cue: string } }
+type PracticeAnswer = { stage: PracticeStage; reason?: string; smallerCheckCorrect?: boolean }
+
+export function GuidedPractice({ questions, maps, setId, canonicalQuestions = questions, practiceId = setId, onComplete }: {
+  onComplete?: () => void
+  questions: GuidedQuestion[]; maps?: ConceptMap[]; setId?: string; canonicalQuestions?: GuidedQuestion[]; practiceId?: string
 }) {
   const sets = useContext(TransferCurriculum)
-  const [answers, setAnswers] = useState<CompletedItem[]>([])
+  const [round, saveRound] = useReviewDraft<PracticeRound>(practiceId ? practiceId + '/round' : null, { answers: [] })
+  const { answers, rung } = round
   const [adaptive, setAdaptive] = useState(true)
   const [offline, setOffline] = useState(false)
   const [loading, setLoading] = useState(false)
-  const [rung, setRung] = useState<(TransferAddress & { cue: string })>()
   const summary = useRef<HTMLHeadingElement>(null)
   const index = answers.length
   const adaptiveSet = rung && sets?.get(rung.set_id)
@@ -32,13 +37,18 @@ export function GuidedPractice({ questions, maps, setId, canonicalQuestions = qu
   const itemSetId = rung?.set_id ?? setId
 
   useEffect(() => {
-    if (!question && index > 0) summary.current?.focus()
-  }, [index, question])
+    if (question || !index) return
+    if (onComplete) onComplete()
+    else summary.current?.focus()
+  }, [index, question, onComplete])
 
-  async function advance(firstCorrect: boolean, aim: LadderAim) {
+  async function advance(firstPick: number, retry: number | undefined, aim: LadderAim, clearAnswer: () => void) {
     if (!question || loading) return
     const current = { set_id: itemSetId ?? '', question_number: questionNumber }
-    const completed = [...answers, { ...current, prompt: question.prompt, correct: firstCorrect }]
+    const completed = [...answers, {
+      ...current, prompt: question.prompt, correct: firstPick === question.answerIndex,
+      firstChoice: question.choices[firstPick].text, retry: retry === undefined ? undefined : question.choices[retry].text,
+    }]
     let next
     if (setId && sets && adaptive && completed.length < questions.length) {
       setLoading(true)
@@ -53,8 +63,8 @@ export function GuidedPractice({ questions, maps, setId, canonicalQuestions = qu
         setOffline(true)
       } finally { setLoading(false) }
     }
-    setRung(next)
-    setAnswers(completed)
+    saveRound({ answers: completed, rung: next })
+    clearAnswer()
   }
 
   return (
@@ -77,6 +87,7 @@ export function GuidedPractice({ questions, maps, setId, canonicalQuestions = qu
             key={index}
             question={question}
             setId={itemSetId}
+            practiceId={practiceId}
             questionNumber={questionNumber}
             maps={adaptiveSet ? adaptiveSet.maps : maps}
             focusOnStart={index > 0}
@@ -89,26 +100,39 @@ export function GuidedPractice({ questions, maps, setId, canonicalQuestions = qu
         <>
           <h5 ref={summary} tabIndex={-1}>Practice complete</h5>
           <p>{answers.filter((answer) => answer.correct).length} of {questions.length} correct on your first answer in this round.</p>
-          <button className="secondaryAction" type="button" onClick={() => { setAnswers([]); setRung(undefined) }}>Practice again</button>
+          <ol className="practiceChoicesRecap">
+            {answers.map(answer => <li key={answer.prompt}>
+              <strong>{answer.prompt}</strong>
+              <span>{answer.correct ? 'Correct' : 'Missed'} · First choice — {answer.firstChoice}</span>
+              {answer.retry && <span>Retry — {answer.retry}</span>}
+            </li>)}
+          </ol>
+          {!onComplete && <button className="secondaryAction" type="button" onClick={() => saveRound({ answers: [] })}>Practice again</button>}
         </>
       )}
     </section>
   )
 }
 
-function PracticeItem({ question, setId, questionNumber, maps, focusOnStart, loading, last, onContinue }: {
+function PracticeItem({ question, setId, practiceId, questionNumber, maps, focusOnStart, loading, last, onContinue }: {
   setId?: string
+  practiceId?: string
   questionNumber: number
   question: GuidedQuestion
   maps?: ConceptMap[]
   focusOnStart: boolean
   loading: boolean
   last: boolean
-  onContinue: (firstAnswerCorrect: boolean, aim: LadderAim) => void
+  onContinue: (firstPick: number, retry: number | undefined, aim: LadderAim, clearAnswer: () => void) => void
 }) {
-  const [stage, setStage] = useState<PracticeStage>({ kind: 'first' })
-  const [reason, setReason] = useState('')
-  const [smallerCheckCorrect, setSmallerCheckCorrect] = useState<boolean>()
+  const scope = useContext(ReviewDrafts)
+  const address = setId + '#' + questionNumber
+  const [draft, save] = useReviewDraft<PracticeAnswer | null>(practiceId ? practiceId + '/item/' + address : null, null)
+  const stage: PracticeStage = draft?.stage ?? { kind: 'first' }
+  const { reason, smallerCheckCorrect } = draft ?? {}
+  function setStage(stage: PracticeStage) {
+    save({ ...draft, stage })
+  }
   const heading = useRef<HTMLHeadingElement>(null)
   const isFollowUp = stage.kind === 'follow-up'
   const current = isFollowUp ? stage.question : question
@@ -124,11 +148,20 @@ function PracticeItem({ question, setId, questionNumber, maps, focusOnStart, loa
   }, [focusOnStart, stage.kind])
 
   function choose(index: number) {
+    if (setId) {
+      // Separate a retry from the first answer, and identify which smaller question was shown.
+      const branch = isFollowUp ? question.choices.findIndex(choice => choice.followUp?.prompt === current.prompt) : -1
+      scope?.record({
+        eventType: 'practice_choice', questionId: address, claimId: practiceId,
+        labId: practiceId?.startsWith('lab/') ? practiceId.slice(4) : undefined,
+        stepId: isFollowUp ? 'follow-up/' + branch : stage.kind,
+        selectedChoiceIds: [String.fromCharCode(97 + index)], correct: index === current.answerIndex, independent: false,
+      })
+    }
     if (stage.kind === 'first') {
       setStage({ kind: 'reason', firstPick: index })
     } else if (stage.kind === 'follow-up') {
-      setSmallerCheckCorrect(index === stage.question.answerIndex)
-      setStage({ ...stage, picked: index })
+      save({ ...draft, smallerCheckCorrect: index === stage.question.answerIndex, stage: { ...stage, picked: index } })
     } else if (stage.kind === 'retry') {
       setStage({ kind: 'reviewed', firstPick: stage.firstPick, picked: index })
     }
@@ -137,12 +170,11 @@ function PracticeItem({ question, setId, questionNumber, maps, focusOnStart, loa
   const choices = question.choices.map(({ text }) => text)
   function considerReason(reason: string) {
     if (stage.kind !== 'reason') return
-    setReason(reason)
     const firstPick = stage.firstPick
     const checkReason = reason === 'I guessed' || reason === 'I ruled out another choice'
     const followUp = question.choices[firstPick].followUp ??
       (checkReason ? question.choices.find((choice) => choice.followUp)?.followUp : undefined)
-    setStage(followUp ? { kind: 'follow-up', firstPick, question: followUp } : { kind: 'reviewed', firstPick, picked: firstPick })
+    save({ reason, stage: followUp ? { kind: 'follow-up', firstPick, question: followUp } : { kind: 'reviewed', firstPick, picked: firstPick } })
   }
 
   return (
@@ -191,7 +223,7 @@ function PracticeItem({ question, setId, questionNumber, maps, focusOnStart, loa
               const correct = stage.firstPick === question.answerIndex
               const needsRepair = stage.picked !== question.answerIndex || smallerCheckCorrect === false
               const aim = needsRepair ? 'repair' : correct && reason === 'I used a clue' ? 'extend' : 'confirm'
-              onContinue(correct, aim)
+              onContinue(stage.firstPick, !correct && smallerCheckCorrect !== undefined ? stage.picked : undefined, aim, () => save(null))
             }}>
               {loading ? 'Finding the next question…' : last ? 'Finish practice' : 'Next practice question'}
             </button>

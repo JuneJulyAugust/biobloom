@@ -35,6 +35,7 @@ import {
   type AttemptPhase,
 } from '@/lib/study/attempt-lifecycle'
 import { studyPartForChapter, studyParts } from '@/lib/study/study-parts'
+import { acceptsEitherChoice, isCorrectChoiceSet } from '@/lib/study/answer-key'
 import type { MockOnlyPaper } from '@/lib/study/open-mock'
 import type { ChapterDetail, QuestionAttempt, StudyQuestion } from '@/lib/study/types'
 import type { ChapterStudyDocument, ChapterStudyDocumentKind } from '@/lib/study/types'
@@ -113,7 +114,7 @@ function correctAnswerText(question: StudyQuestion) {
     question.correctChoiceIds.includes(choice.id),
   )
 
-  return correctChoices.map((choice) => `${choice.label}. ${choice.text}`).join('; ')
+  return correctChoices.map((choice) => `${choice.label}. ${choice.text}`).join(acceptsEitherChoice(question.id, question.correctChoiceIds) ? ' or ' : '; ')
 }
 
 function statusForAttempt(attempt: QuestionAttempt | undefined): QuestionStatus {
@@ -1451,7 +1452,8 @@ function QuestionPracticeCard({
   )
   const [isSubmitting, setIsSubmitting] = useState(false)
   const [submissionError, setSubmissionError] = useState<string | null>(null)
-  const isMultiAnswer = question.correctChoiceIds.length > 1
+  const isMultiAnswer = !acceptsEitherChoice(question.id, question.correctChoiceIds) &&
+    (question.correctChoiceIds.length > 1 || /\bselect all\b/i.test(question.promptMarkdown))
 
   const feedback = computeQuestionFeedback({
     latestAttempt: submittedAttempt
@@ -1474,7 +1476,7 @@ function QuestionPracticeCard({
     { title: 'Why this question is hard', items: question.analysis.whyThisQuestionIsHard },
   ]
   const guidedAnalysisSections = [
-    { title: 'What you need to know', items: question.analysis.whatYouNeedToKnow },
+    { title: 'What you need to know', items: filterGuidedAnalysisItems(question.analysis.whatYouNeedToKnow) },
     { title: 'Word roots / memory hooks', items: question.analysis.memoryHooks },
     { title: 'Try it yourself', items: question.analysis.tryItYourself },
     {
@@ -1535,9 +1537,7 @@ function QuestionPracticeCard({
             id: 0,
             questionId: question.id,
             selectedChoiceIds,
-            isCorrect:
-              question.correctChoiceIds.length === selectedChoiceIds.length &&
-              selectedChoiceIds.every((id) => question.correctChoiceIds.includes(id)),
+            isCorrect: isCorrectChoiceSet(selectedChoiceIds, question.correctChoiceIds, question.id),
             submittedAt: new Date().toISOString(),
             attemptNumber: (submittedAttempt?.attemptNumber ?? latestAttempt?.attemptNumber ?? 0) + 1,
           }

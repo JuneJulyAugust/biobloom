@@ -106,8 +106,17 @@ describe('Open question review', () => {
     ])
 
     const { unmount } = render(<StudentStudyWorkspace chapters={data.chapters} studentId="student-demo" />)
-    await user.click(screen.getByRole('button', { name: 'Review', exact: true }))
+    await user.click(screen.getByRole('button', { name: 'Review' }))
     await user.click(screen.getByRole('button', { name: 'Question browser' }))
+    expect(screen.getByRole('button', { name: /2024-Q03/ })).toHaveTextContent('Missed')
+    expect(screen.getByRole('button', { name: /2020-Q01/ })).toHaveTextContent('Solved')
+    expect(screen.getByRole('button', { name: /2019-Q02/ })).toHaveTextContent('Missed · corrected')
+    await user.click(screen.getByRole('button', { name: 'Unsubmitted' }))
+    expect(screen.getByRole('button', { name: /2024-Q02/ })).toHaveTextContent('Unsubmitted')
+    expect(screen.queryByRole('button', { name: /2024-Q03/ })).toBeNull()
+    await user.click(screen.getByRole('button', { name: 'Missed' }))
+    expect(screen.queryByRole('button', { name: /2020-Q01/ })).toBeNull()
+    await user.click(screen.getByRole('button', { name: 'Browse by topic' }))
     const focusAreas = within(screen.getByRole('group', { name: 'Focus areas' })).getAllByRole('button')
     expect(focusAreas.map((button) => button.textContent)).toEqual([
       'Animal anatomy and physiology', 'Genetics', 'Cell biology', 'Plant anatomy and physiology',
@@ -148,8 +157,9 @@ describe('Open question review', () => {
     unmount()
 
     render(<StudentStudyWorkspace chapters={data.chapters} studentId="student-demo" />)
-    await user.click(screen.getByRole('button', { name: 'Review', exact: true }))
+    await user.click(screen.getByRole('button', { name: 'Review' }))
     await user.click(screen.getByRole('button', { name: 'Question browser' }))
+    await user.click(screen.getByRole('button', { name: 'Browse by topic' }))
     expect(screen.getByRole('status')).toHaveTextContent('4 to review · 1 reviewed')
 
     const otherAreas = screen.getByRole('combobox', { name: 'Other review areas' })

@@ -1,5 +1,6 @@
 import { ArrowRight, Check, GripVertical, Undo2 } from 'lucide-react'
 import { useEffect, useRef, useState } from 'react'
+import { useChallengeDraft } from './review-drafts'
 
 import type { LabStep } from '@/lib/review/content-schema'
 import type { LabStepUserResponse } from '@/lib/review/lab-engine'
@@ -75,7 +76,7 @@ function AnswerPicks({ choices, onPick, label = 'Choose an answer' }: {
 function RepairClaim({ step, onRespond, playSound }: Omit<ChallengeProps, 'step'> & {
   step: Extract<LabStep, { kind: 'clause_debug' }>
 }) {
-  const [clause, setClause] = useState<string | null>(null)
+  const [clause, setClause] = useChallengeDraft<string | null>('clause', null)
   const repairHeading = useRef<HTMLHeadingElement>(null)
   const selected = step.response.clauses.find(({ id }) => id === clause)
   useEffect(() => { if (selected) repairHeading.current?.focus({ preventScroll: true }) }, [selected])
@@ -105,8 +106,8 @@ function AssignmentBoard<Value extends string>({ items, choices, mode, onCheck, 
   onCheck: (answers: Record<string, Value>) => void
   playSound: (cue: LabSound) => void
 }) {
-  const [answers, setAnswers] = useState<Record<string, Value>>({})
-  const [activeIndex, setActiveIndex] = useState(0)
+  const [answers, setAnswers] = useChallengeDraft<Record<string, Value>>('placements', {})
+  const [activeIndex, setActiveIndex] = useState(() => Math.max(0, items.findIndex(item => !Object.hasOwn(answers, item.id))))
   const active = items[activeIndex]!
   const count = Object.keys(answers).length
   const allPlaced = count === items.length
@@ -171,7 +172,7 @@ function AssignmentBoard<Value extends string>({ items, choices, mode, onCheck, 
 }
 
 function SequenceBoard({ items, onCheck, playSound }: { items: string[]; onCheck: (order: string[]) => void; playSound: (cue: LabSound) => void }) {
-  const [order, setOrder] = useState<string[]>([])
+  const [order, setOrder] = useChallengeDraft<string[]>('sequence', [])
   const available = items.filter((item) => !order.includes(item))
   const bank = useRef<HTMLDivElement>(null)
   const check = useRef<HTMLButtonElement>(null)

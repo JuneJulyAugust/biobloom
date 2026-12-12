@@ -464,6 +464,7 @@ describe('Review content schema validation', () => {
     first.prediction = undefined as never
     first.frames = first.frames.slice(0, 2)
     first.revisitSteps = ['missing-stage']
+    lab.practice![0].reviewsSteps = ['missing-practice-step']
     lab.number = 0
     lab.title = ''
     lab.entryStepId = 'missing-step'
@@ -491,6 +492,7 @@ describe('Review content schema validation', () => {
       expect.stringContaining('missing prediction'),
       expect.stringContaining('needs at least three explained model frames'),
       expect.stringContaining('unknown challenge missing-stage'),
+      expect.stringContaining('practice question 1: unknown challenge missing-practice-step'),
       expect.stringContaining('invalid relationship'),
       expect.stringContaining('prompt word count'),
       expect.stringContaining('correct feedback word count'),

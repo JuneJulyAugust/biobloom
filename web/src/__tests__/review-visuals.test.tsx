@@ -39,10 +39,11 @@ describe('review diagrams and figures', () => {
     expect(within(figure).getByText('Signal source')).toBeVisible()
     expect(within(figure).getByText('Stimulus')).toBeVisible()
     expect(within(figure).getByText('Read the arrow direction')).toBeVisible()
-    expect(within(figure).getByTitle('inhibits')).toHaveTextContent('⊣')
-    expect(within(figure).getByTitle('does not happen')).toHaveTextContent('⇸')
-    expect(container.querySelector('g[data-style="inhibit"] path')).toHaveAttribute('marker-end', 'url(#hormone-regulation-bar)')
-    expect(container.querySelector('path[marker-start]')).toHaveAttribute('marker-start', 'url(#hormone-regulation-arrow-neutral)')
+    expect(within(figure).getByRole('img', { name: 'inhibits' })).toBeVisible()
+    expect(within(figure).getByRole('img', { name: 'does not happen' })).toBeVisible()
+    expect(container.querySelector('g[data-style="inhibit"] path')?.getAttribute('marker-end')).toMatch(/^url\(#.+\)$/)
+    const exchange = within(figure).getByRole('img', { name: 'in both directions' }).querySelector('path[marker-start]')!
+    expect(exchange.getAttribute('marker-start')).toEqual(exchange.getAttribute('marker-end'))
     expect(container.querySelectorAll('.reviewRegion[data-state="normal"]')).toHaveLength(3)
 
     rerender(<ReviewDiagram spec={diagram} state={{ hideLabels: ['source', 'a'], highlightRegions: ['target'] }} focusRegionId="control" compact />)
@@ -60,7 +61,7 @@ describe('review diagrams and figures', () => {
       state={{ dimRegions: ['target'] }} />)
     expect(screen.getByText('Target').closest('.reviewRegion')).toHaveAttribute('data-state', 'dim')
     expect(screen.getByText('Control').closest('.reviewRegion')).toHaveAttribute('data-state', 'normal')
-    expect(container.querySelector('.reviewDiagramLegend')).toBeNull()
+    expect(container.querySelector('.reviewConnections')).toBeNull()
     expect(container.querySelector('svg')).toBeNull()
   })
 
@@ -75,10 +76,22 @@ describe('review diagrams and figures', () => {
     expect(screen.getByRole('link', { name: figure.source.label })).toHaveAttribute('href', figure.source.url)
     const dialog = container.querySelector('dialog')!
     dialog.showModal = vi.fn(() => { dialog.open = true })
-    dialog.close = vi.fn(() => { dialog.open = false })
+    dialog.close = vi.fn(() => { dialog.open = false; fireEvent(dialog, new Event('close')) })
     const open = () => user.click(screen.getByRole('button', { name: 'Enlarge: Chamber anatomy' }))
     await open()
     expect(dialog).toHaveAttribute('open')
+    const enlarged = within(dialog).getByRole('button', { name: 'Close enlarged figure' })
+    const zoom = within(dialog).getByRole('button', { name: 'Zoom in' })
+    const shrink = within(dialog).getByRole('button', { name: 'Zoom out' })
+    expect(shrink).toBeDisabled()
+    for (let i = 0; i < 6; i++) await user.click(zoom)
+    expect(zoom).toBeDisabled()
+    expect(enlarged).toHaveStyle({width: '400%'})
+    await user.click(shrink)
+    expect(enlarged).toHaveStyle({width: '350%'})
+    await user.click(within(dialog).getByRole('button', {name: 'Fit figure'}))
+    expect(enlarged).toHaveStyle({width: '100%'})
+    expect(within(dialog).getByText(figure.caption, {exact: false})).toBeVisible()
     fireEvent.click(dialog.firstElementChild!)
     expect(dialog).toHaveAttribute('open')
     await user.click(within(dialog).getByRole('button', { name: 'Close figure' }))
@@ -110,7 +123,7 @@ describe('December review plan', () => {
     await user.click(screen.getByRole('button', { name: 'January follow-up' }))
     expect(within(screen.getByRole('list', { name: 'January study plan' })).getAllByRole('listitem')).toHaveLength(5)
     await user.click(screen.getByRole('button', { name: 'Week 4' }))
-    expect(screen.getByRole('button', { name: /Fri Dec 25/ })).toBeVisible()
+    expect(screen.getByRole('button', { name: /Wed Dec 23/ })).toBeVisible()
     expect(screen.queryByRole('button', { name: /Dec 26/ })).toBeNull()
   })
 
@@ -144,7 +157,7 @@ it('lets a learner jump between concrete cases and prints a shared reference fig
     ...original, supplemental: true,
     figures: [{ src: '/review/shared.webp', alt: 'Shared membrane illustration', caption: 'Inspect the membrane.',
       source: { label: 'Source figure' } }],
-    referenceTables: [{ title: 'Compare stages', headers: ['Stage', 'Result'], rows: [['Assembly', 'Pore']] }],
+    referenceTables: [{ workedExample: true, title: 'Compare stages', headers: ['Stage', 'Result'], rows: [['Assembly', 'Pore']] }],
   }
   const props = { lab, experiment, active: true, nextLabel: 'Go to challenges',
     onSelect: vi.fn(), onStartChallenges: vi.fn(), playSound: vi.fn() }
@@ -154,11 +167,18 @@ it('lets a learner jump between concrete cases and prints a shared reference fig
   expect(props.onSelect).toHaveBeenCalledWith(second!.id)
   rerender(<LabExperimentPlayer {...props} scenarioId={second!.id} />)
   const inactiveCase = screen.getByRole('group', { name: first!.label + ' animation' })
+  const guide = within(screen.getAllByRole('list', { name: 'Study one stage at a time' })[0]!)
+  const stage = guide.getAllByRole('button')[1]!
+  await user.click(stage)
+  expect(stage).toHaveAttribute('aria-current', 'step')
+  expect(inactiveCase.querySelector('svg[data-scene]')).toHaveAttribute('data-stage', '1')
   const play = within(inactiveCase).getByRole('button', { name: 'Replay' })
   await user.click(play)
   expect(props.onSelect).toHaveBeenLastCalledWith(first!.id)
   act(() => { document.dispatchEvent(new Event('visibilitychange')) })
   expect(screen.getByRole('img', { name: 'Shared membrane illustration' })).toBeVisible()
+  await user.click(cases.getByRole('button', { name: 'Worked example' }))
+  expect(screen.getByRole('heading', { name: 'Compare stages' })).toHaveFocus()
   expect(within(screen.getByRole('region', { name: 'Compare stages' })).getByRole('cell', { name: 'Pore' })).toBeVisible()
   expect(screen.getByText(/Related Open questions/)).toBeVisible()
   await user.click(screen.getByRole('button', { name: 'Go to challenges' }))

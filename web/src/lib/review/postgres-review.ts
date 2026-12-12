@@ -2,7 +2,7 @@ import pg from 'pg'
 
 import type { JustificationKind, RelationshipKind } from './content-schema'
 import type { LabRunState } from './lab-engine'
-import { nextReviewState, type DailyDeck, type ReviewDayType, type ReviewState, type ReviewStateStatus } from './scheduler'
+import { applyJustification, nextReviewState, type DailyDeck, type ReviewDayType, type ReviewState, type ReviewStateStatus } from './scheduler'
 import type { ReviewMetricEvent } from './trap-metrics'
 
 const { Client } = pg
@@ -21,12 +21,13 @@ export type PersistedReviewSession = {
 export type RecordReviewEventInput = {
   studentId: string
   clientEventId: string
+  answeredAt?: string
   sessionId?: string
   questionId?: string
   labId?: string
   stepId?: string
   claimId?: string
-  eventType: 'card_attempt' | 'verify_claim' | 'justification_probe' | 'lab_step' | 'transfer_probe' | 'skip' | 'reveal'
+  eventType: ReviewMetricEvent['eventType'] | 'skip' | 'reveal' | 'practice_choice' | 'lab_prediction'
   selectedChoiceIds?: string[]
   correct: boolean
   independent: boolean
@@ -58,11 +59,15 @@ export type HistoricalAttempt = {
   submittedAt: string
 }
 
+export type ReviewAnswer = { correct: boolean; selectedChoiceIds: string[] }
+
 export type StudentReviewSnapshot = {
   states: Record<string, ReviewState>
   session: PersistedReviewSession | null
   events: ReviewMetricEvent[]
-  dailyAnswers: Record<string, { correct: boolean; selectedChoiceIds: string[] }>
+  dailyAnswers: Record<string, ReviewAnswer & { reasonAnswered?: boolean; recheck?: ReviewAnswer }>
+  savedSizes?: Record<string, number>
+  priorLabRuns?: Record<string, LabRunState>
   attemptHistory: Record<string, HistoricalAttempt[]>
   labCompletionDates: Record<string, string>
 }
@@ -99,12 +104,15 @@ type SessionRow = {
 
 type EventRow = {
   event_type: string
+  study_date: string
   question_id: string | null
   selected_choice_ids: string[]
+  confidence: 'sure' | 'unsure' | null
   correct: boolean
   independent: boolean
   relationship_kind: string | null
   justification_kind: string | null
+  local_date: string
 }
 
 function toIso(value: string | Date): string {
@@ -124,6 +132,19 @@ function stateFromRow(row: StateRow): ReviewState {
   }
 }
 
+function sessionFromRow(row: SessionRow): PersistedReviewSession {
+  return {
+    id: row.id,
+    studentId: row.student_id,
+    localDate: row.local_date,
+    dayType: row.day_type as ReviewDayType,
+    deck: row.deck,
+    cursor: row.cursor,
+    labRuns: row.lab_runs ?? {},
+    completedAt: row.completed_at ? toIso(row.completed_at) : null,
+  }
+}
+
 export async function loadStudentReviewSnapshot(
   databaseUrl: string,
   studentId: string,
@@ -133,7 +154,8 @@ export async function loadStudentReviewSnapshot(
   await client.connect()
 
   try {
-    // One pg client runs one query at a time, so these reads are sequential.
+    // The report, deck and answers must describe the same point in the event history.
+    await client.query('begin isolation level repeatable read read only')
     const statesResult = await client.query<StateRow>(
       `
         select
@@ -164,39 +186,32 @@ export async function loadStudentReviewSnapshot(
           event_type,
           question_id,
           selected_choice_ids,
+          confidence,
           correct,
           independent,
           relationship_kind,
-          justification_kind
+          justification_kind,
+          local_date,
+          (created_at at time zone 'America/New_York')::date::text as study_date
         from review_events
         where student_id = $1
+          and event_type in ('card_attempt', 'post_transfer', 'chapter_attempt', 'browser_attempt', 'browser_recheck', 'transfer_probe', 'justification_probe', 'lab_step', 'verify_claim')
         order by created_at asc, id asc
-        limit 2000
       `,
       [studentId],
-    )
-    const dailyAnswersResult = await client.query<Pick<EventRow, 'question_id' | 'selected_choice_ids' | 'correct'>>(
-      `
-        select distinct on (question_id) question_id, selected_choice_ids, correct
-        from review_events
-        where student_id = $1 and local_date = $2 and question_id is not null
-          and event_type in ('card_attempt', 'transfer_probe')
-        order by question_id, created_at desc, id desc
-      `,
-      [studentId, localDate],
     )
     const attemptsResult = await client.query<AttemptRow>(
       `
         select question_id, selected_choice_ids, is_correct, attempt_number, submitted_at
         from question_attempts
-        where student_id = $1
+        where student_id = $1 and question_id in (select id from questions where kind = 'official')
         order by question_id asc, attempt_number asc
       `,
       [studentId],
     )
-    const labRunsResult = await client.query<{ local_date: string; lab_runs: Record<string, LabRunState> }>(
+    const labRunsResult = await client.query<{ local_date: string; size: number; lab_runs: Record<string, LabRunState> }>(
       `
-        select local_date, lab_runs
+        select local_date, jsonb_array_length(deck->'items') as size, lab_runs
         from review_sessions
         where student_id = $1
         order by local_date asc
@@ -204,37 +219,23 @@ export async function loadStudentReviewSnapshot(
       [studentId],
     )
 
+    await client.query('commit')
     const states: Record<string, ReviewState> = {}
     for (const row of statesResult.rows) {
       states[row.question_id] = stateFromRow(row)
     }
 
     const sessionRow = sessionResult.rows[0]
-    const session: PersistedReviewSession | null = sessionRow
-      ? {
-          id: sessionRow.id,
-          studentId: sessionRow.student_id,
-          localDate: sessionRow.local_date,
-          dayType: sessionRow.day_type as ReviewDayType,
-          deck: sessionRow.deck,
-          cursor: sessionRow.cursor,
-          labRuns: sessionRow.lab_runs ?? {},
-          completedAt: sessionRow.completed_at ? toIso(sessionRow.completed_at) : null,
-        }
-      : null
+    const session = sessionRow ? sessionFromRow(sessionRow) : null
 
     const events: ReviewMetricEvent[] = eventsResult.rows
-      .filter((row) =>
-        row.event_type === 'card_attempt' ||
-        row.event_type === 'verify_claim' ||
-        row.event_type === 'justification_probe' ||
-        row.event_type === 'lab_step' ||
-        row.event_type === 'transfer_probe',
-      )
       .map((row) => ({
         eventType: row.event_type as ReviewMetricEvent['eventType'],
         questionId: row.question_id ?? '',
+        localDate: row.local_date,
+        studyDate: row.study_date,
         selectedChoiceIds: row.selected_choice_ids ?? [],
+        confidence: row.confidence ?? undefined,
         correct: row.correct,
         independent: row.independent,
         relationship: (row.relationship_kind as RelationshipKind | null) ?? undefined,
@@ -254,16 +255,29 @@ export async function loadStudentReviewSnapshot(
     }
 
     const labCompletionDates: Record<string, string> = {}
+    const savedSizes: Record<string, number> = {}
+    const priorLabRuns: Record<string, LabRunState> = {}
     for (const row of labRunsResult.rows) {
-      for (const run of Object.values(row.lab_runs ?? {})) {
-        if (run.completed && !labCompletionDates[run.labId]) labCompletionDates[run.labId] = row.local_date
+      savedSizes[row.local_date] = row.size
+      for (const [id, run] of Object.entries(row.lab_runs)) {
+        if (run.completed) labCompletionDates[id] ??= row.local_date
+        if (row.local_date < localDate && !priorLabRuns[id]?.completed) priorLabRuns[id] = run
       }
     }
 
-    const dailyAnswers = Object.fromEntries(dailyAnswersResult.rows.map((row) => [
-      row.question_id!, { correct: row.correct, selectedChoiceIds: row.selected_choice_ids ?? [] },
-    ]))
-    return { states, session, events, dailyAnswers, attemptHistory, labCompletionDates }
+    const dailyAnswers: StudentReviewSnapshot['dailyAnswers'] = {}
+    for (const row of eventsResult.rows) {
+      const id = row.question_id
+      if (!id || row.local_date !== localDate) continue
+      if (['card_attempt', 'chapter_attempt', 'transfer_probe'].includes(row.event_type)) {
+        dailyAnswers[id] = { correct: row.correct, selectedChoiceIds: row.selected_choice_ids }
+      } else if (row.event_type === 'post_transfer' && dailyAnswers[id] && !row.independent) {
+        dailyAnswers[id].recheck ??= { correct: row.correct, selectedChoiceIds: row.selected_choice_ids }
+      } else if (row.event_type === 'justification_probe' && dailyAnswers[id]) {
+        dailyAnswers[id].reasonAnswered = true
+      }
+    }
+    return { states, session, events, dailyAnswers, attemptHistory, labCompletionDates, savedSizes, priorLabRuns }
   } finally {
     await client.end()
   }
@@ -278,7 +292,7 @@ export async function recordReviewEvent(
 
   try {
     await client.query('begin')
-    const inserted = await client.query<{ id: number }>(
+    const inserted = await client.query<{ study_date: string }>(
       `
         insert into review_events (
           student_id,
@@ -297,15 +311,17 @@ export async function recordReviewEvent(
           justification_kind,
           relationship_kind,
           content_version,
-          local_date
+          local_date,
+          created_at
         )
-        values ($1, $2, $3, $4, $5, $6, $7, $8, $9, $10, $11, $12, $13, $14, $15, $16, $17)
+        values ($1, $2, $3, $4, $5, $6, $7, $8, $9, $10, $11, $12, $13, $14, $15, $16, $17, least(now(), $18::timestamptz))
         on conflict (student_id, client_event_id) do nothing
-        returning id::int
+        returning (created_at at time zone 'America/New_York')::date::text as study_date
       `,
       [
         input.studentId,
-        input.clientEventId,
+        // One recheck per question per daily deck, even if two devices submit it.
+        input.eventType === 'post_transfer' ? `post_transfer/${input.localDate}/${input.questionId}` : input.clientEventId,
         input.sessionId ?? null,
         input.questionId ?? null,
         input.labId ?? null,
@@ -321,6 +337,7 @@ export async function recordReviewEvent(
         input.relationshipKind ?? null,
         input.contentVersion ?? 1,
         input.localDate,
+        input.answeredAt ?? null,
       ],
     )
 
@@ -329,6 +346,8 @@ export async function recordReviewEvent(
       return { duplicate: true, state: null }
     }
 
+    // The selected deck date is for navigation. Studying two decks today is still one retrieval day.
+    const studyDate = inserted.rows[0]!.study_date
     let updatedState: ReviewState | null = null
     if (
       input.questionId &&
@@ -347,11 +366,7 @@ export async function recordReviewEvent(
       )
       const current = existing.rows[0] ? stateFromRow(existing.rows[0]) : undefined
       if (input.eventType === 'justification_probe' && current) {
-        updatedState = {
-          ...current,
-          justified: current.justified || input.justificationKind === 'proves',
-          lastEventAt: new Date().toISOString(),
-        }
+        updatedState = applyJustification(current, input.correct && input.independent && input.justificationKind === 'proves', studyDate)
       } else if (input.eventType === 'card_attempt' || input.eventType === 'reveal') {
         updatedState = nextReviewState(
           current,
@@ -365,7 +380,7 @@ export async function recordReviewEvent(
             justified: current?.justified ?? false,
             flaggedKey: Boolean(input.flaggedKey),
           },
-          input.localDate,
+          studyDate,
         )
       }
 
@@ -419,18 +434,26 @@ export async function saveReviewSession(
   await client.connect()
 
   try {
-    await client.query(
+    const saved = await client.query<SessionRow>(
       `
         insert into review_sessions (
           id, student_id, local_date, day_type, deck, cursor, lab_runs, completed_at, updated_at
         )
         values ($1, $2, $3, $4, $5::jsonb, $6, $7::jsonb, $8, now())
         on conflict (student_id, local_date) do update set
-          deck = excluded.deck,
-          cursor = excluded.cursor,
-          lab_runs = excluded.lab_runs,
-          completed_at = excluded.completed_at,
+          deck = case when review_sessions.completed_at is null then excluded.deck else review_sessions.deck end,
+          cursor = greatest(review_sessions.cursor, excluded.cursor),
+          lab_runs = review_sessions.lab_runs || excluded.lab_runs || coalesce((
+            select jsonb_object_agg(key, value) from jsonb_each(review_sessions.lab_runs)
+            where value->'completed' = 'true' or (
+              coalesce((value->>'restart')::int, 0), jsonb_array_length(value->'history')
+            ) > (
+              coalesce((excluded.lab_runs->key->>'restart')::int, 0), jsonb_array_length(excluded.lab_runs->key->'history')
+            )
+          ), '{}'::jsonb),
+          completed_at = coalesce(review_sessions.completed_at, excluded.completed_at),
           updated_at = now()
+        returning id, student_id, local_date, day_type, deck, cursor, lab_runs, completed_at
       `,
       [
         input.id,
@@ -444,7 +467,7 @@ export async function saveReviewSession(
       ],
     )
 
-    return input
+    return sessionFromRow(saved.rows[0]!)
   } finally {
     await client.end()
   }

@@ -2,7 +2,7 @@
   "lab": {
     "id": "lab-phloem-water-potential",
     "number": 16,
-    "version": 4,
+    "version": 5,
     "title": "Water potential and sugar transport",
     "week": 3,
     "conceptIds": [
@@ -33,7 +33,8 @@
               "prompt": "At fixed pressure, what effect does adding dissolved sugar have on the solute potential?",
               "choices": [
                 {
-                  "text": "It becomes more positive"
+                  "text": "It becomes more positive",
+                  "feedback": "More solute lowers the water potential contribution from dissolved particles."
                 },
                 {
                   "text": "It becomes more negative",
@@ -69,7 +70,8 @@
                   "feedback": "Losing dissolved sugar tends to raise local water potential and reduces osmotic water entry."
                 },
                 {
-                  "text": "It increases it"
+                  "text": "It increases it",
+                  "feedback": "Follow sucrose inside the sieve tube. It leaves that compartment."
                 }
               ],
               "answerIndex": 0
@@ -79,32 +81,37 @@
         "answerIndex": 0
       },
       {
-        "prompt": "A growing fruit begins importing sugars from a mature leaf. Which is the source in this exchange?",
+        "prompt": "A growing fruit imports sucrose produced in a mature leaf. Which answer correctly identifies the source and the pathway for sugar export?",
         "hint": "The source exports sugar into the transport pathway.",
         "choices": [
           {
-            "text": "The growing fruit.",
-            "feedback": "The fruit is the sink here because it imports sugar.",
+            "text": "The growing fruit, exporting through lignified vessels",
+            "feedback": "The fruit consumes incoming sugar. Lignified vessel elements conduct water through xylem.",
             "followUp": {
-              "prompt": "Which end supplies the sugar being transported?",
+              "prompt": "Which conducting structure can maintain solute gradients across a living membrane?",
               "choices": [
                 {
-                  "text": "The mature leaf making it",
-                  "feedback": "The tissue that introduces sugar into the transport path is the source."
+                  "text": "A sieve-tube element with a companion cell",
+                  "feedback": "A mature sieve element retains a working plasma membrane despite lacking a nucleus."
                 },
                 {
-                  "text": "The fruit importing it"
+                  "text": "A mature xylem vessel element",
+                  "feedback": "The vessel has lost its protoplast, leaving a hollow conduit."
                 }
               ],
               "answerIndex": 0
             }
           },
           {
-            "text": "The mature leaf.",
-            "feedback": "A photosynthesizing mature leaf can load sugars for export to a developing fruit."
+            "text": "The mature leaf, exporting through living sieve tubes",
+            "feedback": "The mature leaf supplies the sugar. Living phloem sieve elements use the source-to-sink pressure difference for bulk flow."
           }
         ],
-        "answerIndex": 1
+        "answerIndex": 1,
+        "reviewsSteps": [
+          "s7",
+          "s7b"
+        ]
       },
       {
         "prompt": "Loading sugar into phloem initially lowers its solute potential. Which movement can follow if water potential there falls below nearby xylem?",
@@ -120,18 +127,23 @@
                   "feedback": "Net water movement is downhill in water potential."
                 },
                 {
-                  "text": "The side with higher water potential"
+                  "text": "The side with higher water potential",
+                  "feedback": "Moving toward higher water potential would require an opposing driving force."
                 }
               ],
               "answerIndex": 0
-            }
+            },
+            "feedback": "Write the total water potential on each side. Water can move toward the more concentrated sugar solution."
           },
           {
             "text": "Water enters the phloem.",
             "feedback": "Water follows the water-potential difference across a permeable path."
           }
         ],
-        "answerIndex": 1
+        "answerIndex": 1,
+        "reviewsSteps": [
+          "s6"
+        ]
       },
       {
         "prompt": "Can two different phloem pathways carry sap in different directions in the same plant?",
@@ -151,11 +163,13 @@
                   "feedback": "Growing leaves can import sugar for growth."
                 },
                 {
-                  "text": "Only roots are sinks"
+                  "text": "Only roots are sinks",
+                  "feedback": "Developing leaves can import sugar before they export it."
                 }
               ],
               "answerIndex": 0
-            }
+            },
+            "feedback": "Roots can supply a shoot, and mature leaves can supply fruit above or below them."
           }
         ],
         "answerIndex": 0
@@ -174,11 +188,13 @@
                   "feedback": "The pressure difference depends on the positions and activities of source and sink."
                 },
                 {
-                  "text": "A rule that all sugar must move downward"
+                  "text": "A rule that all sugar must move downward",
+                  "feedback": "A sink can be above the source."
                 }
               ],
               "answerIndex": 0
-            }
+            },
+            "feedback": "Unloading reduces the osmotic pull. If water leaves as stated, the sieve tube loses turgor."
           },
           {
             "text": "It can fall, supporting a source-to-sink pressure difference.",
@@ -207,14 +223,19 @@
                 },
                 {
                   "text": "The sucrose concentration alone in all conditions",
-                  "feedback": "Different pressures can offset a solute difference."
+                  "feedback": "A pressure difference can cancel or outweigh a difference in solute potential."
                 }
               ],
               "answerIndex": 0
             }
           }
         ],
-        "answerIndex": 0
+        "answerIndex": 0,
+        "reviewsSteps": [
+          "s4",
+          "s8",
+          "s9"
+        ]
       },
       {
         "prompt": "Phloem water potential contains both solute and pressure terms. Which statement follows when positive pressure rises after water enters?",
@@ -230,11 +251,13 @@
                   "feedback": "Solute potential depends on dissolved solute, and pressure is a separate contribution."
                 },
                 {
-                  "text": "Increasing hydrostatic pressure at fixed solute concentration"
+                  "text": "Increasing hydrostatic pressure at fixed solute concentration",
+                  "feedback": "That changes the pressure term, while the solute term stays fixed."
                 }
               ],
               "answerIndex": 0
-            }
+            },
+            "feedback": "The pressure term is added to the solute term. At fixed solute concentration, increasing pressure raises the sum."
           },
           {
             "text": "The pressure term can offset some of the initial drop in total water potential.",
@@ -242,13 +265,84 @@
           }
         ],
         "answerIndex": 1
+      },
+      {
+        "prompt": "Two adjacent cells have equal water potential. A releases potassium salts while B stays unchanged. Before pressure changes, which way does water tend to move across their shared membrane?",
+        "hint": "When dissolved particles leave A, what happens to its solute potential?",
+        "relationship": "directional",
+        "reviewsSteps": [
+          "s1",
+          "s1b",
+          "s2",
+          "s3",
+          "s3b"
+        ],
+        "choices": [
+          {
+            "text": "From B to A",
+            "feedback": "You may be applying the sugar-loading case to a cell losing solute.",
+            "followUp": {
+              "prompt": "Which change lowers solute potential at fixed volume?",
+              "choices": [
+                {
+                  "text": "Removing dissolved particles",
+                  "feedback": "Removal brings the solute term closer to zero."
+                },
+                {
+                  "text": "Adding dissolved particles",
+                  "feedback": "That is the source-loading case."
+                }
+              ],
+              "answerIndex": 1
+            }
+          },
+          {
+            "text": "From A to B",
+            "feedback": "A has fewer particles, so its solute potential becomes less negative. Its total water potential rises above B’s, as happens when a guard cell loses solutes."
+          }
+        ],
+        "answerIndex": 1
+      },
+      {
+        "prompt": "A fruit still receives sucrose, but now stores less of its sugar as insoluble starch. With equal carbon input, cell volume and initial pressure, more free sugar remains. Which immediate shift follows?",
+        "hint": "Count the particles per unit volume rather than the carbon atoms.",
+        "relationship": "mechanistic",
+        "reviewsSteps": [
+          "s5",
+          "s5b"
+        ],
+        "choices": [
+          {
+            "text": "Solute potential falls and the tendency for water entry increases.",
+            "feedback": "More dissolved particles make the solute term more negative. The later rise in turgor can offset that change."
+          },
+          {
+            "text": "Solute potential is unchanged because the same amount of carbon arrived.",
+            "feedback": "Carbon conservation does not fix the number of solute particles.",
+            "followUp": {
+              "prompt": "Which contributes more particles in solution?",
+              "choices": [
+                {
+                  "text": "The same units in a starch granule",
+                  "feedback": "Stored insoluble starch contributes very little to osmotic pressure."
+                },
+                {
+                  "text": "Many individual sugar molecules",
+                  "feedback": "Each dissolved molecule contributes separately."
+                }
+              ],
+              "answerIndex": 1
+            }
+          }
+        ],
+        "answerIndex": 0
       }
     ],
     "steps": [
       {
         "id": "s1",
         "kind": "quantitative",
-        "prompt": "Cell X has Psi_s = -0.8, Psi_p = +0.5 MPa; Cell Y has -0.6 and +0.1 MPa. Which way does water move?",
+        "prompt": "Adjacent cells at equal height have solute and pressure potentials in MPa. X has −0.8 and +0.5. Y has −0.6 and +0.1. Which way does water move?",
         "relationship": "directional",
         "diagramSpecId": "membrane-transport-osmosis",
         "diagramState": {
@@ -264,26 +358,26 @@
           "choices": [
             {
               "id": "a",
-              "label": "From X (-0.3 MPa) to Y (-0.5 MPa)"
+              "label": "From X to Y because X has the higher total water potential"
             },
             {
               "id": "b",
-              "label": "From Y (-0.5 MPa) to X (-0.3 MPa)"
+              "label": "From Y to X because the cell with lower total water potential supplies water"
             },
             {
               "id": "c",
-              "label": "From Y to X because X has more negative Psi_s"
+              "label": "From Y to X because X contains more dissolved particles, regardless of pressure"
             },
             {
               "id": "d",
-              "label": "No net movement because both cells have positive Psi_p"
+              "label": "No net movement because both cells have positive Ψp"
             }
           ],
           "correctChoiceId": "a"
         },
         "feedback": {
-          "correct": "Directional: sum Psi = Psi_s + Psi_p first; water moves passively from higher Psi (-0.3 MPa in X) to lower Psi (-0.5 MPa in Y).",
-          "incorrect": "Directional: total Psi = Psi_s + Psi_p decides flow; X (-0.3 MPa) has higher water potential than Y (-0.5 MPa)."
+          "correct": "Water moves toward the lower total water potential. From X at −0.3 MPa to Y at −0.5 MPa, the change is −0.2 MPa.",
+          "incorrect": "Add the two contributions for each cell. Which total lies closer to zero?"
         },
         "next": {
           "correct": "s2",
@@ -294,7 +388,7 @@
       {
         "id": "s1b",
         "kind": "claim_check",
-        "prompt": "Water always flows osmotically from a compartment with higher (less negative) total water potential to one with lower total water potential.",
+        "prompt": "Net passive water movement across a membrane permeable to water runs from higher total water potential to lower total water potential.",
         "relationship": "directional",
         "diagramSpecId": "membrane-transport-osmosis",
         "diagramState": {
@@ -310,9 +404,9 @@
           "expected": "true"
         },
         "feedback": {
-          "correct": "Directional: passive water movement always follows the total Psi = Psi_s + Psi_p gradient from high to low.",
-          "incorrect": "Directional: combining solute potential and pressure potential gives total Psi, and water always flows from higher to lower Psi.",
-          "unsure": "Check whether adding solutes makes Psi more negative and whether positive pressure makes Psi more positive."
+          "correct": "Add pressure and solute contributions for each side at the same height. The higher total drives net water movement toward the lower total.",
+          "incorrect": "Combining solute potential and pressure potential gives total Ψ, and water always flows from higher to lower Ψ.",
+          "unsure": "Check whether adding solutes makes Ψ more negative and whether positive pressure makes Ψ more positive."
         },
         "next": {
           "correct": "s2",
@@ -351,8 +445,8 @@
           ]
         },
         "feedback": {
-          "correct": "Causal: ion efflux raises guard-cell Psi_s, driving passive water exit so turgor falls and stomata close.",
-          "incorrect": "Causal: solutes move first (K+/Cl- efflux), raising Psi_s so water exits osmotically and lowers turgor."
+          "correct": "As ions leave, guard-cell solute potential becomes less negative. Water follows the ions out, turgor falls and the pore closes.",
+          "incorrect": "Start with the movement of ions. Then compare the water potential inside and outside the guard cell before its volume changes."
         },
         "next": {
           "correct": "s3",
@@ -395,8 +489,8 @@
           ]
         },
         "feedback": {
-          "correct": "Causal: loading sucrose lowers Psi_s (opposite of guard-cell K+ efflux), pulling xylem water in to build positive turgor.",
-          "incorrect": "Causal: extra dissolved sucrose makes Psi_s more negative, drawing water in from xylem and raising positive turgor."
+          "correct": "Sugar loading lowers solute potential. Water enters from the xylem when the sieve tube has lower water potential, and that entry raises turgor.",
+          "incorrect": "Order the changes in time. First change the solute concentration with the original pressure, then let water move."
         },
         "next": {
           "correct": "s4",
@@ -423,7 +517,7 @@
           "clauses": [
             {
               "id": "c1",
-              "text": "At a photosynthesizing leaf source, companion cells expend ATP to load sucrose into sieve tubes,"
+              "text": "In a leaf using proton-driven sucrose uptake, companion cells use ATP to pump protons out,"
             },
             {
               "id": "c2",
@@ -434,7 +528,7 @@
           "corrections": [
             {
               "id": "f1",
-              "text": "and water then enters passively by osmosis from xylem down the lowered water potential."
+              "text": "and protons return with sucrose, lowering solute potential so water can enter by osmosis."
             },
             {
               "id": "f2",
@@ -448,8 +542,8 @@
           "correctCorrectionId": "f1"
         },
         "feedback": {
-          "correct": "Mechanistic: plants never actively pump water; active sucrose loading lowers Psi_s so water enters passively by osmosis.",
-          "incorrect": "Mechanistic: ATP powers H+/sucrose cotransport, whereas water moves solely by osmosis down the water-potential gradient."
+          "correct": "ATP powers the proton pump. Proton return helps load sucrose, and water then enters passively by osmosis.",
+          "incorrect": "The proton pump uses ATP. The gradient then drives sucrose uptake, while water follows its own potential gradient."
         },
         "next": {
           "correct": "s4",
@@ -460,7 +554,7 @@
       {
         "id": "s4",
         "kind": "chain",
-        "prompt": "Order the complete Munch pressure-flow pathway from a photosynthesizing leaf source to a root sink.",
+        "prompt": "Order the steps of the Münch pressure-flow model from a mature leaf exporting sucrose to a root storing carbon.",
         "relationship": "mechanistic",
         "diagramSpecId": "plant-water-phloem-transport",
         "diagramState": {
@@ -487,8 +581,8 @@
           ]
         },
         "feedback": {
-          "correct": "Mechanistic: source loading builds positive Psi_p, driving bulk flow to sinks where unloading drops Psi_p and returns water to xylem.",
-          "incorrect": "Mechanistic: trace source loading, osmotic water inflow, bulk pressure flow, and finally sink unloading with water recycling."
+          "correct": "Source loading builds positive Ψp, driving bulk flow to sinks where unloading drops Ψp and returns water to xylem.",
+          "incorrect": "Trace source loading, osmotic water inflow, bulk pressure flow, and finally sink unloading with water recycling."
         },
         "next": {
           "correct": "s5",
@@ -514,7 +608,7 @@
           "clauses": [
             {
               "id": "c1",
-              "text": "When root sink cells unload sucrose and polymerize it into insoluble starch,"
+              "text": "When root storage cells take up sucrose from phloem and use its carbon to synthesize starch,"
             },
             {
               "id": "c2",
@@ -525,7 +619,7 @@
           "corrections": [
             {
               "id": "f1",
-              "text": "the sink's dissolved solute concentration decreases, sustaining unloading and keeping sink turgor low."
+              "text": "less free sugar accumulates in those cells, favoring continued unloading from the sieve tube."
             },
             {
               "id": "f2",
@@ -539,8 +633,8 @@
           "correctCorrectionId": "f1"
         },
         "feedback": {
-          "correct": "Causal: locking sucrose into insoluble starch removes dissolved solute particles, keeping sink Psi_s higher and sink turgor low.",
-          "incorrect": "Causal: insoluble starch does not raise osmolarity; converting sugar to starch lowers dissolved solute concentration at the sink."
+          "correct": "Storing carbon as starch keeps free sugar low in the receiving cells. Continued unloading helps maintain lower pressure at the sink end of the sieve tube.",
+          "incorrect": "Count dissolved particles before and after storage. Consider whether a starch granule behaves like thousands of separate sugars."
         },
         "next": {
           "correct": "s6",
@@ -567,8 +661,8 @@
           "expected": "true"
         },
         "feedback": {
-          "correct": "Causal: osmotic potential depends on dissolved particle molarity, so insoluble starch lowers osmolarity and keeps Psi_s higher.",
-          "incorrect": "Causal: insoluble starch precipitates out of solution, sharply reducing dissolved solute molarity compared to free sugars.",
+          "correct": "Osmotic potential depends on dissolved particle molarity, so insoluble starch lowers osmolarity and keeps Ψs higher.",
+          "incorrect": "Insoluble starch precipitates out of solution, sharply reducing dissolved solute molarity compared to free sugars.",
           "unsure": "Compare how many dissolved solute molecules exist before versus after linking sugars into insoluble starch."
         },
         "next": {
@@ -581,7 +675,7 @@
       {
         "id": "s6",
         "kind": "perturbation",
-        "prompt": "An inhibitor blocks plasma-membrane H+-ATPase pumps in leaf companion cells. Predict the effect on phloem transport.",
+        "prompt": "A leaf loads sucrose by proton cotransport. When the companion cell’s proton pump stops and its proton gradient dissipates, predict how each process changes.",
         "relationship": "causal",
         "diagramSpecId": "plant-water-phloem-transport",
         "diagramState": {
@@ -613,8 +707,8 @@
           ]
         },
         "feedback": {
-          "correct": "Causal: losing the proton gradient stops active sucrose loading, weakening water entry, source turgor, and bulk flow.",
-          "incorrect": "Causal: H+-ATPase fuels secondary H+/sucrose loading; blocking it lowers sucrose uptake, osmotic water entry, and pressure flow."
+          "correct": "With less energy available from proton entry, less sugar enters. Water entry and source pressure fall, so sap moves more slowly toward the sink.",
+          "incorrect": "Which gradient supplies the energy for sucrose entry? Use the effect on sugar before predicting pressure."
         },
         "next": {
           "correct": "s7",
@@ -625,7 +719,7 @@
       {
         "id": "s7",
         "kind": "classify",
-        "prompt": "Sort each structural and physical transport property into xylem versus phloem.",
+        "prompt": "In a transpiring flowering plant, match these features of water conduction under tension and sugar transport by pressure flow to their vascular tissues.",
         "relationship": "classification",
         "diagramSpecId": "plant-water-phloem-transport",
         "diagramState": {
@@ -667,8 +761,8 @@
           ]
         },
         "feedback": {
-          "correct": "Classification: dead lignified xylem pulls water under tension; living membrane-bound phloem pushes sap under positive turgor.",
-          "incorrect": "Classification: pair dead lignified conduits with negative tension (xylem), and living sieve tubes with positive turgor (phloem)."
+          "correct": "Mature vessel elements and tracheids conduct water under tension. Living sieve tubes and their companion cells maintain the sugar gradients that generate positive pressure.",
+          "incorrect": "Sort the cells by whether a working plasma membrane remains. Then consider which pathway can sustain osmotic turgor."
         },
         "next": {
           "correct": "s8",
@@ -708,8 +802,8 @@
           "correctRegionId": "phloem"
         },
         "feedback": {
-          "correct": "Functional: phloem sieve-tube elements remain alive so intact plasma membranes sustain osmotic turgor for bulk sap flow.",
-          "incorrect": "Functional: xylem conduits are dead under tension and guard cells regulate pores; phloem conducts sap under positive pressure."
+          "correct": "Phloem sieve-tube elements remain alive so intact plasma membranes sustain osmotic turgor for bulk sap flow.",
+          "incorrect": "Xylem conduits are dead under tension and guard cells regulate pores; phloem conducts sap under positive pressure."
         },
         "next": {
           "correct": "s8",
@@ -720,7 +814,7 @@
       {
         "id": "s8",
         "kind": "claim_check",
-        "prompt": "In a leafy plant photosynthesizing in summer, phloem turgor pressure in the root is normally greater than in the leaf.",
+        "prompt": "A mature leaf exports sugar to a growing root in the pressure-flow model. At equal elevation, pressure in the sink must exceed pressure at the source.",
         "relationship": "directional",
         "diagramSpecId": "plant-water-phloem-transport",
         "diagramState": {
@@ -735,8 +829,8 @@
           "expected": "false"
         },
         "feedback": {
-          "correct": "Directional: leaves load sucrose as summer sources, creating higher phloem turgor in leaves than in root sinks.",
-          "incorrect": "Directional: bulk flow runs from higher to lower turgor, so a photosynthesizing leaf source has higher pressure than a root sink.",
+          "correct": "Here the exporting leaf is the source. Its higher turgor drives sap toward the lower-pressure root sink.",
+          "incorrect": "Check which end of the sieve tube gains sugar and draws in water.",
           "unsure": "Determine whether leaves or roots act as the sugar source during active summer photosynthesis."
         },
         "next": {
@@ -777,8 +871,8 @@
           "correctChoiceId": "j4"
         },
         "feedback": {
-          "correct": "Logical: this states the exact pressure-flow mechanism rather than the plant's nutritional purpose or anatomy alone.",
-          "incorrect": "Logical: reject biological purpose statements and xylem-tension swaps; pick the osmotic turgor-gradient mechanism."
+          "correct": "Sugar loading lowers source water potential. Water entry raises pressure there. The difference in pressure then moves the sap toward a sink.",
+          "incorrect": "A plant’s need for sugar cannot explain how sap moves. Which sequence supplies a pressure difference?"
         },
         "next": {
           "correct": "complete",
@@ -795,9 +889,10 @@
     "provenance": {
       "generatedBy": "biobloom-author",
       "reviewedBy": [
-        "science-check"
+        "science-check",
+        "codex"
       ],
-      "reviewedAt": "2026-11-27"
+      "reviewedAt": "2026-12-12"
     },
     "model": {
       "id": "lab-phloem-water-potential-model",
@@ -820,7 +915,7 @@
       "takeaway": "Sugar loading changes water potential, water entry changes pressure, and pressure differences drive bulk flow through phloem."
     },
     "experiment": {
-      "goal": "Move water and sugar through two vascular tissues. Explain how changes in water potential create pressure and how pressure drives phloem sap.",
+      "goal": "Why can adding sugar draw water into a sieve tube and then push sap away from a leaf? First compare water potentials across the membrane, as in the kidney. Then compare pressures along the tube.",
       "concepts": [
         {
           "title": "Water follows a potential difference",
@@ -967,6 +1062,32 @@
             "Loss of guard-cell turgor reduces aperture, water loss and often CO₂ uptake. Reduced evaporation weakens tension pulling water through xylem."
           ]
         ]
+      },
+      {
+        "title": "One source, two different gradients",
+        "headers": [
+          "Stage",
+          "Water potential in MPa",
+          "Predicted movement"
+        ],
+        "rows": [
+          [
+            "Load a source",
+            "At the same height, Ψ = Ψs + Ψp. Initially −1.0 + 0.2 = −0.8 in phloem. Nearby xylem is at −0.5.",
+            "Water enters phloem across the membrane. The less negative value is higher."
+          ],
+          [
+            "Let pressure rise",
+            "If loading maintains Ψs at −1.0, a pressure of +0.5 gives Ψ = −0.5.",
+            "Local net entry stops at equilibrium even though the phloem contains more sugar."
+          ],
+          [
+            "Connect a sink",
+            "The source pressure is +0.5 and the sink pressure is +0.2 at the same height.",
+            "A 0.3 MPa pressure difference drives sap toward the sink. The figures describe an instant during flow."
+          ]
+        ],
+        "workedExample": true
       }
     ],
     "figures": [
@@ -978,6 +1099,11 @@
           "label": "Campbell Biology, 12th ed. · Figure 36.17, p. 801"
         },
         "scenarioId": "source-load"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Campbell Biology, 12th ed. · Ch. 36 · Water potential and pressure flow, Fig. 36.17"
       }
     ]
   },

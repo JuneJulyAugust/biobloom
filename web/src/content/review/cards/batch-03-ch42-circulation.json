@@ -2,7 +2,7 @@
   {
     "questionId": "2003-Q21",
     "chapterNumber": 42,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "f86d3c1de79b",
     "status": "verified",
     "responseFormat": "single",
@@ -18,7 +18,7 @@
     "takeaway": "Blood flows right atrium to right ventricle to lungs, then left atrium to left ventricle to systemic body.",
     "diagramSpecId": "circ-double-circulation",
     "verifySteps": {
-      "askedFor": "What is the normal sequence of chambers and circuits for blood flowing through the human heart?",
+      "askedFor": "Start at the chamber that receives blood returning from the body. Its ventricle sends that blood to the lungs. Only after returning to the left atrium can the blood enter the ventricle that supplies the body.",
       "entities": [
         "right atrium",
         "right ventricle",
@@ -193,7 +193,7 @@
   {
     "questionId": "2006-Q26",
     "chapterNumber": 42,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "f5f7a7b4ba18",
     "status": "verified",
     "responseFormat": "single",
@@ -209,7 +209,7 @@
     "takeaway": "Severe loss of liver-synthesized plasma proteins lowers capillary oncotic pull, causing net interstitial fluid accumulation (edema).",
     "diagramSpecId": "membrane-transport-osmosis",
     "verifySteps": {
-      "askedFor": "What physiological outcome follows a severe decrease in blood plasma protein concentration and osmotic pull?",
+      "askedFor": "Albumin normally helps retain water inside capillaries. When the liver produces less albumin, the inward osmotic pull falls. More fluid filters into the tissue, which swells if lymph drainage cannot keep up.",
       "entities": [
         "liver",
         "plasma proteins (albumin)",
@@ -376,7 +376,7 @@
   {
     "questionId": "2009-Q13",
     "chapterNumber": 42,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "a392e8a72c10",
     "status": "verified",
     "responseFormat": "single",
@@ -392,7 +392,7 @@
     "takeaway": "In a normal cardiac cycle, mitral and aortic valves never open simultaneously because isovolumetric phases separate filling from ejection.",
     "diagramSpecId": "circ-double-circulation",
     "verifySteps": {
-      "askedFor": "Which statement accurately describes valve states, chamber pressures, filling, or heart sounds during the cardiac cycle?",
+      "askedFor": "Follow pressure in the left ventricle as it rises. It first exceeds atrial pressure and closes the mitral valve. Only when it exceeds aortic pressure does the aortic valve open. Between those thresholds both valves are closed.",
       "entities": [
         "mitral valve",
         "aortic valve",
@@ -427,7 +427,7 @@
         "decisiveClaimId": "a1",
         "statementTruth": true,
         "isKeyChoice": true,
-        "rowSummary": "True: mitral opens when ventricular pressure is below atrial pressure, whereas aortic opens only above aortic pressure.",
+        "rowSummary": "Mitral opens when ventricular pressure is below atrial pressure, whereas aortic opens only above aortic pressure.",
         "diagramFocus": "left-heart"
       },
       {
@@ -515,7 +515,7 @@
         "statementTruth": false,
         "isKeyChoice": false,
         "trap": "wrong_attribution",
-        "rowSummary": "Wrong mechanism: the first heart sound marks atrioventricular valve closure at systole onset, not filling turbulence.",
+        "rowSummary": "The first heart sound marks atrioventricular valve closure at systole onset, not filling turbulence.",
         "diagramFocus": "left-heart"
       }
     ],
@@ -559,7 +559,7 @@
   {
     "questionId": "2009-Q18",
     "chapterNumber": 42,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "22987a6f59e5",
     "status": "verified",
     "responseFormat": "single",
@@ -577,7 +577,7 @@
     "takeaway": "Left atrial emboli enter the left ventricle, aorta, and systemic arteries first; pulmonary arteries require right-heart return.",
     "diagramSpecId": "circ-double-circulation",
     "verifySteps": {
-      "askedFor": "Which arterial occlusion CANNOT occur on the first pass of a thrombus leaving the left atrium before reaching the right atrium?",
+      "askedFor": "Start in the left atrium and allow movement only through the next open valve. Blood reaches the left ventricle and aorta before it can reach systemic arteries. To reach a pulmonary artery by normal forward flow it must first return to the right heart.",
       "entities": [
         "left atrium thrombus",
         "left ventricle",
@@ -729,7 +729,7 @@
   {
     "questionId": "2009-Q41",
     "chapterNumber": 42,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "d1fe0951a189",
     "status": "verified",
     "responseFormat": "single",
@@ -738,14 +738,21 @@
         "e"
       ]
     ],
+    "keyAudit": {
+      "storedKey": [
+        "e"
+      ],
+      "disposition": "intended_answer_with_caveat",
+      "note": "E is the best available statement. The same total flow can pass through different numbers of vessels at different speeds. The stem asks for more than continuity alone can explain."
+    },
     "polarity": "positive",
     "tactics": [
       "verify-every-clause"
     ],
-    "takeaway": "In a closed pulmonary circuit, total venous return must equal arterial outflow, requiring larger combined low-pressure venous area.",
+    "takeaway": "Over time, pulmonary inflow equals outflow. Flow balance alone leaves the number and caliber of the vessels undetermined.",
     "diagramSpecId": "circ-double-circulation",
     "verifySteps": {
-      "askedFor": "What hemodynamic principle explains having two primary pulmonary arteries leaving the heart and four pulmonary veins returning?",
+      "askedFor": "Imagine more blood entering the lungs than leaving them on every beat. Blood would accumulate there. Average inflow and outflow must balance, although that requirement alone cannot predict the exact number of veins.",
       "entities": [
         "pulmonary arteries",
         "pulmonary veins",
@@ -848,19 +855,10 @@
         "claims": [
           {
             "id": "e1",
-            "subject": "Steady-state pulmonary venous return to the left atrium",
-            "relation": "must equal",
-            "object": "pulmonary arterial outflow from the right ventricle",
+            "subject": "Average pulmonary venous return",
+            "relation": "equals",
+            "object": "average pulmonary arterial outflow at steady state",
             "kind": "causal",
-            "truth": "true",
-            "source": "ch42/circulatory-systems"
-          },
-          {
-            "id": "e2",
-            "subject": "Four low-pressure pulmonary veins",
-            "relation": "provide enough combined cross-sectional area and low resistance to match",
-            "object": "outflow carried by two higher-pressure pulmonary arteries",
-            "kind": "mechanistic",
             "truth": "true",
             "source": "ch42/circulatory-systems"
           }
@@ -868,7 +866,7 @@
         "decisiveClaimId": "e1",
         "statementTruth": true,
         "isKeyChoice": true,
-        "rowSummary": "Closed-circuit continuity requires venous return to equal arterial outflow, needing more venous vessels under lower pressure.",
+        "rowSummary": "The two arterial branches and four veins carry equal total flow over time. Many vessel arrangements could satisfy that requirement.",
         "diagramFocus": "lungs"
       }
     ],
@@ -877,7 +875,7 @@
       "choices": [
         {
           "id": "j1",
-          "text": "Closed-circuit conservation requires pulmonary venous return to equal arterial outflow, so lower-pressure slower venous flow uses four vessels to match two arteries.",
+          "text": "If average inflow exceeded outflow, blood would accumulate in the lungs. E states the required balance, though it cannot determine the vein count.",
           "kind": "proves"
         },
         {
@@ -912,7 +910,7 @@
   {
     "questionId": "2012-Q10",
     "chapterNumber": 42,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "cfac172b2237",
     "status": "verified",
     "responseFormat": "single",
@@ -928,7 +926,7 @@
     "takeaway": "Countercurrent water-blood flow in fish gills maximizes Fick's partial-pressure diffusion gradient along the entire capillary length.",
     "diagramSpecId": "circ-gas-exchange-bohr",
     "verifySteps": {
-      "askedFor": "Which variable in Fick's Law of Diffusion is most specifically optimized by fish gill ventilation compared with mammalian lung ventilation?",
+      "askedFor": "At either end of a gill, compare neighboring water and blood. Opposite flow keeps the water richer in oxygen than the blood beside it. Diffusion can therefore continue along the exchange surface, even near the outlet.",
       "entities": [
         "Fick's Law of Diffusion",
         "fish gill countercurrent exchange",
@@ -1473,7 +1471,7 @@
   {
     "questionId": "2014-Q25",
     "chapterNumber": 42,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "cd0f8e51666e",
     "status": "verified",
     "responseFormat": "single",
@@ -1489,7 +1487,7 @@
     "takeaway": "Small nonpolar O2 diffuses across endothelial phospholipid membranes; hydrophilic Na+ and glucose cross capillary walls via aqueous intercellular pores.",
     "diagramSpecId": "membrane-transport-osmosis",
     "verifySteps": {
-      "askedFor": "How do oxygen, sodium ions, and glucose cross systemic capillary walls between blood and interstitial fluid?",
+      "askedFor": "An endothelial cell presents a lipid barrier. Small nonpolar oxygen can dissolve in that barrier and diffuse through it. A charged or large solute faces a different barrier, so do not assign one route to every substance.",
       "entities": [
         "O2",
         "Na+",
@@ -1693,7 +1691,7 @@
   {
     "questionId": "2014-Q29",
     "chapterNumber": 42,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "df9f931b3968",
     "status": "verified",
     "responseFormat": "single",
@@ -1710,7 +1708,7 @@
     "takeaway": "Systemic blood returns via venae cavae, right heart, pulmonary artery, lungs, pulmonary veins, left heart, then exits via aorta.",
     "diagramSpecId": "circ-double-circulation",
     "verifySteps": {
-      "askedFor": "What exact sequence of vessels and heart chambers carries blood returning from the systemic circulation back to the aorta?",
+      "askedFor": "Place the two capillary beds first. Blood goes from body to right heart, across the lungs and then through the left heart to the body. Inside either half, the atrium receives blood and the ventricle ejects it. Translate into Roman numerals last.",
       "entities": [
         "venae cavae (V)",
         "right atrium (I)",
@@ -1909,7 +1907,7 @@
   {
     "questionId": "2017-Q22",
     "chapterNumber": 42,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "495298b031fa",
     "status": "verified",
     "responseFormat": "single",
@@ -1926,7 +1924,7 @@
     "takeaway": "To lower elevated pH in respiratory alkalosis, ventilation decreases so arterial PCO2 rises and shifts bicarbonate equilibrium toward H+.",
     "diagramSpecId": "circ-gas-exchange-bohr",
     "verifySteps": {
-      "askedFor": "How must ventilation rate and arterial PCO2 change to lower arterial blood pH back toward normal during respiratory alkalosis?",
+      "askedFor": "Carbon dioxide combines with water to form carbonic acid. Slowing ventilation retains more carbon dioxide, increasing hydrogen ion concentration and lowering pH. Check that both arrows in the answer describe this same change.",
       "entities": [
         "respiratory alkalosis (high pH)",
         "ventilation rate",
@@ -2111,7 +2109,7 @@
   {
     "questionId": "2017-Q27",
     "chapterNumber": 42,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "a5eec772c844",
     "status": "verified",
     "responseFormat": "select_all",
@@ -2132,7 +2130,7 @@
     "takeaway": "Interstitial volume increases when capillary oncotic pressure drops, capillary permeability rises, or downstream venous blockage raises capillary hydrostatic pressure.",
     "diagramSpecId": "circ-double-circulation",
     "verifySteps": {
-      "askedFor": "Which physiological perturbations increase outward capillary fluid flux Jv = Kf[(Pc - Pi) - (pi_c - pi_i)] and expand interstitial fluid volume?",
+      "askedFor": "Put a capillary between an inlet and an outlet. Tighten the inlet and pressure inside falls. Block the outlet and pressure rises. Now test the other two ways fluid can accumulate outside the vessel. Protein loss weakens the inward pull, and a leakier wall lets more fluid escape.",
       "entities": [
         "albumin / capillary oncotic pressure (pi_c)",
         "precapillary sphincter",
@@ -2157,7 +2155,7 @@
         "decisiveClaimId": "a1",
         "statementTruth": true,
         "isKeyChoice": true,
-        "rowSummary": "Lower plasma albumin decreases capillary oncotic pull (pi_c), increasing net Starling filtration into interstitial tissue.",
+        "rowSummary": "Liver damage can lower albumin production. With fewer proteins pulling water into plasma, fluid accumulates more readily in tissue.",
         "diagramFocus": "systemic"
       },
       {
@@ -2179,7 +2177,7 @@
         "statementTruth": false,
         "isKeyChoice": false,
         "trap": "sign_flip",
-        "rowSummary": "Wrong sign: upstream precapillary constriction lowers capillary hydrostatic pressure (Pc), reducing fluid filtration into tissue.",
+        "rowSummary": "A tighter inlet drops the pressure downstream in the capillary. That reduces the outward push on fluid. Compare this with the outlet in D.",
         "diagramFocus": "systemic"
       },
       {
@@ -2198,7 +2196,7 @@
         "decisiveClaimId": "c1",
         "statementTruth": true,
         "isKeyChoice": true,
-        "rowSummary": "Histamine raises capillary permeability (Kf) and leaks plasma proteins into tissue, strongly increasing interstitial fluid volume.",
+        "rowSummary": "Histamine makes small vessels leakier. Fluid and protein escape into tissue, adding to the swelling.",
         "diagramFocus": "systemic"
       },
       {
@@ -2217,7 +2215,7 @@
         "decisiveClaimId": "d1",
         "statementTruth": true,
         "isKeyChoice": true,
-        "rowSummary": "Downstream blockage backs up blood and raises capillary hydrostatic pressure (Pc), driving more fluid into tissue.",
+        "rowSummary": "A clot blocks the outlet. Blood backs up on the capillary side and higher pressure pushes more fluid through the wall.",
         "diagramFocus": "systemic"
       },
       {
@@ -2236,7 +2234,7 @@
         "decisiveClaimId": "e1",
         "statementTruth": true,
         "isKeyChoice": true,
-        "rowSummary": "Protein deficiency lowers serum albumin and capillary oncotic pressure (pi_c), producing net outward flux and tissue edema.",
+        "rowSummary": "Severe protein deficiency can lower plasma albumin. This weakens the same inward osmotic pull as in A.",
         "diagramFocus": "systemic"
       }
     ],
@@ -2281,7 +2279,7 @@
   {
     "questionId": "2018-Q25",
     "chapterNumber": 42,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "8c1422e21cac",
     "status": "verified",
     "responseFormat": "single",
@@ -2297,7 +2295,7 @@
     "takeaway": "Elastin fibers in arterial tunica media buffer pulsatile systolic pressure and recoil in diastole; veins have little elastin.",
     "diagramSpecId": "circ-double-circulation",
     "verifySteps": {
-      "askedFor": "Which statement accurately describes vertebrate blood vessel wall structure, valves, or angiogenesis signaling?",
+      "askedFor": "A heartbeat supplies blood in pulses, yet flow continues between beats. Large arteries stretch during ejection and recoil as the ventricle relaxes. This connects the location of elastic fibers to their mechanical function.",
       "entities": [
         "arterial tunica media",
         "elastin fibers",
@@ -2407,7 +2405,7 @@
         "statementTruth": false,
         "isKeyChoice": false,
         "trap": "wrong_attribution",
-        "rowSummary": "Wrong mechanism: passive elastic recoil—not active peristaltic smooth-muscle motion—sustains forward flow in large arteries.",
+        "rowSummary": "Passive elastic recoil—not active peristaltic smooth-muscle motion—sustains forward flow in large arteries.",
         "diagramFocus": "systemic"
       },
       {
@@ -2482,7 +2480,7 @@
   {
     "questionId": "2019-Q25",
     "chapterNumber": 42,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "5a3e47eed4b9",
     "status": "verified",
     "responseFormat": "single",
@@ -2499,7 +2497,7 @@
     "takeaway": "Water never moves by active transport across capillaries; pressure drops from arterioles to capillaries and massive capillary area slows velocity.",
     "diagramSpecId": "membrane-transport-osmosis",
     "verifySteps": {
-      "askedFor": "Which statement about capillary water movement, blood velocity, or vascular blood pressure is FALSE?",
+      "askedFor": "Many narrow capillaries in parallel provide a huge total cross-sectional area, so flow slows there. Water then crosses the vessel wall in response to pressure differences. A protein that moves a solute uphill is a different mechanism.",
       "entities": [
         "active transport of water",
         "arteriole vs capillary velocity",
@@ -2652,7 +2650,7 @@
   {
     "questionId": "2020-Q26",
     "chapterNumber": 42,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "753866505466",
     "status": "verified",
     "responseFormat": "single",
@@ -2669,7 +2667,7 @@
     "takeaway": "Steady-state blood counts equal production times lifespan: 120-day erythrocytes outnumber hour-lived neutrophils 1000:1 despite 3:1 marrow precursors.",
     "diagramSpecId": "circ-double-circulation",
     "verifySteps": {
-      "askedFor": "Why do erythrocytes outnumber white blood cells ~1000:1 in peripheral blood when neutrophil precursors outnumber erythrocyte precursors 3:1 in bone marrow?",
+      "askedFor": "A blood count is a snapshot. The number present depends on how many cells enter each day and how long they stay. Red cells circulate for months, while neutrophils can quickly leave blood for tissues. A marrow count alone cannot predict the ratio.",
       "entities": [
         "neutrophil precursors",
         "red blood cell precursors",
@@ -2846,7 +2844,7 @@
   {
     "questionId": "2021-Q19",
     "chapterNumber": 42,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "f91f9aaf2da0",
     "status": "verified",
     "responseFormat": "single",
@@ -2863,7 +2861,7 @@
     "takeaway": "Persistent fetal hemoglobin (HbF) binds 2,3-BPG weakly, left-shifting O2 dissociation and diluting HbS polymerization to reduce sickling symptoms.",
     "diagramSpecId": "circ-gas-exchange-bohr",
     "verifySteps": {
-      "askedFor": "How does persistent fetal hemoglobin (HbF) alter the oxygen-hemoglobin dissociation curve and clinical symptoms in a homozygous sickle cell patient?",
+      "askedFor": "Fetal hemoglobin holds oxygen more tightly because it interacts less strongly with 2,3-BPG. At a given oxygen pressure that leaves a larger fraction of its binding sites occupied. Look for the curve that reaches a chosen saturation sooner.",
       "entities": [
         "sickle cell hemoglobin (HbS, Glu->Val)",
         "fetal hemoglobin (HbF, alpha2gamma2)",
@@ -3060,7 +3058,7 @@
   {
     "questionId": "2021-Q26",
     "chapterNumber": 42,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "9051ef656ada",
     "status": "verified",
     "responseFormat": "single",
@@ -3074,10 +3072,10 @@
       "draw-before-calculating",
       "verify-every-clause"
     ],
-    "takeaway": "On the sigmoidal O2-hemoglobin curve, 70-90 mmHg sits on the >90% plateau; 82% saturation aligns near the 60 mmHg shoulder.",
+    "takeaway": "Fever shifts the curve right. At a fixed saturation, read a higher oxygen pressure than on the reference curve.",
     "diagramSpecId": "circ-gas-exchange-bohr",
     "verifySteps": {
-      "askedFor": "What arterial PO2 corresponds to 82% hemoglobin oxygen saturation on the exam's oxygen-hemoglobin dissociation curve?",
+      "askedFor": "Two curves can give two plausible answers. First use the fever to select curve C, the right-hand dotted line. Then hold saturation fixed at 82%, trace across to C and drop to the pressure axis. The solid reference curve would give a lower pressure.",
       "entities": [
         "oxygen saturation (82%)",
         "arterial partial pressure of oxygen (PO2)",
@@ -3091,12 +3089,12 @@
         "claims": [
           {
             "id": "a1",
-            "subject": "An arterial PO2 of 90 mmHg",
-            "relation": "corresponds to",
-            "object": "82% hemoglobin oxygen saturation",
+            "subject": "On curve C, 82% oxygen saturation",
+            "relation": "corresponds most closely to",
+            "object": "90 mmHg",
             "kind": "conditional",
             "truth": "false",
-            "correction": "At 90 mmHg hemoglobin lies high on the flat loading plateau (~96-98% saturated), far above 82%.",
+            "correction": "At 90 mmHg the dotted curve has nearly leveled off. The hemoglobin would be much more than 82% saturated.",
             "trap": "wrong_condition",
             "source": "ch42/gas-transport"
           }
@@ -3105,7 +3103,7 @@
         "statementTruth": false,
         "isKeyChoice": false,
         "trap": "wrong_condition",
-        "rowSummary": "Too high: 90 mmHg sits on the flat upper plateau (~96-98% saturation), well above 82%.",
+        "rowSummary": "At 90 mmHg the dotted curve has nearly leveled off. The hemoglobin would be much more than 82% saturated.",
         "diagramFocus": "bohr-left"
       },
       {
@@ -3113,12 +3111,12 @@
         "claims": [
           {
             "id": "b1",
-            "subject": "An arterial PO2 of 80 mmHg",
-            "relation": "corresponds to",
-            "object": "82% hemoglobin oxygen saturation",
+            "subject": "On curve C, 82% oxygen saturation",
+            "relation": "corresponds most closely to",
+            "object": "80 mmHg",
             "kind": "conditional",
             "truth": "false",
-            "correction": "At 80 mmHg hemoglobin remains on the upper plateau (~94-96% saturated), substantially above 82%.",
+            "correction": "80 mmHg looks close to the number 82, but pressure and saturation use different axes. Curve C is already above 82% there.",
             "trap": "wrong_condition",
             "source": "ch42/gas-transport"
           }
@@ -3127,7 +3125,7 @@
         "statementTruth": false,
         "isKeyChoice": false,
         "trap": "wrong_condition",
-        "rowSummary": "Still on the upper loading plateau (~94-96% saturated), exceeding the 82% monitor reading.",
+        "rowSummary": "80 mmHg looks close to the number 82, but pressure and saturation use different axes. Curve C is already above 82% there.",
         "diagramFocus": "bohr-left"
       },
       {
@@ -3135,12 +3133,12 @@
         "claims": [
           {
             "id": "c1",
-            "subject": "An arterial PO2 of 70 mmHg",
-            "relation": "intersects the plotted dissociation curve at",
-            "object": "82% oxygen saturation",
+            "subject": "On curve C, 82% oxygen saturation",
+            "relation": "corresponds most closely to",
+            "object": "70 mmHg",
             "kind": "conditional",
             "truth": "false",
-            "correction": "At 70 mmHg hemoglobin still sits near the upper plateau (~91-94% on a standard curve), above the 82% intersection at 60 mmHg.",
+            "correction": "At 70 mmHg the point on C still lies above the target. Move left along the curve until saturation reaches 82%.",
             "trap": "wrong_condition",
             "source": "ch42/gas-transport"
           }
@@ -3149,7 +3147,7 @@
         "statementTruth": false,
         "isKeyChoice": false,
         "trap": "wrong_condition",
-        "rowSummary": "Above the 82% intersection: 70 mmHg remains near the high-saturation plateau above 60 mmHg.",
+        "rowSummary": "At 70 mmHg the point on C still lies above the target. Move left along the curve until saturation reaches 82%.",
         "diagramFocus": "bohr-right"
       },
       {
@@ -3157,19 +3155,18 @@
         "claims": [
           {
             "id": "d1",
-            "subject": "An oxygen saturation reading of 82%",
-            "relation": "maps down from the y-axis of the plotted oxygen-hemoglobin curve to",
-            "object": "an arterial PO2 of approximately 60 mmHg",
+            "subject": "On curve C, 82% oxygen saturation",
+            "relation": "corresponds most closely to",
+            "object": "60 mmHg",
             "kind": "conditional",
-            "truth": "true_with_condition",
-            "condition": "Matches the 82% intersection on the exam's plotted dissociation curve at the upper shoulder (on a strictly normal pH 7.4 curve 60 mmHg is ~89-90%, and a Bohr right shift lowers saturation at 60 mmHg to ~82%).",
+            "truth": "true",
             "source": "ch42/gas-transport"
           }
         ],
         "decisiveClaimId": "d1",
         "statementTruth": true,
         "isKeyChoice": true,
-        "rowSummary": "Matches the plotted dissociation curve: 82% saturation aligns near the 60 mmHg shoulder where steep unloading begins.",
+        "rowSummary": "The fever selects curve C. Starting at 82% and tracing across to C puts the pressure near 60 mmHg.",
         "diagramFocus": "bohr-right"
       },
       {
@@ -3177,12 +3174,12 @@
         "claims": [
           {
             "id": "e1",
-            "subject": "An arterial PO2 of 50 mmHg",
-            "relation": "matches",
-            "object": "82% saturation on the exam's plotted dissociation curve",
+            "subject": "On curve C, 82% oxygen saturation",
+            "relation": "corresponds most closely to",
+            "object": "50 mmHg",
             "kind": "conditional",
             "truth": "false",
-            "correction": "On the exam's plotted dissociation curve, 50 mmHg lies further down the steep slope below the 82% intersection at 60 mmHg.",
+            "correction": "50 mmHg is plausible on the solid reference curve. Fever shifts the curve right, so the same saturation requires a higher pressure.",
             "trap": "wrong_condition",
             "source": "ch42/gas-transport"
           }
@@ -3191,7 +3188,7 @@
         "statementTruth": false,
         "isKeyChoice": false,
         "trap": "wrong_condition",
-        "rowSummary": "Too low for the plotted curve: 50 mmHg falls further down the steep unloading slope below the 82% intersection.",
+        "rowSummary": "50 mmHg is plausible on the solid reference curve. Fever shifts the curve right, so the same saturation requires a higher pressure.",
         "diagramFocus": "bohr-right"
       }
     ],
@@ -3200,7 +3197,7 @@
       "choices": [
         {
           "id": "j1",
-          "text": "Reading across from 82% on the saturation y-axis to the plotted oxygen-hemoglobin dissociation curve and down to the PO2 x-axis lands near the 60 mmHg shoulder below the 70-90 mmHg plateau.",
+          "text": "Fever reduces oxygen affinity. On dotted curve C, the horizontal line through 82% intersects above roughly 60 mmHg. The solid reference gives about 50 mmHg.",
           "kind": "proves"
         },
         {
@@ -3236,7 +3233,7 @@
   {
     "questionId": "2022-Q20",
     "chapterNumber": 42,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "8f9a50692c2d",
     "status": "verified",
     "responseFormat": "single",
@@ -3252,7 +3249,7 @@
     "takeaway": "Normal blood flow moves from body to right atrium, right ventricle, lungs, left atrium, and left ventricle.",
     "diagramSpecId": "circ-double-circulation",
     "verifySteps": {
-      "askedFor": "What is the exact sequence of chambers and lungs for blood returning from the systemic body?",
+      "askedFor": "Follow one parcel returning from the body. It enters the right atrium, then the right ventricle pumps it through the lungs. Only after it returns to the left atrium and left ventricle can it leave through the aorta.",
       "entities": [
         "body",
         "right atrium",
@@ -3429,7 +3426,7 @@
   {
     "questionId": "2023-Q20",
     "chapterNumber": 42,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "2faec9829790",
     "status": "verified",
     "responseFormat": "single",
@@ -3446,7 +3443,7 @@
     "takeaway": "Forward blood ejection through the aortic valve occurs during ventricular systole when left ventricular pressure exceeds aortic pressure.",
     "diagramSpecId": "circ-double-circulation",
     "verifySteps": {
-      "askedFor": "During which phase of the cardiac cycle does blood flow forward through the aortic valve in Patients A and B?",
+      "askedFor": "Imagine comparing two pressure gauges on either side of the aortic valve. Ventricular contraction begins with the valve closed. Forward flow starts only when left ventricular pressure exceeds aortic pressure.",
       "entities": [
         "left ventricle",
         "aortic valve",
@@ -3605,7 +3602,7 @@
   {
     "questionId": "2023-Q21",
     "chapterNumber": 42,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "203b8ee20285",
     "status": "verified",
     "responseFormat": "single",
@@ -3622,7 +3619,7 @@
     "takeaway": "By continuity (v = Q / A), Patient A's normal wide aortic valve yields peak systolic velocity below 2.6 m/s.",
     "diagramSpecId": "circ-double-circulation",
     "verifySteps": {
-      "askedFor": "Using the passage's Doppler velocity thresholds, how is Patient A's aortic valve classified?",
+      "askedFor": "At a given flow rate, spreading the blood across a wider opening reduces its speed. Identify which trace has the lower peak during ejection, then check that the direction of flow fits the graph.",
       "entities": [
         "Patient A peak systolic velocity (< 2.6 m/s)",
         "orifice area vs velocity (v = Q / A)",
@@ -3788,7 +3785,7 @@
   {
     "questionId": "2023-Q22",
     "chapterNumber": 42,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "ca99ab596fe4",
     "status": "verified",
     "responseFormat": "single",
@@ -3805,7 +3802,7 @@
     "takeaway": "Severe aortic valve narrowing accelerates systolic blood above 4 m/s by continuity, classifying Patient B as severely stenotic.",
     "diagramSpecId": "circ-double-circulation",
     "verifySteps": {
-      "askedFor": "Using the passage's Doppler velocity thresholds, how is Patient B's aortic valve classified?",
+      "askedFor": "Picture the same volume passing through a smaller valve opening each second. Blood must move faster in the narrow region. The high systolic jet marks a local change in speed and does not by itself show a higher cardiac output.",
       "entities": [
         "Patient B peak systolic velocity (> 4 m/s)",
         "narrowed orifice area",
@@ -4145,7 +4142,7 @@
   {
     "questionId": "2023-Q24",
     "chapterNumber": 42,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "2fbbac33fbc4",
     "status": "verified",
     "responseFormat": "single",
@@ -4162,7 +4159,7 @@
     "takeaway": "Backward aortic regurgitation occurs during ventricular diastole when relaxing left ventricular pressure falls below aortic pressure.",
     "diagramSpecId": "circ-double-circulation",
     "verifySteps": {
-      "askedFor": "During which cardiac cycle phase does Patient C's abnormal above-baseline flow (aortic regurgitation) occur?",
+      "askedFor": "A leaky valve allows backward flow only when the pressure difference favors it. During ejection the left ventricle drives blood forward. As it relaxes, aortic pressure becomes higher and a faulty seal allows blood back into the ventricle.",
       "entities": [
         "aortic regurgitation (above-baseline flow)",
         "left ventricle",
@@ -4219,7 +4216,7 @@
         "decisiveClaimId": "b1",
         "statementTruth": true,
         "isKeyChoice": true,
-        "rowSummary": "Correct: during diastole ventricular pressure falls below aortic pressure, driving backward aortic regurgitation above baseline.",
+        "rowSummary": "During diastole ventricular pressure falls below aortic pressure, driving backward aortic regurgitation above baseline.",
         "diagramFocus": "left-heart"
       },
       {
@@ -4330,7 +4327,7 @@
   {
     "questionId": "2023-Q26",
     "chapterNumber": 42,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "6a926987bda4",
     "status": "verified",
     "responseFormat": "combination",
@@ -4347,7 +4344,7 @@
     "takeaway": "Fish gills and penguin feet use countercurrent exchange; mammalian alveoli (tidal pool) and avian parabronchi (crosscurrent) do NOT.",
     "diagramSpecId": "animal-form-thermoregulation",
     "verifySteps": {
-      "askedFor": "Which combination lists ALL and ONLY the processes among I-IV that do NOT rely on countercurrent exchange?",
+      "askedFor": "Draw two arrows for adjacent streams. Opposite directions preserve a local gradient along the exchange surface. Check the geometry in each example even when the substance exchanged changes from oxygen to heat.",
       "entities": [
         "mammalian alveoli (I)",
         "fish gills (II)",
@@ -4542,7 +4539,7 @@
   {
     "questionId": "2024-Q21",
     "chapterNumber": 42,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "488454d602ce",
     "status": "verified",
     "responseFormat": "single",
@@ -4559,7 +4556,7 @@
     "takeaway": "Small intestine to liver is shortest because the hepatic portal vein connects them directly without returning through heart and lungs.",
     "diagramSpecId": "circ-lymph-lipid-route",
     "verifySteps": {
-      "askedFor": "Following normal directional blood flow from first location to second location, which pair requires the shortest vascular path?",
+      "askedFor": "Trace the first vessel leaving an intestinal capillary. Portal blood goes to a second capillary bed in the liver before returning to the heart. This shortcut changes the distance between organs that the blood must travel.",
       "entities": [
         "hepatic portal vein",
         "coronary sinus",
@@ -4717,7 +4714,7 @@
   {
     "questionId": "2024-Q23",
     "chapterNumber": 42,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "5e8e96d6d586",
     "status": "verified",
     "responseFormat": "combination",
@@ -4734,7 +4731,7 @@
     "takeaway": "Hematocrit (RBC volume / total blood volume) rises from blood doping or dehydration, but falls in hemolytic sickle cell anemia.",
     "diagramSpecId": "circ-double-circulation",
     "verifySteps": {
-      "askedFor": "Which conditions increase hematocrit (the bottom packed red-blood-cell fraction after centrifuging whole blood)?",
+      "askedFor": "Hematocrit is a volume fraction. More red cells can raise the numerator, while loss of plasma can shrink the denominator. Either change can raise the fraction, so ask what happened to each compartment.",
       "entities": [
         "packed erythrocyte layer (hematocrit)",
         "blood doping (I)",

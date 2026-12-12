@@ -1,5 +1,21 @@
 # Changelog
 
+## v1.5.0 - 2026-12-12
+
+### Added
+
+- Added an independent check after transfer practice so students can answer the original question again before seeing the explanation. Review distinguishes first attempts, immediate corrections, and spaced recall.
+- Illustrated all 99 review and lab concept maps. Added worked examples and targeted practice to the remaining scheduled labs, plus zoom and stage controls for lab animations and textbook figures.
+
+### Changed
+
+- Shortened the December review plan to December 23 and assigned the remaining topic labs. The question browser now shows review status by area, and the progress report explains what counts toward mastery.
+- Improved exam context, answer explanations, and transfer practice for common reasoning errors.
+
+### Fixed
+
+- Recovered interrupted review and lab answers, preserved progress across devices, and corrected mock exam scoring and shared question context.
+
 ## v1.4.0 - 2026-11-28
 
 ### Added

@@ -47,9 +47,10 @@ function isMockAttempt(value: unknown): value is MockAttempt {
     Number.isFinite(attempt.startedAt) &&
     (attempt.submittedAt === undefined || Number.isFinite(attempt.submittedAt)) &&
     typeof attempt.currentQuestionId === 'string' &&
-    Array.isArray(attempt.flagged) &&
-    Boolean(attempt.answers && typeof attempt.answers === 'object') &&
-    Object.values(attempt.answers ?? {}).every((answer) => Array.isArray(answer))
+    Array.isArray(attempt.flagged) && attempt.flagged.every(id => typeof id === 'string') &&
+    Boolean(attempt.answers && typeof attempt.answers === 'object' && !Array.isArray(attempt.answers)) &&
+    Object.values(attempt.answers ?? {}).every(answer =>
+      Array.isArray(answer) && answer.every(id => typeof id === 'string') && new Set(answer).size === answer.length)
 }
 
 export function updateMockAttempt(
@@ -58,12 +59,16 @@ export function updateMockAttempt(
   update: (current: MockAttempt | undefined, changedAt: number) => MockAttempt | undefined,
 ) {
   const key = storageKey(studentId)
-  const attempts = parseMockAttempts(window.localStorage.getItem(key) ?? emptySnapshot)
-  const current = attempts[year]
+  const raw = window.localStorage.getItem(key) ?? emptySnapshot
+  // Preserve every other year's original record, even if the reader couldn't load it.
+  const stored: unknown = JSON.parse(raw)
+  if (!stored || typeof stored !== 'object' || Array.isArray(stored)) throw new Error('Invalid saved mock exams')
+  const current = (stored as Record<string, unknown>)[year]
+  if (current !== undefined && !isMockAttempt(current)) throw new Error('Invalid saved mock exam')
   const changedAt = Date.now()
   const next = update(current, changedAt)
   if (next && next !== current) {
-    window.localStorage.setItem(key, JSON.stringify({ ...attempts, [year]: next }))
+    window.localStorage.setItem(key, JSON.stringify({ ...stored, [year]: next }))
     window.dispatchEvent(new Event(changeEvent))
   }
   return changedAt

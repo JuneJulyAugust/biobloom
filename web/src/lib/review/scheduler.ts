@@ -8,6 +8,7 @@ export type DecemberDayPlan = {
   week: 1 | 2 | 3 | 4
   targetEncounters: number
   targetLabs: number
+  labNumbers?: number[]
   warmupSlots: number
   repairSlots: number
   coverageSlots: number
@@ -26,6 +27,10 @@ export type QuestionScheduleCandidate = {
   labIds: string[]
   passageGroupId?: string
   lastAttemptDate?: string
+}
+
+export type ChapterPractice = Pick<QuestionScheduleCandidate, 'questionId' | 'chapterNumber' | 'status'> & {
+  conceptKey: string
 }
 
 export type ReviewStateStatus = 'new' | 'repair' | 'learning' | 'mastered' | 'reopened' | 'flagged'
@@ -61,13 +66,15 @@ export type ScheduledTransferProbe = {
 
 export type AvailableLabEntry = {
   id: string
+  number?: number
+  supplemental?: boolean
   week: 1 | 2 | 3 | 4
   conceptIds: string[]
   completed: boolean
 }
 
 export type DailyDeckItem = {
-  kind: 'question' | 'transfer_probe'
+  kind: 'question' | 'transfer_probe' | 'chapter'
   id: string
   segment: 'warmup' | 'repair' | 'retention' | 'coverage'
   sitting: 'A' | 'B'
@@ -85,6 +92,9 @@ export type DailyDeck = {
 
 const WEEKDAY_NAMES = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'] as const
 export const REVIEW_START_DATE = '2026-11-30'
+export const DECEMBER_ACTIVITY_TARGET = 510
+export const REVISED_REVIEW_START = '2026-12-12'
+export const REVIEW_END_DATE = '2026-12-23'
 export const REVIEW_MOCK_DATE = '2026-12-26'
 export const REVIEW_MOCK_YEARS = [2020, 2016] as const
 export const SPRINGLIGHT_CLASS_START_DATE = '2026-12-27'
@@ -114,7 +124,44 @@ export function calendarDaysBetween(earlierDate: string, laterDate: string): num
   return Math.round((ms2 - ms1) / 86_400_000)
 }
 
-export function decemberDayPlan(localDate: string): DecemberDayPlan {
+// Lab numbers are stable across the library. Each topic finishes in time for its three-day check.
+const REVISED_LABS: Record<string, number[]> = {
+  '2026-12-12': [22, 13],
+  '2026-12-13': [23, 16],
+  '2026-12-14': [24],
+  '2026-12-15': [25],
+  '2026-12-16': [26],
+  '2026-12-17': [27, 14],
+  '2026-12-18': [28, 15],
+  '2026-12-19': [29, 17],
+  '2026-12-20': [30, 18],
+  '2026-12-21': [19],
+  '2026-12-22': [20],
+  '2026-12-23': [21],
+}
+
+export type SavedDeckSizes = Record<string, number>
+
+function isWeekend(localDate: string) {
+  return [0, 6].includes(new Date(localDate + 'T00:00:00Z').getUTCDay())
+}
+
+function revisedWorkload(localDate: string, savedSizes: SavedDeckSizes) {
+  let remaining = DECEMBER_ACTIVITY_TARGET
+  for (let date = REVIEW_START_DATE; date < REVISED_REVIEW_START; date = addCalendarDays(date, 1)) {
+    remaining -= savedSizes[date] ?? (isWeekend(date) ? 32 : 16)
+  }
+  const dates = Object.keys(REVISED_LABS)
+  const weekends = dates.filter(isWeekend)
+  const weekdayCount = dates.length - weekends.length
+  // A weekend has two sittings. Spread rounding differences across the weekend dates.
+  const weekdayTarget = Math.round(remaining / (weekdayCount + 2 * weekends.length))
+  if (!isWeekend(localDate)) return weekdayTarget
+  const weekendBudget = remaining - weekdayCount * weekdayTarget
+  return Math.floor(weekendBudget / weekends.length) + Number(weekends.indexOf(localDate) < weekendBudget % weekends.length)
+}
+
+export function decemberDayPlan(localDate: string, savedSizes: SavedDeckSizes = {}): DecemberDayPlan {
   const date = new Date(`${localDate}T00:00:00Z`)
   const dayNumber = date.getUTCDate()
   const weekdayIndex = date.getUTCDay()
@@ -122,11 +169,12 @@ export function decemberDayPlan(localDate: string): DecemberDayPlan {
   const dayIndex = calendarDaysBetween(REVIEW_START_DATE, localDate)
   const week: 1 | 2 | 3 | 4 =
     dayIndex < 7 ? 1 : dayIndex < 14 ? 2 : dayIndex < 21 ? 3 : 4
-  // Replace the 30 encounters displaced by the mock day with 1 on each weekday
-  // and 2 on the first four weekend days, then 1 on the last two.
-  const extraWeekendEncounters = week < 3 ? 2 : 1
+  const labNumbers = REVISED_LABS[localDate]
+  const revisedTarget = labNumbers ? revisedWorkload(localDate, savedSizes) : 0
+  const warmup = dayType === 'weekend' ? 4 : 3
+  const coverage = dayType === 'weekend' ? 8 : 5
 
-  const workload = localDate < REVIEW_START_DATE || localDate >= REVIEW_MOCK_DATE
+  const workload = localDate < REVIEW_START_DATE || localDate > REVIEW_END_DATE
     ? {
       targetEncounters: 0,
       targetLabs: 0,
@@ -134,11 +182,19 @@ export function decemberDayPlan(localDate: string): DecemberDayPlan {
       repairSlots: 0,
       coverageSlots: 0,
       estimatedMinutes: 0,
+    } : labNumbers ? {
+      labNumbers,
+      targetEncounters: revisedTarget,
+      targetLabs: labNumbers.length,
+      warmupSlots: warmup,
+      repairSlots: revisedTarget - coverage - warmup,
+      coverageSlots: coverage,
+      estimatedMinutes: Math.ceil(revisedTarget * 2.5) + labNumbers.reduce((sum, n) => sum + (n >= 22 ? 20 : 15), 0),
     } : dayType === 'weekend' ? {
-      targetEncounters: 30 + extraWeekendEncounters,
+      targetEncounters: 32,
       targetLabs: 2,
       warmupSlots: 4,
-      repairSlots: 18 + extraWeekendEncounters,
+      repairSlots: 20,
       coverageSlots: 8,
       estimatedMinutes: 105,
     } : {
@@ -163,9 +219,9 @@ export function decemberDayPlan(localDate: string): DecemberDayPlan {
   }
 }
 
-export function decemberCalendarDays(): DecemberDayPlan[] {
-  return Array.from({ length: calendarDaysBetween(REVIEW_START_DATE, REVIEW_MOCK_DATE) }, (_, index) =>
-    decemberDayPlan(addCalendarDays(REVIEW_START_DATE, index)),
+export function decemberCalendarDays(savedSizes: SavedDeckSizes = {}): DecemberDayPlan[] {
+  return Array.from({ length: calendarDaysBetween(REVIEW_START_DATE, REVIEW_END_DATE) + 1 }, (_, index) =>
+    decemberDayPlan(addCalendarDays(REVIEW_START_DATE, index), savedSizes),
   )
 }
 
@@ -227,22 +283,40 @@ export function buildDailyDeck(input: {
   transferProbes: ScheduledTransferProbe[]
   availableLabs: AvailableLabEntry[]
   targetOverride?: number
+  savedSizes?: SavedDeckSizes
+  chapterPractice?: ChapterPractice[]
 }): DailyDeck {
-  const dayPlan = decemberDayPlan(input.localDate)
+  const dayPlan = decemberDayPlan(input.localDate, input.savedSizes)
   if (!dayPlan.targetEncounters) {
     return { localDate: dayPlan.localDate, dayPlan, items: [], recommendedLabIds: [] }
   }
-  const totalSlots = input.targetOverride ?? dayPlan.targetEncounters
-  const eligible = input.candidates.filter((candidate) => candidate.cardStatus === 'verified')
+  const target = Math.max(0, input.targetOverride ?? dayPlan.targetEncounters)
+  const practice = dayPlan.labNumbers ? input.chapterPractice ?? [] : []
+  const missed = practice.filter(question => question.status !== 'unsubmitted')
+  const remainingBudget = practice.length ? decemberCalendarDays(input.savedSizes)
+    .filter(day => day.localDate >= input.localDate)
+    .reduce((sum, day) => sum + day.targetEncounters, 0) : 0
+  // Leave room for previously missed chapter questions without treating them as audited guided cards.
+  const chapterSlots = remainingBudget ? Math.min(target, Math.ceil(missed.length * target / remainingBudget)) : 0
+  const totalSlots = target - chapterSlots
+  // Make a missing proof reachable in a regular retry slot, without changing saved decks.
+  const proofDue = (state: ReviewState) => Boolean(dayPlan.labNumbers && needsMasteryReason(state) &&
+    state.independentSuccessDates.every(date => date < input.localDate))
+  const eligible = input.candidates.filter((candidate) => {
+    const state = input.states[candidate.questionId]
+    return candidate.cardStatus === 'verified' &&
+      (!state || (state.status !== 'mastered' && state.status !== 'flagged' && (state.dueOn <= input.localDate || proofDue(state))))
+  })
 
   const usedIds = new Set<string>()
   const warmupItems: DailyDeckItem[] = []
 
-  // 1. Due transfer probes first (up to warmupSlots)
+  // Do not defer a due lab check into the travel break.
+  const probeLimit = input.localDate === REVIEW_END_DATE ? totalSlots : Math.min(dayPlan.warmupSlots, totalSlots)
   const dueProbes = input.transferProbes
     .filter((probe) => probe.dueOn <= input.localDate)
     .sort((left, right) => left.dueOn.localeCompare(right.dueOn) || left.id.localeCompare(right.id))
-    .slice(0, dayPlan.warmupSlots)
+    .slice(0, probeLimit)
 
   for (const probe of dueProbes) {
     warmupItems.push({
@@ -256,37 +330,39 @@ export function buildDailyDeck(input: {
   }
 
   // 2. Due spaced-retrieval questions (reserve up to 40% of slots)
-  const maxDueQuestionSlots = Math.max(0, Math.floor(totalSlots * 0.4) - warmupItems.length)
+  const firstPassCount = eligible.filter(candidate => !input.states[candidate.questionId]).length
+  const firstPassSlots = practice.length ? Math.ceil(firstPassCount * target / remainingBudget) : 0
+  const maxDueQuestionSlots = Math.max(0, Math.min(Math.floor(totalSlots * 0.4), totalSlots - firstPassSlots) - warmupItems.length)
   const dueQuestions = eligible
-    .filter((candidate) => {
-      const state = input.states[candidate.questionId]
-      return state !== undefined && state.status !== 'mastered' && state.status !== 'flagged' && state.dueOn <= input.localDate
-    })
+    .filter((candidate) => input.states[candidate.questionId] !== undefined)
     .sort((left, right) => {
       const leftState = input.states[left.questionId]!
       const rightState = input.states[right.questionId]!
       return (
+        Number(proofDue(rightState)) - Number(proofDue(leftState)) ||
         leftState.dueOn.localeCompare(rightState.dueOn) ||
         right.stemWordCount - left.stemWordCount ||
         left.questionId.localeCompare(right.questionId)
       )
     })
-    .slice(0, maxDueQuestionSlots)
 
   const dueRepairEntries: (DailyDeckItem & { passageGroupId?: string; stemWordCount: number })[] = []
-  for (const candidate of dueQuestions) {
+  function addDueQuestion(candidate: QuestionScheduleCandidate) {
     usedIds.add(candidate.questionId)
     dueRepairEntries.push({
       kind: 'question',
       id: candidate.questionId,
       segment: candidate.status === 'corrected' ? 'retention' : 'repair',
       sitting: 'A',
-      reason: 'Due spaced retrieval',
+      reason: proofDue(input.states[candidate.questionId]!) ? 'Mastery check · answer and explain' : 'Due spaced retrieval',
       conceptKey: primaryConceptKey(candidate),
       passageGroupId: candidate.passageGroupId,
       stemWordCount: candidate.stemWordCount,
     })
   }
+  dueQuestions.slice(0, maxDueQuestionSlots).forEach(addDueQuestion)
+
+  const newToReview = eligible.filter((candidate) => input.states[candidate.questionId] === undefined)
 
   // 3. Repair block: latest-incorrect items (twice-wrong first, week affinity, longest stem first)
   const remainingSlotsAfterDue = Math.max(0, totalSlots - warmupItems.length - dueRepairEntries.length)
@@ -295,13 +371,8 @@ export function buildDailyDeck(input: {
     Math.max(0, dayPlan.repairSlots - dueRepairEntries.length),
   )
 
-  const incorrectPool = eligible
-    .filter((candidate) => {
-      if (usedIds.has(candidate.questionId)) return false
-      const state = input.states[candidate.questionId]
-      if (state && (state.status === 'mastered' || state.dueOn > input.localDate)) return false
-      return candidate.status === 'incorrect'
-    })
+  const incorrectPool = newToReview
+    .filter((candidate) => candidate.status === 'incorrect')
     .sort((left, right) =>
       weekAffinityScore(left.chapterNumber, dayPlan.week) - weekAffinityScore(right.chapterNumber, dayPlan.week) ||
       right.attemptCount - left.attemptCount ||
@@ -309,13 +380,8 @@ export function buildDailyDeck(input: {
       left.questionId.localeCompare(right.questionId),
     )
 
-  const correctedPool = eligible
-    .filter((candidate) => {
-      if (usedIds.has(candidate.questionId)) return false
-      const state = input.states[candidate.questionId]
-      if (state && (state.status === 'mastered' || state.dueOn > input.localDate)) return false
-      return candidate.status === 'corrected'
-    })
+  const correctedPool = newToReview
+    .filter((candidate) => candidate.status === 'corrected')
     .sort((left, right) =>
       weekAffinityScore(left.chapterNumber, dayPlan.week) - weekAffinityScore(right.chapterNumber, dayPlan.week) ||
       (left.lastAttemptDate ?? '').localeCompare(right.lastAttemptDate ?? '') ||
@@ -331,17 +397,17 @@ export function buildDailyDeck(input: {
   const retentionSelected = correctedPool.slice(0, retentionTarget)
   for (const candidate of retentionSelected) usedIds.add(candidate.questionId)
 
-  // Fill any leftover repair/retention from whichever pool still has items
-  const leftoverRepair = desiredRepairAndRetention - repairSelected.length - retentionSelected.length
-  if (leftoverRepair > 0) {
+  // Borrow across the two pools when one runs out.
+  function fillRepairAndRetention(target: number) {
     for (const candidate of [...incorrectPool, ...correctedPool]) {
-      if (repairSelected.length + retentionSelected.length >= desiredRepairAndRetention) break
+      if (repairSelected.length + retentionSelected.length >= target) break
       if (usedIds.has(candidate.questionId)) continue
       usedIds.add(candidate.questionId)
       if (candidate.status === 'incorrect') repairSelected.push(candidate)
       else retentionSelected.push(candidate)
     }
   }
+  fillRepairAndRetention(desiredRepairAndRetention)
 
   // 4. Coverage block: active-chapter blanks first (Ch8, Ch15, Ch42), then expansion (Ch23, Ch53-55)
   const slotsLeftForCoverage = Math.max(
@@ -349,13 +415,8 @@ export function buildDailyDeck(input: {
     totalSlots - warmupItems.length - dueRepairEntries.length - repairSelected.length - retentionSelected.length,
   )
 
-  const coveragePool = eligible
-    .filter((candidate) => {
-      if (usedIds.has(candidate.questionId)) return false
-      const state = input.states[candidate.questionId]
-      if (state) return false
-      return candidate.status === 'unsubmitted'
-    })
+  const coveragePool = newToReview
+    .filter((candidate) => candidate.status === 'unsubmitted')
     .sort((left, right) => {
       const leftActive = ACTIVE_COVERAGE_CHAPTERS.has(left.chapterNumber) ? 0 : EXPANSION_COVERAGE_CHAPTERS.has(left.chapterNumber) ? 1 : 2
       const rightActive = ACTIVE_COVERAGE_CHAPTERS.has(right.chapterNumber) ? 0 : EXPANSION_COVERAGE_CHAPTERS.has(right.chapterNumber) ? 1 : 2
@@ -406,6 +467,12 @@ export function buildDailyDeck(input: {
     }
   }
 
+  // Empty coverage slots go to questions new to Review first, then to additional due retrieval.
+  fillRepairAndRetention(totalSlots - warmupItems.length - dueRepairEntries.length - coverageEntries.length)
+  const remainingSlots = totalSlots - warmupItems.length - dueRepairEntries.length -
+    repairSelected.length - retentionSelected.length - coverageEntries.length
+  dueQuestions.slice(maxDueQuestionSlots, maxDueQuestionSlots + remainingSlots).forEach(addDueQuestion)
+
   // Order repair entries with longest stem first, then interleave by concept
   const repairItemsRaw = [
     ...dueRepairEntries.filter((entry) => entry.segment === 'repair'),
@@ -451,9 +518,34 @@ export function buildDailyDeck(input: {
     ...interleaveByConcept(coverageEntries).map(stripMeta),
   ]
 
+  // Fill the reserved chapter slots, then any remaining openings, with worked examples.
+  const extras = [...practice].sort((a, b) =>
+    Number(a.status === 'unsubmitted') - Number(b.status === 'unsubmitted') ||
+    weekAffinityScore(a.chapterNumber, dayPlan.week) - weekAffinityScore(b.chapterNumber, dayPlan.week) ||
+    Number(a.status === 'corrected') - Number(b.status === 'corrected') ||
+    a.questionId.localeCompare(b.questionId))
+  for (const extra of extras.slice(0, target - items.length)) {
+    items.push({
+      kind: 'chapter', id: extra.questionId, conceptKey: extra.conceptKey,
+      segment: extra.status === 'unsubmitted' ? 'coverage' : extra.status === 'incorrect' ? 'repair' : 'retention',
+      sitting: dayPlan.dayType === 'weekend' ? 'B' : 'A',
+      reason: 'Chapter practice',
+    })
+  }
+
+  // Balance the two sittings after interleaving concepts and adding chapter practice.
+  if (dayPlan.labNumbers) {
+    if (dayPlan.dayType === 'weekend') {
+      items.forEach((item, index) => { item.sitting = index < Math.ceil(items.length / 2) ? 'A' : 'B' })
+    }
+    const recommendedLabIds = dayPlan.labNumbers.flatMap(number =>
+      input.availableLabs.filter(lab => lab.number === number && !lab.completed).map(lab => lab.id))
+    return { localDate: dayPlan.localDate, dayPlan, items, recommendedLabIds }
+  }
+
   // Select recommended lab(s) matching today's concepts and current week
   const todayConcepts = new Set(items.map((item) => item.conceptKey))
-  const recommendedLabIds = [...input.availableLabs]
+  const recommendedLabIds = input.availableLabs.filter(lab => !lab.supplemental)
     .sort((left, right) => {
       const leftDone = left.completed ? 1 : 0
       const rightDone = right.completed ? 1 : 0
@@ -477,6 +569,24 @@ export function buildDailyDeck(input: {
     items,
     recommendedLabIds,
   }
+}
+
+export function needsMasteryReason(state: ReviewState) {
+  return state.status === 'learning' && !state.justified && state.intervalDays === 7 &&
+    retrievalComplete(state.independentSuccessDates, state.lastMissDate)
+}
+
+export function retrievalComplete(dates: string[], lastMiss?: string) {
+  const successes = [...new Set(dates)].filter(date => !lastMiss || date > lastMiss).sort()
+  return successes.length >= 2 && calendarDaysBetween(lastMiss ?? successes[0]!, successes.at(-1)!) >= 7
+}
+
+/** The reason comes after the answer. A correct reason can finish today's qualifying retrieval. */
+export function applyJustification(current: ReviewState, proves: boolean, date: string): ReviewState {
+  if (!proves || current.justified || current.status !== 'learning' || !current.independentSuccessDates.includes(date)) return current
+  const justified = { ...current, justified: true }
+  if (current.intervalDays !== 7 || !retrievalComplete(current.independentSuccessDates, current.lastMissDate)) return justified
+  return { ...justified, status: 'mastered', dueOn: addCalendarDays(date, 14), intervalDays: 14 }
 }
 
 export function nextReviewState(
@@ -506,7 +616,7 @@ export function nextReviewState(
       status: wasMastered ? 'reopened' : 'repair',
       dueOn: addCalendarDays(localDate, 1),
       intervalDays: 1,
-      independentSuccessDates: current?.independentSuccessDates ?? [],
+      independentSuccessDates: [],
       justified: false,
       lastEventAt: eventTimestamp,
       lastMissDate: localDate,
@@ -520,18 +630,16 @@ export function nextReviewState(
       status: current?.status === 'reopened' ? 'reopened' : 'repair',
       dueOn: addCalendarDays(localDate, 1),
       intervalDays: 1,
-      independentSuccessDates: current?.independentSuccessDates ?? [],
-      justified: outcome.justified,
+      independentSuccessDates: [],
+      justified: false,
       lastEventAt: eventTimestamp,
       lastMissDate: current?.lastMissDate ?? localDate,
     }
   }
 
-  const nextDates = [...new Set([...(current?.independentSuccessDates ?? []), localDate])].sort()
+  const nextDates = [...new Set([...(current?.independentSuccessDates ?? []), localDate])]
+    .filter(date => !current?.lastMissDate || date > current.lastMissDate).sort()
   const lastMissDate = current?.lastMissDate
-  const hasDelayedSuccess = lastMissDate
-    ? nextDates.some((date) => calendarDaysBetween(lastMissDate, date) >= 7)
-    : nextDates.length >= 2 && calendarDaysBetween(nextDates[0]!, nextDates.at(-1)!) >= 7
 
   if (outcome.confidence === 'unsure') {
     return {
@@ -546,7 +654,7 @@ export function nextReviewState(
     }
   }
 
-  const meetsMastery = nextDates.length >= 2 && hasDelayedSuccess && outcome.justified
+  const meetsMastery = retrievalComplete(nextDates, lastMissDate) && outcome.justified
   if (meetsMastery) {
     const previousInterval = current?.intervalDays ?? 7
     const nextInterval = previousInterval >= 14 ? 30 : 14

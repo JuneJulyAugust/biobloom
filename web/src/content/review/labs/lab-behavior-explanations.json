@@ -2,7 +2,7 @@
   "lab": {
     "id": "lab-behavior-explanations",
     "number": 18,
-    "version": 2,
+    "version": 3,
     "title": "Behavior, learning, and evidence",
     "week": 4,
     "conceptIds": [
@@ -285,7 +285,8 @@
               "prompt": "Would later survival measurements identify the signal detected during curling?",
               "choices": [
                 {
-                  "text": "Yes"
+                  "text": "Yes",
+                  "feedback": "Several different cues might produce the same survival outcome."
                 },
                 {
                   "text": "No",
@@ -293,7 +294,8 @@
                 }
               ],
               "answerIndex": 1
-            }
+            },
+            "feedback": "Survival is measured after the response. Identify the cue present just before it."
           }
         ],
         "answerIndex": 0
@@ -316,11 +318,13 @@
                   "feedback": "Individuals of the same species can have different learned responses."
                 },
                 {
-                  "text": "Yes"
+                  "text": "Yes",
+                  "feedback": "Animals of the same species may learn different calls."
                 }
               ],
               "answerIndex": 0
-            }
+            },
+            "feedback": "A change after experience can arise within a single species."
           }
         ],
         "answerIndex": 0
@@ -343,11 +347,13 @@
                   "feedback": "A strict juvenile-only window rules out new adult imitation."
                 },
                 {
-                  "text": "An adult singing a song learned when young"
+                  "text": "An adult singing a song learned when young",
+                  "feedback": "Reproducing an old song tests retention."
                 }
               ],
               "answerIndex": 0
-            }
+            },
+            "feedback": "An adult imitating something new is a counterexample to a strict age cutoff."
           }
         ],
         "answerIndex": 0
@@ -362,7 +368,8 @@
               "prompt": "Which comparison could test a benefit of tighter grouping?",
               "choices": [
                 {
-                  "text": "The order in which animals heard the alarm"
+                  "text": "The order in which animals heard the alarm",
+                  "feedback": "Cue order tests how the grouping began."
                 },
                 {
                   "text": "Survival with comparable threat under tighter and looser grouping",
@@ -370,7 +377,8 @@
                 }
               ],
               "answerIndex": 1
-            }
+            },
+            "feedback": "The herd changed shape. The observation gives no survival or reproductive outcome."
           },
           {
             "text": "No. It shows a behavioral response and motivates a survival test.",
@@ -389,7 +397,8 @@
               "prompt": "Can a group-level pattern arise without shared knowledge of the whole group?",
               "choices": [
                 {
-                  "text": "No"
+                  "text": "No",
+                  "feedback": "One animal’s turn changes the input received by its neighbor."
                 },
                 {
                   "text": "Yes",
@@ -397,14 +406,18 @@
                 }
               ],
               "answerIndex": 1
-            }
+            },
+            "feedback": "A local response can spread when each neighbor reacts to the next."
           },
           {
             "text": "Coordination from local responses",
             "feedback": "Individual rules can produce a coordinated group pattern."
           }
         ],
-        "answerIndex": 1
+        "answerIndex": 1,
+        "reviewsSteps": [
+          "s5"
+        ]
       },
       {
         "prompt": "A bird gives an alarm call after seeing a hawk. Which question asks for a proximate mechanism?",
@@ -420,11 +433,13 @@
                   "feedback": "Fitness concerns survival or reproduction, while muscle activity helps explain execution."
                 },
                 {
-                  "text": "The timing of muscle activity during the call"
+                  "text": "The timing of muscle activity during the call",
+                  "feedback": "Muscle timing describes the immediate mechanism."
                 }
               ],
               "answerIndex": 0
-            }
+            },
+            "feedback": "The number of surviving relatives concerns a possible evolutionary benefit."
           },
           {
             "text": "How does the visual cue trigger the alarm call?",
@@ -449,7 +464,7 @@
               "choices": [
                 {
                   "text": "New adult learning is impossible",
-                  "feedback": "No new learning trial was given."
+                  "feedback": "Adults need a new song to test whether they can learn one."
                 },
                 {
                   "text": "The earlier song was retained",
@@ -476,11 +491,13 @@
                   "feedback": "The observation must track the animals' outcomes."
                 },
                 {
-                  "text": "How quickly the observer presses a stopwatch button"
+                  "text": "Time taken to form a tighter group",
+                  "feedback": "A quick response alone cannot establish that more animals survived."
                 }
               ],
               "answerIndex": 0
-            }
+            },
+            "feedback": "Measuring group shape shows the response. To test its value, compare outcomes."
           },
           {
             "text": "Compare outcomes under similar threats with tighter or looser grouping.",
@@ -488,6 +505,77 @@
           }
         ],
         "answerIndex": 1
+      },
+      {
+        "prompt": "Light at dawn triggers a call. Across nests, more frequent callers also raise more young. Which conclusion is justified without assuming that calling itself improves survival?",
+        "hint": "Distinguish the manipulated cue from an association measured across nests.",
+        "relationship": "logical",
+        "reviewsSteps": [
+          "s1",
+          "s4",
+          "s7"
+        ],
+        "choices": [
+          {
+            "text": "The call directly increases offspring survival because light triggers it.",
+            "feedback": "Evidence for a trigger does not test the consequences of calling.",
+            "followUp": {
+              "prompt": "What could influence both calling and reproductive output?",
+              "choices": [
+                {
+                  "text": "Parental condition",
+                  "feedback": "A shared cause can create a correlation."
+                },
+                {
+                  "text": "The label given to the call",
+                  "feedback": "A label cannot change either biological outcome."
+                }
+              ],
+              "answerIndex": 0
+            }
+          },
+          {
+            "text": "Light can trigger calling, and call frequency is associated with reproductive success.",
+            "feedback": "Healthier parents might call more and also raise more young. The trigger and the fitness association answer different questions."
+          }
+        ],
+        "answerIndex": 1
+      },
+      {
+        "prompt": "Juveniles copy a new song after ten sessions. Adults hear it once and fail. What needs to change before attributing the difference to age?",
+        "hint": "List every variable that differs between the groups.",
+        "relationship": "conditional",
+        "reviewsSteps": [
+          "s2",
+          "s3",
+          "s6",
+          "s8"
+        ],
+        "choices": [
+          {
+            "text": "Match exposure and test conditions across ages.",
+            "feedback": "Age and practice dose vary together. Equal practice would let us compare performance under a common exposure schedule."
+          },
+          {
+            "text": "Record more adults after one exposure.",
+            "feedback": "Increasing sample size leaves the unequal training in place.",
+            "followUp": {
+              "prompt": "Which factor remains tied to age even with 100 adults?",
+              "choices": [
+                {
+                  "text": "Number of training sessions",
+                  "feedback": "Only the adults hear a single session."
+                },
+                {
+                  "text": "Number of birds in each recording",
+                  "feedback": "Group size could be matched without changing training."
+                }
+              ],
+              "answerIndex": 0
+            }
+          }
+        ],
+        "answerIndex": 0
       }
     ],
     "heldOutTransferProbeIds": [
@@ -499,10 +587,10 @@
       "reviewedBy": [
         "codex"
       ],
-      "reviewedAt": "2026-11-27"
+      "reviewedAt": "2026-12-12"
     },
     "experiment": {
-      "goal": "Match explanations to the evidence. Distinguish an immediate trigger, a change from prior experience, and a consequence for survival or reproduction.",
+      "goal": "A bird starts singing as the day lengthens. Is light the trigger, did the bird learn the song, or does singing help it attract mates? All three can be true. Choose the comparison that tests each claim.",
       "concepts": [
         {
           "title": "Immediate mechanism",
@@ -650,6 +738,32 @@
             "A claim that schooling improves fitness needs evidence about outcomes such as survival or reproductive success. A coordinated movement alone cannot establish that benefit."
           ]
         ]
+      },
+      {
+        "title": "Testing three claims about one song",
+        "headers": [
+          "Question",
+          "Comparison",
+          "Limit of the evidence"
+        ],
+        "rows": [
+          [
+            "What triggers singing now?",
+            "Shift dawn while holding tutor history and social cues constant. Record when song begins.",
+            "A change in timing alone cannot establish that the song was learned."
+          ],
+          [
+            "How did the song develop?",
+            "Compare birds randomly assigned to different tutor songs, then record them under the same conditions.",
+            "Imitation supports an effect of experience. A later age group is needed to test an age limit."
+          ],
+          [
+            "Does singing affect fitness?",
+            "Measure reproductive outcomes in otherwise comparable groups with different opportunities to sing.",
+            "Mate approach is an intermediate outcome. Count surviving offspring to test reproductive success."
+          ]
+        ],
+        "workedExample": true
       }
     ],
     "figures": [
@@ -661,6 +775,11 @@
           "label": "Campbell Biology, 12th ed. · Figure 51.6, p. 1143"
         },
         "scenarioId": "school"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Campbell Biology, 12th ed. · Ch. 51 · Proximate and ultimate explanations for behavior"
       }
     ]
   },

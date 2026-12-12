@@ -1,5 +1,6 @@
 import pg from 'pg'
 
+import { isCorrectChoiceSet } from './answer-key'
 import { evaluateAttemptGate, type AttemptPhase } from './attempt-policy'
 import type { QuestionAttempt } from './types'
 
@@ -49,12 +50,7 @@ export class AttemptSubmissionError extends Error {
   }
 }
 
-export function isCorrectChoiceSet(selectedChoiceIds: string[], correctChoiceIds: string[]) {
-  if (selectedChoiceIds.length !== correctChoiceIds.length) return false
-
-  const correctChoices = new Set(correctChoiceIds)
-  return selectedChoiceIds.every((choiceId) => correctChoices.has(choiceId))
-}
+export { isCorrectChoiceSet }
 
 export async function submitQuestionAttempt(
   databaseUrl: string,
@@ -109,6 +105,7 @@ export async function submitQuestionAttempt(
     const isCorrect = isCorrectChoiceSet(
       input.selectedChoiceIds,
       question.rows[0].correct_choice_ids,
+      input.questionId,
     )
     const inserted = await client.query<AttemptRow & { attempt_number: number }>(
       `

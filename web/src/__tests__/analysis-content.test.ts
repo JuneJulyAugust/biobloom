@@ -41,6 +41,14 @@ describe('analysis content helpers', () => {
       expect(isAnswerRevealingItem('Check the correct answer before moving on.')).toBe(true)
     })
 
+    it('keeps the reasoning question and withholds the solution and published key until reveal', () => {
+      expect(filterGuidedAnalysisItems([
+        'Which positions differ when the two barcodes are aligned?',
+        'Worked solution. Only positions 3 and 6 change.',
+        'Official-key caveat: the key marks B.',
+      ])).toEqual(['Which positions differ when the two barcodes are aligned?'])
+    })
+
     it('handles bullet prefixes before choice letters', () => {
       expect(isAnswerRevealingItem('- A. Affected males are much more common.')).toBe(true)
       expect(isAnswerRevealingItem('* B) Secondary structure.')).toBe(true)

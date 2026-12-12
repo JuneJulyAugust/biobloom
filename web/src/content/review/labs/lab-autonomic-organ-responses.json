@@ -2,7 +2,7 @@
   "lab": {
     "id": "lab-autonomic-organ-responses",
     "number": 15,
-    "version": 2,
+    "version": 3,
     "title": "Autonomic signals and organ responses",
     "week": 3,
     "conceptIds": [
@@ -122,7 +122,7 @@
         },
         "feedback": {
           "correct": "The nerve stimulates adrenal cells. Their epinephrine reaches other organs through circulation.",
-          "incorrect": "The nerve stimulates adrenal cells. Their epinephrine reaches other organs through circulation."
+          "incorrect": "Find the last point reached by the nerve ending. How does the signal cross the rest of the distance?"
         },
         "next": {
           "correct": "s4",
@@ -132,7 +132,7 @@
       },
       {
         "id": "s4",
-        "prompt": "When rest-related parasympathetic activity increases, which target generally slows while digestive activity is supported?",
+        "prompt": "During digestion, vagal activity increases. Which direct effect normally accompanies the rise in gut motility?",
         "relationship": "conditional",
         "kind": "justification",
         "response": {
@@ -144,7 +144,7 @@
             },
             {
               "id": "b",
-              "text": "The heart's pacemaker",
+              "text": "Pacemaker cells in the heart fire more slowly.",
               "kind": "proves"
             }
           ],
@@ -227,7 +227,7 @@
         },
         "feedback": {
           "correct": "The same branch can slow the heart while supporting digestive motility. Check its effects organ by organ.",
-          "incorrect": "The same branch can slow the heart while supporting digestive motility. Check its effects organ by organ."
+          "incorrect": "Compare the value of a slower heartbeat and active digestion after a meal. Does the same response suit both organs?"
         },
         "next": {
           "correct": "s8",
@@ -285,41 +285,48 @@
                   "feedback": "Cardiac muscle and glands are common autonomic targets."
                 },
                 {
-                  "text": "Somatic motor"
+                  "text": "Somatic motor",
+                  "feedback": "Somatic motor neurons activate skeletal muscle fibers."
                 }
               ],
               "answerIndex": 0
-            }
+            },
+            "feedback": "The muscle is attached to the skeleton. Trace the last neuron reaching it."
           }
         ],
         "answerIndex": 0
       },
       {
-        "prompt": "A stimulus makes a student both sweat and jerk a leg. Must the same motor pathway produce both effects?",
+        "prompt": "A sudden noise causes the pupil to dilate and a leg to jerk. Must the two movements use the same motor pathway?",
         "hint": "Name each target before comparing the outputs.",
         "choices": [
           {
-            "text": "No. A gland and a skeletal muscle have different direct outputs.",
-            "feedback": "A common trigger can recruit several pathways at once."
+            "text": "No. The iris and the leg use different types of muscle.",
+            "feedback": "Autonomic input activates smooth muscle in the iris. Somatic motor neurons activate skeletal muscle in the leg, even during a reflex."
           },
           {
             "text": "Yes. A single stimulus means the pathways must be identical.",
             "followUp": {
-              "prompt": "Is a sweat gland a skeletal muscle?",
+              "prompt": "What kind of tissue changes the diameter of the pupil?",
               "choices": [
                 {
-                  "text": "It is a skeletal muscle"
+                  "text": "Skeletal muscle",
+                  "feedback": "Skeletal muscles move the eyeball. The aperture is controlled within the iris."
                 },
                 {
-                  "text": "It is a gland",
-                  "feedback": "The target identity helps predict which pathway controls it."
+                  "text": "Smooth muscle",
+                  "feedback": "Radial and circular smooth muscle fibers in the iris adjust the opening."
                 }
               ],
               "answerIndex": 1
-            }
+            },
+            "feedback": "The sound is a common trigger. Identify the type of muscle at each destination."
           }
         ],
-        "answerIndex": 0
+        "answerIndex": 0,
+        "reviewsSteps": [
+          "s6"
+        ]
       },
       {
         "prompt": "Which path carries an adrenal hormone to a distant target?",
@@ -335,7 +342,8 @@
               "prompt": "What action does the sympathetic input directly trigger in the adrenal medulla?",
               "choices": [
                 {
-                  "text": "Contraction of a distant skeletal muscle"
+                  "text": "Contraction of a distant skeletal muscle",
+                  "feedback": "A skeletal muscle receives a separate motor axon."
                 },
                 {
                   "text": "Release of a hormone",
@@ -343,7 +351,8 @@
                 }
               ],
               "answerIndex": 1
-            }
+            },
+            "feedback": "The synapse ends at the medulla. Follow the chemical signal after it leaves that gland."
           }
         ],
         "answerIndex": 0
@@ -362,7 +371,8 @@
               "prompt": "Which resting-state effect commonly accompanies higher vagal activity?",
               "choices": [
                 {
-                  "text": "Faster heart rate"
+                  "text": "Faster heart rate",
+                  "feedback": "Faster heart rate can follow withdrawal of vagal activity."
                 },
                 {
                   "text": "Slower heart rate",
@@ -370,7 +380,8 @@
                 }
               ],
               "answerIndex": 1
-            }
+            },
+            "feedback": "The vagus carries parasympathetic output to the gut. Check a second organ served by that pathway."
           }
         ],
         "answerIndex": 0
@@ -385,7 +396,8 @@
               "prompt": "Can a spinal reflex use a somatic motor neuron?",
               "choices": [
                 {
-                  "text": "Only if consciously initiated"
+                  "text": "Only if consciously initiated",
+                  "feedback": "The final motor neuron can fire before the person notices the stimulus."
                 },
                 {
                   "text": "Yes",
@@ -393,7 +405,8 @@
                 }
               ],
               "answerIndex": 1
-            }
+            },
+            "feedback": "A spinal cord circuit can activate a skeletal muscle without a conscious decision."
           },
           {
             "text": "Yes. Its direct target is skeletal muscle.",
@@ -418,7 +431,7 @@
               "choices": [
                 {
                   "text": "On the skeletal muscle end plate",
-                  "feedback": "That junction is part of the somatic motor pathway."
+                  "feedback": "A motor end plate is a nerve-to-muscle junction. This pathway has two neurons before the gland."
                 },
                 {
                   "text": "On a neuron in an autonomic ganglion",
@@ -445,11 +458,13 @@
                   "feedback": "The local tissue and response pathways also matter."
                 },
                 {
-                  "text": "Yes"
+                  "text": "Yes",
+                  "feedback": "Heart pacemaker cells and gut smooth muscle can respond differently to the same transmitter."
                 }
               ],
               "answerIndex": 0
-            }
+            },
+            "feedback": "Different targets couple receptor activation to different cellular machinery."
           },
           {
             "text": "It can slow the heart while supporting digestive activity.",
@@ -469,14 +484,52 @@
           {
             "text": "Somatic motor output to a skeletal muscle",
             "followUp": {
-              "prompt": "Is an eccrine sweat gland a direct skeletal-muscle target of a somatic motor neuron?",
+              "prompt": "Which detail helps identify a sympathetic pathway to an eccrine sweat gland?",
               "choices": [
                 {
-                  "text": "Yes"
+                  "text": "A ganglion between the spinal cord and the gland",
+                  "feedback": "A preganglionic neuron signals a postganglionic neuron, which then reaches the gland."
                 },
                 {
-                  "text": "No",
-                  "feedback": "Sweat glands are regulated by autonomic pathways."
+                  "text": "A single motor axon ending at a skeletal muscle plate",
+                  "feedback": "This would describe somatic motor output."
+                }
+              ],
+              "answerIndex": 0
+            },
+            "feedback": "The target is a secretory cell even when the nerve uses acetylcholine."
+          }
+        ],
+        "answerIndex": 0
+      },
+      {
+        "prompt": "A receptor blocker prevents acetylcholine from activating muscarinic receptors but leaves nicotinic receptors functional. Which two responses should weaken directly?",
+        "hint": "Check the receptor on each final target, even for the sympathetic exception.",
+        "relationship": "classification",
+        "reviewsSteps": [
+          "s1",
+          "s2",
+          "s4",
+          "s7"
+        ],
+        "choices": [
+          {
+            "text": "Sweating and vagal slowing of the heart",
+            "feedback": "The two branches differ, yet both of these targets use muscarinic receptors. Skeletal muscle end plates use nicotinic receptors."
+          },
+          {
+            "text": "Sweating and skeletal muscle activation",
+            "feedback": "A shared transmitter can act through different receptors.",
+            "followUp": {
+              "prompt": "Which receptor is on a skeletal muscle end plate?",
+              "choices": [
+                {
+                  "text": "Muscarinic",
+                  "feedback": "Muscarinic receptors mediate several autonomic responses."
+                },
+                {
+                  "text": "Nicotinic",
+                  "feedback": "It is spared here."
                 }
               ],
               "answerIndex": 1
@@ -484,6 +537,41 @@
           }
         ],
         "answerIndex": 0
+      },
+      {
+        "prompt": "An adrenal medulla still receives nerve impulses and releases epinephrine normally. One distant tissue has lost its epinephrine receptors. What is preserved?",
+        "hint": "Distinguish arrival of the chemical from its detection.",
+        "relationship": "functional",
+        "reviewsSteps": [
+          "s3",
+          "s5",
+          "s8"
+        ],
+        "choices": [
+          {
+            "text": "The nerve signal reaches the gland, but epinephrine can no longer reach that tissue.",
+            "feedback": "Losing receptors changes detection at the destination.",
+            "followUp": {
+              "prompt": "What carries epinephrine after secretion?",
+              "choices": [
+                {
+                  "text": "An axon ending at the target",
+                  "feedback": "An axon carries the earlier signal to the medulla."
+                },
+                {
+                  "text": "Circulating blood",
+                  "feedback": "The route can remain intact despite a receptor defect."
+                }
+              ],
+              "answerIndex": 1
+            }
+          },
+          {
+            "text": "Epinephrine reaches the tissue, but that tissue loses its direct response.",
+            "feedback": "Blood transports the hormone broadly. Receptors determine which cells can respond."
+          }
+        ],
+        "answerIndex": 1
       }
     ],
     "heldOutTransferProbeIds": [
@@ -495,10 +583,10 @@
       "reviewedBy": [
         "codex"
       ],
-      "reviewedAt": "2026-11-27"
+      "reviewedAt": "2026-12-12"
     },
     "experiment": {
-      "goal": "Predict what happens to an organ, starting with the direct target. Compare somatic motor control, autonomic control, and a hormone carried in blood.",
+      "goal": "A runner hears a whistle, moves a leg, sweats and speeds up her heart. Lab 11 explained how skeletal muscle shortens. Now trace which cells receive the signal for each response and how that signal reaches them.",
       "concepts": [
         {
           "title": "Start with the tissue",
@@ -649,6 +737,32 @@
             "Preganglionic sympathetic fibers directly stimulate chromaffin cells. These release catecholamines into the bloodstream and act as modified postganglionic cells."
           ]
         ]
+      },
+      {
+        "title": "One transmitter can reach three different targets",
+        "headers": [
+          "Target",
+          "Where acetylcholine acts",
+          "How to classify the output"
+        ],
+        "rows": [
+          [
+            "Skeletal muscle fiber",
+            "A motor neuron releases it onto nicotinic receptors at the neuromuscular junction.",
+            "Somatic, even during a reflex. Calcium released inside the fiber permits cross-bridge cycling."
+          ],
+          [
+            "Heart pacemaker",
+            "A postganglionic vagal pathway releases it onto muscarinic receptors.",
+            "Parasympathetic input slows pacemaker firing."
+          ],
+          [
+            "Most eccrine sweat glands",
+            "Postganglionic sympathetic neurons release it onto muscarinic receptors.",
+            "Sympathetic input increases sweating. Transmitter identity alone cannot name the branch."
+          ]
+        ],
+        "workedExample": true
       }
     ],
     "figures": [
@@ -666,6 +780,9 @@
     "sources": [
       {
         "label": "Vander’s Human Physiology, 16th ed. · Fig. 6.44 · PDF p. 205"
+      },
+      {
+        "label": "Vander’s Human Physiology, 16th ed. · Ch. 6 · Autonomic pathways and receptors, PDF pp. 203–208"
       }
     ]
   },

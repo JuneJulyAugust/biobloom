@@ -27,7 +27,7 @@ export function openQuestionsForReview(
   newIncorrectAttempts: Record<string, QuestionAttempt>,
   area: ReviewArea,
   includePlantUnsubmitted = false,
-  guidedOnly?: ReadonlySet<string>,
+  includeOnly?: ReadonlySet<string>,
 ): ReviewItem[] {
   const areaChapters = chapters.filter((chapter) => (studyPartForChapter(chapter.number)?.id ?? 'other') === area)
   const yearsByConcept = new Map<string, Set<number>>()
@@ -50,11 +50,11 @@ export function openQuestionsForReview(
 
     for (const question of chapter.officialQuestions) {
       const attempt = attempts[question.id]
-      if (guidedOnly ? !guidedOnly.has(question.id) : !attempt && !includeUnsubmitted) continue
+      if (includeOnly ? !includeOnly.has(question.id) : !attempt && !includeUnsubmitted) continue
       const incorrectAttempt = attempt?.isCorrect
         ? newIncorrectAttempts[question.id] ?? question.lastIncorrectAttempt
         : attempt
-      if (!guidedOnly && attempt && !incorrectAttempt) continue
+      if (!includeOnly && attempt && !incorrectAttempt) continue
       const status = !attempt ? 'unsubmitted' : !attempt.isCorrect ? 'incorrect' : incorrectAttempt ? 'corrected' : 'solved'
 
       let recurringConceptId: string | undefined

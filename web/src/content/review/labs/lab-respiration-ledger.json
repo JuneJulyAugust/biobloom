@@ -2,7 +2,7 @@
   "lab": {
     "id": "lab-respiration-ledger",
     "number": 22,
-    "version": 1,
+    "version": 2,
     "title": "Respiration from glucose to malate",
     "week": 1,
     "supplemental": true,
@@ -37,6 +37,11 @@
               "kind": "false"
             },
             {
+              "id": "v2",
+              "text": "Phosphoenolpyruvate transfers phosphate to ADP",
+              "kind": "false"
+            },
+            {
               "id": "v1",
               "text": "1,3-bisphosphoglycerate donates phosphate to ADP",
               "kind": "proves"
@@ -47,7 +52,7 @@
         "teachNote": "Identify the phosphate donor in the cytosol.",
         "feedback": {
           "correct": "Phosphoglycerate kinase transfers phosphate directly to ADP.",
-          "incorrect": "Identify the phosphate donor in the cytosol."
+          "incorrect": "Two glycolytic reactions make ATP directly. Find the one immediately after triose oxidation."
         },
         "next": {
           "correct": "s2",
@@ -68,6 +73,11 @@
               "kind": "proves"
             },
             {
+              "id": "v2",
+              "text": "One three-carbon sugar becomes two pyruvates",
+              "kind": "false"
+            },
+            {
               "id": "v1",
               "text": "Pyruvate becomes acetyl-CoA",
               "kind": "false"
@@ -78,7 +88,7 @@
         "teachNote": "Count carbons before and after aldolase.",
         "feedback": {
           "correct": "Aldolase splits fructose 1,6-bisphosphate. Isomerase makes both products available as G3P.",
-          "incorrect": "Count carbons before and after aldolase."
+          "incorrect": "Check carbon conservation. Each triose can supply only one three-carbon pyruvate."
         },
         "next": {
           "correct": "s3",
@@ -102,6 +112,11 @@
               "id": "v1",
               "text": "G3P dehydrogenase",
               "kind": "proves"
+            },
+            {
+              "id": "v2",
+              "text": "Phosphofructokinase",
+              "kind": "false"
             }
           ],
           "correctChoiceId": "v1"
@@ -109,7 +124,7 @@
         "teachNote": "A kinase transfers a phosphate between molecules.",
         "feedback": {
           "correct": "The dehydrogenase oxidizes G3P while making a high-energy acyl phosphate.",
-          "incorrect": "A kinase transfers a phosphate between molecules."
+          "incorrect": "Follow NAD⁺. A phosphate transfer alone cannot reduce it."
         },
         "next": {
           "correct": "s4",
@@ -125,13 +140,18 @@
         "response": {
           "choices": [
             {
+              "id": "v1",
+              "text": "6",
+              "kind": "false"
+            },
+            {
               "id": "v0",
               "text": "2",
               "kind": "proves"
             },
             {
-              "id": "v1",
-              "text": "6",
+              "id": "v2",
+              "text": "4",
               "kind": "false"
             }
           ],
@@ -140,7 +160,7 @@
         "teachNote": "Keep the link reaction separate from the cycle.",
         "feedback": {
           "correct": "Each pyruvate dehydrogenase reaction yields one NADH.",
-          "incorrect": "Keep the link reaction separate from the cycle."
+          "incorrect": "One carbon leaves each pyruvate as CO₂. Stop counting before citrate forms."
         },
         "next": {
           "correct": "s5",
@@ -155,6 +175,11 @@
         "relationship": "mechanistic",
         "response": {
           "choices": [
+            {
+              "id": "v2",
+              "text": "Malate to oxaloacetate",
+              "kind": "false"
+            },
             {
               "id": "v0",
               "text": "Succinate to fumarate",
@@ -171,7 +196,7 @@
         "teachNote": "Look for the CoA-linked substrate.",
         "feedback": {
           "correct": "Thioester cleavage drives substrate-level phosphorylation.",
-          "incorrect": "Look for the CoA-linked substrate."
+          "incorrect": "Look for the reaction that transfers phosphate to GDP or ADP instead of reducing an electron carrier."
         },
         "next": {
           "correct": "s6",
@@ -187,13 +212,18 @@
         "response": {
           "choices": [
             {
+              "id": "v1",
+              "text": "Fumarase",
+              "kind": "false"
+            },
+            {
               "id": "v0",
               "text": "Succinate dehydrogenase",
               "kind": "proves"
             },
             {
-              "id": "v1",
-              "text": "Fumarase",
+              "id": "v2",
+              "text": "Citrate synthase",
               "kind": "false"
             }
           ],
@@ -202,7 +232,7 @@
         "teachNote": "Which reaction transfers electrons directly toward ubiquinone?",
         "feedback": {
           "correct": "Succinate dehydrogenase also serves as respiratory complex II.",
-          "incorrect": "Which reaction transfers electrons directly toward ubiquinone?"
+          "incorrect": "The same protein participates in the cycle and passes electrons to the membrane quinone pool."
         },
         "next": {
           "correct": "s7",
@@ -212,20 +242,25 @@
       },
       {
         "id": "s7",
-        "prompt": "Does fumarate hydration produce NADH?",
+        "prompt": "Fumarase converts fumarate to malate. Does this reaction produce NADH?",
         "kind": "justification",
         "relationship": "mechanistic",
         "response": {
           "choices": [
             {
+              "id": "v1",
+              "text": "No, the reaction adds water without a net transfer of electrons.",
+              "kind": "proves"
+            },
+            {
               "id": "v0",
-              "text": "Yes",
+              "text": "Yes, adding water reduces NAD⁺.",
               "kind": "false"
             },
             {
-              "id": "v1",
-              "text": "No",
-              "kind": "proves"
+              "id": "v2",
+              "text": "Yes, NAD⁺ accepts electrons as CO₂ leaves.",
+              "kind": "false"
             }
           ],
           "correctChoiceId": "v1"
@@ -233,7 +268,7 @@
         "teachNote": "Compare hydration with oxidation of an alcohol.",
         "feedback": {
           "correct": "Hydration adds water across a double bond without reducing NAD⁺.",
-          "incorrect": "Compare hydration with oxidation of an alcohol."
+          "incorrect": "Hydration adds H and OH. The next reaction oxidizes the newly formed alcohol."
         },
         "next": {
           "correct": "s8",
@@ -243,20 +278,25 @@
       },
       {
         "id": "s8",
-        "prompt": "What regenerates the four-carbon acetyl acceptor?",
+        "prompt": "Which reaction regenerates the four-carbon molecule that accepts acetyl-CoA at the start of the next turn?",
         "kind": "justification",
         "relationship": "mechanistic",
         "response": {
           "choices": [
             {
-              "id": "v0",
-              "text": "Oxidation of malate",
-              "kind": "proves"
+              "id": "v2",
+              "text": "Condensation of acetyl-CoA with oxaloacetate",
+              "kind": "false"
             },
             {
               "id": "v1",
               "text": "Decarboxylation of citrate",
               "kind": "false"
+            },
+            {
+              "id": "v0",
+              "text": "Oxidation of malate",
+              "kind": "proves"
             }
           ],
           "correctChoiceId": "v0"
@@ -264,7 +304,7 @@
         "teachNote": "Oxaloacetate preserves all four carbons of malate.",
         "feedback": {
           "correct": "Malate dehydrogenase regenerates oxaloacetate and reduces NAD⁺.",
-          "incorrect": "Oxaloacetate preserves all four carbons of malate."
+          "incorrect": "The acceptor must be available before acetyl-CoA joins it. Trace the last four-carbon reaction."
         },
         "next": {
           "correct": "s9",
@@ -356,17 +396,17 @@
           },
           {
             "text": "4",
-            "feedback": "Count this kinase only.",
+            "feedback": "Four counts both substrate-level ATP reactions in the payoff phase.",
             "followUp": {
-              "prompt": "What makes the first ATP in glycolysis?",
+              "prompt": "Two trioses each reach the same ATP-forming kinase. How often does that kinase act per glucose?",
               "choices": [
                 {
-                  "text": "ATP synthase uses a proton gradient",
-                  "feedback": "Identify the phosphate donor in the cytosol."
+                  "text": "Four times",
+                  "feedback": "Four counts both ATP-forming kinases together."
                 },
                 {
-                  "text": "1,3-bisphosphoglycerate donates phosphate to ADP",
-                  "feedback": "Phosphoglycerate kinase transfers phosphate directly to ADP."
+                  "text": "Twice",
+                  "feedback": "Count one reaction per triose."
                 }
               ],
               "answerIndex": 1
@@ -385,7 +425,7 @@
           },
           {
             "text": "16",
-            "feedback": "Choose the cycle boundary before multiplying.",
+            "feedback": "The extra four would include the separate pyruvate oxidation steps.",
             "followUp": {
               "prompt": "During one complete turn per acetyl-CoA, how many NAD⁺ molecules are reduced within the citric acid cycle?",
               "choices": [
@@ -432,14 +472,19 @@
           }
         ],
         "answerIndex": 1,
-        "hint": "Distinguish adding water from oxidizing a substrate."
+        "hint": "Distinguish adding water from oxidizing a substrate.",
+        "reviewsSteps": [
+          "s7",
+          "s8",
+          "s9"
+        ]
       },
       {
         "prompt": "Which enzyme makes ATP when phosphoenolpyruvate loses its phosphate?",
         "choices": [
           {
             "text": "Enolase",
-            "feedback": "Enolase removes water one reaction earlier.",
+            "feedback": "Enolase makes the high-energy phosphate donor. Another enzyme transfers that phosphate to ADP.",
             "followUp": {
               "prompt": "At the end of glycolysis, which molecule receives phosphate directly from phosphoenolpyruvate?",
               "choices": [
@@ -472,17 +517,17 @@
           },
           {
             "text": "Splitting fructose 1,6-bisphosphate",
-            "feedback": "Find the first dehydrogenase in glycolysis.",
+            "feedback": "Aldolase cleaves a sugar without taking electrons from it. Look for the next oxidation.",
             "followUp": {
-              "prompt": "Which enzyme couples inorganic phosphate addition to NAD⁺ reduction?",
+              "prompt": "Which transformation needs an electron acceptor?",
               "choices": [
                 {
-                  "text": "G3P dehydrogenase",
-                  "feedback": "The dehydrogenase oxidizes G3P while making a high-energy acyl phosphate."
+                  "text": "Oxidizing a triose aldehyde",
+                  "feedback": "NAD⁺ takes electrons during that oxidation."
                 },
                 {
-                  "text": "Phosphoglycerate kinase",
-                  "feedback": "A kinase transfers a phosphate between molecules."
+                  "text": "Splitting one six-carbon sugar into two trioses",
+                  "feedback": "Aldolase can perform that cleavage without NAD⁺."
                 }
               ],
               "answerIndex": 0
@@ -519,7 +564,80 @@
               "answerIndex": 1
             }
           }
+        ],
+        "reviewsSteps": [
+          "s4"
         ]
+      },
+      {
+        "prompt": "ATP synthase stops conducting protons in a tightly coupled mitochondrion. Fuel and oxygen remain available. After the gradient builds, what happens to oxygen consumption?",
+        "hint": "Trace the cost of pumping another proton against the gradient.",
+        "relationship": "mechanistic",
+        "reviewsSteps": [
+          "s6",
+          "s10"
+        ],
+        "choices": [
+          {
+            "text": "It speeds up because more oxygen is available for ATP synthase.",
+            "feedback": "ATP synthase uses the gradient. A different complex consumes oxygen.",
+            "followUp": {
+              "prompt": "Which complex transfers electrons to oxygen?",
+              "choices": [
+                {
+                  "text": "Complex IV",
+                  "feedback": "Its rate determines respiratory oxygen consumption."
+                },
+                {
+                  "text": "ATP synthase",
+                  "feedback": "It couples proton return to ATP formation."
+                }
+              ],
+              "answerIndex": 0
+            }
+          },
+          {
+            "text": "It slows as pumping against the steep gradient becomes harder.",
+            "feedback": "Less proton return slows the respiratory chain. Oxygen is still the final acceptor, but electrons reach it more slowly."
+          }
+        ],
+        "answerIndex": 1
+      },
+      {
+        "prompt": "A muscle converts both pyruvates from one glucose to lactate. A student adds two ATP for this conversion because glycolysis can now continue. What should be entered for the lactate step alone?",
+        "hint": "Count the products of the reaction that actually makes lactate.",
+        "relationship": "mechanistic",
+        "reviewsSteps": [
+          "s1",
+          "s2",
+          "s3",
+          "s5"
+        ],
+        "choices": [
+          {
+            "text": "Two NAD⁺ regenerated and zero additional ATP",
+            "feedback": "Lactate dehydrogenase transfers electrons from NADH to pyruvate. Restoring NAD⁺ supports the next glucose molecule’s oxidation."
+          },
+          {
+            "text": "Two NAD⁺ regenerated and two additional ATP",
+            "feedback": "The two net ATP came from the earlier glycolytic balance.",
+            "followUp": {
+              "prompt": "What would a direct ATP-forming reaction require here?",
+              "choices": [
+                {
+                  "text": "ADP receiving phosphate",
+                  "feedback": "The lactate step lacks this transfer."
+                },
+                {
+                  "text": "NADH releasing electrons",
+                  "feedback": "Electron transfer alone does not phosphorylate ADP."
+                }
+              ],
+              "answerIndex": 0
+            }
+          }
+        ],
+        "answerIndex": 0
       }
     ],
     "heldOutTransferProbeIds": [
@@ -527,11 +645,13 @@
     ],
     "provenance": {
       "generatedBy": "codex",
-      "reviewedBy": [],
-      "reviewedAt": "2026-11-28"
+      "reviewedBy": [
+        "codex"
+      ],
+      "reviewedAt": "2026-12-12"
     },
     "experiment": {
-      "goal": "Stop at any reaction and account for the carbon atoms, electron carriers and ATP already exchanged.",
+      "goal": "A muscle needs ATP even when oxygen delivery falls. Lab 06 explained how the respiratory chain powers ATP synthase. Now find the steps that transfer a phosphate directly and the steps that must regenerate NAD⁺ to continue.",
       "concepts": [
         {
           "title": "Follow the unit",
@@ -786,6 +906,32 @@
             "+1 NADH"
           ]
         ]
+      },
+      {
+        "title": "When a muscle converts one glucose to two lactate ions",
+        "headers": [
+          "Boundary",
+          "Carbon and energy",
+          "Why the step matters"
+        ],
+        "rows": [
+          [
+            "Before the split",
+            "A six-carbon sugar receives two phosphates at a cost of two ATP. It splits into two three-carbon products.",
+            "After rearrangement, two glyceraldehyde 3-phosphates enter the payoff reactions. Only the downstream reactions run twice."
+          ],
+          [
+            "At pyruvate",
+            "Two trioses yield four ATP and two NADH. Subtract the two ATP already invested to get two net ATP.",
+            "Each ATP comes from transfer of a phosphate to ADP. Neither kinase step needs a proton gradient."
+          ],
+          [
+            "At lactate",
+            "Two pyruvates accept electrons from two NADH. All six carbon atoms remain in the two lactates.",
+            "This step recycles NAD⁺ without adding ATP. Glycolysis can continue even when mitochondrial oxidation cannot keep up."
+          ]
+        ],
+        "workedExample": true
       }
     ],
     "sources": [
@@ -795,6 +941,9 @@
       {
         "label": "Alberts et al. · How Cells Obtain Energy from Food, 4th edition",
         "url": "https://www.ncbi.nlm.nih.gov/books/NBK26882/"
+      },
+      {
+        "label": "Alberts et al., Molecular Biology of the Cell, 6th ed. · Chs. 2 and 14 · Glycolysis and mitochondrial coupling, PDF pp. 110–117 and 788–791"
       }
     ],
     "figures": [
