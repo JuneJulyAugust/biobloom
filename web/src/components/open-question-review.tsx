@@ -7,7 +7,7 @@ import { conceptLessonFor, type ConceptCatalog, type GuidedLab, type ReviewCard 
 import { reviewDateInEasternTime } from '@/lib/review/december-inputs'
 import type { ReviewMetricEvent } from '@/lib/review/trap-metrics'
 import type { HistoricalAttempt } from '@/lib/review/postgres-review'
-import { REVIEW_START_DATE } from '@/lib/review/scheduler'
+import { DECEMBER_ACTIVITY_TARGET, REVIEW_END_DATE, REVIEW_START_DATE } from '@/lib/review/scheduler'
 import {
   decemberReviewAreas,
   openQuestionsForReview,
@@ -40,6 +40,10 @@ const reviewFilters = [
   { id: 'unsubmitted', label: 'Unsubmitted' },
   { id: 'guided', label: 'Guided lessons' },
 ] as const
+
+function chapterPriority(item: ReviewItem) {
+  return item.status === 'incorrect' || item.status === 'unsubmitted'
+}
 
 function reviewKey(item: ReviewItem) {
   const miss = item.incorrectAttempt
@@ -105,7 +109,15 @@ export function OpenQuestionReview({
     items: openQuestionsForReview(chapters, attempts, newIncorrectAttempts, part.id, true, allIds),
   })).filter(part => part.items.length), [chapters, attempts, newIncorrectAttempts, allIds])
   const counts = new Map<string, number>()
+  const daily = new Set<string>()
+  let delayed = 0
   for (const event of guided?.events ?? []) {
+    if (event.localDate && event.localDate >= REVIEW_START_DATE && event.localDate <= REVIEW_END_DATE &&
+      ['card_attempt', 'chapter_attempt', 'transfer_probe'].includes(event.eventType)) {
+      const slot = event.localDate + '/' + event.questionId
+      if (event.eventType === 'transfer_probe' && !daily.has(slot)) delayed++
+      daily.add(slot)
+    }
     if (allIds.has(event.questionId) && ['card_attempt', 'chapter_attempt', 'browser_attempt'].includes(event.eventType)) {
       counts.set(event.questionId, (counts.get(event.questionId) ?? 0) + 1)
     }
@@ -200,12 +212,18 @@ export function OpenQuestionReview({
   }
 
   if (overview) {
+    const priorities = areas.flatMap(part => part.items.filter(chapterPriority))
+    const missed = priorities.filter(entry => entry.status === 'incorrect').length
+    const covered = priorities.filter(entry => counts.has(entry.question.id)).length
     const term = search.trim().toLowerCase()
     const matches = areas.map(part => ({ ...part, items: part.items.filter(entry => {
       const id = entry.question.id
       if (overviewFilter === 'guided' && !guidedQuestionIds?.has(id)) return false
       if (overviewFilter === 'missed' && !entry.incorrectAttempt) return false
       if (overviewFilter === 'unsubmitted' && entry.status !== 'unsubmitted') return false
+      if (progressFilter === 'covered' && (!chapterPriority(entry) || !counts.has(id))) return false
+      if (progressFilter === 'priority' && !chapterPriority(entry)) return false
+      if (progressFilter === 'todo' && (!chapterPriority(entry) || counts.has(id))) return false
       if (progressFilter === 'reviewed' && !counts.has(id)) return false
       if (progressFilter === 'new' && counts.has(id)) return false
       return !term || [id, part.name, entry.chapter.title, tagLabel(entry.recurringConceptId)]
@@ -214,11 +232,28 @@ export function OpenQuestionReview({
     return (
       <section className="prepWorkspace reviewWorkspace" aria-label="Question browser">
         <div className="prepSurface reviewBrowserControls">
-          <header className="decemberPlanHeader">
-            <h3>All Open questions</h3>
-            <span className="decemberPlanTotals">{counts.size} of {allIds.size} reviewed</span>
+          <header className="reviewProgressHeading">
+            <h3>December review · {daily.size} of {DECEMBER_ACTIVITY_TARGET} activities</h3>
+            <strong>{Math.round(100 * daily.size / DECEMBER_ACTIVITY_TARGET)}%</strong>
+            <progress aria-label="December activities answered" value={daily.size} max={DECEMBER_ACTIVITY_TARGET} />
+            <p>{daily.size - delayed} Open answers including repeats + {delayed} delayed lab checks.</p>
+            <p><strong>{counts.size} distinct questions reviewed</strong> in Today and the browser · {covered} chapter priorities + {counts.size - covered} other questions</p>
           </header>
-          <p className="decemberPlanTotals">Counts include answers in Today and the browser. Labels show chapter history. A manual check mark is saved on this device only.</p>
+          <div className="reviewPriority">
+            <div>
+              <strong>{priorities.length} chapter priorities out of {allIds.size.toLocaleString('en-US')} Open questions</strong>
+              <p>{missed} still missed + {priorities.length - missed} unsubmitted. The daily plan selects from this list and revisits past mistakes.</p>
+            </div>
+            <div className="reviewLegend" role="group" aria-label="Chapter priority">
+              {([['covered', 'Reviewed', covered], ['todo', 'Unreviewed', priorities.length - covered]] as const).map(([selected, label, n]) => {
+                return <button type="button" key={selected} aria-pressed={progressFilter === selected} onClick={() => {
+                  setOverviewFilter('all')
+                  setSearch('')
+                  setProgressFilter(progressFilter === selected ? 'all' : selected)
+                }}><span className="reviewMarker" data-mark={selected === 'covered' ? 'done' : 'todo'} />{n} {label.toLowerCase()}</button>
+              })}
+            </div>
+          </div>
           <div className="reviewBrowserFilters">
             <input type="search" aria-label="Find questions" placeholder="Question ID, area or topic" value={search} onChange={event => setSearch(event.target.value)} />
             <div className="reviewTypeFilters" role="group" aria-label="Question type">
@@ -228,6 +263,9 @@ export function OpenQuestionReview({
             </div>
             <select aria-label="Review status" value={progressFilter} onChange={event => setProgressFilter(event.target.value)}>
               <option value="all">Any review count</option>
+              <option value="priority">Chapter priority</option>
+              <option value="todo">Priority · unreviewed</option>
+              <option value="covered">Priority · reviewed</option>
               <option value="new">Never reviewed</option>
               <option value="reviewed">Reviewed</option>
             </select>
@@ -240,6 +278,7 @@ export function OpenQuestionReview({
               setOverview(false)
             }}>Browse by topic</button>
           </div>
+          <small className="decemberPlanTotals">Green means reviewed. Amber marks chapter priorities still to review. Gray marks other questions. A manual ✓ is a device bookmark.</small>
           <nav className="reviewAreaLinks" aria-label="Jump to area">
             {matches.map(part => <a key={part.id} href={'#area-' + part.id}>{part.name} · {part.items.length}</a>)}
           </nav>
@@ -266,8 +305,9 @@ export function OpenQuestionReview({
                     {entries.map(entry => {
                       const id = entry.question.id
                       const count = counts.get(id) ?? 0
-                      const flagged = guidedCards?.[id]?.status === 'flagged'
-                      return <button key={id} id={'overview-' + id} type="button" data-reviewed={count > 0} onClick={() => {
+                      const flagged = guidedCards?.[id]?.status === 'flagged' || guidedCards?.[id]?.keyAudit?.disposition === 'flagged'
+                      const mark = count ? 'done' : chapterPriority(entry) ? 'todo' : 'other'
+                      return <button key={id} id={'overview-' + id} type="button" data-reviewed={count > 0} data-mark={mark} onClick={() => {
                         lastOpened.current = id
                         selectArea(part.id)
                         setFullBank(true)
@@ -279,8 +319,8 @@ export function OpenQuestionReview({
                         setOverview(false)
                       }}>
                         <strong>{id}{reviewed.includes(reviewKey(entry)) && ' ✓'}</strong>
-                        <span>{count ? 'Reviewed ×' + count : 'Unreviewed'}</span>
-                        <small data-status={entry.status}>{entry.status === 'incorrect' ? 'Missed' : entry.status === 'corrected' ? 'Missed · corrected' : statusLabels[entry.status]}{flagged && ' · Key disputed'}</small>
+                        <span className="reviewMarkLabel"><span className="reviewMarker" data-mark={mark} />{count ? 'Reviewed ×' + count : mark === 'other' ? 'Optional' : 'Unreviewed'}</span>
+                        <small data-status={entry.status}>Chapter · {entry.status === 'incorrect' ? 'Missed' : entry.status === 'corrected' ? 'Missed · corrected' : statusLabels[entry.status]}{flagged && ' · Key disputed'}</small>
                       </button>
                     })}
                   </div>

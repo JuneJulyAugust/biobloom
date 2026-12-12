@@ -21,12 +21,13 @@ export type PersistedReviewSession = {
 export type RecordReviewEventInput = {
   studentId: string
   clientEventId: string
+  answeredAt?: string
   sessionId?: string
   questionId?: string
   labId?: string
   stepId?: string
   claimId?: string
-  eventType: ReviewMetricEvent['eventType'] | 'skip' | 'reveal'
+  eventType: ReviewMetricEvent['eventType'] | 'skip' | 'reveal' | 'practice_choice' | 'lab_prediction'
   selectedChoiceIds?: string[]
   correct: boolean
   independent: boolean
@@ -64,6 +65,7 @@ export type StudentReviewSnapshot = {
   events: ReviewMetricEvent[]
   dailyAnswers: Record<string, { correct: boolean; selectedChoiceIds: string[]; reasonAnswered?: boolean }>
   savedSizes?: Record<string, number>
+  priorLabRuns?: Record<string, LabRunState>
   attemptHistory: Record<string, HistoricalAttempt[]>
   labCompletionDates: Record<string, string>
 }
@@ -201,10 +203,9 @@ export async function loadStudentReviewSnapshot(
       `,
       [studentId],
     )
-    const labRunsResult = await client.query<{ local_date: string; completed: string[]; size: number }>(
+    const labRunsResult = await client.query<{ local_date: string; size: number; lab_runs: Record<string, LabRunState> }>(
       `
-        select local_date, jsonb_array_length(deck->'items') as size,
-          array(select value->>'labId' from jsonb_each(lab_runs) where value->'completed' = 'true') as completed
+        select local_date, jsonb_array_length(deck->'items') as size, lab_runs
         from review_sessions
         where student_id = $1
         order by local_date asc
@@ -225,6 +226,7 @@ export async function loadStudentReviewSnapshot(
       .map((row) => ({
         eventType: row.event_type as ReviewMetricEvent['eventType'],
         questionId: row.question_id ?? '',
+        localDate: row.local_date,
         selectedChoiceIds: row.selected_choice_ids ?? [],
         correct: row.correct,
         independent: row.independent,
@@ -246,9 +248,13 @@ export async function loadStudentReviewSnapshot(
 
     const labCompletionDates: Record<string, string> = {}
     const savedSizes: Record<string, number> = {}
+    const priorLabRuns: Record<string, LabRunState> = {}
     for (const row of labRunsResult.rows) {
       savedSizes[row.local_date] = row.size
-      for (const id of row.completed) labCompletionDates[id] ??= row.local_date
+      for (const [id, run] of Object.entries(row.lab_runs)) {
+        if (run.completed) labCompletionDates[id] ??= row.local_date
+        if (row.local_date < localDate && !priorLabRuns[id]?.completed) priorLabRuns[id] = run
+      }
     }
 
     const dailyAnswers: StudentReviewSnapshot['dailyAnswers'] = {}
@@ -261,7 +267,7 @@ export async function loadStudentReviewSnapshot(
         dailyAnswers[id].reasonAnswered = true
       }
     }
-    return { states, session, events, dailyAnswers, attemptHistory, labCompletionDates, savedSizes }
+    return { states, session, events, dailyAnswers, attemptHistory, labCompletionDates, savedSizes, priorLabRuns }
   } finally {
     await client.end()
   }
@@ -295,9 +301,10 @@ export async function recordReviewEvent(
           justification_kind,
           relationship_kind,
           content_version,
-          local_date
+          local_date,
+          created_at
         )
-        values ($1, $2, $3, $4, $5, $6, $7, $8, $9, $10, $11, $12, $13, $14, $15, $16, $17)
+        values ($1, $2, $3, $4, $5, $6, $7, $8, $9, $10, $11, $12, $13, $14, $15, $16, $17, least(now(), $18::timestamptz))
         on conflict (student_id, client_event_id) do nothing
         returning (created_at at time zone 'America/New_York')::date::text as study_date
       `,
@@ -319,6 +326,7 @@ export async function recordReviewEvent(
         input.relationshipKind ?? null,
         input.contentVersion ?? 1,
         input.localDate,
+        input.answeredAt ?? null,
       ],
     )
 
@@ -426,7 +434,11 @@ export async function saveReviewSession(
           cursor = greatest(review_sessions.cursor, excluded.cursor),
           lab_runs = review_sessions.lab_runs || excluded.lab_runs || coalesce((
             select jsonb_object_agg(key, value) from jsonb_each(review_sessions.lab_runs)
-            where value->'completed' = 'true'
+            where value->'completed' = 'true' or (
+              coalesce((value->>'restart')::int, 0), jsonb_array_length(value->'history')
+            ) > (
+              coalesce((excluded.lab_runs->key->>'restart')::int, 0), jsonb_array_length(excluded.lab_runs->key->'history')
+            )
           ), '{}'::jsonb),
           completed_at = coalesce(review_sessions.completed_at, excluded.completed_at),
           updated_at = now()

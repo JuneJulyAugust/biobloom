@@ -4,6 +4,7 @@ import { useState } from 'react'
 import { describe, expect, it, vi } from 'vitest'
 
 import { DecemberReviewWorkspace } from '@/components/december-review/december-review-workspace'
+import { ReviewDrafts } from '@/components/december-review/review-drafts'
 import { GuidedPractice } from '@/components/december-review/guided-practice'
 import { TransferNotebook } from '@/components/december-review/transfer-reason'
 import { TransferProbeCard } from '@/components/december-review/transfer-probe-card'
@@ -235,7 +236,7 @@ describe('December review card', () => {
       </TransferNotebook>)
       const wrong = probe.choices.find((choice) => !choice.correct)!
       await user.click(screen.getByRole('button', { name: wrong.text }))
-      expect(record).not.toHaveBeenCalled()
+      expect(record).toHaveBeenCalledWith(false, wrong.id)
       await user.click(screen.getByRole('button', { name: 'I used a clue' }))
       expect(record).toHaveBeenCalledWith(false, wrong.id)
       await user.click(screen.getByRole('button', { name: 'Practice this distinction' }))
@@ -292,6 +293,74 @@ describe('December review card', () => {
   it('verifies the first wrong pick, or the key when the student was right', () => {
     expect(verifyTargetChoiceId(card, ['a'])).toBe('a')
     expect(verifyTargetChoiceId(card, ['b'])).toBe('b')
+  })
+
+  it('restores transfer picks before the reason, through a smaller check and retry, and after completing a round', async () => {
+    const user = userEvent.setup()
+    const record = vi.fn()
+    const scope = { studentId: 'transfer-restore', date: '2026-12-12', record, onError: vi.fn() }
+    const followUp = { prompt: 'Which group contains both?', answerIndex: 0, choices: [{ text: 'Leukocytes' }, { text: 'Lymphocytes' }] }
+    const first = { prompt: 'Which is a lymphocyte?', hint: 'Think about lineage', answerIndex: 1,
+      choices: [{ text: 'A neutrophil', followUp }, { text: 'A B cell' }] }
+    const mount = () => render(<ReviewDrafts.Provider value={scope}>
+      <GuidedPractice setId="lab/example" questions={[first]} />
+    </ReviewDrafts.Provider>)
+    let view = mount()
+    const click = (name: string) => user.click(screen.getByRole('button', { name }))
+    await click('A neutrophil')
+    view.unmount()
+    view = mount()
+    expect(screen.getByText('Why did you choose A?')).toBeVisible()
+    await click('I guessed')
+    await click('Leukocytes')
+    view.unmount()
+    view = mount()
+    await click('Try the original again')
+    await click('A B cell')
+    view.unmount()
+    view = mount()
+    await click('Finish practice')
+    view.unmount()
+    mount()
+    expect(screen.getByText(/0 of 1 correct on your first answer/)).toBeVisible()
+    expect(screen.getByText(/First choice — A neutrophil/)).toBeVisible()
+    expect(screen.getByText(/Retry — A B cell/)).toBeVisible()
+    expect(record.mock.calls.map(([entry]) => [entry.stepId, entry.selectedChoiceIds, entry.correct])).toEqual([
+      ['first', ['a'], false], ['follow-up/0', ['a'], true], ['retry', ['b'], true],
+    ])
+    await click('Practice again')
+    expect(screen.getByRole('button', { name: 'A neutrophil' })).toBeEnabled()
+  })
+
+  it('keeps lab predictions, partial matches and the current feedback after closing and reopening', async () => {
+    const user = userEvent.setup()
+    const lab = complementLab.lab as GuidedLab
+    const challenge = lab.steps.find(step => step.id === lab.entryStepId)!
+    if (challenge.kind !== 'classify') throw new Error('Expected a matching challenge')
+    const scenario = lab.experiment!.scenarios[0]
+    const record = vi.fn()
+    const scope = { studentId: 'lab-restore', date: '2026-12-12', record, onError: vi.fn() }
+    let run = createLabRun(lab)
+    const mount = (date: string) => render(<ReviewDrafts.Provider value={{ ...scope, date }}>
+      <GuidedLabPlayer lab={lab} diagramsById={new Map()} run={run} onClose={vi.fn()} onRunChange={next => { run = next }} />
+    </ReviewDrafts.Provider>)
+    let view = mount(scope.date)
+    const prediction = () => within(screen.getByRole('region', { name: scenario.label })).getByRole('button', { name: scenario.prediction.choices[0].text })
+    await user.click(prediction())
+    expect(record).toHaveBeenCalledWith(expect.objectContaining({ eventType: 'lab_prediction', selectedChoiceIds: ['a'] }))
+    await user.click(screen.getByRole('button', { name: 'Go to challenges' }))
+    const match = (piece: { label: string; expectedBin: string }) => user.click(within(screen.getByRole('group', { name: 'Choices for ' + piece.label })).getByRole('button', { name: piece.expectedBin }))
+    await match(challenge.response.items[0])
+    view.unmount()
+    view = mount('2026-12-13')
+    for (const piece of challenge.response.items.slice(1)) await match(piece)
+    await user.click(screen.getByRole('button', { name: 'Check matches' }))
+    expect(run.history[0].outcome).toBe('correct')
+    view.unmount()
+    mount('2026-12-13')
+    expect(screen.getByRole('button', { name: 'Next challenge' })).toBeVisible()
+    await user.click(screen.getByRole('button', { name: 'Explore' }))
+    expect(prediction()).toHaveAttribute('aria-pressed', 'true')
   })
 
   it('offers guided lab practice without counting a successful retry as a first-pass answer', async () => {
@@ -594,6 +663,11 @@ describe('December review journeys', () => {
       expect(postReviewEvent).toHaveBeenCalledWith(expect.objectContaining({ eventType: 'browser_attempt', correct: false }))
       await user.click(screen.getByRole('button', { name: 'Overview' }))
       expect(screen.getByRole('button', { name: /2022-Q27.*Reviewed ×2/ })).toHaveFocus()
+      expect(screen.getByRole('progressbar', { name: 'December activities answered' })).toHaveValue(1)
+      await user.click(screen.getByRole('button', { name: '0 unreviewed' }))
+      expect(screen.queryByRole('button', { name: /2022-Q27.*Reviewed/ })).toBeNull()
+      await user.click(screen.getByRole('button', { name: '1 reviewed' }))
+      expect(screen.getByRole('button', { name: /2022-Q27.*Reviewed/ })).toHaveAttribute('data-mark', 'done')
       await user.click(screen.getByRole('button', { name: 'December plan' }))
       expect(screen.getByText(/Your mastery record begins/)).toBeVisible()
     } finally { vi.useRealTimers() }
@@ -699,6 +773,7 @@ describe('December review journeys', () => {
       expect(topic).toHaveTextContent('Additional practice')
       await user.click(topic)
       expect(screen.getByRole('heading', { name: labTitleWithNumber(extraLab) })).toBeVisible()
+      await user.click(screen.getByRole('button', { name: 'Close lab' }))
     } finally {
       window.history.replaceState(null, '', original)
     }

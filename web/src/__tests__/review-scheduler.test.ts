@@ -24,6 +24,21 @@ function candidate(overrides: Partial<QuestionScheduleCandidate> & { questionId:
 }
 
 describe('December 2026 review scheduler', () => {
+  it('offers a spaced, still-unjustified question in the next deck without counting it as mastered', () => {
+    const ready: ReviewState = { questionId: 'proof', status: 'learning', intervalDays: 7, dueOn: '2026-12-18',
+      independentSuccessDates: ['2026-11-30', '2026-12-11'], justified: false, lastEventAt: '2026-12-11' }
+    const input = {
+      candidates: ['proof','recent','done'].map(questionId => candidate({ questionId })),
+      states: { proof: ready, recent: { ...ready, questionId: 'recent', independentSuccessDates: ['2026-12-11','2026-12-12'] },
+        done: { ...ready, questionId: 'done', justified: true } }, transferProbes: [], availableLabs: [],
+    }
+    expect(buildDailyDeck({ ...input, localDate: '2026-12-11' }).items).toEqual([])
+    const items = buildDailyDeck({ ...input, localDate: '2026-12-12' }).items
+    expect(items.map(item => item.id)).toEqual(['proof'])
+    expect(items[0].reason).toContain('Mastery check')
+    expect(ready.status).toBe('learning')
+  })
+
   it('plans review through Dec 23, then reserves the mock day and class handoff', () => {
     const days = decemberCalendarDays()
     expect(days).toHaveLength(24)
