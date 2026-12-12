@@ -2,7 +2,7 @@
   "lab": {
     "id": "lab-ecology-foundations",
     "number": 19,
-    "version": 4,
+    "version": 5,
     "title": "Population and community foundations",
     "week": 4,
     "conceptIds": [
@@ -35,7 +35,8 @@
               "prompt": "In a logistic model, what happens to the unused fraction of carrying capacity near capacity?",
               "choices": [
                 {
-                  "text": "It approaches one"
+                  "text": "It approaches one",
+                  "feedback": "A value near one would describe a nearly empty habitat."
                 },
                 {
                   "text": "It approaches zero",
@@ -71,70 +72,86 @@
                   "feedback": "Matter cycles through ecosystems. Heat generally leaves the usable biological energy flow."
                 },
                 {
-                  "text": "Energy already dispersed as heat"
+                  "text": "Energy already dispersed as heat",
+                  "feedback": "Dispersed heat cannot supply the atoms in a new leaf."
                 }
               ],
               "answerIndex": 0
             }
           }
         ],
-        "answerIndex": 0
+        "answerIndex": 0,
+        "reviewsSteps": [
+          "s7",
+          "s8",
+          "s8b"
+        ]
       },
       {
-        "prompt": "Two predators are removed separately from comparable plots. Which result most strongly supports a keystone role?",
+        "prompt": "Two predators are removed separately from comparable plots. In both, prey expand into a formerly unused zone. Which additional evidence most strongly supports a keystone role?",
         "hint": "Compare impact with the organism’s abundance.",
         "choices": [
           {
             "text": "The predator with the most biomass consumes the most prey in total",
             "feedback": "A large total effect from a very abundant species alone does not establish a disproportionate effect.",
             "followUp": {
-              "prompt": "What control helps connect the community change to the removal?",
+              "prompt": "A prey species persists in a new zone only after predator removal. Which limit did the experiment test?",
+              "answerIndex": 1,
               "choices": [
                 {
-                  "text": "Only the pre-removal census in the treatment plot",
-                  "feedback": "A before-only comparison can confound removal with seasonal change."
+                  "text": "A change in the prey’s inherited tolerance for the local temperature",
+                  "feedback": "No change in inherited tolerance was measured."
                 },
                 {
-                  "text": "Comparable plots where the predator remains",
-                  "feedback": "They track changes that would also have occurred without removal."
+                  "text": "A biological restriction on the prey’s realized distribution",
+                  "feedback": "The prey could live there when the predator was absent. Competition can also restrict a realized niche."
                 }
-              ],
-              "answerIndex": 1
+              ]
             }
           },
           {
-            "text": "Removing a low-biomass predator greatly changes community composition",
-            "feedback": "A keystone effect is large relative to abundance. The comparison needs both abundance and community response."
+            "text": "Removing a scarce predator lets one prey species displace many other species",
+            "feedback": "A range expansion alone shows release from a limit. The widespread losses after removing a scarce predator support a disproportionate effect on community structure."
           }
         ],
-        "answerIndex": 1
+        "answerIndex": 1,
+        "reviewsSteps": [
+          "s4",
+          "s5",
+          "s5b"
+        ]
       },
       {
-        "prompt": "Ten individuals arrive from elsewhere and no births occur. Can local population size still rise?",
-        "hint": "Count movement across the population boundary.",
+        "prompt": "Ten deer enter a crowded patch. No deer are born. Even if crowding raises the risk of disease, can the local count still rise this month?",
+        "hint": "Compare arrivals with all departures and deaths during this interval.",
         "choices": [
           {
             "text": "No. Only births can raise local abundance.",
             "followUp": {
-              "prompt": "Does counting local abundance require knowing where each organism was born?",
+              "prompt": "Which observation is direct evidence of density-dependent mortality?",
+              "answerIndex": 0,
               "choices": [
                 {
-                  "text": "Yes"
+                  "text": "The fraction dying from infection increases with crowding in otherwise comparable patches.",
+                  "feedback": "The individual risk rises as more deer occupy a patch."
                 },
                 {
-                  "text": "No",
-                  "feedback": "Immigrants count once they are part of the local population."
+                  "text": "Twice as many deer die in a patch with twice as many deer.",
+                  "feedback": "The fraction dying could be unchanged. Compare losses per individual."
                 }
-              ],
-              "answerIndex": 1
-            }
+              ]
+            },
+            "feedback": "Immigrants can raise the count even during a season with no births."
           },
           {
-            "text": "Yes. Immigration adds individuals.",
-            "feedback": "Population change includes arrivals as well as births."
+            "text": "Yes, if deaths and departures together total fewer than ten.",
+            "feedback": "Disease risk can rise with density while immigration still outweighs losses. An increase in risk alone gives no count of deaths."
           }
         ],
-        "answerIndex": 1
+        "answerIndex": 1,
+        "reviewsSteps": [
+          "s3"
+        ]
       },
       {
         "prompt": "A study compares two communities with equal richness. Has it established that their species are equally abundant?",
@@ -146,7 +163,8 @@
               "prompt": "If both sites have four species, what extra data describe evenness?",
               "choices": [
                 {
-                  "text": "A second count of how many species there are"
+                  "text": "A second count of how many species there are",
+                  "feedback": "Counting the same names again cannot reveal their proportions."
                 },
                 {
                   "text": "Counts for each species",
@@ -154,7 +172,8 @@
                 }
               ],
               "answerIndex": 1
-            }
+            },
+            "feedback": "The same list of species could contain equal counts or one overwhelmingly abundant species."
           },
           {
             "text": "No. Equal richness permits different abundance distributions.",
@@ -177,7 +196,8 @@
               "prompt": "What can a census of unchanged abundance tell you about net change?",
               "choices": [
                 {
-                  "text": "Births must equal zero."
+                  "text": "Births must equal zero.",
+                  "feedback": "Births can be balanced by deaths or departures."
                 },
                 {
                   "text": "The net change is zero.",
@@ -185,7 +205,8 @@
                 }
               ],
               "answerIndex": 1
-            }
+            },
+            "feedback": "Equal inflow and outflow can cancel, even when both are large."
           }
         ],
         "answerIndex": 0
@@ -204,18 +225,25 @@
                   "feedback": "A rate specifies an interval."
                 },
                 {
-                  "text": "Grams present at noon"
+                  "text": "Grams present at noon",
+                  "feedback": "A mass at one instant lacks a time interval."
                 }
               ],
               "answerIndex": 0
-            }
+            },
+            "feedback": "A small amount can be replaced several times a year."
           },
           {
             "text": "Biomass is removed and replaced quickly.",
             "feedback": "Annual production measures flow. High turnover can maintain a small stock."
           }
         ],
-        "answerIndex": 1
+        "answerIndex": 1,
+        "reviewsSteps": [
+          "s6",
+          "s9",
+          "s10"
+        ]
       },
       {
         "prompt": "A plant community doubles its individuals while retaining the same four species in the same proportions. Which quantity definitely increased?",
@@ -231,7 +259,8 @@
               "prompt": "Which property concerns how proportionally balanced the counts are?",
               "choices": [
                 {
-                  "text": "Total abundance"
+                  "text": "Total abundance",
+                  "feedback": "A total alone hides how individuals are split among species."
                 },
                 {
                   "text": "Evenness",
@@ -239,10 +268,79 @@
                 }
               ],
               "answerIndex": 1
+            },
+            "feedback": "Doubling each species count leaves the species list unchanged."
+          }
+        ],
+        "answerIndex": 0
+      },
+      {
+        "prompt": "Two populations follow the same logistic model. One is at 20% of carrying capacity and one at 80%. Compare their instantaneous net growth in individuals per year.",
+        "hint": "Multiply the fraction occupied by the fraction still available.",
+        "relationship": "functional",
+        "reviewsSteps": [
+          "s1",
+          "s1b"
+        ],
+        "choices": [
+          {
+            "text": "The two populations add individuals at the same rate.",
+            "feedback": "Both products equal 0.16 times the same rK. The larger population has four times as many individuals but a quarter of the per-capita growth rate."
+          },
+          {
+            "text": "The less crowded population adds four times as many individuals.",
+            "feedback": "That comparison used only the per-capita rate.",
+            "followUp": {
+              "prompt": "What converts a per-capita rate to a population rate?",
+              "choices": [
+                {
+                  "text": "Divide by population size",
+                  "feedback": "Division converts the total to a per-capita rate."
+                },
+                {
+                  "text": "Multiply by population size",
+                  "feedback": "Each individual contributes to the total."
+                }
+              ],
+              "answerIndex": 1
             }
           }
         ],
         "answerIndex": 0
+      },
+      {
+        "prompt": "A survey marks 30 fish. Later 6 of 40 sampled fish carry tags. Three additional fish in that sample had shed their tags. Which estimate is larger?",
+        "hint": "Compare the marked fractions 6/40 and 9/40.",
+        "relationship": "directional",
+        "reviewsSteps": [
+          "s2",
+          "s2b"
+        ],
+        "choices": [
+          {
+            "text": "The estimate after identifying the three fish",
+            "feedback": "Finding extra recaptures increases the denominator.",
+            "followUp": {
+              "prompt": "If every fish in the second sample had already been marked, what would this model estimate?",
+              "choices": [
+                {
+                  "text": "More than 200 fish",
+                  "feedback": "A very large population would generally dilute the marked fraction."
+                },
+                {
+                  "text": "30 fish",
+                  "feedback": "A marked fraction of one means the marked group represents the whole estimated population."
+                }
+              ],
+              "answerIndex": 1
+            }
+          },
+          {
+            "text": "The estimate using only visible tags",
+            "feedback": "Using 6 recaptures gives 30 × 40/6 = 200. Counting all 9 marked fish gives about 133. A missing tag enlarges the estimate even if the population stays fixed."
+          }
+        ],
+        "answerIndex": 1
       }
     ],
     "steps": [
@@ -287,8 +385,8 @@
           "correctCorrectionId": "f1"
         },
         "feedback": {
-          "correct": "Conditional: total growth dN/dt peaks at K/2, whereas per-capita rate r(1 - N/K) falls linearly as N increases.",
-          "incorrect": "Clause 1 is true for total dN/dt, but clause 2 confuses total growth with per-capita growth r(1 - N/K)."
+          "correct": "Total growth dN/dt peaks at K/2, whereas per-capita rate r(1 - N/K) falls linearly as N increases.",
+          "incorrect": "Check the units. Is each claim about individuals added per year, or the net rate per individual?"
         },
         "next": {
           "correct": "s2",
@@ -322,7 +420,7 @@
           ]
         },
         "feedback": {
-          "correct": "Directional: from 0.1K to 0.5K, per-capita rate drops from 0.9r to 0.5r while total dN/dt rises from 0.09rK to 0.25rK.",
+          "correct": "From 0.1K to 0.5K, per-capita rate drops from 0.9r to 0.5r while total dN/dt rises from 0.09rK to 0.25rK.",
           "incorrect": "Plug in 0.1K and 0.5K: (1 - N/K) falls linearly, while the product N(1 - N/K) rises to its peak at 0.5K."
         },
         "next": {
@@ -334,7 +432,7 @@
       {
         "id": "s2",
         "kind": "quantitative",
-        "prompt": "Biologists tag 60 pond turtles, release them, then later capture 80 turtles of which 15 are tagged. Estimate total population N.",
+        "prompt": "Biologists mark 60 turtles. After mixing, 15 of 80 randomly caught turtles carry marks. Assuming a closed population and no lost marks, estimate its size.",
         "relationship": "mechanistic",
         "teachNote": "Mark-recapture estimates population size N by equating marked proportions: M / N = R / C, giving N = (M x C) / R when mixing is complete and capture probability is equal.",
         "diagramSpecId": "eco-population-growth",
@@ -369,8 +467,8 @@
           "correctChoiceId": "c"
         },
         "feedback": {
-          "correct": "Mechanistic: N = (marked x total recaptured) / marked recaptured = (60 x 80) / 15 = 320 turtles.",
-          "incorrect": "Use total second-sample count C = 80 in N = (M x C) / R = (60 x 80) / 15 = 320."
+          "correct": "If 15/80 of the sample are marked, approximately 60/N of the population are marked. Setting these fractions equal gives N = 320.",
+          "incorrect": "While estimating the population, match the marked fraction in the second catch to the marked fraction in the entire pond."
         },
         "next": {
           "correct": "s3",
@@ -408,8 +506,8 @@
           ]
         },
         "feedback": {
-          "correct": "Causal: trap-shyness lowers denominator R, causing N = (M x C) / R to overestimate true population size.",
-          "incorrect": "Watch the denominator sign: dividing by a smaller R makes estimated N artificially larger."
+          "correct": "Trap-shyness lowers denominator R, causing N = (M x C) / R to overestimate true population size.",
+          "incorrect": "Keep the number marked and the size of the second catch fixed. Which part of the fraction changes if marked animals avoid traps?"
         },
         "next": {
           "correct": "s3",
@@ -461,7 +559,7 @@
           ]
         },
         "feedback": {
-          "correct": "Classification: high early loss is Type III, late mortality is Type I, crowding-sensitive disease is density-dependent, and weather freeze is density-independent.",
+          "correct": "High early loss is Type III, late mortality is Type I, crowding-sensitive disease is density-dependent, and weather freeze is density-independent.",
           "incorrect": "Distinguish age-specific mortality shape (Type I vs III) from whether mortality rate scales with crowding (density-dependent vs independent)."
         },
         "next": {
@@ -486,8 +584,8 @@
           "expected": "true"
         },
         "feedback": {
-          "correct": "Conditional: without its competitor, the species can occupy zones it physiologically tolerates (fundamental niche) rather than only its realized niche.",
-          "incorrect": "Fundamental niche is the full range tolerated abiotically; biotic competition narrows it to the realized niche.",
+          "correct": "Survival after removal shows that competition limited the observed range in that zone. Other factors may still restrict it elsewhere.",
+          "incorrect": "The physical conditions in the lower zone stay the same. Ask which restriction the experiment removed.",
           "unsure": "Compare the habitat a species can tolerate alone versus where it persists alongside a stronger competitor."
         },
         "next": {
@@ -541,8 +639,8 @@
           ]
         },
         "feedback": {
-          "correct": "Classification: high impact at low biomass is keystone, highest biomass is dominant, bare rock is primary succession, and intact soil is secondary.",
-          "incorrect": "Check biomass share for keystone versus dominant, and check whether intact soil remains for primary versus secondary succession."
+          "correct": "High impact at low biomass is keystone, highest biomass is dominant, bare rock is primary succession, and intact soil is secondary.",
+          "incorrect": "For community roles compare abundance with impact. For succession check whether the disturbance left soil."
         },
         "next": {
           "correct": "s6",
@@ -576,7 +674,7 @@
           "corrections": [
             {
               "id": "f1",
-              "text": "Keystone species have disproportionate ecological impact despite low biomass; dominant species hold the largest biomass."
+              "text": "Keystone species have an effect disproportionate to their abundance. Dominance describes high abundance or biomass."
             },
             {
               "id": "f2",
@@ -590,8 +688,8 @@
           "correctCorrectionId": "f1"
         },
         "feedback": {
-          "correct": "Functional: do not attribute highest biomass to keystone species; disproportionate impact per unit biomass defines them.",
-          "incorrect": "Clause 1 holds because keystone removal collapses diversity; clause 2 confuses keystone species with dominant species."
+          "correct": "Do not attribute highest biomass to keystone species; disproportionate impact per unit biomass defines them.",
+          "incorrect": "Removing a keystone can change diversity substantially even if the species was uncommon. High biomass alone measures dominance."
         },
         "next": {
           "correct": "s6",
@@ -602,7 +700,7 @@
       {
         "id": "s6",
         "kind": "quantitative",
-        "prompt": "A prairie fixes GPP = 10,000 J/m^2/yr and respires Ra = 6,000 J/m^2/yr. At 10% trophic transfer, how much reaches primary consumers?",
+        "prompt": "A prairie fixes 10,000 J/m² per year. Plants respire 6,000. If 10% of net primary production becomes herbivore production, how much new herbivore biomass energy forms?",
         "relationship": "mechanistic",
         "teachNote": "Gross Primary Production (GPP) is total photosynthetic energy fixed. Subtracting autotrophic respiration (Ra) leaves Net Primary Production (NPP = GPP - Ra) for consumers, with ~10% transferring per trophic level.",
         "diagramSpecId": "eco-energy-nutrient-cycles",
@@ -619,26 +717,26 @@
           "choices": [
             {
               "id": "a",
-              "label": "40 J/m^2/yr"
+              "label": "40 J/m² per year"
             },
             {
               "id": "b",
-              "label": "400 J/m^2/yr"
+              "label": "400 J/m² per year"
             },
             {
               "id": "c",
-              "label": "1,000 J/m^2/yr"
+              "label": "1,000 J/m² per year"
             },
             {
               "id": "d",
-              "label": "4,000 J/m^2/yr"
+              "label": "4,000 J/m² per year"
             }
           ],
           "correctChoiceId": "b"
         },
         "feedback": {
-          "correct": "Mechanistic: NPP = 10,000 - 6,000 = 4,000 J/m^2/yr, and 10% trophic transfer delivers 400 J/m^2/yr to primary consumers.",
-          "incorrect": "Subtract plant respiration first (NPP = GPP - Ra = 4,000), then apply 10% trophic efficiency to obtain 400 J/m^2/yr."
+          "correct": "Plants retain 10,000 − 6,000 = 4,000 J/m² per year after respiration. A tenth of that becomes herbivore production, or 400 J/m² per year.",
+          "incorrect": "Use the fraction only after computing what the plants themselves produced after respiratory losses."
         },
         "next": {
           "correct": "s7",
@@ -682,8 +780,8 @@
           "correctRegionId": "heat"
         },
         "feedback": {
-          "correct": "Directional: cellular respiration across producers, consumers, and decomposers dissipates chemical energy one-way as heat, while mineral matter cycles.",
-          "incorrect": "Decomposers recycle inorganic nutrients like N and P back to producers, but respiratory heat leaves the ecosystem irreversibly."
+          "correct": "Cellular respiration across producers, consumers, and decomposers dissipates chemical energy one-way as heat, while mineral matter cycles.",
+          "incorrect": "A carbon atom can reenter a leaf after respiration. Can dispersed heat supply energy to a chlorophyll reaction center in the same way?"
         },
         "next": {
           "correct": "s8",
@@ -717,8 +815,8 @@
           ]
         },
         "feedback": {
-          "correct": "Mechanistic: fixation captures N2 into NH3/NH4+, nitrification oxidizes NH4+ to NO3-, and denitrification returns NO3- to atmospheric N2.",
-          "incorrect": "Follow nitrogen oxidation states: start with N2 fixation to NH3/NH4+, then nitrification to NO3-, ending with denitrification to N2."
+          "correct": "Fixation captures N2 into NH3/NH4+, nitrification oxidizes NH4+ to NO3-, and denitrification returns NO3- to atmospheric N2.",
+          "incorrect": "Begin with atmospheric nitrogen. Find the product that serves as the next process’s substrate before returning nitrogen to the air."
         },
         "next": {
           "correct": "s9",
@@ -769,7 +867,7 @@
           ]
         },
         "feedback": {
-          "correct": "Functional: fixation reduces N2, ammonification mineralizes organic N to NH4+, nitrification oxidizes NH4+ to NO3-, and denitrification reduces NO3- to N2.",
+          "correct": "Fixation reduces N2, ammonification mineralizes organic N to NH4+, nitrification oxidizes NH4+ to NO3-, and denitrification reduces NO3- to N2.",
           "incorrect": "Match exact starting and ending molecules: N2 -> NH3 is fixation, NH4+ -> NO3- is nitrification, and NO3- -> N2 is denitrification."
         },
         "next": {
@@ -797,8 +895,8 @@
           "expected": "true"
         },
         "feedback": {
-          "correct": "Conditional: small standing phytoplankton biomass can support larger zooplankton biomass when rapid reproduction keeps annual producer energy production highest.",
-          "incorrect": "Standing biomass snapshot can invert when producer turnover is fast, even though cumulative energy production is always largest at the base.",
+          "correct": "Small standing phytoplankton biomass can support larger zooplankton biomass when rapid reproduction keeps annual producer energy production highest.",
+          "incorrect": "A census takes an instant. How many generations of algae could a grazer consume over the year?",
           "unsure": "Separate instantaneous standing mass from annual rate of new biomass production."
         },
         "next": {
@@ -811,7 +909,7 @@
       {
         "id": "s10",
         "kind": "justification",
-        "prompt": "Which reasoning proves why terrestrial food chains rarely support more than four or five trophic levels?",
+        "prompt": "Why is the production available to support successive levels of predators usually much smaller at each step?",
         "relationship": "logical",
         "diagramSpecId": "eco-energy-nutrient-cycles",
         "diagramState": {
@@ -826,7 +924,7 @@
           "choices": [
             {
               "id": "j1",
-              "text": "Because only ~10% of production transfers per trophic step while the rest leaves as respiratory heat or detritus, usable energy runs out.",
+              "text": "Only a fraction of each level’s production becomes new tissue at the next level. Uneaten material and waste also feed decomposers.",
               "kind": "proves"
             },
             {
@@ -848,8 +946,8 @@
           "correctChoiceId": "j1"
         },
         "feedback": {
-          "correct": "Logical: repeated ~90% energy loss between trophic levels directly limits the biomass energy available to sustain higher predators.",
-          "incorrect": "Distinguish energetic proof (~10% trophic transfer and heat loss) from purpose statements, background facts, or false nutrient claims."
+          "correct": "Only new production at one level can supply the next. Some remains uneaten, some leaves as waste, and respiration dissipates energy as heat.",
+          "incorrect": "Track a leaf through ingestion, assimilation and growth. Only the energy stored in new herbivore biomass becomes herbivore production."
         },
         "next": {
           "correct": "complete",
@@ -866,9 +964,10 @@
     "provenance": {
       "generatedBy": "biobloom-author",
       "reviewedBy": [
-        "science-check"
+        "science-check",
+        "codex"
       ],
-      "reviewedAt": "2026-11-27"
+      "reviewedAt": "2026-12-12"
     },
     "model": {
       "id": "lab-ecology-foundations-model",
@@ -891,7 +990,7 @@
       "takeaway": "State the unit and scale of an observation before applying a population or ecosystem rule."
     },
     "experiment": {
-      "goal": "Move between the population, community, and ecosystem scales. Choose the units that match what changed and connect census evidence to a biological process.",
+      "goal": "A census counts individuals. It cannot tell you how many births, deaths or arrivals occurred. Use an example with two population sizes to see how a large population can grow faster overall while growing more slowly per individual.",
       "concepts": [
         {
           "title": "Population accounting",
@@ -1100,6 +1199,32 @@
             "The estimate M × C / R assumes a closed, mixed population with retained marks and comparable recapture probabilities. Avoidance reduces R and inflates the estimate."
           ]
         ]
+      },
+      {
+        "title": "Which rate is growing? A population with capacity 100 and r = 0.4 per year",
+        "headers": [
+          "Starting count",
+          "Net rate per individual",
+          "Net population growth rate"
+        ],
+        "rows": [
+          [
+            "25 individuals",
+            "0.4 × (1 − 25/100) = 0.30 per year",
+            "25 × 0.30 = 7.5 individuals per year"
+          ],
+          [
+            "50 individuals",
+            "0.4 × (1 − 50/100) = 0.20 per year",
+            "50 × 0.20 = 10 individuals per year"
+          ],
+          [
+            "75 individuals",
+            "0.4 × (1 − 75/100) = 0.10 per year",
+            "75 × 0.10 = 7.5 individuals per year. These are instantaneous rates, so fractional values are meaningful."
+          ]
+        ],
+        "workedExample": true
       }
     ],
     "figures": [
@@ -1111,6 +1236,11 @@
           "label": "Campbell Biology, 12th ed. · p. 1222"
         },
         "scenarioId": "diversity"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Campbell Biology, 12th ed. · Ch. 53 · Estimating abundance and logistic growth, Fig. 53.2 and Concept 53.3"
       }
     ]
   },

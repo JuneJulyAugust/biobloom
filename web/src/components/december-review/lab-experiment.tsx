@@ -29,6 +29,7 @@ export function LabExperimentPlayer({
   playSound: (cue: LabSound) => void
 }) {
   const sections = useRef(new Map<string, HTMLElement>())
+  const workedHeading = useRef<HTMLHeadingElement>(null)
   const lastScenario = useRef(scenarioId)
   useEffect(() => {
     if (active && lastScenario.current !== scenarioId) {
@@ -62,6 +63,12 @@ export function LabExperimentPlayer({
             {label}
           </button>
         ))}
+        {lab.referenceTables?.some(table => table.workedExample) && (
+          <button type="button" onClick={() => {
+            workedHeading.current?.focus({ preventScroll: true })
+            workedHeading.current?.scrollIntoView?.({ block: 'start' })
+          }}>Worked example</button>
+        )}
       </nav>
       {experiment.scenarios.map((scenario) => (
         <section
@@ -113,8 +120,8 @@ export function LabExperimentPlayer({
         </div>
       </section>
       {lab.referenceTables?.map((table) => (
-        <section key={table.title} className="labReferenceTable">
-          <h5>{table.title}</h5>
+        <section key={table.title} className="labReferenceTable" data-worked={table.workedExample}>
+          <h5 ref={table.workedExample ? workedHeading : undefined} tabIndex={table.workedExample ? -1 : undefined}>{table.title}</h5>
           <div tabIndex={0} role="region" aria-label={table.title}>
             <table>
               <thead>
@@ -131,7 +138,10 @@ export function LabExperimentPlayer({
                   <tr key={heading}>
                     <th scope="row">{heading}</th>
                     {values.map((v, i) => (
-                      <td key={i}>{v}</td>
+                      <td key={i}>
+                        {table.workedExample && <span className="labColumnLabel" aria-hidden="true">{table.headers[i + 1]}</span>}
+                        {v}
+                      </td>
                     ))}
                   </tr>
                 ))}

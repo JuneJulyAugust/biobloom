@@ -2,7 +2,7 @@
   "lab": {
     "id": "lab-gas-transfer-gradients",
     "number": 13,
-    "version": 2,
+    "version": 3,
     "title": "Oxygen transfer and unloading",
     "week": 3,
     "conceptIds": [
@@ -236,7 +236,7 @@
         },
         "feedback": {
           "correct": "The same driving force acts over a larger area, increasing total transfer.",
-          "incorrect": "The per-area flux can stay the same while total flux rises because there is more area."
+          "incorrect": "Compare two identical patches operating side by side. Is the question asking about one square centimeter or the whole surface?"
         },
         "next": {
           "correct": "s8",
@@ -246,14 +246,14 @@
       },
       {
         "id": "s8",
-        "prompt": "Hemoglobin saturation increases, but blood speed in the tissue remains unchanged. Which quantity is directly shown to be different?",
+        "prompt": "Two samples have different hemoglobin concentrations. Sample B has higher oxygen saturation. What must be higher in B?",
         "relationship": "logical",
         "kind": "justification",
         "response": {
           "choices": [
             {
               "id": "a",
-              "text": "The velocity of blood at the site",
+              "text": "The amount of oxygen bound per liter of blood",
               "kind": "related_not_proving"
             },
             {
@@ -265,8 +265,8 @@
           "correctChoiceId": "b"
         },
         "feedback": {
-          "correct": "Saturation reports the occupancy of oxygen-binding sites.",
-          "incorrect": "Reading the saturation of a molecule does not determine the speed of the fluid carrying it."
+          "correct": "Saturation is the fraction of occupied sites. A smaller amount of hemoglobin can be more saturated yet carry less oxygen per liter.",
+          "incorrect": "Imagine filling 9 of 10 seats in one bus and 16 of 20 in another. Which is fuller, and which carries more people?"
         },
         "next": {
           "correct": "complete",
@@ -290,7 +290,8 @@
               "prompt": "At equal flux per square centimeter, what happens when there are more square centimeters?",
               "choices": [
                 {
-                  "text": "Total transfer falls"
+                  "text": "Total transfer falls",
+                  "feedback": "Adding another identical patch adds another path for diffusion."
                 },
                 {
                   "text": "Total transfer rises",
@@ -298,10 +299,15 @@
                 }
               ],
               "answerIndex": 1
-            }
+            },
+            "feedback": "Each square centimeter contributes the same amount. Count how many are available."
           }
         ],
-        "answerIndex": 0
+        "answerIndex": 0,
+        "reviewsSteps": [
+          "s1",
+          "s7"
+        ]
       },
       {
         "prompt": "Oxygen partial pressure is higher in blood than in tissue. Where does dissolved oxygen diffuse?",
@@ -317,11 +323,13 @@
                   "feedback": "Oxygen moves down its own partial-pressure gradient."
                 },
                 {
-                  "text": "The side with lower oxygen partial pressure"
+                  "text": "The side with lower oxygen partial pressure",
+                  "feedback": "The lower-pressure side gains molecules on balance."
                 }
               ],
               "answerIndex": 0
-            }
+            },
+            "feedback": "Start on the side with more dissolved oxygen at the stated temperature."
           },
           {
             "text": "From blood into tissue",
@@ -340,7 +348,8 @@
               "prompt": "Which oxygen contributes directly to partial pressure?",
               "choices": [
                 {
-                  "text": "Oxygen attached to hemoglobin"
+                  "text": "Oxygen attached to hemoglobin",
+                  "feedback": "Bound oxygen must dissociate before it contributes to the dissolved pool."
                 },
                 {
                   "text": "Dissolved oxygen",
@@ -348,7 +357,8 @@
                 }
               ],
               "answerIndex": 1
-            }
+            },
+            "feedback": "Hemoglobin can store oxygen without raising the pressure as much as the same amount of dissolved oxygen would."
           },
           {
             "text": "No. Compare the oxygen partial pressures.",
@@ -358,7 +368,7 @@
         "answerIndex": 1
       },
       {
-        "prompt": "At a tissue’s oxygen pressure, which curve favors greater unloading from hemoglobin?",
+        "prompt": "Equal amounts of hemoglobin start equally saturated. At the same tissue oxygen pressure in the steep part of the curve, which shift favors greater unloading?",
         "hint": "Read both curves at the same horizontal coordinate.",
         "choices": [
           {
@@ -371,11 +381,13 @@
                   "feedback": "The vertical axis represents hemoglobin saturation."
                 },
                 {
-                  "text": "More binding sites hold oxygen"
+                  "text": "More binding sites hold oxygen",
+                  "feedback": "More occupied sites would move the point upward."
                 }
               ],
               "answerIndex": 0
-            }
+            },
+            "feedback": "A left shift increases occupancy at the same tissue pressure. Compare how many sites are still full."
           },
           {
             "text": "The right-shifted curve",
@@ -394,7 +406,8 @@
               "prompt": "What is the net diffusion at identical partial pressures?",
               "choices": [
                 {
-                  "text": "Maximal"
+                  "text": "Maximal",
+                  "feedback": "Molecules still cross both ways. Equal opposing flows cancel."
                 },
                 {
                   "text": "Zero",
@@ -402,7 +415,8 @@
                 }
               ],
               "answerIndex": 1
-            }
+            },
+            "feedback": "Nearly equal pressures leave little difference to drive net movement."
           },
           {
             "text": "It slows as the driving gradient shrinks.",
@@ -431,7 +445,7 @@
                 },
                 {
                   "text": "Extra dissolved oxygen without releasing any bound oxygen",
-                  "feedback": "The reservoir contributes by releasing its bound oxygen."
+                  "feedback": "As dissolved oxygen is lost, bound oxygen can detach and replenish it."
                 }
               ],
               "answerIndex": 0
@@ -454,11 +468,13 @@
                   "feedback": "A shorter path reduces resistance to exchange."
                 },
                 {
-                  "text": "Increasing the diffusion distance further"
+                  "text": "Increasing the diffusion distance further",
+                  "feedback": "A still longer distance makes the pressure change per unit distance smaller."
                 }
               ],
               "answerIndex": 0
-            }
+            },
+            "feedback": "Nothing in the setup compensates for a longer path through the barrier."
           },
           {
             "text": "It tends to fall.",
@@ -468,7 +484,7 @@
         "answerIndex": 1
       },
       {
-        "prompt": "A left shift raises hemoglobin saturation at the same tissue oxygen partial pressure. What tendency follows at that pressure?",
+        "prompt": "Blood enters a tissue at the same saturation in two trials. A left shift raises its final saturation at the same tissue oxygen pressure. What changes?",
         "hint": "Use equal partial pressure before comparing occupancy.",
         "choices": [
           {
@@ -481,11 +497,101 @@
               "prompt": "Does a higher saturation mean more binding sites are occupied or fewer?",
               "choices": [
                 {
-                  "text": "Fewer are occupied."
+                  "text": "Fewer are occupied.",
+                  "feedback": "Fewer occupied sites would lower saturation."
                 },
                 {
                   "text": "More are occupied.",
                   "feedback": "Saturation is the fraction of sites occupied."
+                }
+              ],
+              "answerIndex": 1
+            },
+            "feedback": "A higher saturation means the sample retains more of its capacity at that pressure."
+          }
+        ],
+        "answerIndex": 0
+      },
+      {
+        "prompt": "A fever shifts an oxygen curve to the right. A student compares the new curve at 60 mmHg with the old one at 40 mmHg. Which comparison isolates the change in affinity?",
+        "hint": "Choose the same horizontal coordinate on both curves.",
+        "relationship": "conditional",
+        "reviewsSteps": [
+          "s4",
+          "s5",
+          "s8"
+        ],
+        "choices": [
+          {
+            "text": "Keep the two original readings because the warmer sample has a higher pressure.",
+            "feedback": "Both temperature and oxygen pressure changed.",
+            "followUp": {
+              "prompt": "Which variable belongs on the horizontal axis?",
+              "choices": [
+                {
+                  "text": "Oxygen partial pressure",
+                  "feedback": "Hold it constant to compare binding."
+                },
+                {
+                  "text": "Percent saturation",
+                  "feedback": "Saturation is the vertical response at a given pressure."
+                }
+              ],
+              "answerIndex": 0
+            }
+          },
+          {
+            "text": "Compare both at 40 mmHg. The warmer sample should have higher saturation.",
+            "feedback": "A higher saturation here would indicate tighter binding.",
+            "followUp": {
+              "prompt": "After a right shift, what pressure gives 50% saturation?",
+              "choices": [
+                {
+                  "text": "A higher pressure",
+                  "feedback": "Trace horizontally to the shifted curve."
+                },
+                {
+                  "text": "A lower pressure",
+                  "feedback": "That would place the midpoint farther left."
+                }
+              ],
+              "answerIndex": 0
+            }
+          },
+          {
+            "text": "Compare both saturations at 40 mmHg. The warmer sample should have lower saturation.",
+            "feedback": "A right shift means more oxygen pressure is required to achieve a given saturation. At fixed pressure in the steep region, more oxygen leaves hemoglobin."
+          }
+        ],
+        "answerIndex": 2
+      },
+      {
+        "prompt": "At one end of a gill, water and blood oxygen pressures are 90 and 80 mmHg. At the other end they are 40 and 30 mmHg. Where does oxygen enter blood?",
+        "hint": "Subtract blood pressure from water pressure locally at each end.",
+        "relationship": "directional",
+        "reviewsSteps": [
+          "s2",
+          "s3",
+          "s6"
+        ],
+        "choices": [
+          {
+            "text": "At both ends",
+            "feedback": "Each local difference is +10 mmHg. Blood can leave at 80 even though water leaves the opposite end at 40."
+          },
+          {
+            "text": "Only at the end where water enters at 90 mmHg",
+            "feedback": "Comparing the two outlets pairs fluids that never share a barrier.",
+            "followUp": {
+              "prompt": "Which blood pressure is next to water at 40 mmHg?",
+              "choices": [
+                {
+                  "text": "80 mmHg",
+                  "feedback": "That blood is at the opposite end."
+                },
+                {
+                  "text": "30 mmHg",
+                  "feedback": "The local difference still favors entry into blood."
                 }
               ],
               "answerIndex": 1
@@ -504,10 +610,10 @@
       "reviewedBy": [
         "codex"
       ],
-      "reviewedAt": "2026-11-27"
+      "reviewedAt": "2026-12-12"
     },
     "experiment": {
-      "goal": "Compare exchange surfaces and read hemoglobin at the same partial pressure. Separate diffusion, binding, and delivery by blood flow.",
+      "goal": "In Lab 12 blood slowed as it entered a network of capillaries. What makes oxygen leave that blood? Follow the pressure difference across the wall, then ask how much oxygen each red cell can release.",
       "concepts": [
         {
           "title": "Diffusion driving force",
@@ -658,6 +764,32 @@
             "At the same tissue PO₂, increased CO₂ or lower pH tends to decrease hemoglobin saturation. This favors unloading without requiring more hemoglobin molecules."
           ]
         ]
+      },
+      {
+        "title": "Reading a pair of oxygen curves during exercise",
+        "headers": [
+          "What to hold fixed",
+          "Example readings",
+          "What follows"
+        ],
+        "rows": [
+          [
+            "Same tissue oxygen pressure",
+            "At 40 mmHg, resting blood is 75% saturated and warmer, more acidic blood is 60% saturated.",
+            "Compare vertically. The second sample has a lower fraction of occupied binding sites."
+          ],
+          [
+            "Same starting saturation",
+            "Both samples enter at 98% with equal amounts of hemoglobin.",
+            "They release 23 and 38 percentage points of their binding capacity. Warming and acidity favor unloading."
+          ],
+          [
+            "Same oxygen content per liter",
+            "Blood carries 200 mL of oxygen per liter. Flow falls from 5 to 4 L/min.",
+            "Delivery falls from 1,000 to 800 mL/min. The curve alone cannot give blood flow or tissue uptake."
+          ]
+        ],
+        "workedExample": true
       }
     ],
     "figures": [
@@ -674,6 +806,9 @@
     "sources": [
       {
         "label": "Vander’s Human Physiology, 16th ed. · Fig. 4.3 · PDF p. 123"
+      },
+      {
+        "label": "Vander’s Human Physiology, 16th ed. · Ch. 13 · Hemoglobin binding and oxygen transport, PDF pp. 492–497"
       }
     ]
   },

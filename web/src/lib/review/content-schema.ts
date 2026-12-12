@@ -426,11 +426,11 @@ export type GuidedLab = {
   introduction?: string
   supplemental?: boolean
   figures?: (ReviewIllustration & { scenarioId?: string })[]
-  referenceTables?: { title: string; headers: string[]; rows: string[][] }[]
+  referenceTables?: { title: string; headers: string[]; rows: string[][]; workedExample?: boolean }[]
   sources?: { label: string; url?: string }[]
   experiment?: LabExperiment
   model?: ConceptMap
-  practice?: GuidedQuestion[]
+  practice?: (GuidedQuestion & { reviewsSteps?: string[] })[]
   heldOutTransferProbeIds: string[]
   provenance: {
     generatedBy: string
@@ -747,6 +747,11 @@ export function validateGuidedLab(lab: GuidedLab): string[] {
   }
 
   const stepsById = new Map(lab.steps.map((step) => [step.id, step]))
+  for (const [index, question] of (lab.practice ?? []).entries()) {
+    for (const id of question.reviewsSteps ?? []) {
+      if (!stepsById.has(id)) errors.push(`${prefix}, practice question ${index + 1}: unknown challenge ${id}`)
+    }
+  }
   if (!stepsById.has(lab.entryStepId)) {
     errors.push(`${prefix}: entryStepId ${lab.entryStepId} not found in steps`)
   }

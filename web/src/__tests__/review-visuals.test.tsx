@@ -144,7 +144,7 @@ it('lets a learner jump between concrete cases and prints a shared reference fig
     ...original, supplemental: true,
     figures: [{ src: '/review/shared.webp', alt: 'Shared membrane illustration', caption: 'Inspect the membrane.',
       source: { label: 'Source figure' } }],
-    referenceTables: [{ title: 'Compare stages', headers: ['Stage', 'Result'], rows: [['Assembly', 'Pore']] }],
+    referenceTables: [{ workedExample: true, title: 'Compare stages', headers: ['Stage', 'Result'], rows: [['Assembly', 'Pore']] }],
   }
   const props = { lab, experiment, active: true, nextLabel: 'Go to challenges',
     onSelect: vi.fn(), onStartChallenges: vi.fn(), playSound: vi.fn() }
@@ -159,6 +159,8 @@ it('lets a learner jump between concrete cases and prints a shared reference fig
   expect(props.onSelect).toHaveBeenLastCalledWith(first!.id)
   act(() => { document.dispatchEvent(new Event('visibilitychange')) })
   expect(screen.getByRole('img', { name: 'Shared membrane illustration' })).toBeVisible()
+  await user.click(cases.getByRole('button', { name: 'Worked example' }))
+  expect(screen.getByRole('heading', { name: 'Compare stages' })).toHaveFocus()
   expect(within(screen.getByRole('region', { name: 'Compare stages' })).getByRole('cell', { name: 'Pore' })).toBeVisible()
   expect(screen.getByText(/Related Open questions/)).toBeVisible()
   await user.click(screen.getByRole('button', { name: 'Go to challenges' }))
