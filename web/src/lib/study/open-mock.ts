@@ -4,19 +4,26 @@ import type { ChapterDetail, Choice, Hint, StudyQuestion } from './types'
 export const openMockMinutes = 50
 export const openMockDurationMs = openMockMinutes * 60_000
 export const openMockQuestionCount = 50
-export const recentOpenYears = [2022, 2023, 2024, 2025, 2026] as const
-export const earlierOpenYears = [2021, 2020, 2019, 2018, 2017, 2016, 2015, 2014] as const
-export const openMockYears = [...recentOpenYears, ...earlierOpenYears]
+export const openMockYears = [2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026] as const
+
+export type OriginalLesson = {
+  concept: string
+  transfer: [prompt: string, choices: [string, string], correctIndex: 0 | 1, explanation: string]
+  // The worked solution explains the correct option. Each other option has its own reason.
+  reasons: [string | null, string | null, string | null, string | null, string | null]
+}
 
 export type MockQuestion = {
+  lesson?: OriginalLesson & { area: string }
   id: string
   number: number
   choices: Choice[]
   correctChoiceIds: string[]
-  format: 'single' | 'multiple' | 'true-false'
+  format: 'single' | 'multiple' | 'true-false' | 'partial-multiple'
   promptMarkdown: string
   hints: Hint[]
   explanation: string
+  points?: number
   unscored?: true
   chapterId?: string
   conceptIds?: string[]
@@ -33,7 +40,10 @@ export type MockPaper = {
   missingQuestionNumbers: number[]
 }
 
+export type MockReviewRecord = { transfer: number[]; retries: string[] }
+
 export type MockAttempt = {
+  review?: Record<string, MockReviewRecord>
   startedAt: number
   submittedAt?: number
   answers: Record<string, string[]>
@@ -41,7 +51,7 @@ export type MockAttempt = {
   currentQuestionId: string
 }
 
-export type MockAttempts = Partial<Record<number, MockAttempt>>
+export type MockAttempts = Partial<Record<string, MockAttempt>>
 
 export function buildOpenMockPapers(chapters: ChapterDetail[], mockOnlyPapers: MockOnlyPaper[] = []): MockPaper[] {
   const questionsById = new Map(chapters.flatMap((chapter) =>
@@ -100,16 +110,16 @@ function mockQuestionFromStudyQuestion(question: StudyQuestion, chapterId: strin
   }
 }
 
-export function mockDeadline(attempt: MockAttempt) {
-  return attempt.startedAt + openMockDurationMs
+export function mockDeadline(attempt: MockAttempt, minutes = openMockMinutes) {
+  return attempt.startedAt + minutes * 60_000
 }
 
-export function isMockFinished(attempt: MockAttempt, now: number) {
-  return attempt.submittedAt !== undefined || now >= mockDeadline(attempt)
+export function isMockFinished(attempt: MockAttempt, now: number, minutes = openMockMinutes) {
+  return attempt.submittedAt !== undefined || now >= mockDeadline(attempt, minutes)
 }
 
-export function mockRemainingSeconds(attempt: MockAttempt, now: number) {
-  return Math.max(0, Math.ceil((mockDeadline(attempt) - now) / 1_000))
+export function mockRemainingSeconds(attempt: MockAttempt, now: number, minutes = openMockMinutes) {
+  return Math.max(0, Math.ceil((mockDeadline(attempt, minutes) - now) / 1_000))
 }
 
 export function mockQuestionPoints(question: MockQuestion, answer: string[] | undefined) {
@@ -117,25 +127,33 @@ export function mockQuestionPoints(question: MockQuestion, answer: string[] | un
   if (answer === undefined) return 0
   const selected = new Set(answer)
   if (selected.size !== answer.length || answer.some(id => !question.choices.some(choice => choice.id === id))) return 0
+  const maximum = question.points ?? 1
   const correct = new Set(question.correctChoiceIds)
   if (question.format === 'true-false') {
     return question.choices.filter((choice) => selected.has(choice.id) === correct.has(choice.id)).length * 0.25
   }
   if (question.format === 'single') {
-    return Number(selected.size === 1 && [...selected].every((id) => correct.has(id)))
+    return selected.size === 1 && [...selected].every((id) => correct.has(id)) ? maximum : 0
   }
-  return Number(isCorrectChoiceSet(answer, question.correctChoiceIds))
+  if (question.format === 'partial-multiple') {
+    if (!selected.size) return 0
+    const mismatches = question.choices.filter(({ id }) => selected.has(id) !== correct.has(id)).length
+    const percent = [100, 70, 20][mismatches] ?? 0
+    return maximum * percent / 100
+  }
+  return isCorrectChoiceSet(answer, question.correctChoiceIds) ? maximum : 0
 }
 
-export function mockResult(paper: MockPaper, attempt: MockAttempt) {
+export function mockResult(paper: Pick<MockPaper, 'questions'>, attempt: MockAttempt) {
   const scores = paper.questions.flatMap((question) => {
     const points = mockQuestionPoints(question, attempt.answers[question.id])
-    return points === null ? [] : [points]
+    return points === null ? [] : [{ points, maximum: question.points ?? 1 }]
   })
   return {
-    points: scores.reduce((sum, score) => sum + score, 0),
-    maximumPoints: scores.length,
-    fullyCorrect: scores.filter((score) => score === 1).length,
+    // Sum hundredths to avoid fractional-point display errors.
+    points: scores.reduce((sum, score) => sum + Math.round(score.points * 100), 0) / 100,
+    maximumPoints: scores.reduce((sum, score) => sum + score.maximum, 0),
+    fullyCorrect: scores.filter(score => score.points === score.maximum).length,
     unanswered: paper.questions.filter((question) => !question.unscored && attempt.answers[question.id] === undefined).length,
   }
 }

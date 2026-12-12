@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 355" font-family="system-ui,sans-serif" fill="#19382e">
+<title>Density-dependent growth</title>
+<rect x="1" y="1" width="598" height="353" rx="10" fill="#fff" stroke="#dfe7df" stroke-width="2"/>
+<text x="23" y="26" font-size="17" text-anchor="start">Total increase (individuals per year)</text>
+<text x="320" y="343" font-size="17" text-anchor="middle">Population size</text>
+<path d="M76 295L570 295" stroke="#dfe7e3" stroke-width="1.6"/>
+<text x="64" y="300" font-size="16" text-anchor="end">-60</text>
+<path d="M76 266.9L570 266.9" stroke="#dfe7e3" stroke-width="1.6"/>
+<text x="64" y="271.9" font-size="16" text-anchor="end">-40</text>
+<path d="M76 238.8L570 238.8" stroke="#dfe7e3" stroke-width="1.6"/>
+<text x="64" y="243.8" font-size="16" text-anchor="end">-20</text>
+<path d="M76 210.6L570 210.6" stroke="#587467" stroke-width="1.6"/>
+<text x="64" y="215.6" font-size="16" text-anchor="end">0</text>
+<path d="M76 182.5L570 182.5" stroke="#dfe7e3" stroke-width="1.6"/>
+<text x="64" y="187.5" font-size="16" text-anchor="end">20</text>
+<path d="M76 154.4L570 154.4" stroke="#dfe7e3" stroke-width="1.6"/>
+<text x="64" y="159.4" font-size="16" text-anchor="end">40</text>
+<path d="M76 126.3L570 126.3" stroke="#dfe7e3" stroke-width="1.6"/>
+<text x="64" y="131.3" font-size="16" text-anchor="end">60</text>
+<path d="M76 98.1L570 98.1" stroke="#dfe7e3" stroke-width="1.6"/>
+<text x="64" y="103.1" font-size="16" text-anchor="end">80</text>
+<path d="M76 70L570 70" stroke="#dfe7e3" stroke-width="1.6"/>
+<text x="64" y="75" font-size="16" text-anchor="end">100</text>
+<path d="M76 70L76 295" stroke="#587467" stroke-width="1.6"/>
+<path d="M76 295L570 295" stroke="#587467" stroke-width="1.6"/>
+<path d="M76 295L76 300" stroke="#587467" stroke-width="1.6"/>
+<text x="76" y="318" font-size="16" text-anchor="middle">0</text>
+<path d="M138 295L138 300" stroke="#587467" stroke-width="1.6"/>
+<text x="138" y="318" font-size="16" text-anchor="middle">100</text>
+<path d="M200 295L200 300" stroke="#587467" stroke-width="1.6"/>
+<text x="200" y="318" font-size="16" text-anchor="middle">200</text>
+<path d="M261 295L261 300" stroke="#587467" stroke-width="1.6"/>
+<text x="261" y="318" font-size="16" text-anchor="middle">300</text>
+<path d="M323 295L323 300" stroke="#587467" stroke-width="1.6"/>
+<text x="323" y="318" font-size="16" text-anchor="middle">400</text>
+<path d="M385 295L385 300" stroke="#587467" stroke-width="1.6"/>
+<text x="385" y="318" font-size="16" text-anchor="middle">500</text>
+<path d="M447 295L447 300" stroke="#587467" stroke-width="1.6"/>
+<text x="447" y="318" font-size="16" text-anchor="middle">600</text>
+<path d="M508 295L508 300" stroke="#587467" stroke-width="1.6"/>
+<text x="508" y="318" font-size="16" text-anchor="middle">700</text>
+<path d="M570 295L570 300" stroke="#587467" stroke-width="1.6"/>
+<text x="570" y="318" font-size="16" text-anchor="middle">800</text>
+<path d="M60 48L88 48" stroke="#206094" stroke-width="1.6"/>
+<circle cx="74" cy="48" r="5" fill="#206094"/>
+<text x="96" y="53" font-size="16" text-anchor="start">R</text>
+<polyline stroke="#206094" stroke-width="3" fill="none" stroke-linejoin="round" points="76,210.6 138,161.4 200,126.3 261,105.2 323,98.1 385,105.2 447,126.3 508,161.4 570,210.6"/>
+<circle cx="76" cy="210.6" r="5" fill="#206094"/>
+<circle cx="138" cy="161.4" r="5" fill="#206094"/>
+<circle cx="200" cy="126.3" r="5" fill="#206094"/>
+<circle cx="261" cy="105.2" r="5" fill="#206094"/>
+<circle cx="323" cy="98.1" r="5" fill="#206094"/>
+<circle cx="385" cy="105.2" r="5" fill="#206094"/>
+<circle cx="447" cy="126.3" r="5" fill="#206094"/>
+<circle cx="508" cy="161.4" r="5" fill="#206094"/>
+<circle cx="570" cy="210.6" r="5" fill="#206094"/>
+<path d="M306 48L334 48" stroke="#b54427" stroke-width="1.6"/>
+<rect x="315" y="43" width="10" height="10" fill="#b54427"/>
+<text x="342" y="53" font-size="16" text-anchor="start">S</text>
+<polyline stroke="#b54427" stroke-width="3" fill="none" stroke-linejoin="round" points="76,210.6 138,189.5 200,176.9 261,172.7 323,176.9 385,189.5 447,210.6 508,240.2 570,278.1"/>
+<rect x="71" y="205.6" width="10" height="10" fill="#b54427"/>
+<rect x="133" y="184.5" width="10" height="10" fill="#b54427"/>
+<rect x="195" y="171.9" width="10" height="10" fill="#b54427"/>
+<rect x="256" y="167.7" width="10" height="10" fill="#b54427"/>
+<rect x="318" y="171.9" width="10" height="10" fill="#b54427"/>
+<rect x="380" y="184.5" width="10" height="10" fill="#b54427"/>
+<rect x="442" y="205.6" width="10" height="10" fill="#b54427"/>
+<rect x="503" y="235.2" width="10" height="10" fill="#b54427"/>
+<rect x="565" y="273.1" width="10" height="10" fill="#b54427"/>
+</svg>

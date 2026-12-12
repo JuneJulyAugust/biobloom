@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 312" font-family="system-ui,sans-serif" font-weight="550" stroke-linejoin="round" stroke-linecap="round">
+<title>Denaturing gel</title>
+<rect x="1" y="1" width="578" height="310" rx="10" fill="#fff" stroke="#dfe7df" stroke-width="2"/>
+<text x="64" y="33" text-anchor="middle" fill="#163a34" font-size="17">kDa</text>
+<rect x="105" y="57" width="412" height="232" rx="12" fill="#edf2fa" stroke="#dfe7df" stroke-width="2"/>
+<text x="210" y="33" text-anchor="middle" fill="#163a34" font-size="17">No reducer</text>
+<text x="404" y="33" text-anchor="middle" fill="#163a34" font-size="17">With reducer</text>
+<text x="64" y="98" text-anchor="middle" fill="#163a34" font-size="17">90</text>
+<path d="M86 92 L505 92" stroke="#96a6bd" stroke-width="1.3" fill="none" stroke-dasharray="5 5"/>
+<rect x="154" y="86" width="112" height="12" rx="3" fill="#385fa1" stroke="none" stroke-width="2"/>
+<text x="64" y="178" text-anchor="middle" fill="#163a34" font-size="17">60</text>
+<path d="M86 172 L505 172" stroke="#96a6bd" stroke-width="1.3" fill="none" stroke-dasharray="5 5"/>
+<rect x="348" y="166" width="112" height="12" rx="3" fill="#385fa1" stroke="none" stroke-width="2"/>
+<text x="64" y="258" text-anchor="middle" fill="#163a34" font-size="17">30</text>
+<path d="M86 252 L505 252" stroke="#96a6bd" stroke-width="1.3" fill="none" stroke-dasharray="5 5"/>
+<rect x="348" y="246" width="112" height="12" rx="3" fill="#385fa1" stroke="none" stroke-width="2"/>
+</svg>

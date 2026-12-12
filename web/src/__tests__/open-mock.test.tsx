@@ -10,6 +10,7 @@ import { buildOpenMockPapers, mockQuestionPoints, mockResult, openMockDurationMs
 import type { StudyQuestion } from '@/lib/study/types'
 
 afterEach(() => {
+  window.history.replaceState(null, '', '/')
   vi.restoreAllMocks()
   vi.unstubAllGlobals()
 })
@@ -40,13 +41,13 @@ describe('USABO Open mocks', () => {
     const chapters = [{
       ...mockChapters[0],
       officialQuestions: [
-        question('2014-Q07'),
-        question('2014-Q06', {
+        question('2019-Q07'),
+        question('2019-Q06', {
           choices: singleLetterChoices,
           correctChoiceIds: ['a', 'c'],
           promptMarkdown: 'Each correct response is valued at\n\n0.25 points.',
         }),
-        question('2015-Q02', {
+        question('2020-Q02', {
           choices: [...singleLetterChoices, { id: 'e', label: 'E', markdown: 'Option E - [ ] **AB.** Combined', text: 'Option E' }],
           correctChoiceIds: ['a', 'b'],
         }),
@@ -54,16 +55,16 @@ describe('USABO Open mocks', () => {
     }]
 
     const papers = buildOpenMockPapers(chapters)
-    expect(papers.slice(0, 6).map((paper) => paper.year)).toEqual([2022, 2023, 2024, 2025, 2026, 2021])
-    const paper2014 = papers.find((paper) => paper.year === 2014)!
-    expect(paper2014.questions.map(({ number }) => number)).toEqual([6, 7])
-    const trueFalse = paper2014.questions[0]!
+    expect(papers.map((paper) => paper.year)).toEqual([2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026])
+    const paper2019 = papers.find((paper) => paper.year === 2019)!
+    expect(paper2019.questions.map(({ number }) => number)).toEqual([6, 7])
+    const trueFalse = paper2019.questions[0]!
     expect(mockQuestionPoints(trueFalse, undefined)).toBe(0)
     expect(mockQuestionPoints(trueFalse, [])).toBe(0.5)
     expect(mockQuestionPoints(trueFalse, ['a'])).toBe(0.75)
     expect(mockQuestionPoints(trueFalse, ['x'])).toBe(0)
     expect(mockQuestionPoints(trueFalse, ['a', 'a'])).toBe(0)
-    const combined = papers.find((paper) => paper.year === 2015)!.questions[0]!
+    const combined = papers.find((paper) => paper.year === 2020)!.questions[0]!
     expect(combined.format).toBe('single')
     expect(combined.choices.at(-1)).toMatchObject({ id: 'ab', label: 'AB', markdown: 'Combined' })
     expect(mockQuestionPoints(combined, ['ab'])).toBe(1)
@@ -109,8 +110,8 @@ describe('USABO Open mocks', () => {
     expect(navigation.getByRole('button', { name: 'Chapters' })).toHaveAttribute('aria-current', 'page')
     await user.click(navigation.getByRole('button', { name: 'Mock exams' }))
     expect(navigation.getByRole('button', { name: 'Mock exams' })).toHaveAttribute('aria-current', 'page')
-    expect(within(screen.getByRole('region', { name: 'Recent papers' })).getAllByRole('heading', { level: 4 }).map((heading) => heading.textContent))
-      .toEqual(['2022', '2023', '2024', '2025', '2026'])
+    expect(within(screen.getByRole('region', { name: 'December 2026' })).getAllByRole('heading', { level: 4 }).map((heading) => heading.textContent))
+      .toEqual(['2025 USABO Open', '2019 USABO Open', '2024 USABO Open', '2020 USABO Open', '2023 Semifinal', '2022 Semifinal', '2020 Semifinal'])
     await user.click(screen.getByRole('button', { name: 'Open paper for 2022' }))
     await user.click(screen.getByRole('button', { name: 'Start 50-minute mock' }))
     expect(screen.getByRole('timer')).toHaveTextContent('50:00')
@@ -126,7 +127,7 @@ describe('USABO Open mocks', () => {
 
     clock.mockReturnValue(start + 60_000)
     unmount()
-    render(<StudentStudyWorkspace chapters={chapters} studentId="student-demo" initialStudyArea="mock" initialMockYear="2022" />)
+    render(<StudentStudyWorkspace chapters={chapters} studentId="student-demo" initialStudyArea="mock" initialMockId="2022" />)
     expect(screen.getByRole('heading', { name: 'Question 2' })).toBeInTheDocument()
     expect(screen.getByRole('timer')).toHaveTextContent('49:00')
 
@@ -147,7 +148,7 @@ describe('USABO Open mocks', () => {
       setItem: (key: string, value: string) => storage.set(key, value),
       removeItem: (key: string) => storage.delete(key),
     })
-    const start = Date.now()
+    const start = new Date('2027-01-07T09:00:00-05:00').getTime()
     const clock = vi.spyOn(Date, 'now').mockReturnValue(start)
     const user = userEvent.setup()
     const paperQuestions = (year: number) => Array.from({ length: 50 }, (_, index) =>
@@ -156,6 +157,7 @@ describe('USABO Open mocks', () => {
     const chapters = [{ ...mockChapters[0], officialQuestions: [...paperQuestions(2022), ...paperQuestions(2023)] }]
     render(<StudentStudyWorkspace chapters={chapters} initialStudyArea="mock" studentId="student-demo" />)
 
+    // The January 8 appointment precedes the January 13 paper.
     const suggestion = screen.getByRole('region', { name: '2023 USABO Open' })
     expect(within(suggestion).getByText('Suggested next paper')).toBeInTheDocument()
     await user.click(within(suggestion).getByRole('button', { name: 'Open paper' }))
@@ -190,15 +192,16 @@ describe('USABO Open mocks', () => {
     expect(screen.getByRole('heading', { name: 'Question 1' })).toBeInTheDocument()
   })
 
-  it('shows no next-paper suggestion when no paper can be played', () => {
+  it('keeps original mocks available when the chapter bank is empty', () => {
     render(<StudentStudyWorkspace
       chapters={[{ ...mockChapters[0], officialQuestions: [] }]}
       initialStudyArea="mock"
       studentId="student-demo"
     />)
 
-    expect(screen.getByRole('heading', { name: 'USABO Open mocks' })).toBeInTheDocument()
-    expect(screen.queryByText('Suggested next paper')).not.toBeInTheDocument()
+    expect(screen.getByRole('heading', { name: 'Mock exam plan' })).toBeInTheDocument()
+    expect(screen.getByRole('button', { name: 'Open paper for BioBloom original A' })).toBeEnabled()
+    expect(screen.getByRole('button', { name: 'Open paper for BioBloom original B' })).toBeEnabled()
   })
 
   it('runs the 49-question 2026 import without chapter membership and shows help after submission', async () => {
@@ -216,7 +219,7 @@ describe('USABO Open mocks', () => {
     render(<StudentStudyWorkspace
       chapters={mockChapters}
       initialStudyArea="mock"
-      initialMockYear="2026"
+      initialMockId="2026"
       mockOnlyPapers={[{ year: 2026, questions }]}
       studentId="mock-import-test"
     />)
@@ -245,10 +248,10 @@ it('keeps an explicit all-false answer distinct from a blank through submission 
     setItem: (key: string, value: string) => saved.set(key, value),
   })
   const choices = ['a', 'b', 'c', 'd'].map(id => ({ id, label: id.toUpperCase(), text: 'Statement ' + id, markdown: 'Statement ' + id }))
-  const bank = Array.from({ length: 50 }, (_, index) => question('2014-Q' + String(index + 1).padStart(2, '0')))
-  bank[0] = question('2014-Q01', { choices, correctChoiceIds: [], promptMarkdown: 'Each correct response is valued at 0.25 points.' })
+  const bank = Array.from({ length: 50 }, (_, index) => question('2019-Q' + String(index + 1).padStart(2, '0')))
+  bank[0] = question('2019-Q01', { choices, correctChoiceIds: [], promptMarkdown: 'Each correct response is valued at 0.25 points.' })
   render(<StudentStudyWorkspace chapters={[{ ...mockChapters[0], officialQuestions: bank }]}
-    studentId="mock-score-regression" initialStudyArea="mock" initialMockYear="2014" />)
+    studentId="mock-score-regression" initialStudyArea="mock" initialMockId="2019" />)
   await user.click(screen.getByRole('button', { name: 'Start 50-minute mock' }))
   await user.click(screen.getByRole('button', { name: 'Flag question' }))
   await user.click(screen.getByRole('button', { name: 'Flag question' }))
@@ -284,7 +287,7 @@ it('keeps an explicit all-false answer distinct from a blank through submission 
   expect(screen.queryByText('Submit your exam?')).toBeNull()
   await user.click(within(main).getByRole('button', { name: 'Finish exam' }))
   await user.click(screen.getByRole('button', { name: 'Submit exam' }))
-  expect(screen.getByRole('heading', { name: '2014 USABO Open results' })).toBeVisible()
+  expect(screen.getByRole('heading', { name: '2019 USABO Open results' })).toBeVisible()
   const resultNav = within(screen.getByRole('navigation', { name: 'Result question navigation' }))
   expect(screen.getByRole('heading', { name: 'Question 2' })).toBeVisible()
   await user.click(resultNav.getByRole('button', { name: 'Next to review' }))
@@ -306,10 +309,163 @@ it('shows a retryable storage error without starting an attempt until it can be 
   vi.stubGlobal('localStorage', { getItem: vi.fn(() => null), setItem })
   const bank = Array.from({ length: 50 }, (_, index) => question('2022-Q' + String(index + 1).padStart(2, '0')))
   render(<StudentStudyWorkspace chapters={[{ ...mockChapters[0], officialQuestions: bank }]}
-    studentId="mock-storage-regression" initialStudyArea="mock" initialMockYear="2022" />)
+    studentId="mock-storage-regression" initialStudyArea="mock" initialMockId="2022" />)
   await user.click(screen.getByRole('button', { name: 'Start 50-minute mock' }))
   expect(setItem).toHaveBeenCalledTimes(1)
   expect(screen.getByRole('alert')).toHaveTextContent('The browser could not save this change.')
   expect(screen.queryByRole('timer')).toBeNull()
   expect(screen.getByRole('button', { name: 'Start 50-minute mock' })).toBeEnabled()
+})
+
+describe('SpringLight mock workspace', () => {
+  it('keeps a timed semifinal separate from the same year’s Open across reloads and reviews partial credit', async () => {
+    const open = { startedAt: 42, answers: { '2020-Q01': ['e'] }, currentQuestionId: '2020-Q01', flagged: [] }
+    let raw = JSON.stringify({ 2020: open })
+    vi.stubGlobal('localStorage', {
+      getItem: (key: string) => key.includes('openMocks') ? raw : null,
+      setItem: (_key: string, value: string) => { raw = value },
+    })
+    const clock = vi.spyOn(Date, 'now').mockReturnValue(100_000)
+    const user = userEvent.setup()
+    const mount = () => render(<StudentStudyWorkspace chapters={mockChapters} studentId="timed" initialStudyArea="mock" initialMockId="semi-2020" />)
+    const { unmount } = mount()
+    await user.click(screen.getByRole('button', { name: 'Start 90-minute mock' }))
+    expect(screen.getByRole('timer')).toHaveTextContent('90:00')
+    expect(screen.queryByRole('link', { name: /official paper/ })).toBeNull()
+    await user.click(screen.getByRole('button', { name: 'Question 9, unanswered' }))
+    await user.click(screen.getByRole('checkbox', { name: 'D' }))
+    unmount()
+    clock.mockReturnValue(100_000 + 60 * 60_000)
+    mount()
+    expect(screen.getByRole('timer')).toHaveTextContent('30:00')
+    expect(screen.getByRole('checkbox', { name: 'D' })).toBeChecked()
+    clock.mockReturnValue(100_000 + 90 * 60_000)
+    act(() => fireEvent(window, new Event('focus')))
+    expect(screen.getByText('1.05')).toBeVisible()
+    expect(screen.getByText('/ 150 points')).toBeVisible()
+    expect(screen.getByRole('link', { name: /official paper/ })).toHaveAttribute('href', expect.stringContaining('usabo-trc.org'))
+    await user.click(screen.getByRole('button', { name: 'Question 9, missed' }))
+    expect(screen.getByText('1.05 / 1.5 points')).toBeVisible()
+    expect(JSON.parse(raw)['2020']).toEqual(open)
+  })
+
+  it('keeps older Opens out of mock links and scores the original without exposing the explanation early', async () => {
+    const user = userEvent.setup()
+    const saved = new Map<string, string>()
+    vi.stubGlobal('localStorage', {
+      getItem: (key: string) => saved.get(key) ?? null,
+      setItem: (key: string, value: string) => saved.set(key, value),
+    })
+    render(<StudentStudyWorkspace chapters={mockChapters} studentId="original" initialStudyArea="mock" initialMockId="2018" />)
+    expect(screen.getByRole('heading', { name: 'Mock exam plan' })).toBeVisible()
+    expect(screen.queryByText(/201[4-8] USABO/)).toBeNull()
+    await user.click(screen.getByRole('button', { name: 'Open paper for BioBloom original B' }))
+    await user.click(screen.getByRole('button', { name: 'Start 50-minute mock' }))
+    expect(window.location.search).toBe('?study=mock&paper=original-b')
+    const figure = screen.getByRole('img')
+    expect(figure).toHaveAttribute('src', '/mocks/pores.svg')
+    expect(screen.queryByText(/The recessed pore/)).toBeNull()
+    await user.click(screen.getByRole('radio', { name: /sheltered layer/ }))
+    expect(screen.getByRole('img')).toBe(figure)
+    await user.click(screen.getByRole('button', { name: 'Finish exam' }))
+    await user.click(screen.getByRole('button', { name: 'Submit exam' }))
+    expect(screen.getByText(/1 fully correct · 49 unanswered/)).toBeVisible()
+    await user.click(screen.getByRole('button', { name: 'Question 1, correct' }))
+    expect(screen.getByText(/The recessed pore/)).toBeVisible()
+    await user.click(screen.getByRole('button', { name: 'All mock exams' }))
+    expect(window.location.search).toBe('?study=mock')
+    expect(screen.getByText('1 / 50 points · 49 to review')).toBeVisible()
+  })
+
+  it('keeps transfer and retry choices through reloads without changing the exam score', async () => {
+    const user = userEvent.setup()
+    const saved = new Map<string, string>()
+    vi.stubGlobal('localStorage', {
+      getItem: (key: string) => saved.get(key) ?? null,
+      setItem: (key: string, value: string) => saved.set(key, value),
+    })
+    const mount = () => render(<StudentStudyWorkspace chapters={mockChapters} studentId="original-review"
+      initialStudyArea="mock" initialMockId="original-a" />)
+    const read = () => parseMockAttempts(saved.get('biobloom.openMocks.v1.original-review')!)['original-a']!
+    const click = (name: string) => user.click(screen.getByRole('button', { name }))
+    const { unmount } = mount()
+    await click('Start 50-minute mock')
+    await user.click(screen.getByRole('radio', { name: /A disulfide bridge/ }))
+    expect(screen.queryByText('Transfer question')).toBeNull()
+    await click('Finish exam')
+    await click('Submit exam')
+    const timed = read()
+    expect(screen.getByText('Concept review · Cell biology')).toBeVisible()
+    expect(screen.queryByText(/Worked solution/)).toBeNull()
+    await click('Neutral Gln')
+    expect(screen.getByText(/Incorrect\./)).toBeVisible()
+    expect(screen.getByText(/Glutamine has a neutral side chain/)).toBeVisible()
+    expect(screen.queryByRole('radio')).toBeNull()
+    unmount()
+    mount()
+    expect(screen.getByRole('button', { name: 'Neutral Gln' })).toBeDisabled()
+    await click('Ionized Asp')
+    expect(screen.getByText('Correct on the second try.')).toBeVisible()
+    expect(screen.queryByText(/Worked solution/)).toBeNull()
+    await user.click(screen.getByRole('radio', { name: /A new peptide bond/ }))
+    await click('Check my answer')
+    expect(screen.getByText(/Incorrect on retry/)).toHaveFocus()
+    expect(screen.getByText(/50 left to review/)).toBeVisible()
+    expect(screen.getByText(/A disulfide requires two sulfur-bearing thiols/)).toBeVisible()
+    await click('Retry without the solution')
+    expect(screen.getByText('Retry the original question')).toHaveFocus()
+    expect(screen.queryByText(/Worked solution/)).toBeNull()
+    await user.click(screen.getByRole('radio', { name: /An ionic attraction/ }))
+    await click('Check my answer')
+    expect(screen.getByText(/Correct on retry/)).toBeVisible()
+    expect(screen.getByText(/Worked solution · B/)).toBeVisible()
+    expect(screen.getByText(/49 left to review/)).toBeVisible()
+    const { review, ...unchanged } = read()
+    expect(unchanged).toEqual(timed)
+    expect(review).toEqual({ 'original-a-Q01': { transfer: [1, 0], retries: ['c', 'b'] } })
+    await click('Next to review')
+    expect(screen.getByRole('heading', { name: 'Question 2' })).toBeVisible()
+    expect(screen.queryByText(/Worked solution/)).toBeNull()
+    await click('Review')
+    await click('Mock review')
+    expect(screen.getByText('49 left to review')).toBeVisible()
+    expect(screen.getByRole('link', { name: 'Resume review for BioBloom original A' }))
+      .toHaveAttribute('href', '/?study=mock&paper=original-a')
+  })
+
+  it('keeps missing years ungraded and allows a student to fill each private link separately', async () => {
+    const user = userEvent.setup()
+    const saved = new Map<string, string>()
+    const save = vi.fn((key: string, value: string) => saved.set(key, value))
+    vi.stubGlobal('localStorage', {
+      getItem: (key: string) => saved.get(key) ?? null,
+      setItem: save,
+    })
+    render(<StudentStudyWorkspace chapters={mockChapters} studentId="link-test" initialStudyArea="mock" />)
+    expect(screen.getAllByText('Missing paper & key')).toHaveLength(5)
+    const open = () => user.click(screen.getByRole('button', { name: 'Materials for 2021 Semifinal' }))
+    await open()
+    expect(screen.queryByRole('button', { name: /Start .*minute mock/ })).toBeNull()
+    expect(screen.getByRole('link', { name: 'question preview' })).toHaveAttribute('href', expect.stringContaining('studocu.com'))
+    const questions = screen.getByLabelText('Question paper')
+    const submit = screen.getByRole('button', { name: 'Save links' })
+    fireEvent.change(questions, { target: { value: 'http://example.org/test' } })
+    await user.click(submit)
+    expect(screen.getByRole('alert')).toHaveTextContent('Use HTTPS')
+    fireEvent.change(questions, { target: { value: 'https://example.org/test' } })
+    save.mockImplementationOnce(() => { throw new Error('Quota exceeded') })
+    await user.click(submit)
+    expect(screen.getByRole('alert')).toHaveTextContent('Could not save')
+    await user.click(submit)
+    expect(screen.getByText('Missing key')).toBeVisible()
+    fireEvent.change(screen.getByLabelText('Answer key'), { target: { value: 'https://example.org/key' } })
+    await user.click(submit)
+    await user.click(screen.getByRole('button', { name: 'All mock exams' }))
+    expect(screen.getAllByText('Missing paper & key')).toHaveLength(4)
+    expect(screen.getByText('Self-check')).toBeVisible()
+    await open()
+    expect(screen.getByRole('link', { name: 'Review answer key' })).toHaveAttribute('href', 'https://example.org/key')
+    expect(screen.getByRole('link', { name: 'Open questions' })).toHaveAttribute('href', 'https://example.org/test')
+    expect(save).toHaveBeenLastCalledWith('biobloom.semifinalLinks.v1.link-test.semi-2021', expect.any(String))
+  })
 })

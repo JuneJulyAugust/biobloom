@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 324" font-family="system-ui,sans-serif" font-weight="550" stroke-linejoin="round" stroke-linecap="round">
+<title>Sampled species</title>
+<rect x="1" y="1" width="578" height="322" rx="10" fill="#fff" stroke="#dfe7df" stroke-width="2"/>
+<text x="59" y="148" text-anchor="middle" fill="#163a34" font-size="17">Root</text>
+<path d="M40 166 H104 M104 44 V218 H253 M104 44 H481 M253 130 V271 H370 M253 130 H370 M370 95 V165 M370 95 H481 M370 165 H481 M370 239 V300 M370 239 H481 M370 300 H481" stroke="#127563" stroke-width="3.5" fill="none" />
+<circle cx="481" cy="44" r="5" fill="#127563" stroke="none" stroke-width="2"/>
+<text x="507" y="50" text-anchor="middle" fill="#163a34" font-size="17">A</text>
+<circle cx="481" cy="95" r="5" fill="#127563" stroke="none" stroke-width="2"/>
+<text x="507" y="101" text-anchor="middle" fill="#163a34" font-size="17">B</text>
+<circle cx="481" cy="165" r="5" fill="#127563" stroke="none" stroke-width="2"/>
+<text x="507" y="171" text-anchor="middle" fill="#163a34" font-size="17">C</text>
+<circle cx="481" cy="239" r="5" fill="#127563" stroke="none" stroke-width="2"/>
+<text x="507" y="245" text-anchor="middle" fill="#163a34" font-size="17">D</text>
+<circle cx="481" cy="300" r="5" fill="#127563" stroke="none" stroke-width="2"/>
+<text x="507" y="306" text-anchor="middle" fill="#163a34" font-size="17">E</text>
+</svg>
