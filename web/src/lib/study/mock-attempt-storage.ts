@@ -66,10 +66,15 @@ function isMockAttempt(value: unknown): value is MockAttempt {
       Array.isArray(answer) && answer.every(id => typeof id === 'string') && new Set(answer).size === answer.length)
 }
 
+export function canUndoMockStart(attempt: MockAttempt) {
+  return attempt.submittedAt === undefined && !attempt.flagged.length &&
+    !Object.keys(attempt.answers).length && !attempt.review
+}
+
 export function updateMockAttempt(
   studentId: string,
   paperId: string | number,
-  update: (current: MockAttempt | undefined, changedAt: number) => MockAttempt | undefined,
+  update: (current: MockAttempt | undefined, changedAt: number) => MockAttempt | undefined | null,
 ) {
   const key = storageKey(studentId)
   const raw = window.localStorage.getItem(key) ?? emptySnapshot
@@ -81,8 +86,10 @@ export function updateMockAttempt(
   if (current !== undefined && !isMockAttempt(current)) throw new Error('Invalid saved mock exam')
   const changedAt = Date.now()
   const next = update(current, changedAt)
-  if (next && next !== current) {
-    window.localStorage.setItem(key, JSON.stringify({ ...stored, [recordKey]: next }))
+  // Only an explicit undo can remove a record. Recheck the latest saved work before writing.
+  if (next === null && (!current || !canUndoMockStart(current))) return changedAt
+  if (next !== undefined && next !== current) {
+    window.localStorage.setItem(key, JSON.stringify({ ...stored, [recordKey]: next ?? undefined }))
     window.dispatchEvent(new Event(changeEvent))
   }
   return changedAt

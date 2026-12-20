@@ -1,6 +1,6 @@
 import { originalQuestions } from '@/content/mocks/originals'
 import { complete2019Open } from '@/content/mocks/open-2019'
-import { semifinals, type SemifinalSource } from '@/content/mocks/semifinals'
+import { semifinals } from '@/content/mocks/semifinals'
 import { isOriginal, mockSchedule, mockTitle, type MockAssignment } from './mock-schedule'
 import { openMockMinutes, type MockPaper, type MockQuestion } from './open-mock'
 
@@ -10,7 +10,6 @@ export type PlannedPaper = MockAssignment & {
   minutes: number
   playable: boolean
   sourceGap?: string
-  semifinal?: SemifinalSource
   notice?: string
 }
 
@@ -26,8 +25,7 @@ export function buildMockPlan(opens: MockPaper[]): PlannedPaper[] {
       return { ...paper, questions: originalQuestions(id), playable: true }
     }
     if (isSemifinal(id)) {
-      const { minutes, questions, ...semifinal } = semifinals[id]
-      return { ...paper, minutes, questions, semifinal, playable: true }
+      return { ...paper, ...semifinals[id], playable: true }
     }
     const open = opens.find(candidate => String(candidate.year) === id)!
     const missing = open.missingQuestionNumbers.join(',')

@@ -1,104 +1,612 @@
 import type { SemifinalEntry } from './semifinals'
 
-// PDF page, points, response mode, keyed letters (true statements for groups), option count.
-// The comment gives the printed question number.
-// No key supplied. The printed numbering switches to true/false at Q60 and ends at Q94.
-// Page numbers restart in the second PDF.
 export const entries2025: SemifinalEntry[] = [
-  [1, 1, 'single', null, 5], // 1
-  [1, 1, 'single', null, 5], // 2
-  [1, 1, 'single', null, 5], // 3
-  [2, 1, 'single', null, 5], // 4
-  [2, 1, 'single', null, 4], // 5
-  [2, 1, 'single', null, 5], // 6
-  [3, 1, 'single', null, 5], // 7
-  [3, 1, 'single', null, 5], // 8
-  [4, 1, 'single', null, 5], // 9
-  [4, 1, 'single', null, 5], // 10
-  [5, 1, 'single', null, 5], // 11
-  [5, 1, 'single', null, 5], // 12
-  [5, 1, 'single', null, 5], // 13
-  [5, 1, 'single', null, 5], // 14
-  [5, 1, 'single', null, 5], // 15
-  [6, 1, 'single', null, 5], // 16
-  [6, 1, 'single', null, 5], // 17
-  [6, 1, 'single', null, 5], // 18
-  [6, 1, 'single', null, 5], // 19
-  [7, 1, 'single', null, 5], // 20
-  [7, 1, 'single', null, 5], // 21
-  [8, 1, 'multiple', null, 5], // 21b, unnumbered Figure 22 question
-  [9, 1, 'single', null, 5], // 22
-  [10, 1, 'single', null, 5], // 23
-  [10, 1, 'single', null, 5], // 24
-  [11, 1, 'single', null, 5], // 25
-  [11, 1, 'single', null, 5], // 26
-  [11, 1, 'single', null, 5], // 27
-  [11, 1, 'single', null, 5], // 28
-  [12, 1, 'single', null, 5], // 29
-  [13, 1, 'single', null, 5], // 30
-  [13, 1, 'single', null, 5], // 31
-  [13, 1, 'single', null, 5], // 32
-  [13, 1, 'single', null, 5], // 33
-  [13, 1, 'single', null, 5], // 34
-  [14, 1, 'single', null, 5], // 35
-  [14, 1, 'single', null, 5], // 36
-  [15, 1, 'single', null, 5], // 37
-  [15, 1, 'single', null, 5], // 38
-  [15, 1, 'single', null, 5], // 39
-  [15, 1, 'single', null, 5], // 40
-  [16, 1, 'single', null, 5], // 41
-  [16, 1, 'single', null, 5], // 42
-  [16, 1, 'single', null, 5], // 43
-  [17, 1, 'single', null, 5], // 44
-  [17, 1, 'single', null, 5], // 45
-  [17, 1, 'single', null, 5], // 46
-  [17, 1, 'single', null, 5], // 47
-  [18, 1, 'single', null, 5], // 48
-  [18, 1, 'single', null, 5], // 49
-  [18, 1, 'single', null, 5], // 50
-  [19, 1, 'single', null, 5], // 51
-  [20, 1, 'single', null, 5], // 52
-  [20, 1, 'single', null, 5], // 53
-  [20, 1, 'single', null, 5], // 54
-  [20, 1, 'single', null, 5], // 55
-  [21, 1, 'single', null, 5], // 56
-  [21, 1, 'single', null, 5], // 57
-  [22, 1, 'single', null, 5], // 58
-  [22, 1, 'single', null, 5], // 59
-  [23, 2, 'true-false', null, 4], // 60
-  [23, 2, 'true-false', null, 4], // 61
-  // Part 2
-  [1, 2, 'true-false', null, 4], // 62
-  [1, 2, 'true-false', null, 4], // 63
-  [2, 2, 'true-false', null, 4], // 64
-  [3, 2, 'true-false', null, 4], // 65
-  [3, 2, 'true-false', null, 4], // 66
-  [4, 2, 'true-false', null, 4], // 67
-  [4, 2, 'true-false', null, 4], // 68
-  [4, 2, 'true-false', null, 4], // 69
-  [5, 2, 'true-false', null, 4], // 70
-  [5, 2, 'true-false', null, 4], // 71
-  [6, 2, 'true-false', null, 4], // 72
-  [6, 2, 'true-false', null, 4], // 73
-  [7, 2, 'true-false', null, 4], // 74
-  [7, 2, 'true-false', null, 4], // 75
-  [7, 2, 'true-false', null, 4], // 76
-  [8, 2, 'true-false', null, 4], // 77
-  [8, 2, 'true-false', null, 4], // 78
-  [8, 2, 'true-false', null, 4], // 79
-  [8, 2, 'true-false', null, 4], // 80
-  [8, 2, 'true-false', null, 4], // 81
-  [9, 2, 'true-false', null, 4], // 82
-  [9, 2, 'true-false', null, 4], // 83
-  [10, 2, 'true-false', null, 4], // 84
-  [10, 2, 'true-false', null, 4], // 85
-  [11, 2, 'true-false', null, 4], // 86
-  [11, 2, 'true-false', null, 4], // 87
-  [11, 2, 'true-false', null, 4], // 88
-  [12, 2, 'true-false', null, 4], // 89
-  [13, 2, 'true-false', null, 4], // 90
-  [14, 2, 'true-false', null, 4], // 91
-  [14, 2, 'true-false', null, 4], // 92
-  [15, 2, 'true-false', null, 4], // 93
-  [15, 2, 'true-false', null, 4], // 94
+  {
+    label: '1', points: 1, format: 'single', key: 'e',
+    prompt: "The large 60s subunit of the Eukaryotic Ribosome is composed of 3 smaller subunits: 5s, 5.8s, and the 28s subunits. Which of the following are responsible for synthesizing these subunits?",
+    choices: ["RNA polymerase I.", "RNA polymerase II.", "RNA polymerase III.", "A and B.", "A and C."],
+    explanation: "Polymerase I makes the precursor for 5.8S and 28S rRNAs. Polymerase III makes 5S rRNA.",
+  },
+  {
+    label: '2', points: 1, format: 'single', key: 'c',
+    prompt: "In the following branched metabolic pathway, a dotted arrow with a minus sign symbolizes inhibition of a metabolic step by an end product:\n\n![2025 semifinal, question 2, exhibit 01-1](/mocks/semifinals/25-01-1.webp)\n\nFigure 2. Branched metabolic pathway. Which reaction would prevail if both Q and S were present in the cell in high concentrations?",
+    choices: ["L → M.", "M → O.", "L → N.", "O → P.", "R → S."],
+    explanation: "High Q and S inhibit both branches downstream of O. As O accumulates, feedback limits L → M and favors the remaining path to N.",
+  },
+  {
+    label: '3', points: 1, format: 'single', key: 'a',
+    prompt: "Of the following, which cell structure would MOST likely be visible with a light microscope that had been manufactured to the maximum resolving power?",
+    choices: ["Mitochondrion.", "Microtubule.", "Ribosome.", "Largest microfilament.", "Nuclear pore."],
+    explanation: "A typical mitochondrion is wider than the roughly 200 nm resolution limit of a conventional light microscope. The other structures are smaller.",
+  },
+  {
+    label: '4', points: 1, format: 'single', key: 'c',
+    prompt: "Consider the following: Succinic acid dehydrogenase catalyzes the reaction of succinic acid to fumaric acid. The reaction is inhibited by malonic acid, which resembles succinic acid but cannot be catalyzed by succinic dehydrogenase. Increasing the ratio of succinic acid to malonic acid reduces the inhibitory effect of malonic acid. Which of the following is CORRECT?",
+    choices: ["Succinic acid dehydrogenase is the enzyme, and fumaric acid is the substrate.", "Succinic acid dehydrogenase is the enzyme, and malonic acid is the substrate.", "Succinic acid is the substrate, and fumaric acid is the product.", "Fumaric acid is the product, and malonic acid is a noncompetitive inhibitor.", "Malonic acid is the product, and fumaric acid is a competitive inhibitor."],
+    explanation: "Succinate is converted into fumarate. Excess substrate competes with malonate for the same active site.",
+  },
+  {
+    label: '5', points: 1, format: 'single', key: 'd',
+    prompt: "Questions 5 to 8 are based on the reaction A + B ⇌ C + D shown in\n\nFigure 3.\n\n![2025 semifinal, question 5, exhibit 02-1](/mocks/semifinals/25-02-1.webp)\n\nFigure 3. Reaction.\n\nWhich of the following would be the same in an enzyme-catalyzed or -uncatalyzed reaction?",
+    choices: ["Arrow a", "Arrow b", "Arrow c", "Arrow d"],
+    explanation: "Follow the vertical distance between the reactants and products. A catalyst changes the barrier while leaving that difference intact.",
+  },
+  {
+    label: '6', points: 1, format: 'single', key: 'b',
+    prompt: "Questions 5 to 8 are based on the reaction A + B ⇌ C + D shown in\n\nFigure 3.\n\n![2025 semifinal, question 6, exhibit 02-1](/mocks/semifinals/25-02-1.webp)\n\nFigure 3. Reaction.\n\nWhich of the following BEST describes the reaction?",
+    choices: ["Negative ΔG, endergonic.", "Negative ΔG, spontaneous.", "Positive ΔG, nonspontaneous.", "Positive ΔG, exergonic.", "ΔG of zero, chemical equilibrium."],
+    explanation: "The products lie lower than the reactants on the free energy axis. The forward reaction therefore has a negative ΔG.",
+  },
+  {
+    label: '7', points: 1, format: 'single', key: 'd',
+    prompt: "Questions 5 to 8 are based on the reaction A + B ⇌ C + D shown in\n\nFigure 3.\n\n![2025 semifinal, question 7, exhibit 02-1](/mocks/semifinals/25-02-1.webp)\n\nFigure 3. Reaction.\n\nWhich BEST describes the reaction?",
+    choices: ["The amount of free energy initially presented in the reactants is indicated by \"a.\".", "The amount of free energy present in the products is indicated by \"e.\".", "The amount of free energy released as a result of the noncatalyzed reaction is indicated by \"c.\".", "The amount of free energy released as a result of the catalyzed reaction is indicated by \"d.\".", "Both C and D are correct."],
+    explanation: "The drop from reactants to products is d for either path. The arrow c runs from the reactants up to the higher transition state.",
+  },
+  {
+    label: '8', points: 1, format: 'single', key: 'd',
+    prompt: "Questions 5 to 8 are based on the reaction A + B ⇌ C + D shown in\n\nFigure 3.\n\n![2025 semifinal, question 8, exhibit 02-1](/mocks/semifinals/25-02-1.webp)\n\nFigure 3. Reaction.\n\nAssume that the reaction has a ΔG of -5.6 kcal/mol. Which of the following would be TRUE?",
+    choices: ["The reaction could be coupled to power an endergonic reaction with a ΔG of +6.2 kcal/mol.", "The reaction could be coupled to power an exergonic reaction with a ΔG of +8.8 kcal/mol.", "The reaction would result in a decrease in entropy (S) and an increase in the total energy content (H) of the system.", "The reaction would result in an increase in entropy (S) and a decrease in the total energy content (H) of the system.", "The reaction would result in products (C+ D) with a greater free-energy content than in the initial reactants (A + B)."],
+    unscored: true,
+    explanation: "D is a sufficient combination for a negative ΔG. The value of ΔG alone cannot determine the signs of ΔH and ΔS separately, so D is only a possible explanation.",
+  },
+  {
+    label: '9', points: 1, format: 'single', key: 'c',
+    prompt: "![2025 semifinal, question 9, exhibit 04-1](/mocks/semifinals/25-04-1.webp)\n\nFigure 9 Cell Fractionation. Campbell, & Reece. (2002). Test Bank for Campbell/Reece Biology (W. Barstow, Ed.; Sixth Edition) p.81. Cell fractionation can be accomplished by a series of increasingly rapid spins in a centrifuge. The figure above shows the results of such a series of spins. In which cell Fraction would microsomes be obtained?",
+    choices: ["Fraction 1.", "Fraction 2.", "Fraction 3.", "Fraction 4.", "Fraction 5."],
+    explanation: "Small membrane fragments form microsomes. They sediment after nuclei and mitochondria and before the smallest ribosomal particles in the diagram.",
+  },
+  {
+    label: '10', points: 1, format: 'single', key: 'b',
+    prompt: "Which of the following signaling mechanisms pass a signal from one cell to another the FASTEST?",
+    choices: ["Synaptic neurotransmitter.", "Gap junction.", "Endocrine.", "Paracrine.", "Juxtracrine."],
+    explanation: "Gap junctions provide a direct channel between adjacent cells, enabling current to pass without transmitter release.",
+  },
+  {
+    label: '11', points: 1, format: 'single', key: 'b',
+    prompt: "Suppose a polypeptide chain was formed of a serine, glutamine, and tyrosine (one of each residue). How many hydrogens are present in the resulting molecule at physiological pH?",
+    choices: ["22.", "24.", "26.", "28.", "30."],
+    explanation: "Free serine, glutamine and tyrosine contribute 7 + 10 + 11 hydrogens. Forming two peptide bonds removes two waters, leaving 24.",
+  },
+  {
+    label: '12', points: 1, format: 'single', key: 'd',
+    prompt: "Indicate which of the choices below contains all trace elements.",
+    choices: ["Cobalt, calcium, sodium.", "Boron, oxygen, carbon.", "Selenium, hydrogen, calcium.", "Silicon, Fluorine, copper.", "Silicon, Fluorine, Sulfur, chlorine, oxygen."],
+    explanation: "The other groups each contain at least one major element, such as carbon, oxygen, calcium or sodium.",
+  },
+  {
+    label: '13', points: 1, format: 'single', key: 'a',
+    prompt: "Which one of the following statements concerning the flow of sap in the xylem of trees is correct?",
+    choices: ["In the morning sap begins to flow first in the twigs and later in the trunk.", "Flow makes the trunk increase in diameter during the day and decrease at night.", "Flow is driven by the high concentration of sugar in vessel elements.", "Rapid flow of water puts the xylem under pressure much greater than atmospheric pressure.", "Flow from the roots to the twigs would be accelerated if the leaves were removed."],
+    explanation: "Evaporation at the leaves creates tension. Flow changes near the crown before the change reaches the lower trunk.",
+  },
+  {
+    label: '14', points: 1, format: 'single', key: 'e',
+    prompt: "An Arabidopsis loss-of-function mutant in gene GCS1 results in a sperm that cannot be recognized by the female gamete. This mutant will affect which downstream process, in chronological order?",
+    choices: ["Fertilization with polar nuclei; endosperm growth; fertilization with egg.", "Fertilization with polar nuclei; fertilization with egg; endosperm growth.", "Pollination; double fertilization; endosperm growth.", "Fertilization with egg; fertilization with polar nuclei; endosperm growth.", "Double fertilization; endosperm growth."],
+    explanation: "Pollination delivers pollen before gamete fusion. Failed sperm fusion compromises both fertilization events and subsequent endosperm development.",
+  },
+  {
+    label: '15', points: 1, format: 'single', key: 'a',
+    prompt: "The main mechanism(s) determining the direction of short-distance transport within a potato tuber is (are):",
+    choices: ["Diffusion due to concentration differences and bulk flow due to pressure differences.", "Pressure flow through the phloem.", "Active transport due to the hydrolysis of ATP and ion transport into the tuber cells.", "Determined by the structure and function of the tonoplast of the tuber cells.", "Not affected by temperature and pressure."],
+    explanation: "At this scale, concentration differences drive diffusion and pressure differences drive bulk flow. Long-distance phloem transport alone cannot describe local transport.",
+  },
+  {
+    label: '16', points: 1, format: 'single', key: 'd',
+    prompt: "If the guard cells and surrounding epidermal cells in a plant are deficient in potassium ions, all the following would occur except?",
+    choices: ["Photosynthesis would decrease.", "Roots would take up less water.", "Phloem transport rates would decrease.", "Leaf temperatures would decrease.", "Stomata would be closed."],
+    explanation: "Closed stomata reduce transpiration. Less evaporative cooling tends to raise leaf temperature.",
+  },
+  {
+    label: '17', points: 1, format: 'single', key: 'c',
+    prompt: "Arrange the following five events in an order that explains the mass flow of materials in the phloem: 1. Water diffuses into the sieve elements. 2. Leaf cells produce sugar by photosynthesis. 3. Solutes are actively transported into sieve elements. 4. Sugar is transported from cell to cell in the leaf. 5. Sugar moves down the stem.",
+    choices: ["2, 1, 4, 3, 5.", "1, 2, 3, 4, 5.", "2, 4, 3, 1, 5.", "4, 2, 1, 3, 5.", "2, 4, 1, 3, 5."],
+    explanation: "Sugar production and local movement precede loading. Water then enters osmotically, creating the pressure that drives sap toward a sink.",
+  },
+  {
+    label: '18', points: 1, format: 'single', key: 'b',
+    prompt: "Which one of the following statements about transport of nutrients in phloem is FALSE?",
+    choices: ["Solute particles can be actively transported into phloem at the source.", "Companion cells control the rate and direction of movement of phloem sap.", "Differences in osmotic concentration at the source and sink cause a hydrostatic pressure gradient to be formed.", "A sink is that part of the plant where a particular solute is consumed or stored", "A sink may be located anywhere in the plant."],
+    explanation: "Companion cells participate in loading and unloading. The hydrostatic pressure gradient between source and sink determines flow.",
+  },
+  {
+    label: '19', points: 1, format: 'single', key: 'a',
+    prompt: "You are conducting an experiment on plant growth. You take a plant from the soil. It weighs 5 kg. Next, you dry the plant overnight and determine the dry weight to be 1 kg. Of this dry weight, how much would you expect to be made up of inorganic minerals?",
+    choices: ["50 grams.", "500 grams.", "1 kg.", "4 kg.", "5 kg."],
+    explanation: "Use the dry mass. A typical estimate of 5% mineral content gives 0.05 × 1,000 g = 50 g.",
+  },
+  {
+    label: '20', points: 1, format: 'single', key: 'c',
+    prompt: "For Questions 20 to 21. Refer to\n\nFigure 20. It shows the results of a study to determine the effect of soil air spaces on plant growth. Use these data to answer the following questions.\n\n![2025 semifinal, question 20, exhibit 07-1](/mocks/semifinals/25-07-1.webp)\n\nFigure 20. Study results in determining the effect of soil air spaces on plant growth.\n\nThe BEST conclusion from the data in\n\nFigure 20 is that the plant:",
+    choices: ["Grows best without air in the soil.", "Grows fastest in 5 to 10% air.", "Grows best in air levels above 15%.", "Does not respond differently to different levels of air in the soil.", "May grow to 24 grams in 40% air."],
+    explanation: "Growth rises and then plateaus near 15% soil air. The curve gives no reason to extrapolate a further linear increase.",
+  },
+  {
+    label: '21', points: 1, format: 'single', key: 'e',
+    prompt: "For Questions 20 to 21. Refer to\n\nFigure 20. It shows the results of a study to determine the effect of soil air spaces on plant growth. Use these data to answer the following questions.\n\n![2025 semifinal, question 21, exhibit 07-1](/mocks/semifinals/25-07-1.webp)\n\nFigure 20. Study results in determining the effect of soil air spaces on plant growth.\n\nThe BEST explanation for the shape of this growth response curve is:",
+    choices: ["The plant requires air in the soil for photosynthesis.", "The roots absorb more nitrogen (N2) in high levels of air.", "Most of the decrease in weight at low air levels is due to transpiration from the leaves.", "Increased soil air produces more root mass in the soil but does not affect the top stems and leaves.", "The roots require oxygen for respiration and growth."],
+    explanation: "Aerated soil supplies oxygen for root respiration, helping root cells meet their energy requirements.",
+  },
+  {
+    label: '21b', points: 1, format: 'multiple', key: 'be',
+    prompt: "![2025 semifinal, question 21b, exhibit 08-1](/mocks/semifinals/25-08-1.webp)\n\nFigure 22. Graphs A and B from C. Casado, et. al. (2020). Adapted from Y. Xiao, et. al. (2017) Refer to the graphs in\n\nFigure 22 to answer the following question by selecting all of the options that are true. Graph A was taken from one patient infected with HIV. Graph B was taken from another patient also infected with HIV.",
+    choices: ["The individual in Graph A likely has Acquired Immune Deficiency Syndrome (AIDS).", "In Graph B, the line with squares represents the CD4+ T cell count.", "Starting at approximately week 12 in Graph B, the graph is consistent with the start of a combined antiretroviral therapy.", "The right half of Graph B is consistent with acute HIV infection.", "The individual in Graph A carries little to no risk of HIV transmission to others."],
+    explanation: "In B, the squares show the progressive decline in CD4 cells. The early viral peak and fall can occur without treatment. A shows prolonged very low plasma viremia, consistent with much lower transmission risk. The plot alone cannot establish zero risk.",
+  },
+  {
+    label: '22', points: 1, format: 'single', key: 'a',
+    prompt: "![2025 semifinal, question 22, exhibit 09-1](/mocks/semifinals/25-09-1.webp)\n\nFigure 23. Clinical characteristics and HIV-1 reservoir quantification. Graph F. ultrasensitive plasma viral load and Graph G: cell associated RNA (caHIV-1-RNA). Open symbols indicate undetectable values. Light grey bands are the interquartile range from standard HIV-1-infected individuals under treatment\n\nSource: https://www.nature.com/articles/s41598-020-58696-y/figures/1. The shape symbols in these graphs represent three patients (termed “elite controllers”) who have been infected with HIV for over ten years and have never undergone any form of antiretroviral treatment. The gray band represents the interquartile range of measured values from HIV infected individuals who are receiving antiretroviral treatment. Which of the following MOST likely explains what is unique about the three patients?",
+    choices: ["A nonsense mutation in the gene encoding the CCR5 coreceptor on the surface of CD4+ T cells.", "The random formation of B cells specific for HIV through VDJ recombination.", "A mutation in a subset of hematopoietic stem cells to increase susceptibility to HIV.", "Regular administration of CAR T-cell immunotherapy.", "Administration of an experimental live attenuated vaccine for HIV prior to infection."],
+    unscored: true,
+    explanation: "Reduced CCR5 function is the most plausible entry-related mechanism offered. The plots measure viral levels and cannot establish a CCR5 genotype or explain elite control on their own.",
+  },
+  {
+    label: '23', points: 1, format: 'single', key: 'd',
+    prompt: "A biology student produces Graph A and Graph B to represent two different characteristics of blood vessels, but the y-axes have been erased. Pick the option that accurately labels the y-axis for each of the two graphs.\n\n![2025 semifinal, question 23, exhibit 10-1](/mocks/semifinals/25-10-1.webp)\n\nFigure 24. Graphs A and B. Image\n\nSource: Campbell Biology Year of publication: 2016 Chapter 42 (~pg. 928)",
+    choices: ["Graph A: Velocity of blood flow, Graph B: Average blood pressure.", "Graph A: Average blood pressure, Graph B: Vessel diameter.", "Graph A: Velocity of blood flow; Graph B: Vessel diameter.", "Graph A: Total cross-sectional area; Graph B: Velocity of blood flow.", "Graph A: Average blood pressure, Graph B: Velocity of blood flow."],
+    explanation: "Capillaries have the greatest combined cross-sectional area. At a given flow rate, velocity is smallest where total area is greatest.",
+  },
+  {
+    label: '24', points: 1, format: 'single', key: 'e',
+    prompt: "A researcher is studying neuron damage using in-vitro two-neuron system, where Neuron A synapses directly onto the cell body of Neuron B and is induced to release neurotransmitters, which then activate Neuron B that has sustained an injury. Neuron B is observed via Na+ and K+ imaging to generate no action potential. Which of the following is a likely site of injury for Neuron B? I: Myelin sheath II: Tip of axon in Neuron B (farthest from cell body) III: Dendrites IV: Axosomatic synapse V: Axon Hillock",
+    choices: ["I, II, and III.", "I, IV, and V.", "II, IV, and V.", "III and IV.", "IV and V."],
+    explanation: "The input reaches the soma directly. Failure at that synapse or at the spike initiation zone could prevent a spike from starting.",
+  },
+  {
+    label: '25', points: 1, format: 'single', key: 'e',
+    prompt: "A young relative of yours has never had much energy. He goes to a doctor and is sent to the hospital for tests. They discover his mitochondria can use only fatty acids and amino acids for respiration, and his cells produce more lactate than normal. Of the following, which is the BEST explanation of his condition?",
+    choices: ["His cells cannot move NADH from glycolysis into the mitochondria.", "His cells contain something that inhibits oxygen use in his mitochondria.", "His cells lack the enzyme in glycolysis that forms pyruvate.", "His cells have a defective electron transport chain, so glucose goes to lactate instead of to acetyl CoA.", "His mitochondria lack the transport protein that moves pyruvate across the outer mitochondrial membrane."],
+    unscored: true,
+    explanation: "The pattern points to impaired mitochondrial pyruvate entry. E is the closest choice, but the mitochondrial pyruvate carrier is in the inner membrane. The printed option says outer.",
+  },
+  {
+    label: '26', points: 1, format: 'single', key: 'c',
+    prompt: "The toxin of Vibrio cholerae causes profuse diarrhea because it:",
+    choices: ["Binds with adenyl cyclase and triggers the formation of cAMP.", "Decreases the cytosolic concentration of calcium ions, which makes the cells hypotonic to the intestinal cells.", "Modifies a G protein involved in regulating salt and water secretion.", "Modifies calmodulin and activates a cascade of protein kinases.", "Signals inositol triphosphate to become a second messenger for the release of calcium."],
+    explanation: "Altered G protein signaling keeps cyclic AMP high. Salt secretion increases and water follows by osmosis.",
+  },
+  {
+    label: '27', points: 1, format: 'single', key: 'c',
+    prompt: "Three babies were recently mixed up in a hospital. After consideration of the data below, which of the following represents the correct baby / parent combinations?\n\n![2025 semifinal, question 27, exhibit 11-1](/mocks/semifinals/25-11-1.webp)",
+    choices: ["I-1, III-3, II-2.", "I-3, II-1, III-2.", "I-2, II-3, III-1.", "I-2, II-1, III-3.", "I-3, II-2, III-1."],
+    explanation: "Couple I cannot produce B or AB. Couple III has an O parent and cannot produce AB. This leaves I–2, II–3, III–1.",
+  },
+  {
+    label: '28', points: 1, format: 'single', key: 'c',
+    prompt: "A peptide has the sequence NH2-phe-pro-lys-gly-phe-pro-COOH. What is the sequence in DNA that codes for this peptide?\n\n![2025 semifinal, question 28, exhibit 12-1](/mocks/semifinals/25-12-1.webp)\n\nFigure 29. Codon chart.\n\nSource: Khan Academy.",
+    choices: ["3' UUU-CCC-AAA-GGG-UUU-CCC.", "3' AUG-AAA-GGG-TTT-CCC-AAA-GGG.", "3' AAA-GGG-TTT-CCC-AAA-GGG.", "5' GGG-AAA-TTT-AAA-CCC-ACT-GGG.", "5' ACT-TAC-CAT-AAA-CAT-TAC-UGA."],
+    explanation: "Read C as the DNA template from 3′ to 5′. The complementary RNA reads UUU CCC AAA GGG UUU CCC, matching all six residues.",
+  },
+  {
+    label: '29', points: 1, format: 'single', key: 'd',
+    prompt: "Progressive multifocal leukoencephalopathy is a fatal demyelinating disease that affects the brain and spinal cord and is caused by polyomavirus JC. Which of the following cells does JC target?",
+    choices: ["Astrocytes.", "Ependymal cells.", "Microglia.", "Oligodendrocytes.", "Schwann cells."],
+    explanation: "The key clue is loss of central nervous system myelin. Oligodendrocytes make it, whereas Schwann cells make peripheral myelin.",
+  },
+  {
+    label: '30', points: 1, format: 'single', key: 'b',
+    prompt: "Which of the following pairings INCORRECTLY matches the embryonic brain region with a brain structure it gives rise to?",
+    choices: ["Diencephalon: Thalamus.", "Mesencephalon: Pons.", "Metencephalon: Cerebellum.", "Myelencephalon: Medulla oblongata.", "Telencephalon: Cerebrum."],
+    explanation: "The pons and cerebellum arise from the metencephalon. The mesencephalon gives rise to the midbrain.",
+  },
+  {
+    label: '31', points: 1, format: 'single', key: 'a',
+    prompt: "Fish living in a freshwater environment have a higher internal ion concentration than the water around them. Since the gills of fish are permeable to both ions and water (the gills are also a primary site of ion regulation), maintaining appropriate ion and water balance is a constant battle for these fish. Which of the following would be TRUE of water and ion flux in a freshwater fish?",
+    choices: ["Ions passively leave the fish via the gills.", "Ions passively enter the fish via the gills.", "Water passively leaves the fish via the gills.", "Little water is excreted in urine.", "Ions are actively excreted by the gills."],
+    explanation: "Dissolved ions diffuse outward down their concentration gradient while water enters. Active ion uptake and dilute urine compensate.",
+  },
+  {
+    label: '32', points: 1, format: 'single', key: 'e',
+    prompt: "As oxygen moves from the air through to the blood of mammals its partial pressure decreases. Which of the following phenomena correctly describes the reasoning for this pattern?",
+    choices: ["Carbon dioxide concentration drives respiratory frequency.", "Oxygen transport into the mitochondria depends on diffusion.", "Convection drives oxygen flow across the tissue of the alveoli.", "Blood flow in the blood vessels is unidirectional.", "Oxygen transport though mammalian tissues result from alternating convection and diffusion."],
+    explanation: "Ventilation and circulation carry oxygen in bulk. Transfer across the alveolar and tissue barriers requires diffusion down a partial pressure gradient.",
+  },
+  {
+    label: '33', points: 1, format: 'single', key: 'b',
+    prompt: "Which of the following is NOT TRUE about nephrons?",
+    choices: ["The afferent arteriole is wider in diameter than the efferent arteriole.", "Dilating the efferent arteriole increases the glomerular filtration rate (GFR).", "Diabetes can damage nephrons over time, leading to proteinuria.", "Lost nephrons cannot be regenerated, so the remaining nephrons increase their GFR to compensate.", "Juxtamedullary nephrons have longer loops of Henle that extend deep into the medulla."],
+    explanation: "Dilating the efferent arteriole lets blood leave more easily, lowering glomerular capillary pressure and tending to reduce filtration.",
+  },
+  {
+    label: '34', points: 1, format: 'single', key: 'e',
+    prompt: "Which of the following is TRUE about brain imaging techniques?",
+    choices: ["CT scans, which use X rays to visualize the brain, provide more detailed information about brain activity than fMRI scans, which track blood oxygenation levels.", "People with pacemakers are not able to use MRI scans, which utilize strong magnetic fields.", "PET scans, which detects radioactive tracers in the blood, provide information about the structure of the brain.", "An EKG involves placing small electrodes on the scalp that can record the brain’s electrical activity.", "fMRI measures the large changes in blood flow that occur with brain activity."],
+    unscored: true,
+    explanation: "E is closest because functional MRI tracks a hemodynamic response. Standard BOLD imaging measures changes in blood oxygenation indirectly. The absolute statement about pacemakers is also unreliable.",
+  },
+  {
+    label: '35', points: 1, format: 'single', key: 'd',
+    prompt: "Which of the following will INCREASE conduction speed along an axon?",
+    choices: ["Lower axon temperature.", "Higher axon length.", "Lower dendrite number.", "Larger axon diameter.", "Slower axon ion channel kinetics."],
+    explanation: "A wider axon has lower internal resistance to longitudinal current, allowing adjacent regions to reach threshold sooner.",
+  },
+  {
+    label: '36', points: 1, format: 'single', key: 'e',
+    prompt: "The search Ethology patterns of an animal looking for food, shelter, or a mate are represented in\n\nFigure 37 below.\n\n- A represents an undirected search,\n\n- B represents a search along a straight line,\n\n- C represents a circular or spiral search,\n\n- D represents another type of search along a straight line.\n\n![2025 semifinal, question 36, exhibit 14-1](/mocks/semifinals/25-14-1.webp)\n\nFigure 37. Sample ethology patterns.\n\nSource: Unknown. Accordingly, which of the following search patterns would be appropriate strategies for situations that require searching over a large area?",
+    choices: ["Only A.", "Only C.", "B and C.", "A and D.", "B and D."],
+    explanation: "Both B and D systematically cover new ground along straight segments. Random walks often revisit the same area.",
+  },
+  {
+    label: '37', points: 1, format: 'single', key: 'c',
+    prompt: "Use the following information to answer question 37. When a female cat comes into heat, she urinates more frequently and in a large number of places. Male cats from the neighborhood congregate near urine deposits and fight with each other.\n\nWhich of the following is a behavioral pattern that results from a proximate cause?",
+    choices: ["A cat kills a mouse to obtain food.", "A male sheep fights with another male because it helps it to improve its social position and find a mate.", "A female bird lays its eggs because the amount of daylight is decreasing slightly each day.", "A goose squats and freezes motionless because that helps it to escape a predator.", "A cockroach runs into a crack in the wall and avoids being stepped on."],
+    explanation: "A change in day length is an environmental cue that triggers behavior. The other choices primarily describe benefits.",
+  },
+  {
+    label: '38', points: 1, format: 'single', key: 'd',
+    prompt: "When a bag of potato chips is moved in the kitchen, a pet dog comes running. This usually results in the dog getting a potato chip. Which of the following is (are) involved here?",
+    choices: ["Fixed action patterns.", "Classical conditioning.", "Operant conditioning.", "Both B and C.", "A, B, and C."],
+    explanation: "The sound predicts food through classical conditioning. Giving a chip after the dog approaches also reinforces the behavior.",
+  },
+  {
+    label: '39', points: 1, format: 'single', key: 'b',
+    prompt: "A fitness landscape for a species with a relatively quick generation time living under relatively stable selective pressure for some period of time is MOST likely to be characterized by:",
+    choices: ["Most Members Of The Population Clustered Around The Global Optimum.", "Clusters Of Individuals Around One Or More Local Optimum(A).", "Clusters Of Individuals Around One Or More Local Minimum(A).", "Most Members Of The Population Clustered Around The Global Minimum.", "A Relatively Homogeneous Distribution Of Individuals Across The Fitness Landscape."],
+    explanation: "Selection favors variants with higher fitness than nearby alternatives. Crossing a fitness valley to reach a global maximum is not guaranteed.",
+  },
+  {
+    label: '40', points: 1, format: 'single', key: 'e',
+    prompt: "From the descriptions below, place in the order that most logically illustrates a sequence of meiosis? 1. Formation of four new nuclei, each with half the chromosomes present in the parental nucleus. 2. Alignment of tetrads at the metaphase plate. 3. Separation of sister chromatids. 4. Separation of the homologs; no uncoupling of the centromere. 5. Synapsis; chromosomes moving to the middle of the cell in pairs.",
+    choices: ["1, 2, 3, 4, 5.", "5, 4, 2, 1, 3.", "5, 3, 2, 4, 1.", "4, 5, 2, 1, 3.", "5, 2, 4, 3, 1."],
+    explanation: "Homologs pair and align, then separate in meiosis I. Sister chromatids separate in meiosis II before four haploid nuclei form.",
+  },
+  {
+    label: '41', points: 1, format: 'single', key: 'a',
+    prompt: "In cattle, roan coat color (mixed red and white hairs) occurs in the heterozygous (Rr) offspring of red (RR) and white (rr) homozygotes. When two roan cattle are crossed, the phenotypes of the progeny are found to be in the ratio of 1 red:2 roan:1 white. Which of the following crosses could produce the highest percentage of roan cattle?",
+    choices: ["Red x white.", "Roan x roan.", "White x roan.", "Red x roan.", "All above crosses would give the same percentage of roan."],
+    explanation: "Every offspring of RR × rr receives one of each allele and is roan.",
+  },
+  {
+    label: '42', points: 1, format: 'single', key: 'c',
+    prompt: "Use the information given here to answer the following question. Feather color in budgies is determined by two different genes that affect the pigmentation of the outer feather and its core. Y_B_ is green; yyB_ is blue; Y_bb is yellow; and yybb is white. A 9 purple to 7 white phenotype in sweet peas in the F2 generation is MOST likely due to:",
+    choices: ["Linkage.", "Trisomy 21.", "Epistasis.", "Crossing over.", "Pleiotropy."],
+    explanation: "A 9 to 7 ratio indicates that both loci need a dominant allele for pigmentation. The remaining three genotype classes share one phenotype.",
+  },
+  {
+    label: '43', points: 1, format: 'single', key: 'a',
+    prompt: "During a study session about evolution, one of your fellow students remarks, \"The giraffe stretched its neck while reaching for higher leaves; its offspring inherited longer necks as a result.\" Which statement MOST accurately corrects the student's misconception?",
+    choices: ["Characteristics acquired during an organism's life are not passed on through genes.", "Spontaneous mutations can result in the appearance of new traits.", "Only favorable adaptations have survival value.", "Disuse of an organ may lead to its eventual disappearance.", "Overproduction of offspring leads to a struggle for survival."],
+    explanation: "Neck stretching changes the individual. The account gives no mechanism for changing the inherited DNA of its offspring.",
+  },
+  {
+    label: '44', points: 1, format: 'single', key: 'c',
+    prompt: "In Duchenne muscular dystrophy, the inborn error of metabolism is apparently:",
+    choices: ["Excessive production of dystrophin due to loss of the regulatory sequence that stops transcription.", "Inability to produce dystrophin due to mutations in the regulatory sequence that turns on the gene coding for its synthesis.", "Deletions in the gene coding for dystrophin.", "Absence of one of the enzymes needed in dystrophin synthesis.", "The production of an enzyme that degrades dystrophin as it is being produced."],
+    explanation: "Deletions in the dystrophin gene are a common cause of Duchenne muscular dystrophy. Other disruptive variants can cause it too.",
+  },
+  {
+    label: '45', points: 1, format: 'single', key: 'c',
+    prompt: "The symptoms of a certain inherited disorder in humans include respiratory problems and, in males, sterility. Which of the following is a reasonable hypothesis for the molecular basis of this disorder?",
+    choices: ["A defective enzyme in the mitochondria.", "Defective actin molecules in cellular microfilaments.", "Defective dynein molecules in cilia and flagella.", "Abnormal hydrolytic enzymes in the lysosomes.", "A defective secretory protein."],
+    explanation: "Motile respiratory cilia and sperm flagella both depend on axonemal dynein for bending.",
+  },
+  {
+    label: '46', points: 1, format: 'single', key: 'c',
+    prompt: "In a large population of rabbits, the frequency of a recessive allele that causes a coat color variation is 0.1. If the population suddenly experiences a bottleneck, reducing its size to a small, isolated group, what is the most likely consequence for this allele?",
+    choices: ["The frequency of the recessive allele will increase due to natural selection.", "The recessive allele will be lost due to a lack of heterozygotes.", "The frequency of the recessive allele will be determined largely by genetic drift.", "The frequency of the recessive allele will remain constant.", "The recessive allele will become dominant due to changes in mating patterns."],
+    explanation: "A bottleneck samples only a small subset of the gene pool. Chance can raise, lower or remove the allele.",
+  },
+  {
+    label: '47', points: 1, format: 'single', key: 'c',
+    prompt: "A species of flowering plant exhibits a wide range of flower colors due to incomplete dominance of a single gene. Over time, different pollinators show preferences for specific colors. Which of the following would BEST explain an increase in the frequency of extreme phenotypes, such as very dark or very light flowers, compared to intermediate ones?",
+    choices: ["Directional selection.", "Stabilizing selection.", "Disruptive selection.", "Genetic drift.", "Bottleneck effect."],
+    explanation: "Disruptive selection favors both extremes relative to intermediate phenotypes.",
+  },
+  {
+    label: '48', points: 1, format: 'single', key: 'b',
+    prompt: "In a population undergoing negative frequency-dependent selection, which of the following is likely to happen to a rare advantageous allele?",
+    choices: ["The allele frequency will increase rapidly until it becomes fixed.", "The allele frequency will fluctuate depending on the fitness of the genotype.", "The allele frequency will remain low due to genetic drift.", "The allele will be lost because its rarity provides no advantage.", "The allele frequency will be equal to that of the most common allele."],
+    explanation: "An advantage while rare diminishes as frequency rises. This can maintain variation or lead to fluctuations without fixation.",
+  },
+  {
+    label: '49', points: 1, format: 'single', key: 'd',
+    prompt: "An isolated population of finches has two alleles at a locus controlling beak size, A and a. Due to a change in the environment, individuals with the heterozygous genotype (Aa) now have the highest fitness compared to both homozygous genotypes (AA and aa). Over several generations, it is observed that the frequency of the A allele decreases while the frequency of the a allele increases. The total population size remains stable throughout this period. Which of the following factors could NOT explain the observed change in allele frequencies?",
+    choices: ["Genetic drift influencing allele frequencies despite heterozygous advantage.", "Differential migration leading to an increase in the number of aa individuals entering the population.", "Selection against homozygous genotypes due to environmental pressures.", "Non-random mating causing an excess of homozygous individuals.", "Mutation leading to a higher rate of conversion from A to a."],
+    unscored: true,
+    explanation: "Nonrandom mating alone changes genotype frequencies without necessarily changing allele frequencies. The stem also specifies isolation, which conflicts with the migration option. Discuss both interpretations.",
+  },
+  {
+    label: '50', points: 1, format: 'single', key: 'c',
+    prompt: "RNA-guided nucleases (RGNs) can target plasmids and chromosomal sequences in bacteria and have antimicrobial effects on them. There is promise for RGNs to be used as therapeutics against antibiotic-resistant bacteria. A study of bacteriophage-delivered RGNs (symbolized as φRGNs) was interested in testing the efficacy of these φRGNs in E. coli. See the findings shown below.\n\n![2025 semifinal, question 50, exhibit 19-1](/mocks/semifinals/25-19-1.webp)\n\nFigure 51. RGN constructs delivered by bacteriophage particles (φRGN) exhibit efficient and specific antimicrobial effects against strains harboring plasmid or chromosomal target sequences. Given that EMG2 is a strain of E. coli and pNDM-1 and pSHV-18 are two plasmids containing the blaNDM-1 and the blaSHV-18 genes, respectively, what can you conclude about the effects of these φRGNs on different strains of E. coli?",
+    choices: ["φRGNndm-1/shv-18 is more effective at killing E. coli than φRGNshv-18.", "Wild-type E. coli are not insignificantly affected by φRGNs targeting the blaNDM-1 and the blaSHV-18 genes.", "Only E. coli containing the gene that an φRGN is targeting are killed by the introduction of that φRGN.", "φRGNndm-1 is more effective at killing E. coli than φRGNshv-18.", "The effect of φRGNndm-1 on EMG2 pNDM-1 is equivalent to the effect of a bacteriostatic antibiotic on a susceptible strain of E.coli."],
+    explanation: "Compare each plotted strain with its control. The strong reduction tracks the presence of the corresponding target. A lower count alone cannot establish a general potency ranking.",
+  },
+  {
+    label: '51', points: 1, format: 'single', key: 'd',
+    prompt: "Field observation suggests that populations of a particular species of herbivorous mammal undergo cyclic fluctuations in density at 3- to 5-year intervals. Which of the following represent(a) plausible explanation(s) of these cycles?",
+    choices: ["Periodic crowding affects the endocrine system, resulting in increased aggressiveness.", "Increases in population density lead to increased rates of predation.", "Increases in rates of herbivory lead to changes in the nutritive value of plants utilized as food.", "All above are plausible explanations of population cycling.", "Only B and C are plausible explanations of cycling in this population."],
+    explanation: "Crowding, delayed predator responses and changing food quality can all contribute to density-dependent cycles.",
+  },
+  {
+    label: '52', points: 1, format: 'single', key: 'a',
+    prompt: "During a study session about evolution, one of your fellow students remarks, \"The giraffe stretched its neck while reaching for higher leaves; its offspring inherited longer necks as a result.\" Which statement MOST accurately corrects the student's misconception?",
+    choices: ["Characteristics acquired during an organism's life are not passed on through genes.", "Spontaneous mutations can result in the appearance of new traits.", "Only favorable adaptations have survival value.", "Disuse of an organ may lead to its eventual disappearance.", "Overproduction of offspring leads to a struggle for survival."],
+    explanation: "This repeats the inheritance question in the printed exam. Stretching an individual’s neck does not by itself change the alleles its offspring inherit.",
+  },
+  {
+    label: '53', points: 1, format: 'single', key: 'c',
+    prompt: "In a hypothetical environment, fish called pike-cichlids are visual predators of algae-eating fish. If a population of algae eaters experiences predation pressure from pike-cichlids, which of the following should NOT be observed in the algae-eater population over the course of many generations?",
+    choices: ["Coloration of the algae eaters may become drab.", "The algae eaters may become nocturnal (active only at night).", "Female algae eaters may become larger, bearing broods composed of more, and larger, young.", "The algae eaters may become sexually mature at smaller overall body sizes.", "The algae eaters may become faster swimmers."],
+    explanation: "With high predation risk, earlier reproduction can improve fitness. Delaying reproduction to grow larger is the least consistent response among these choices.",
+  },
+  {
+    label: '54', points: 1, format: 'single', key: 'e',
+    prompt: "Use the following information to answer question 54. You are studying three populations of birds. Population 1 has ten birds, of which one is brown (a recessive trait) rather than red. Population 2 has 100 birds whose population has, ten birds that are brown. Population 3 has 30 birds with three that are brown. Use the following options to answer the questions:\n\nWhich population is most likely to be subject to the bottleneck effect?",
+    choices: ["Population 1.", "Population 3.", "Population 2.", "They are all the same.", "It is impossible to tell from the information given."],
+    unscored: true,
+    explanation: "Current population size does not tell us which population underwent a sharp reduction. Population 1 would show the strongest drift at its present size.",
+  },
+  {
+    label: '55', points: 1, format: 'single', key: 'c',
+    prompt: "In a large, sexually reproducing population, the frequency of an allele changes from 60% to 20%. From this change, one can MOST logically assume that, in this environment,",
+    choices: ["The allele is linked to a detrimental allele.", "The allele mutates readily.", "The allele reduces fitness.", "Random processes have changed allelic frequencies.", "There is no sexual selection."],
+    explanation: "A large decline in a large population is consistent with selection against the allele. The change alone does not identify the cause uniquely.",
+  },
+  {
+    label: '56', points: 1, format: 'single', key: 'c',
+    prompt: "Which of the following would be MOST likely to exhibit uniform dispersion?",
+    choices: ["Cattails, which grow primarily at edges of lakes and streams.", "Dwarf mistletoes, which parasitize particular species of forest trees.", "Red squirrels, which hide food and actively defend territories.", "Lake trout, which seek out deep water.", "Tassel-eared squirrels, which are nonterritorial."],
+    explanation: "Territorial defense keeps neighboring individuals apart and tends to produce regular spacing.",
+  },
+  {
+    label: '57', points: 1, format: 'single', key: '',
+    prompt: "The table below lists the number of pairwise differences between DNA sequences from Influenza viruses found at a pig farm. Which of the following dendrograms (trees) explains the evolution of these viruses BEST?\n\n![2025 semifinal, question 57, exhibit 21-1](/mocks/semifinals/25-21-1.webp)",
+    choices: ["A dendrogram that clusters viruses based solely on their discovery date, ignoring genetic differences.", "A dendrogram where viruses with the highest pairwise differences are grouped together first, forming an incorrect evolutionary tree.", "A dendrogram that groups B3 and B4 together, C1 and C2 together, and then clusters them based on increasing genetic distance, with A1 as the most distantly related virus.", "A dendrogram that places all viruses in a single branch without distinguishing evolutionary relationships.", "A dendrogram that randomly clusters viruses without considering pairwise differences, leading to an inconsistent evolutionary model."],
+    unscored: true,
+    explanation: "The smallest distance is 8 between B4 and C1. Choice C pairs B4 with B3 instead. The last row also says C4 where the column says C2. No offered tree fits the table.",
+  },
+  {
+    label: '58', points: 1, format: 'single', key: 'a',
+    prompt: "For questions 58 and 59, use the phylogenetic tree. Below is a proposed phylogeny for major clades of the animal kingdom, with several of the lineages labeled (A-E). Responses may be used once, more than once, or not at all.\n\n![2025 semifinal, question 58, exhibit 22-1](/mocks/semifinals/25-22-1.webp)\n\nFigure 59. Proposed phylogeny for major clades of the animal kingdom.\n\nWhich clade is known to possess cells that are similar in form and function to free-living protists thought to resemble the common ancestor of all animals?",
+    choices: ["A.", "B.", "C.", "D.", "E."],
+    explanation: "A is the sponge lineage. Choanocytes resemble choanoflagellates in their collar and flagellum.",
+  },
+  {
+    label: '59', points: 1, format: 'single', key: 'b',
+    prompt: "For questions 58 and 59, use the phylogenetic tree. Below is a proposed phylogeny for major clades of the animal kingdom, with several of the lineages labeled (A-E). Responses may be used once, more than once, or not at all.\n\n![2025 semifinal, question 59, exhibit 22-1](/mocks/semifinals/25-22-1.webp)\n\nFigure 59. Proposed phylogeny for major clades of the animal kingdom.\n\nWhich is the diploblastic clade?",
+    choices: ["A.", "B.", "C.", "D.", "E."],
+    explanation: "B represents the radiate animals in this tree. Cnidarians have an ectoderm and an endoderm.",
+  },
+  {
+    label: '60', points: 2, format: 'true-false', key: 'd',
+    prompt: "Transposons can be advantageous or deleterious to the cell. For each of the following cases, indicate if the statement is True or False that transposons are advantageous.",
+    choices: ["A transposon that inserts 25 base pairs upstream of the start site of a gene involved in central metabolism is unlikely to impact the cell as the coding region of the protein is intact.", "A transposon that inserts 50 base pairs downstream of the stop site of a bacterial gene involved in central metabolism will not impact the cell as no genes are affected.", "A transposon that inserts 8 base pairs upstream of a gene encoding a tRNA is likely to harm the cell due to disruption of the ribosome binding site of the gene.", "If a transposon inserts into a site that activates the expression of a drug resistance gene in a diploid obligate intracellular parasite, this insertion is not likely to be seen in abundance after thousands of generations unless the organism has been chronically treated with this drug."],
+    explanation: "Insertions outside coding regions can alter regulation. A tRNA is never translated, so it needs no ribosome binding site. The final statement assumes an advantage depends on the environment.",
+  },
+  {
+    label: '61', points: 2, format: 'true-false', key: 'ad',
+    prompt: "Chloramphenicol (CHL) is a widely available antibiotic that inhibits the 70S ribosome by binding to its peptidyl transferase center. Scientists previously thought that CHL bound indiscriminately to the ribosome, but have recently discovered that CHL exhibits context-specificity in its binding. Specifically, the identity of the second-to-last amino acid in the peptide chain within the ribosomal P site influences whether or not CHL will bind and lead to ribosomal stalling. In the X-ray crystallography electron density map below, researchers incubated 70S ribosomes with CHL (shown in yellow and to the left), an ACCA tRNA mimic that binds to the A site (shown in red), and a tripeptidyl tRNA analog that binds to the P site (ACCA-Ile-Ala-Met, shown in blue). Note that the ACCA tRNA mimic does not have an amino acid attached to it and is simply used for increasing the occupancy of the P site to allow for ACCA-Ile-Ala-Met binding.\n\n![2025 semifinal, question 61, exhibit 24-1](/mocks/semifinals/25-24-1.webp)\n\nFigure 62. X-ray crystallography electron density map.Credits: Syroegin et al. Based on the information above, indicate whether the following are TRUE or FALSE:",
+    choices: ["If the tripeptidyl analog was changed to ACCA-Ile-Thr-Met, binding of CHL could increase due to favorable interactions between threonine’s side chain and an electronegative atom of CHL.", "Changing the tripeptidyl analog to ACCA-Ile-Phe-Met may increase ribosome stalling due to phenylalanine’s bulky side chain.", "Due to its requirement for specific amino acids in the second-to-last position of the growing peptide in the P site, CHL displays characteristics of an uncompetitive inhibitor.", "Binding of CHL inhibits the transpeptidation reaction that typically occurs between the ribosomal A and P sites."],
+    unscored: true,
+    explanation: "Threonine can favor binding, whereas a bulky phenylalanine can clash. Peptidyl transfer is blocked. Context dependence alone does not establish strictly uncompetitive kinetics, so C is debatable.",
+  },
+  {
+    label: '62', points: 2, format: 'true-false', key: 'ac',
+    prompt: "![2025 semifinal, question 62, exhibit 25-1](/mocks/semifinals/25-25-1.webp)\n\nFigure 63. Stimulation of a neuron. You stimulated a neuron with two electric impulses with the same voltage within 5 milliseconds of each other. You recorded the membrane potential of the neuron, and your recording looked as the picture above. Answer the following statements with T/ F:",
+    choices: ["At #1, both gated Na+ and K+ channels are closed.", "At #2, gated Na+ channels are closed. Gated K+ channels open and K+ flows into the cells, raising the membrane potential.", "At #3, most gated Na+ channels are closed. Gated K+ channels open and K+ flows out of the cells, repolarizing the membrane potential.", "The dip in membrane potential at ~3 milliseconds is due to Na+ efflux from the cell."],
+    explanation: "At rest the voltage-gated channels are closed. Sodium entry drives the rise. Inactivation of sodium channels and potassium exit drive the fall and undershoot.",
+  },
+  {
+    label: '63', points: 2, format: 'true-false', key: 'c',
+    prompt: "A researcher is attempting to express the human protein, MUC1, in the Gram-positive Bacterium Bacillus subtilis. This protein is normally found in mucosal linings. When cloning the gene into B. subtilis, the researcher added a C-terminal FLAG-tag and attempted to detect the protein in media supernatant by Western blot using an anti-FLAG antibody. Amylase is a protein normally secreted by B. subtilis. GFP-FLAG is a purified tagged protein that the research found in the freezer. Which of the following statements are true?\n\n![2025 semifinal, question 63, exhibit 26-1](/mocks/semifinals/25-26-1.webp)",
+    choices: ["Adding the FLAG tag causes the normal signal peptide sequence to no longer act as a signal peptide, causing the protein to fail to be targeted for secretion.", "Removal of the signal peptide will result in no production of the desired protein.", "The protein may have been produced and secreted correctly, but may be undetectable due to extracellular proteolysis.", "The Western blot may have failed to detect the protein because of an expired/inactive anti-FLAG antibody."],
+    explanation: "The positive control gives an anti-FLAG signal. A missing sample band can reflect loss of detectable protein. The blot alone cannot establish failed synthesis.",
+  },
+  {
+    label: '64', points: 2, format: 'true-false', key: 'c',
+    prompt: "Integral membrane proteins are synthesized on the rough ER and are classified based on their orientation and insertion in the ER membrane. These proteins have specific sequences and structural features, called topogenic sequences, that determine how they embed into the membrane. Integral membrane proteins can have one or more membrane-spanning segments and adopt different orientations with respect to the cytosol and ER lumen. Based on the different classes of ER membrane proteins, identify which statements are True regarding their insertion and orientation in the ER membrane and which statements are False regarding their insertion and orientation in the ER membrane ?",
+    choices: ["Type I membrane proteins have their N-terminus facing the cytosol and do not contain a cleavable signal sequence.", "Type II membrane proteins have a cleavable N-terminal signal sequence and an orientation with the N-terminus in the ER lumen.", "Type III membrane proteins have their N-terminus facing the ER lumen and do not have a cleavable signal sequence.", "Tail-anchored proteins are inserted into the ER membrane using an SRP (signal recognition particle) and require a cleavable N-terminal signal sequence."],
+    explanation: "Type III proteins have a lumenal N terminus with an internal signal anchor. Type II has the opposite orientation. Tail anchors emerge late in translation.",
+  },
+  {
+    label: '65', points: 2, format: 'true-false', key: 'abcd',
+    prompt: "Single cell gel electrophoresis (SCGE), also known as the comet assay, is a technique that detects DNA damage in single eukaryotic cells. It isolates single cells in an agarose suspension, lyses them, and electrophorese the lysed suspension–forming comet-like “tails” that can be visualized. The diagram below shows an SCGE performed on cells exposed to a toxin that causes single stranded breaks.\n\n![2025 semifinal, question 65, exhibit 27-1](/mocks/semifinals/25-27-1.webp)\n\nFigure 66. SCGE performed on cells exposed to a toxin",
+    choices: ["The DNA found in the tails in the diagram are fragments of cellular DNA.", "The length of the tail corresponds with the amount of DNA damage, with a longer tail indicating more damage.", "SCGE could be used to analyze damage associated with a dysfunctional base excision repair pathway.", "In the diagram above, the cathode was on the left of the gel, and the anode was on the right."],
+    explanation: "In this diagram the tails extend rightward toward the positive electrode. Greater migration is consistent with more breaks, including breaks left during incomplete repair.",
+  },
+  {
+    label: '66', points: 2, format: 'true-false', key: 'abcd',
+    prompt: "Shown is a map of a plasmid involved in the isolation and purification of a certain inserted protein of interest. Several of its components are labeled–the origin of replication (ori), ampicillin resistance gene (AmpR), neomycin/kanamycin resistance gene (NeoR/KanR), protein of interest (POI), Myc-tag (Myc), and His-tag (6xHis). Consider whether the following are possible reasons why each component is included in the plasmid.\n\n![2025 semifinal, question 66, exhibit 27-2](/mocks/semifinals/25-27-2.webp)\n\nFigure 67. Plasmid.",
+    choices: ["There exist antibodies very specific to the Myc tag that can be used to label the protein of interest in Western blots.", "The His-tag (at least six histidines added on to the end of a protein) helps to purify the protein when run through a nickel column.", "After transforming bacteria with our plasmid, ampicillin can be added to the liquid culture or the streaked plates to select for transformed bacteria.", "If we transfect eukaryotic cells with the plasmid, we can select for transfected cells using media containing genaticin, an analog of neomycin sulfate."],
+    explanation: "The four labels represent antibody recognition, affinity binding and two selectable markers. The marker interpretations assume expression in the relevant host.",
+  },
+  {
+    label: '67', points: 2, format: 'true-false', key: 'abc',
+    prompt: "Determine whether each of the statements regarding whether noncyclic photo phosphorylation are TRUE or FALSE.",
+    choices: ["Two different light-driven events are necessary if electrons are to be moved from H2O to NADP.", "There are a minimum of two different places in the overall noncyclic pathway where energized electrons are passed downhill via series of electron-carrier substances.", "Pigment molecules that trap light energy are bult into the thylakoid membranes.", "Some energy released during electron transport is used to hydrolyze ATP to ADP and inorganic phosphate"],
+    explanation: "Both photosystems absorb light. Electrons pass through carriers and the resulting gradient drives ATP synthesis. The final statement reverses that reaction.",
+  },
+  {
+    label: '68', points: 2, format: 'true-false', key: 'bd',
+    prompt: "If other plant leaves shade a mature Arabidopsis plant, which of the following responses is TRUE or FALSE.",
+    choices: ["Chloroplasts migrate to the walls of cells at the leaf surface, so that light can pass through more layers of leaf cells to maximize photosynthesis.", "It is characterized by upward growth at the apical meristem.", "Plant metabolism shifts to production of underground storage compounds.", "Plants flower early as a bet-hedging technique."],
+    explanation: "Neighbor shade promotes shoot elongation and can accelerate flowering. Under weak light chloroplasts tend to maximize light interception.",
+  },
+  {
+    label: '69', points: 2, format: 'true-false', key: 'bd',
+    prompt: "The transport of water and minerals in plants involves various pathways and specialized structures that facilitate movement from roots to shoots. Assess whether each of the following statements is true or false:",
+    choices: ["In the apoplastic route, water and solutes move through the cytosol and plasmodesmata of plant cells.", "The Casparian strip in the endodermis blocks the passive flow of water and minerals in the apoplast, ensuring that all substances entering the xylem have passed through a selectively permeable membrane.", "Root hairs play an important role in the absorption of water and minerals, as most absorption occurs in the mature sections of roots.", "The symplastic route allows water and minerals to move from cell to cell via plasmodesmata, requiring substances to cross a plasma membrane only once upon entering the plant."],
+    explanation: "The apoplast follows walls. The endodermal barrier requires membrane crossing. Plasmodesmata connect the symplast, and young root regions with root hairs are major absorption sites.",
+  },
+  {
+    label: '70', points: 2, format: 'true-false', key: 'bd',
+    prompt: "Plants use a variety of hormones to control growth, development, and responses to environmental stimuli. These hormones influence processes such as cell elongation, cell division, seed germination, dormancy, and responses to stress. Understanding the roles of different plant hormones is important in biology, as each hormone triggers specific responses that contribute to the plant's overall health and survival. Based on your knowledge of plant hormones, identify each of the following statements as TRUE or FALSE.",
+    choices: ["Auxin is primarily responsible for promoting seed dormancy in plants.", "Cytokinins stimulate cell division and differentiation and are known to promote axillary bud growth.", "Ethylene mediates responses such as leaf abscission and fruit ripening, which are part of the triple response.", "Gibberellins play a role in helping seeds break dormancy and use stored reserves."],
+    explanation: "Cytokinins support division and bud growth. Gibberellins help break dormancy. Ethylene affects ripening and abscission, but those events are separate from the seedling triple response.",
+  },
+  {
+    label: '71', points: 2, format: 'true-false', key: 'ac',
+    prompt: "Plants have evolved various responses to environmental stresses, allowing them to adapt and survive under challenging conditions. Different stresses, such as drought, flooding, and extreme temperatures, trigger unique responses that help maintain the plant's cellular integrity and function. The following statements describe some of these adaptive responses. Determine if each statement is TRUE or FALSE.",
+    choices: ["During drought conditions, plants increase ABA production to help reduce water loss by closing stomata.", "To survive flooding, plants produce heat-shock proteins to reduce protein denaturation.", "In response to high salt concentrations, plants avoid osmotic water loss by synthesizing solutes that they can tolerate at high concentrations.", "Exposure to cold temperatures leads plants to adjust membrane fluidity and produce antifreeze proteins to avoid osmotic water loss."],
+    explanation: "Drought promotes ABA-mediated closure and salt stress favors compatible solutes. Heat-shock proteins address heat stress, while antifreeze proteins mainly affect ice growth.",
+  },
+  {
+    label: '72', points: 2, format: 'true-false', key: 'b',
+    prompt: "![2025 semifinal, question 72, exhibit 30-1](/mocks/semifinals/25-30-1.webp)\n\nFigure 73. Credit: YI-JOU (ALISON) HUANG The graph above shows the levels of antibody produced during primary and secondary response against the same pathogen (antigen A). Indicate if each of the following statements is true or false:",
+    choices: ["The lag time between the initial infection and the production of antibody is due to the innate response slowing the infection process.", "The lag time between the initial infection and the production of antibody is due to clonal selection.", "A person who lacks the gene Activation Induced Deaminase (AID, responsible for isotype switching of immunoglobin in B cells), would likely be lacking IgM antibodies.", "The reason that antibodies produced during the secondary response are different than those produced during the primary response is due to isotype switching but not somatic hypermutation."],
+    explanation: "Expansion and differentiation of specific B cells take time. Loss of AID impairs class switching and somatic hypermutation, while IgM can still be made.",
+  },
+  {
+    label: '73', points: 2, format: 'true-false', key: 'bc',
+    prompt: "A grad student in the immunology lab harvested cells from two different organs from a healthy wildtype mouse. He stained both samples with two types of antibodies recognizing surface markers (CD4 and CD8) and analyzed the cells by flow cytometry. Unfortunately, the grad student forgot to label the samples. By analyzing the flow cytometry data plots below, what organs might they be?\n\n![2025 semifinal, question 73, exhibit 31-1](/mocks/semifinals/25-31-1.webp)\n\nFigure 74. CD4 and CD8.",
+    choices: ["The left plot could be lymph nodes.", "The left plot could be thymus.", "The right plot could be blood.", "The left plot could be spleen."],
+    explanation: "The large CD4 and CD8 double-positive population on the left is typical of developing thymocytes. The right plot contains predominantly single-positive or double-negative cells.",
+  },
+  {
+    label: '74', points: 2, format: 'true-false', key: 'bc',
+    prompt: "In an experiment using red blood cells to run in-vitro nuclear transport experiments, the researcher attempted to select an organism that would purify blood cells. Which of the following statements regarding choice of organism would work best for the experiment? True/False?",
+    choices: ["Fish would be a poor choice because red blood cells are not the most abundant cell type in fish blood.", "Fish and Frog blood cells would be better than mouse blood cells because they contain nuclei.", "Frog red blood cells would be a good choice as they are larger and easier to purify.", "Human red blood cells would be a good choice because they will not divide or synthesize new proteins, enabling more controlled studies."],
+    explanation: "Mature fish and frog erythrocytes retain nuclei. Mature mouse and human erythrocytes lose their nuclei and cannot report nuclear transport.",
+  },
+  {
+    label: '75', points: 2, format: 'true-false', key: 'abcd',
+    prompt: "Many diverse organisms are filter feeders. Indicate if each of the phyla below contain filter-feeders.",
+    choices: ["Annelida.", "Arthropoda.", "Cnidaria.", "Ctenophora."],
+    unscored: true,
+    explanation: "Under a broad definition of suspension feeding, examples include fan worms, barnacles, some corals and lobate comb jellies. A stricter definition of filtration may exclude some tentacular predators.",
+  },
+  {
+    label: '76', points: 2, format: 'true-false', key: 'abcd',
+    prompt: "Sponges are primarily marine invertebrates. They are sessile and bound to the seabed and are one of the most ancient members of the macrobenthos. Indicate whether each of the following statements is a TRUE or FALSE description of sponges.",
+    choices: ["Ameobycetes are pluripotent cells.", "Choanocytes engulf bacteria by phagocytosis.", "Several sponges are hermaphroditic.", "Sponges lack true tissues."],
+    explanation: "Archaeocytes are mobile cells with broad developmental potential. Choanocytes ingest food particles. Many sponges produce both kinds of gametes and lack conventional true tissues.",
+  },
+  {
+    label: '77', points: 2, format: 'true-false', key: 'abd',
+    prompt: "The immune system is a complex network of cells, tissues, and organs that serves to protect the body from infection and disease. It plays a crucial role in maintaining health and well-being. Indicate if the statements below are TRUE or FALSE description so the immune system.",
+    choices: ["The vertebrate body has all the genetic information needed to make antibodies.", "The cell-mediated immune response is the function of T lymphocytes.", "Several distinct kinds of antibodies may be made by one B lymphocyte.", "Plasma cells formed during the immune response produce circulating antibodies."],
+    unscored: true,
+    explanation: "One B-cell clone typically has a single antigen specificity, but a cell can express different antibody classes with that specificity. C depends on what counts as a different kind.",
+  },
+  {
+    label: '78', points: 2, format: 'true-false', key: 'abcd',
+    prompt: "Which of the statements below are True or False with respect to extending the bacterial operon model to developing eudicots?",
+    choices: ["Most control mechanisms involve activation of transcription rather than inhibition.", "Much of the mRNA transcript must be excised before translation.", "The DNA wound around the histone-protein core must be unraveled before transcription can take place.", "Some base sequences are repeated thousands of times to form highly repetitive DAB."],
+    unscored: true,
+    explanation: "This reading assumes the last word means DNA. Plants use positive regulation, RNA processing and local chromatin remodeling, and carry highly repeated sequences. These features need not apply to every transcript.",
+  },
+  {
+    label: '79', points: 2, format: 'true-false', key: 'abcd',
+    prompt: "The foramen ovale is a flaplike opening between the left and right atria in the heart that is present in all humans before it closes around 6 months to 1 year after birth. If the hole fails to close normally, the condition is called patent foramen ovale (PFO). Which of the following statements are TRUE or FALSE.",
+    choices: ["The foramen ovale allows blood to bypass the lungs before birth.", "The foramen ovale closes when a newborn takes its first breath.", "In fetal circulation, the pressure is greater in the right atrium compared to the left atrium.", "In adult circulation, the pressure is greater in the left atrium compared to the right atrium."],
+    explanation: "Fetal right atrial pressure favors flow toward the left atrium. After lung expansion, increased left atrial pressure closes the flap functionally. Anatomical fusion can take longer.",
+  },
+  {
+    label: '80', points: 2, format: 'true-false', key: 'b',
+    prompt: "Below are several statements regarding the functions of various parts of the nephron. For each statement, indicate whether it is TRUE or FALSE.",
+    choices: ["The proximal convoluted tubule (PCT) reabsorbs approximately 65% of the filtered sodium while actively secreting bicarbonate.", "The descending limb of the loop of Henle is highly permeable to water but relatively impermeable to solutes.", "The thick ascending limb of the loop of Henle is permeable to water and actively reabsorbs sodium, potassium, and chloride via the NKCC2 cotransporter.", "In the presence of antidiuretic hormone (ADH), the collecting duct becomes less [permeable to water]."],
+    unscored: true,
+    explanation: "The fourth statement ends at “less” in the source. The bracketed wording is inferred. ADH increases water permeability. The proximal tubule normally reclaims bicarbonate and the thick ascending limb has low water permeability.",
+  },
+  {
+    label: '81', points: 2, format: 'true-false', key: 'cd',
+    prompt: "We eat every day to ensure we have different nutrients for our body to function. We must obtain essential nutrients from food sources as our body is unable to produce them. Which of the following statements about essential nutrients for healthy humans are TRUE/FALSE?",
+    choices: ["Some amino acids are essential as we lack certain tRNAs.", "While vitamins improve our health, none are essential for sustaining life.", "No carbohydrates are essential, and they are easily interchangeable as energy sources.", "Certain fatty acids are required."],
+    unscored: true,
+    explanation: "Humans can synthesize glucose and need certain dietary fatty acids. The carbohydrate claim only makes sense for usable energy substrates, since different carbohydrates vary in digestibility.",
+  },
+  {
+    label: '82', points: 2, format: 'true-false', key: 'bcd',
+    prompt: "Kin selection theory falls under the umbrella of inclusive fitness. When considering the evolutionary development of specific traits, it suggests that not only the direct fitness of the individual needs to be considered, but also the fitness of other individuals in possession of that trait. Indicate TRUE or FALSE if Kin selection might be appropriately applied to each situation below.",
+    choices: ["Males fighting with unrelated males for access to mates.", "Ground squirrels vocally alerting members of their family group to the presence of a predator.", "Subordinate pack members helping to rear the offspring of the dominant pair in a wolf pack, without producing offspring of their own.", "The inability of the vast majority of the members of eusocial insect colonies to produce offspring."],
+    explanation: "Warning relatives, helping rear siblings and supporting reproductive kin can increase indirect fitness. Fighting unrelated rivals for mates primarily affects direct fitness.",
+  },
+  {
+    label: '83', points: 2, format: 'true-false', key: 'bc',
+    prompt: "A naked mole-rat (Heterocephalus glaber) has two options for foraging: Location A is 10 minutes away and yields on average 4 food items per minute of searching, while Location B is 15 minutes away and yields on average 5 food items per minute of searching. Indicate which of the following statements is True or False regarding the two food options.",
+    choices: ["Location B is always the optimal food source because it has a higher average of food items found per unit time.", "Location B is always the optimal food source (yield per time spent) if the rat eats more than 200 food items on each trip.", "The rat should eat more food items when it feeds at Location B since it is only worth it to travel far when more food is consumed.", "If a rat can only eat up to 100 food items on each trip, it is always optimal (yield per time spent) to forage at Location A."],
+    unscored: true,
+    explanation: "For n items, the one-way time difference B minus A is 5 − n/20 minutes. B wins above 100 and ties at 100. Including the return trip moves the threshold to 200 and changes the interpretation of D.",
+  },
+  {
+    label: '84', points: 2, format: 'true-false', key: 'abcd',
+    prompt: "![2025 semifinal, question 84, exhibit 34-1](/mocks/semifinals/25-34-1.webp)\n\nFigure 85. Pedigree Which of the following statements would be TRUE/FALSE for the pedigree above.",
+    choices: ["If this transmission was autosomal dominant, the male that mates in the second generation would be likely to have some affected offspring.", "If this transmission is X-linked, the male in the second generation would be guaranteed to pass it to his daughters.", "If the mutation is dominant, one affected X is sufficient to present mutant phenotype.", "If it were X-linked recessive, any affected female would need to have an affected father."],
+    explanation: "Under the usual fully penetrant models, a heterozygous affected father can transmit a dominant autosomal allele to either sex. A father passes his X to every daughter. An affected daughter with a recessive X-linked trait needs an affected paternal X.",
+  },
+  {
+    label: '85', points: 2, format: 'true-false', key: 'c',
+    prompt: "A riboswitch is a section of an mRNA that binds to a molecule. The binding of the molecule to the riboswitch alters the structure of the mRNA, thereby changing the production of proteins translated from the mRNA. Riboswitches contain two domains: the aptamer domain and the effector domain. Indicate TRUE/FALSE if the following are functions in which these two domains may participate.",
+    choices: ["The aptamer domain can sense a stimulus such as heat or temperature.", "The effector domain can detect ligands through a ligand binding site in a pocket of the RNA.", "The effector domain is responsible for the response to the stimulus detected by the aptamer domain.", "The aptamer domain controls expression of adjacent target genes."],
+    explanation: "The aptamer binds a ligand. The expression platform converts that binding event into a regulatory change. A temperature-sensitive RNA structure is a different sensing mechanism.",
+  },
+  {
+    label: '86', points: 2, format: 'true-false', key: 'cd',
+    prompt: "Integrative and conjugative elements (ICEs) are mobile genetic elements that are integrated into bacterial chromosomes but encode conjugation machinery, allowing them to be transferred into other bacteria. Tn916 is one example of an ICE. Interestingly, activation of Tn916 causes growth arrest and death of the donor cell.\n\n![2025 semifinal, question 86, exhibit 35-1](/mocks/semifinals/25-35-1.webp)\n\nFigure 87 : orf16 and orf17 are involved in the growth arrest caused by ICE-H1. Bean et al., (2022) Given that ICEBs1-ΔattR is a neutral ICE (with respect to cell viability), ICE-H1-ΔattR contains the entirety of Tn916, and the symbol Δ indicates deletion. Use the\n\nFigure 87 to determine if the following statements are TRUE or FALSE.",
+    choices: ["Deletion of gene 17 from the ICE restores cell viability.", "Deletion of gene 16 from the ICE restores cell viability.", "Deletion of genes 16-17 delays the drop in cell viability.", "Elements other than genes 16-17 contribute to reduced cell viability caused by Tn916."],
+    explanation: "The combined deletion shifts the decline later but the curve still drops well below the control. Neither single deletion restores the control trajectory.",
+  },
+  {
+    label: '87', points: 2, format: 'true-false', key: 'c',
+    prompt: "You find a new ant species that has workers with brightly-colored abdomens but the queens and males have inconspicuously-colored abdomens. Which of the following statements is true/false in supporting this trait’s evolution?",
+    choices: ["The nest is dark.", "The ants must have a defense mechanism that makes them dangerous.", "Batesian mimicry (ants mimicking a local peacock spider).", "Light absorption for symbiotic bacteria."],
+    unscored: true,
+    explanation: "A worker-specific display could deter predators by resemblance to another species. Color alone cannot establish a defense mechanism, mimicry or a role for symbionts.",
+  },
+  {
+    label: '88', points: 2, format: 'true-false', key: 'ad',
+    prompt: "A haplodiploid sex determination system is found in honeybees. Male honeybees develop from unfertilized eggs. Silverfish follow the XO sex determination system in which males only have one sex chromosome. Based on this data, indicate if each of these statements is TRUE or FALSE regarding these insects.",
+    choices: ["The coefficient of relatedness between a female honeybee and its sister is 0.75.", "The coefficient of relatedness between a female silverfish and its sister is 0.75.", "The coefficient of relatedness between a male honeybee and its mother is 0.5.", "The male gamete controls the sex of the offspring in silverfish."],
+    unscored: true,
+    explanation: "Full sisters sharing a single haploid father average ¾ relatedness. A haploid son receives all his genes from his mother, while she passes him half of hers. The direction used for C matters. In XO insects the sperm supplies X or no X.",
+  },
+  {
+    label: '89', points: 2, format: 'true-false', key: 'b',
+    prompt: "In 2008, a hominin finger phalanx was discovered in the Denisova Cave in the Altai Mountains (Prüfer et al. 2014). The genome sequence extracted from this bone revealed a previously unknown group of archaic humans, named Denisovans, who were related to Neandertals. Subsequently, in 2010, another bone—a proximal toe phalanx—was discovered (Figure 1) in the same cave layer and was later confirmed to belong to a Neandertal, specifically referred to as the \"Altai Neandertal.\"\n\n![2025 semifinal, question 89, exhibit 36-1](/mocks/semifinals/25-36-1.webp)\n\nThe mitochondrial DNA (mtDNA) from the toe phalanx is closely related to that of other Neandertals, particularly one from Mezmaiskaya Cave, as shown in the Bayesian tree (Figure 1a). Additionally, a neighbor-joining tree (Figure 2b) based on nuclear DNA sequences demonstrates that the Altai Neandertal's genome is more closely related to Neandertals from other regions than to Denisovans or modern humans.\n\n![2025 semifinal, question 89, exhibit 37-1](/mocks/semifinals/25-37-1.webp)\n\nBased on the information provided and figures here, which of the following interpretations is True/False regarding the phylogenetic relationships of the Altai Neandertal and the Denisovan remains found in Denisova Cave?",
+    choices: ["The Altai Neandertal and Denisovan remains are from the same individual, as shown by their close positioning in both the mitochondrial and nuclear DNA phylogenetic trees.", "The presence of both Neandertal and Denisovan remains in Denisova Cave suggests that both groups coexisted in Eurasia when anatomically modern humans were emerging in Africa.", "The mtDNA of the Altai Neandertal is more closely related to Denisovans than to other Neandertals, indicating significant gene flow between the two groups.", "The Altai Neandertal shows a unique lineage not shared with either Neandertals or Denisovans, supporting the idea of a distinct hominin population in the Altai region."],
+    unscored: true,
+    explanation: "The two samples cluster with different groups. B is the broadest compatible interpretation, although a shared cave layer by itself does not date coexistence or establish simultaneous occupation.",
+  },
+  {
+    label: '90', points: 2, format: 'true-false', key: 'ab',
+    prompt: "In the pedigree below, the trait represented by vertical stripes indicates Dent disease, while horizontal stripes represent color blindness. Both traits are recessive and are located on different genes on the same chromosome. These traits are rare in the population. Which of the statements below are True/False:\n\n![2025 semifinal, question 90, exhibit 38-1](/mocks/semifinals/25-38-1.webp)\n\nFigure 91. Pedigree.",
+    choices: ["The inheritance of these traits occurs through genes located on the X chromosome.", "Individual II-2 in the pedigree is a heterozygote carrying these two recessive alleles in the trans position on the chromosome.", "Individual III-5 was born as a result of a crossover event occurred in individual II-2.", "Individual II-1 is a carrier for Dent disease."],
+    explanation: "II-2 inherited the color-blindness allele from her father and the Dent allele from her mother. III-5 has the parental color-blindness combination. III-2 has the recombinant combination.",
+  },
+  {
+    label: '91', points: 2, format: 'true-false', key: 'ab',
+    prompt: "Understanding how succession happens in a variety of ecosystems—and what kinds of disturbances and time spans lead to the formation of different plant and animal communities—is important for scientists who want to understand ecosystem dynamics and effectively protect or restore natural communities. Indicate TRUE /FALSE if the following examples support the concept of succession.",
+    choices: ["In Canada’s Athabasca Dune, new sand is deposited along a lakeshore.", "In Hawaii and Iceland: lava flows and new land formation.", "Sockeye salmon shifting spawning time due to lower water temperatures.", "Black bears in Europe decreased in size during periods between continental glacial coverage during the ice ages, but increased in size during the glacial period."],
+    explanation: "Fresh sand and new lava expose substrates for primary succession. Changes within a single species do not by themselves show community replacement.",
+  },
+  {
+    label: '92', points: 2, format: 'true-false', key: 'b',
+    prompt: "Ecology Intertidal zone animals face many challenges. Most primary consumers, such as mussels, are sessile filter-feeders. They must stay hydrated during low tide and must defend themselves against predators during high tide. Predators are physiologically limited by cold temperatures. As water temperatures rise globally, which of the following would affect mussels?",
+    choices: ["They will flourish since the intertidal zone will grow.", "They will perish since their range will shrink due to predation increase.", "They will flourish since their predators will have a smaller niche.", "They will remain the same since they are under the same pressures as their predators."],
+    explanation: "Warming can remove a thermal barrier to predators and shrink the mussels’ refuge. The predicted effect is greater predation pressure. Local extinction is a stronger claim than the observations support.",
+  },
+  {
+    label: '93', points: 2, format: 'true-false', key: 'a',
+    prompt: "In a tropical rain forest, a species of toxic beetle is mimicked by a species of harmless beetle. Both species are preyed upon by a huntsman spider. If a spider experiences over 50% toxic beetles in its prey, it will stop eating both toxic and harmless species. Which of the following are True/False in supporting supports the population of toxic beetles fluctuating as a function of population of harmless beetles?",
+    choices: ["Toxic beetles increase when harmless beetles decrease due to predators learning better what to avoid.", "Toxic beetles increase when harmless beetles increase due to predators having other food to eat.", "Toxic beetles increase when harmless beetles decrease due to less resource competition.", "Toxic beetles increase when harmless beetles increase due to predators learning better what to avoid."],
+    explanation: "When mimics become less common, more encounters involve toxic prey. Crossing the learning threshold then protects both species.",
+  },
+  {
+    label: '94', points: 2, format: 'true-false', key: 'a',
+    prompt: "Parsimony is an important assumption in evaluating different evolutionary hypotheses. Is it TRUE or FALSE that it could be used as a good guideline for the potential cases below?",
+    choices: ["Building a phylogenetic tree of Rodentia based on morphological traits.", "Building a phylogenetic tree of Gram-negative bacteria using metabolomics.", "Building a phylogenetic tree of mammals using antibody amino acid sequences.", "Building a phylogenetic tree of influenza viruses using antigenic protein sequences."],
+    unscored: true,
+    explanation: "Shared morphological characters can inform a parsimony analysis. Metabolic traits and immune or viral proteins may converge. The suitability of each data set depends on homology, sampling and rates of change.",
+  },
+  {
+    label: 'C1', format: 'written',
+    prompt: "Part CI: Biomedicine (15 points)\n\n![2025 semifinal, response CI, exhibit 40-1](/mocks/semifinals/25-40-1.webp)\n\nSodium Nitroprusside (structure shown) is on the WHO Model List of Essential Medicines, as one of the most important medications needed in a basic health system. It is one of the medications that you carry at your clinic.\n\nPart IA: Diabetic Patient (5 points) A diabetic patient walks into your office of dehydration, rapid breathing, and blurred vision. Suspicious that the patient may be suffering from excess ketone bodies in the bloodstream, you test the patient’s urine for the presence of ketone bodies.\n\nQuestion 1: Why would excess ketone body production result in shortness of breath and/or hyperventilation? (1 point)\n\nQuestion 2: You have been provided with Test Tube P, a 15-mL sample of the patient’s urine, and Test Tube C, afresh control sample from a healthy patient. You test both urine samples for the presence of ketones via Rothera’s test. Both samples have already been saturated with ammonium sulfate. Sodium Nitroprusside and 0.8 M Potassium Hydroxide have been provided. You are to use the Test Tube C for your control experiment and Test Tube P for your patient experiment. In each tube, 5 mL of fresh urine are mixed with solid ammonium sulfate and mixed with 10 drops of freshly prepared 2% sodium nitroprusside solution, which is then mixed with 1 drop of 0.8 M KOH in a test tube and allowed to stand for 15 minutes; the presence of acetoacetic acid, or of larger concentrations of acetone, is indicated by the development of a blue-purple ring in the test tube. What is the purpose of saturating the urine with ammonium sulfate prior to conducting the test? (1 point).\n\n![2025 semifinal, response CI, exhibit 41-1](/mocks/semifinals/25-41-1.webp)\n\nQuestion 3: The above diagram shows the metabolism of sodium nitroprusside in the human body. Based on this, what is its medical use is? (2 points)\n\nQuestion 4: Sodium nitroprusside is toxic in large doses due to the release of cyanide upon decomposition. Two treatments for sodium nitroprusside overdose are as follows. 1) Infusion of sodium thiosulfate 2) Intravenous administration of sodium nitrite (converts oxyhemoglobin to methemoglobin). Explain how they work. (2 points)\n\nPart IB: Cyanide and Unhappiness (12 points) You become concerned about the biochemical mechanism for sodium nitroprusside overdose on the cellular level. You wouldn’t want to kill your patients, after all. Cytochrome c Oxidase (CO), or Complex IV, is the last enzyme in the electron transport chain. CO uses two hemeproteins – cytochrome c and cytochrome a3 – and two copper centres, denoted CuA and CuB. Cytochrome a3 and CuB form a binuclear center that is the site of oxygen reduction. Cytochrome c is a water-soluble hemeprotein that transfers electrons between Complex III and Complex\n\nIV. Ferrocytochrome c (reduced cytochrome c) docks near CuA and passes an electron to it, which in turn passes the electron to the binuclear cytochrome a3-CuB center, which use it to reduce O2 (see diagram)\n\n![2025 semifinal, response CI, exhibit 42-1](/mocks/semifinals/25-42-1.webp)\n\nIn 1984, Jensen et al. used Electron Paramagnetic Resonance (EPR) spectroscopy to investigate the inhibition of CO by cyanide. EPR Spectroscopy is a technique often used to study electron distribution in enzymes. The figures below show EPR data of samples obtained from an experiment in which CO was mixed with its substrates, ferrocytochrome c (reduced cytochrome c) and O2, in the presence or absence of KCN, and then quenched by rapid freezing. These figures show spectral data of samples captured either directly following mixing (no delay) or 5s after mixing. The table shows the number of electron equivalents associated with each metal ion under the various experimental conditions. A diagram depicting the flow of electrons in CO is also provided.\n\n![2025 semifinal, response CI, exhibit 42-2](/mocks/semifinals/25-42-2.webp)\n\nQuestion 5: What can you say about cyanide inhibition of CO based on the number of electron equivalents of ferricyanide (c³⁺, oxidized cytochrome c) after 5 seconds of reaction in the control and cyanide-treated experiments? (2 points)\n\nQuestion 6: What can you say about cyanide inhibition of CO based on the number of electron equivalents of ferricyanide (c³⁺, oxidized cytochrome c) immediately after mixing in the control and cyanide-treated experiments? (2 points)\n\nQuestion 7: After observing this data, you conclude that “Cyanide inhibition results (in part) the production of a form of the enzyme that is NOT detectable via EPR”. Explain this statement. (6 points)",
+    explanation: "1–2. Ketoacids lower blood pH. Deeper ventilation removes CO₂ and partly compensates. High salt in the urine test enhances the visibility of the color reaction. The test mainly reflects acetoacetate and can underestimate total ketones.\n\n3–4. Nitric oxide signaling relaxes vascular smooth muscle and lowers blood pressure. Thiosulfate donates sulfur for conversion of cyanide to thiocyanate. Methemoglobin can bind cyanide. These are mechanisms in the problem, not clinical instructions. [Pharmacology reference](https://www.ncbi.nlm.nih.gov/books/NBK557487/)\n\n5–7. At five seconds the oxidized cytochrome c signal is 4.5 in the control versus 2.4 with cyanide. Initially both read 1.4. This suggests impaired sustained turnover despite early electron transfer. Compare missing electron equivalents with the small new heme signal. Coupled metal centers can become spectroscopically silent, so disappearance of a signal need not mean disappearance of the metal.",
+  },
+  {
+    label: 'C2', format: 'written',
+    prompt: "Part CII: Molecular Biology (15 Points)\n\nPart IIA: The F Plasmid! (7 points) After isolating the plasmid, you find that it is in fact the F plasmid! You recall that plasmids, including the F plasmid can integrate into the genome in the following way:\n\n![2025 semifinal, response CII, exhibit 43-1](/mocks/semifinals/25-43-1.webp)\n\nThe forward arrow represents the origin of replication and A, B, C, D represents gene. Note that the origin of replication is drawn in the diagram in such a way that the A allele would be transferred first in conjugation.\n\nQuestion 1: What is the type of bacteria with the F plasmid integrated (Hfr, F’, F+)? (0.5 pts)\n\nQuestion 2: This integration of the F plasmid above can be reversed(F plasmid will leave the chromosome) to give either a F+ bacteria or a F’ bacteria (F plasmid with chromosomal markers in it also). Draw the reversal of the integration of the plasmid such that we get a F’ bacteria as in the diagram above (2 points).\n\nQuestion 3: In what order will genes be transferred by the resulting F’ bacteria (0.5 pts)?\n\nQuestion 4: In the laboratory, the integration and reversal of integration of F plasmid into a bacterial chromosome can happen spontaneously. How can you differentiate, using the transfer of genes whether the F plasmid has left the chromosome (with chromosomal genes) versus whether it is currently embedded in the chromosome (2 points)?\n\nQuestion 5: We have another bacteria in which has genes Leu, Phe, Tyr are in that order in the chromosome. We have specific strand of bacteria in this species which is mutated for Leu-, Phe-, Tyr-. We have a plasmid which contains the origin of replication, followed by Leu+, Tyr+, Phe+. This plasmid integrates into the genome by crossing over through the Leu locus. What is the resulting gene configuration? What would you expect the phenotype of bacteria to be(2 pts)?\n\nPart IIB: The Kryptonite Operon(3 points) Having understood the mechanism of F’ plasmids more, you now undergo the task of using F’ plasmids to make merodiploids to explore of the newly found kryptonite operon system! A merodiploid means you add an extra copy of a specific gene to a bacteria making the bacteria functionally a diploid for the gene. This F’ plasmid does not recombine into the bacteria. We find the genes Krp1, Krp2 and Krp3 which control the overall activity of the kryptonite pathway.\n\nQuestion 6: You have discovered a mutation krp1 which leads to no expression of kryptonite. To explore further, we create the merodiploid krp1 KRP2 KRP3/ F’ KRP1 krp2 krp3 and find that this mutant also exhibits no expression of kryptonite while the cross KRP1 KRP2 KRP3/ F’ krp1 krp2 krp3 exhibits normal production of kryptonite. KRP1 plays what role in the operon(is it an operator or effector or something else)? Why? (1.5 points)\n\nQuestion 7: After further investigation, you find that a mutation in Δkrp2 leads to constitutive production of kryptonite while a mutation in Δkrp3 leads to no production of kryptonite. The double mutant Δkrp2 Δkrp3 exhibits no production of kryptonite. Given that krp2 and krp3 are the only genes effecting expression of kryptonite, draw one possible diagram of the regulatory pathway involving krp2 and krp3 (1.5 points).\n\nPart IIC: Three is Enough (5 pts) You have found three genes A, B, C in that order in the genome. The map distance between A and B is measured to be 5 cM and the map distance between B and C is measured to be 10 cM.\n\nQuestion 8: You mate two different true breeding breeds of animals such that the F1 generation is heterozygous at A, B, and C loci. You then cross the F1 generation with a strain that is homozygous recessive for all 3 loci. You count the phenotype of the resulting offspring, you note that the phenotypes Abc and aBC are the rarest. What were the original phenotypes of the breeding animals (2 points)?\n\nQuestion 9: Given 1000 offspring from the cross above, how many of them do we expect to have phenotype Abc (1 points)?\n\nQuestion 10: What map distance would we expect to measure experimentally between genes A and C from the 1000 offspring (2 pts)?",
+    explanation: "1–5. An integrated F factor defines an Hfr cell. An F′ element carries neighboring chromosomal material. The arrow points toward A. The exact marker order on the detached element depends on which flanking segment is included. A linked subset travels with F′, while an integrated origin gives an ordered chromosome series. In the stated nutritional model, the two copies of the shared locus flank the inserted segment. Functional alleles complement the three recessive defects.\n\n6–7. KRP1 behaves as a cis-acting positive regulatory site because the functional copy on the other molecule fails to rescue expression. A consistent model has KRP2 repress KRP3 and KRP3 promote output. Loss of KRP3 masks loss of KRP2.\n\n8–10. Switch the middle locus in the double crossovers to recover ABc and abC. Assuming no interference, the expected double-crossover count is 1,000 × 0.05 × 0.10 = 5, or 2.5 of each reciprocal type. Outside-marker recombination is 0.05 + 0.10 − 2 × 0.005 = 0.14. The additive map distance is 15 cM.",
+  },
+  {
+    label: 'C3', format: 'written',
+    prompt: "Part CIII: Microbiology (15 points)\n\nPart IIIA. Outbreak (7 points) Measles is highly contagious. The recent outbreak began in a small Western Texas community with low vaccination rates. It is continuing to spread to other states. Measles is unlike other childhood viruses that come and go. The virus can wipe out the immune system, a complication called “immune amnesia” leaving the individual susceptible to other diseases In severe cases pneumonia may occur. About 1 in 1,000 patients develops encephalitis, or swelling of the brain, and there are 1 or 2 deaths per 1,000, according to the Centers for Disease Control (CDC) and Prevention. Measles may be prevented through the measles vaccine which is highly effective—about 93%–95% of people are protected after just a single dose. That percentage is even higher— 97% or more—if they get their second dose as recommended.\n\nQuestion\n\n**1.** What is a vaccine and how does it work ? (2 points)\n\nQuestion 2. Vitamin A has been suggested to prevent measles. What role does it have in measles prevention? (2 points)\n\nQuestion\n\n**3.** Describe a what a vaccine is, how it works, and provide the most common mode of delivery.(3 points).\n\nPart IIIB Tests for Bacteria and Viruses\n\nQuestion\n\n**1.** What are the most common tests for bacteria and viruses? (2 points)\n\nQuestion 2 Select one of the tests you provided above and provide a description of how it is used. (1 point)\n\nQuestion 3: How are Gram Stains used in detecting infections? (1 point)\n\nQuestion 4: Explain what a Gram negative and a Gram positive result indicates and provide an example of an infection indicated by each test. (4 points)",
+    explanation: "A. Vaccines expose the immune system to an antigen or instructions for making one, priming antibodies and memory cells. Many are injected. Vitamin A does not prevent measles or replace vaccination. [CDC measles overview](https://www.cdc.gov/measles/hcp/clinical-overview/index.html)\n\nB. Bacterial tests include microscopy, culture and nucleic acid detection. Viral tests commonly detect antigens or nucleic acids. A positive antigen result indicates recognition of a target protein. In a Gram stain, purple retention suggests a thick peptidoglycan wall, as in staphylococcal skin infection. Pink counterstaining suggests a thinner wall and outer membrane, as in many E. coli urinary infections. Color alone cannot identify a species.",
+  },
+  {
+    label: 'C4', format: 'written',
+    prompt: "Part CIV -Ecology& Systematics (15 points)\n\nPart A: Diversity Indices (15 points)\n\nQuestion 1. Diversity indices are an important metric that can quantitatively tell us about the diversity within a population. (15 pts)\n\na. Let’s start with the Shannon Diversity Index. If there is a population with P individuals, and each species has N individuals, showing work, calculate a simplified expression for the Shannon Diversity of such a population, in terms of N and P. (3 points)\n\nQuestion\n\n**2.** What is the minimum possible value for the Shannon Diversity Index? (1 pt) When is this value attained? (1 pt)\n\nQuestion 3.The weighted geometric mean, with weights wi, is defined as:\n\n![2025 semifinal, response CIV, exhibit 47-1](/mocks/semifinals/25-47-1.webp)\n\nWhere:\n\n![2025 semifinal, response CIV, exhibit 47-2](/mocks/semifinals/25-47-2.webp)\n\nSource: Wikipedia Weighted Geometric Mean Let’s say that True Diversity, termed D is the reciprocal of the weighted geometric mean of the proportions of species within a population. Showing all steps and reasoning, calculate a simplified expression for the Shannon Diversity in any population in terms of D. (4 pts) Mention what the weights are in context of the diversity index. (1 pts)\n\nQuestion\n\n**4.** In a situation like that in part (a), if R is defined as the species richness, what is the Shannon Diversity and the True Diversity, respectively, of the proportions of species within a population equal to? (1 pt)\n\nQuestion\n\n**5.** Based on your answers from (a) to (e), can the base of the logarithm in the Shannon Diversity equation be replaced by other values without affecting its accuracy? If yes, could one compare diversity indices with different bases and explain why or why not. If not, explain the factor that hinders one from switching the logarithm bases. (2 pts)\n\nQuestion 6. Let end off by starting to think about some generalization. Now, we will see what happens if, instead of taking the weighted geometric mean, we take the weighted arithmetic mean, using the same values for variables as you calculated in part (c). To get you started, the general formula for a weighted arithmetic mean for a dataset is:\n\n![2025 semifinal, response CIV, exhibit 48-1](/mocks/semifinals/25-48-1.webp)\n\nSource: Wikipedia Weighted Arithmetic Mean Showing work, plug in and simplify this expression using the values from part (c). If this quantity is subtracted from a reference number, what do you get? (2 pts)",
+    explanation: "1–2. With R = P/N equally abundant species, each proportion is 1/R. Summing −(1/R) ln(1/R) across them gives ln(P/N). The minimum is zero for one species.\n\n3–4. Weight each proportion by itself. The log of the geometric mean is Σ pᵢ ln pᵢ. Taking its reciprocal reverses the sign of the log, giving H = ln D. With equal abundances, H = ln R and D = R.\n\n5–6. Changing the log base rescales H, so convert to a common base before comparing. The weighted arithmetic mean is Σ pᵢ². Subtracting from one gives the Gini–Simpson index, the probability that two independent draws represent different species.",
+  },
 ]
