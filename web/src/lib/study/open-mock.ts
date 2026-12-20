@@ -13,8 +13,16 @@ export type OriginalLesson = {
   reasons: [string | null, string | null, string | null, string | null, string | null]
 }
 
+export type SemifinalLesson = {
+  area: string
+  concept: string
+  transfer: OriginalLesson['transfer']
+  reasons?: never
+  minutes: number
+}
+
 export type MockQuestion = {
-  lesson?: OriginalLesson & { area: string }
+  lesson?: (OriginalLesson & { area: string; minutes?: never }) | SemifinalLesson
   id: string
   number: number
   choices: Choice[]
@@ -43,7 +51,8 @@ export type MockPaper = {
   missingQuestionNumbers: number[]
 }
 
-export type MockReviewRecord = { transfer: number[]; retries: string[] }
+// Each retry is a set of letters in printed order. The empty string records all false.
+export type MockReviewRecord = { transfer: number[]; retries: string[]; selfReviewed?: true }
 
 export type MockAttempt = {
   review?: Record<string, MockReviewRecord>

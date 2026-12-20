@@ -1,4 +1,5 @@
 import type { MockQuestion } from '@/lib/study/open-mock'
+import { semifinalReview } from './semifinal-lessons'
 import { entries2020 } from './semifinal-2020'
 import { entries2021 } from './semifinal-2021'
 import { entries2022 } from './semifinal-2022'
@@ -27,17 +28,19 @@ function statementRubric(year: number, count: number, points: number) {
   return [0, 0, 0.2, 0.6, 1].map(fraction => fraction * points)
 }
 
-function questions(year: number, entries: SemifinalEntry[]): MockQuestion[] {
-  return entries.map((entry, index) => {
+function paper(year: number, entries: SemifinalEntry[]) {
+  const minutes = year === 2020 ? 90 : 120
+  const questions = entries.map((entry, index): MockQuestion => {
+    const { lesson, worked } = semifinalReview(year, entry.label, minutes)
     // Keep saved responses aligned across editions, including the unnumbered item after 2025 Q21.
     const question = {
       id: `semi-${year}-Q${entry.label.padStart(2, '0')}`,
-      number: index + 1, printedNumber: entry.label, promptMarkdown: entry.prompt, hints: [],
+      number: index + 1, printedNumber: entry.label, lesson, promptMarkdown: entry.prompt, hints: [],
     }
     if (entry.format === 'written') {
       return {
         ...question, format: entry.format, choices: [], correctChoiceIds: [],
-        unscored: true, explanation: entry.explanation,
+        unscored: true, explanation: entry.explanation + '\n\n' + worked,
       }
     }
 
@@ -52,25 +55,23 @@ function questions(year: number, entries: SemifinalEntry[]): MockQuestion[] {
       }),
       correctChoiceIds: [...key],
       pointsByCorrectCount: format === 'true-false' ? statementRubric(year, choices.length, points) : undefined,
-      explanation: entry.explanation ?? (format === 'partial-multiple'
-        ? 'One mismatch earns 70% and two earn 20%. A blank earns zero.'
-        : format === 'true-false' ? 'The score counts both true and false judgments that match the published key.'
-          : format === 'multiple' ? 'Full credit requires exactly the choices marked in the published key.' : ''),
+      explanation: entry.explanation ? entry.explanation + '\n\n' + worked : worked,
     }
   })
+  return { minutes, questions }
 }
 
 export const semifinals = {
   'semi-2020': {
-    questions: questions(2020, entries2020), minutes: 90,
+    ...paper(2020, entries2020),
     notice: 'Select-all questions allow partial credit. One mismatch earns 70% and two earn 20%. Blanks earn zero.',
   },
-  'semi-2021': { questions: questions(2021, entries2021), minutes: 120 },
-  'semi-2022': { questions: questions(2022, entries2022), minutes: 120 },
-  'semi-2023': { questions: questions(2023, entries2023), minutes: 120 },
-  'semi-2024': { questions: questions(2024, entries2024), minutes: 120 },
+  'semi-2021': paper(2021, entries2021),
+  'semi-2022': paper(2022, entries2022),
+  'semi-2023': paper(2023, entries2023),
+  'semi-2024': paper(2024, entries2024),
   'semi-2025': {
-    questions: questions(2025, entries2025), minutes: 120,
-    notice: 'Provisional practice score. The class has no published key. BioBloom suggests answers and excludes 18 disputed items from scoring. True/false groups use the printed partial-credit fractions scaled to two points. The unnumbered question after 21 is labeled 21b.',
+    ...paper(2025, entries2025),
+    notice: 'Provisional practice score. The class has no published key. BioBloom suggests answers and excludes 20 disputed items from scoring. True/false groups use the printed partial-credit fractions scaled to two points. The unnumbered question after 21 is labeled 21b.',
   },
 }
