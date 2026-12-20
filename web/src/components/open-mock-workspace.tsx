@@ -131,7 +131,7 @@ export function OpenMockWorkspace({ chapters, mockOnlyPapers, studentId, paperId
                   <span><Clock3 aria-hidden="true" size={17} /> {paper.minutes} minutes</span>
                   <span><ClipboardList aria-hidden="true" size={17} /> {paper.questions.length} questions</span>
                 </div>
-                <p className="prepMuted">Practice on {reviewDateLabel(paper.date)}{paper.classDate ? ` · Class on ${reviewDateLabel(paper.classDate)} · ${springLightClassTime(paper.classDate)}` : ' · ' + (paper.practiceNote ?? 'Sunday practice')}</p>
+                <p className="prepMuted">Practice on {reviewDateLabel(paper.date)}{paper.classDate ? ` · Class on ${reviewDateLabel(paper.classDate)} · ${springLightClassTime(paper.classDate)}` : ' · Sunday mock'}</p>
                 {paper.semifinal && <SemifinalMaterials source={paper.semifinal} questions={paper.questions} />}
                 {paper.notice && <p className="prepNotice">{paper.notice}</p>}
                 {isOriginal(paper.id) && <p>After the timer ends, use a concept review and a transfer question to revisit each mistake, blank or flag. Retry the original and compare all five choices. Practice leaves your exam score intact.</p>}
@@ -194,8 +194,7 @@ function MockLibrary({ papers, attempts, now, onOpen }: {
 }) {
   const today = reviewDateInEasternTime(new Date(now))
   const playable = papers.filter(paper => paper.playable)
-  const originals = papers.filter(paper => isOriginal(paper.id)).length
-  const semifinals = papers.filter(paper => paper.semifinal).length
+  const classPapers = papers.filter(paper => paper.classDate).length
   const completed = playable.filter(paper => {
     const attempt = attempts[paper.id]
     return attempt && isMockFinished(attempt, now, paper.minutes)
@@ -215,7 +214,7 @@ function MockLibrary({ papers, attempts, now, onOpen }: {
       <header className="prepHero prepHeroArtwork mockLibraryHero">
         <div>
           <h2>Mock exam plan</h2>
-          <p>{papers.length - originals - semifinals} Opens · {semifinals} semifinals · <span>{originals} originals</span></p>
+          <p>{classPapers} class papers · <span>{papers.length - classPapers} Sunday mocks</span></p>
           <p>{completed} of {playable.length} timed exams complete</p>
         </div>
       </header>
@@ -244,7 +243,7 @@ function MockLibrary({ papers, attempts, now, onOpen }: {
                   </time>
                   <div className="mockPaperDetails">
                     <h4>{paper.title}</h4>
-                    <p>{paper.classDate ? `Class on ${reviewDateLabel(paper.classDate)} · ${springLightClassTime(paper.classDate)}` : paper.practiceNote ?? 'Sunday practice'}
+                    <p>{paper.classDate ? `Class on ${reviewDateLabel(paper.classDate)} · ${springLightClassTime(paper.classDate)}` : 'Sunday mock'}
                       {count > 0 && (paper.playable ? ` · ${count} ${paper.semifinal ? 'on sheet' : 'questions'} · ${paper.minutes} min` : ` · ${count} of ${openMockQuestionCount} questions loaded`)}</p>
                     {result && !result.maximumPoints && <strong className="mockCardScore">{answeredCount(paper, attempt!)} / {count} answered · Self-check</strong>}
                     {result && result.maximumPoints > 0 && <strong className="mockCardScore">{result.points} / {result.maximumPoints} points{paper.id === '2021' && ' · Provisional'}{pending > 0 && ' · ' + pending + ' to review'}</strong>}
@@ -288,7 +287,7 @@ function MockNextStepCard({ paper, attempt, now, onOpen }: {
             <span>{answered} / {count} answered · {formatTimer(mockRemainingSeconds(attempt, now, paper.minutes))} left</span>
           </div>
         ) : (
-          <p className="prepMuted">{reviewDateLabel(paper.date)} · {count} questions · {paper.minutes} minutes{paper.semifinal && ' · Use a separate question paper'}{paper.practiceNote && ' · ' + paper.practiceNote}</p>
+          <p className="prepMuted">{reviewDateLabel(paper.date)} · {count} questions · {paper.minutes} minutes{paper.semifinal && ' · Use a separate question paper'}{!paper.classDate && ' · Sunday mock'}</p>
         )}
       </div>
       <div className="upNextActions">

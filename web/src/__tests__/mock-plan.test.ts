@@ -35,14 +35,16 @@ describe('SpringLight preparation for the 2027 Open', () => {
     })
     const originals = mockSchedule.filter(entry => isOriginal(entry.id))
     expect(originals.map(({ date, id }) => [date, id])).toEqual([
-      ['2027-01-03', 'original-a'], ['2027-01-10', 'original-b'], ['2027-01-18', 'original-c'],
-      ['2027-01-24', 'original-d'],
+      ['2027-01-03', 'original-a'], ['2027-01-10', 'original-b'], ['2027-01-24', 'original-c'],
     ])
     expect(plan.find(p => p.id === '2026')?.date).toBe('2027-01-17')
     expect(plan.find(p => p.id === '2026')?.classDate).toBeUndefined()
+    expect(plan.filter(p => !p.classDate).map(p => p.date)).toEqual([
+      '2027-01-03', '2027-01-10', '2027-01-17', '2027-01-24',
+    ])
     expect(plan.some(p => p.date >= '2027-01-30')).toBe(false)
     expect(plan.map(p => p.date)).toEqual(plan.map(p => p.date).sort())
-    expect(new Set(plan.map(p => mockHref(p.id))).size).toBe(19)
+    expect(new Set(plan.map(p => mockHref(p.id))).size).toBe(18)
     expect(plan.filter(p => /^\d{4}$/.test(p.id)).map(p => p.id).sort())
       .toEqual(['2018', '2019', '2020', '2021', '2022', '2023', '2024', '2025', '2026'])
   })
@@ -146,8 +148,8 @@ describe('SpringLight preparation for the 2027 Open', () => {
       const answers = Object.fromEntries(paper.questions.map(q => [q.id, q.correctChoiceIds]))
       expect(mockResult(paper, { ...empty, answers })).toEqual({ points: 50, maximumPoints: 50, fullyCorrect: 50, unanswered: 0 })
     }
-    for (const values of [ids, prompts, concepts, transfers]) expect(values.size).toBe(200)
-    expect(figures.size).toBe(40)
+    for (const values of [ids, prompts, concepts, transfers]) expect(values.size).toBe(150)
+    expect(figures.size).toBe(32)
   })
 
   it('can clear every blank by applying its concept and answering again without adding timed points', () => {
@@ -168,7 +170,7 @@ describe('SpringLight preparation for the 2027 Open', () => {
   })
 
   it('keeps flagged answers in review, requires transfer before retry and guards the timer boundary', () => {
-    const item = plan.find(p => p.id === 'original-d')!.questions[0]!
+    const item = plan.find(p => p.id === 'original-c')!.questions[0]!
     const answer = item.correctChoiceIds[0]!
     const transfer = item.lesson!.transfer[2]
     const timed = { ...empty, answers: { [item.id]: [answer] }, flagged: [item.id] }

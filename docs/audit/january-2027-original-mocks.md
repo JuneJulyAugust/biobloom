@@ -8,11 +8,12 @@ The [2025 Open](../../raw/usabo-open-exam/markdown/2025/2025_OpenExam.md) has fi
 | 2026 Open, available scan | 49 | 16 | 1 |
 | [A](../../web/src/content/mocks/form-a.ts) | 50 | 4 | 2 |
 | [B](../../web/src/content/mocks/form-b.ts) | 50 | 16 | 5 |
-| [C](../../web/src/content/mocks/form-c.ts) | 50 | 11 | 8 |
-| [D](../../web/src/content/mocks/form-d.ts) | 50 | 9 | 7 |
+| [C](../../web/src/content/mocks/form-c.ts) | 50 | 12 | 8 |
 
 Each count includes a question once if its prompt contains the corresponding Markdown image or table, regardless of scoring eligibility. The supplied 2026 scan ends at question 49. The figures include diagrams, photographs and graphs.
 
-Form A follows the 2025 section order. All four forms use its counts of 10 cell biology, 8 plant physiology, 12 animal physiology, 10 genetics and evolution, 3 behavior, 5 ecology and 2 systematics questions. B, C and D mix the subjects so the previous question gives less of a hint about the next one.
+Form A follows the 2025 section order. All three forms use its counts of 10 cell biology, 8 plant physiology, 12 animal physiology, 10 genetics and evolution, 3 behavior, 5 ecology and 2 systematics questions. B and C mix the subjects so the previous question gives less of a hint about the next one.
 
-The four forms retain 36 questions from the former fifth form, some with revised evidence or wording. In D, for example, question 2 asks which carriers gain electrons within a specified portion of the citric acid cycle. The follow-up moves the starting point to fumarate. A student who can recall the yield of a whole turn must now decide which reaction was left out. Question 22 revisits the distinction between a cell’s lineage and the defense it performs. Its follow-up asks how a natural killer cell can be both a lymphocyte and an innate effector.
+January 3 uses A for a section-by-section baseline. January 10 uses B for its 16 figure questions. January 17 uses the available 2026 Open. January 24 uses C for its mix of diagrams and eight tables. The fourth original repeated linkage calculations in questions 13, 24 and 48.
+
+Two questions from that fourth form replace overlapping topics in C. Question 7 asks why an epithelial cell responds to interferon. Its follow-up asks how a natural killer cell can be both a lymphocyte and an innate effector. Question 47 asks which carriers gain electrons along part of the citric acid cycle. Its follow-up moves the starting point to fumarate, so the student must decide which reaction was left out.

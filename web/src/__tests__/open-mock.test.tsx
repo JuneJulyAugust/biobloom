@@ -202,6 +202,8 @@ describe('USABO Open mocks', () => {
     expect(screen.getByRole('heading', { name: 'Mock exam plan' })).toBeInTheDocument()
     expect(screen.getByRole('button', { name: 'Open paper for BioBloom original A' })).toBeEnabled()
     expect(screen.getByRole('button', { name: 'Open paper for BioBloom original B' })).toBeEnabled()
+    expect(screen.getByText('4 Sunday mocks')).toBeVisible()
+    expect(screen.getAllByRole('button', { name: /Open paper for BioBloom original/ })).toHaveLength(3)
   })
 
   it('runs the 49-question 2026 import without chapter membership and shows help after submission', async () => {
@@ -502,17 +504,17 @@ describe('SpringLight mock workspace', () => {
   })
 
   it('preserves old editions without grading them against revised questions', () => {
-    const old = { startedAt: 42, answers: {}, currentQuestionId: 'original-d-Q01', flagged: [] }
-    let raw = JSON.stringify({ 'original-d': old, 2019: old, 2020: old })
+    const old = { startedAt: 42, answers: {}, currentQuestionId: 'original-c-Q01', flagged: [] }
+    let raw = JSON.stringify({ 'original-c': old, 2019: old, 2020: old })
     vi.stubGlobal('localStorage', {
       getItem: () => raw, setItem: (_: string, value: string) => { raw = value },
     })
     expect(parseMockAttempts(raw)).toEqual({ 2020: old })
-    updateMockAttempt('editions', 'original-d', (saved) => {
+    updateMockAttempt('editions', 'original-c', (saved) => {
       expect(saved).toBeUndefined()
       return { ...old, startedAt: 102 }
     })
-    expect(JSON.parse(raw)['original-d']).toEqual(old)
-    expect(parseMockAttempts(raw)['original-d']?.startedAt).toBe(102)
+    expect(JSON.parse(raw)['original-c']).toEqual(old)
+    expect(parseMockAttempts(raw)['original-c']?.startedAt).toBe(102)
   })
 })

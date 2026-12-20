@@ -586,7 +586,7 @@ function TodayHeader({ deck, cursor, date, onSelectDate, children }: {
             {inClass.length > 0 && <p>In class today · {springLightClassTime(date)} · {inClass.map(entry => mockTitle(entry.id)).join(' and ')}</p>}
             {practice.length > 0 ? (
               <>
-                <p>{practice[0]!.classDate ? `Practice today for the ${reviewDateLabel(practice[0]!.classDate)} class.` : practice[0]!.practiceNote ?? 'Sunday practice'}</p>
+                <p>{practice[0]!.classDate ? `Practice today for the ${reviewDateLabel(practice[0]!.classDate)} class.` : 'Sunday mock'}</p>
                 <div className="reviewActions">
                   {practice.map(({ id }) => <a className="secondaryAction" key={id} href={mockHref(id)}>{mockTitle(id)}</a>)}
                 </div>

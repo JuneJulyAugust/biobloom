@@ -3,7 +3,7 @@ import type { semifinals } from '@/content/mocks/semifinals'
 export const springLightScheduleUrl = 'https://docs.google.com/document/d/18_5zJEWLf2NPDZbNBxXZY0UDKekpB_oMMRT5OS4Iplc'
 
 // Numeric IDs preserve previously saved Open attempts and bookmarks.
-export type OriginalId = `original-${'a' | 'b' | 'c' | 'd'}`
+export type OriginalId = `original-${'a' | 'b' | 'c'}`
 export type MockId = `${number}` | keyof typeof semifinals | OriginalId
 
 export function isOriginal(id: MockId): id is OriginalId {
@@ -14,7 +14,6 @@ export type MockAssignment = {
   id: MockId
   date: string
   classDate?: string
-  practiceNote?: string
 }
 
 // The detailed class table (with paper links) gives December dates. The
@@ -33,10 +32,9 @@ export const mockSchedule: MockAssignment[] = [
   { date: '2027-01-10', id: 'original-b' },
   { date: '2027-01-13', id: '2022', classDate: '2027-01-16' },
   { date: '2027-01-15', id: '2020', classDate: '2027-01-16' },
-  { date: '2027-01-17', id: '2026', practiceNote: 'Independent weekend mock' },
-  { date: '2027-01-18', id: 'original-c', practiceNote: 'Monday practice' },
+  { date: '2027-01-17', id: '2026' },
   { date: '2027-01-21', id: 'semi-2025', classDate: '2027-01-23' },
-  { date: '2027-01-24', id: 'original-d' },
+  { date: '2027-01-24', id: 'original-c' },
   { date: '2027-01-27', id: 'semi-2024', classDate: '2027-01-30' },
   { date: '2027-01-29', id: 'semi-2021', classDate: '2027-01-31' },
 ]
