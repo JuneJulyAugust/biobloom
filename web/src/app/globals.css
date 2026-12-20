@@ -3062,8 +3062,7 @@ label.prepChoice:has(input:focus-visible) {
   white-space: nowrap;
 }
 
-.mockScheduleNote a,
-.mockMaterials a:not(.primaryAction, .secondaryAction) {
+.mockScheduleNote a {
   color: var(--accent-strong);
   text-underline-offset: 3px;
 }
@@ -3072,40 +3071,6 @@ label.prepChoice:has(input:focus-visible) {
   color: var(--muted);
   line-height: 1.5;
   margin: 0;
-}
-
-.mockMaterials,
-.mockMaterials form,
-.mockMaterials label {
-  display: grid;
-  gap: 12px;
-  min-width: 0;
-}
-
-.mockMaterials {
-  padding: 14px;
-  background: var(--surface);
-  border: 1px solid var(--border);
-  border-radius: var(--radius);
-}
-
-.mockMaterials p,
-.mockMaterials h2 {
-  margin: 0;
-  line-height: 1.5;
-}
-
-.mockMaterials input {
-  background: var(--surface);
-  border: 1px solid var(--border-strong);
-  border-radius: var(--radius);
-  color: var(--ink);
-  min-width: 0;
-  padding: 12px;
-}
-
-.mockMaterials button {
-  justify-self: start;
 }
 
 .mockShelf {
@@ -3329,6 +3294,7 @@ kbd {
 }
 
 .mockSplit > .prepQuestion {
+  overflow-wrap: anywhere;
   grid-column: 1;
   grid-row: 1;
 }
@@ -3380,13 +3346,39 @@ kbd {
   line-height: 1.08;
 }
 
-.prepChoices[data-sheet="true"] {
-  grid-template-columns: repeat(5, minmax(0, 1fr));
+.mockWritten {
+  display: grid;
+  gap: 8px;
+  font-weight: 650;
 }
 
-.prepChoices[data-sheet="true"] label {
-  justify-content: center;
-  padding-inline: 4px;
+.mockWritten textarea {
+  background: var(--surface);
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius);
+  color: var(--ink);
+  font: inherit;
+  font-weight: 400;
+  line-height: 1.55;
+  padding: 12px;
+  resize: vertical;
+  width: 100%;
+}
+
+.mockResponse {
+  white-space: pre-wrap;
+}
+
+.mockSplit .prepQuestion img {
+  display: block;
+  max-height: none;
+}
+
+@media (min-width: 801px) {
+  .mockSplit .prepRail {
+    max-height: calc(100dvh - 140px);
+    overflow-y: auto;
+  }
 }
 
 .mockQuestionMap {
