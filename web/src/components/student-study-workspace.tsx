@@ -13,12 +13,12 @@ import {
   Search,
   X,
 } from 'lucide-react'
+import dynamic from 'next/dynamic'
 import { useRouter } from 'next/navigation'
 import { useEffect, useMemo, useRef, useState } from 'react'
 
 import { MarkdownContent } from '@/components/markdown-content'
 import { mockHref } from '@/lib/study/mock-schedule'
-import { OpenMockWorkspace } from '@/components/open-mock-workspace'
 import { DecemberReviewWorkspace } from '@/components/december-review/december-review-workspace'
 import { StudentWorkspaceLayout, type StudyArea } from '@/components/student-workspace-layout'
 import { useStudyShortcuts } from '@/components/use-study-shortcuts'
@@ -40,6 +40,11 @@ import { acceptsEitherChoice, isCorrectChoiceSet } from '@/lib/study/answer-key'
 import type { MockOnlyPaper } from '@/lib/study/open-mock'
 import type { ChapterDetail, QuestionAttempt, StudyQuestion } from '@/lib/study/types'
 import type { ChapterStudyDocument, ChapterStudyDocumentKind } from '@/lib/study/types'
+
+// Load the exam bank only when the student opens Mock exams.
+const OpenMockWorkspace = dynamic(() => import('@/components/open-mock-workspace').then(module => module.OpenMockWorkspace), {
+  loading: () => <p role="status">Loading mock exams…</p>,
+})
 
 type StudentStudyWorkspaceProps = {
   chapters: ChapterDetail[]

@@ -19,14 +19,14 @@ export type MockQuestion = {
   number: number
   choices: Choice[]
   correctChoiceIds: string[]
-  format: 'single' | 'multiple' | 'true-false' | 'partial-multiple'
+  format: 'single' | 'multiple' | 'true-false' | 'partial-multiple' | 'written'
   promptMarkdown: string
   hints: Hint[]
   explanation: string
   points?: number
   // Grouped true/false items can award points for the group instead of each statement.
   pointsByCorrectCount?: readonly number[]
-  sheet?: { page: number; part: number; printedNumber: string; continuation?: boolean }
+  printedNumber?: string
   unscored?: true
   chapterId?: string
   conceptIds?: string[]

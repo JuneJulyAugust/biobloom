@@ -58,39 +58,60 @@ describe('SpringLight preparation for the 2027 Open', () => {
   })
 
   it.each([
-    [2020, 100, 150, 1], [2021, 124, 200, 1], [2022, 134, 194, 1],
-    [2023, 125, 185, 2], [2024, 125, 185, 1], [2025, 95, 0, 2],
-  ])('checks the entire %i answer sheet against its length, points and files', (year, count, total, files) => {
+    [2020, 100, 0, 150], [2021, 124, 4, 200], [2022, 134, 4, 194],
+    [2023, 125, 4, 185], [2024, 125, 6, 185], [2025, 95, 4, 101],
+  ])('checks every %i semifinal prompt, option, image and scoring rule', (year, count, written, total) => {
     const paper = plan.find(p => p.id === 'semi-' + year)!
     expect(paper.playable).toBe(true)
     expect(paper.minutes).toBe(year === 2020 ? 90 : 120)
-    expect(paper.semifinal!.papers).toHaveLength(files)
-    expect(Boolean(paper.semifinal!.key)).toBe(year !== 2025)
-    expect(new Set(paper.questions.map(q => q.id)).size).toBe(count)
+    expect(new Set(paper.questions.map(q => q.id)).size).toBe(count + written)
+    expect(paper.questions.filter(q => q.format === 'written')).toHaveLength(written)
     const answers: MockAttempt['answers'] = {}
     for (const [index, q] of paper.questions.entries()) {
       expect(q.number).toBe(index + 1)
-      expect(q.sheet!.page).toBeGreaterThan(0)
-      expect(paper.semifinal!.papers[q.sheet!.part - 1]).toMatch(/^https:\/\//)
-      expect(q.correctChoiceIds.every(id => q.choices.some(c => c.id === id)), q.id).toBe(true)
-      expect(mockQuestionPoints(q, undefined)).toBe(year === 2025 ? null : 0)
-      if (year === 2025) {
-        expect(q.unscored).toBe(true)
-        expect(q.format).toBe(q.sheet!.printedNumber === '21b' ? 'multiple' : q.number <= 60 ? 'single' : 'true-false')
-        expect(q.correctChoiceIds).toEqual([])
-      } else {
-        expect(q.correctChoiceIds.length).toBeGreaterThan(0)
-        answers[q.id] = q.format === 'single' ? q.correctChoiceIds.slice(0, 1) : q.correctChoiceIds
+      expect(q.promptMarkdown.trim(), q.id).not.toBe('')
+      const content = [q.promptMarkdown, ...q.choices.map(c => c.markdown)].join('\n')
+      expect(content, q.id).not.toMatch(/�|@\d\d-\d\d-|PDF page|\.pdf#page|Open question paper/)
+      for (const [, src] of content.matchAll(/!\[[^\]]*\]\(([^)]+)\)/g)) {
+        expect(src).toMatch(/^\/mocks\/semifinals\/[\d-]+\.webp$/)
+        expect(readFileSync('public' + src).toString('ascii', 8, 12)).toBe('WEBP')
       }
+      expect(mockQuestionPoints(q, undefined)).toBe(q.unscored ? null : 0)
+      if (q.format === 'written') {
+        expect(q.unscored).toBe(true)
+        expect(q.explanation.length).toBeGreaterThan(60)
+        expect(q.choices).toEqual([])
+        continue
+      }
+      expect(q.choices.length, q.id).toBeGreaterThanOrEqual(2)
+      expect(q.choices.every(c => c.markdown.trim() && c.text.trim()), q.id).toBe(true)
+      expect(q.correctChoiceIds.every(id => q.choices.some(c => c.id === id)), q.id).toBe(true)
+      if (q.id !== 'semi-2025-Q57') expect(q.correctChoiceIds.length, q.id).toBeGreaterThan(0)
+      if (year === 2025) {
+        expect(q.format).toBe(q.printedNumber === '21b' ? 'multiple' : q.number <= 60 ? 'single' : 'true-false')
+        expect(q.explanation.length).toBeGreaterThan(20)
+      }
+      answers[q.id] = q.format === 'single' ? q.correctChoiceIds.slice(0, 1) : q.correctChoiceIds
     }
     expect(mockResult(paper, { ...empty, answers })).toEqual({
-      points: total, maximumPoints: total, fullyCorrect: total ? count : 0, unanswered: 0,
+      points: total, maximumPoints: total, fullyCorrect: year === 2025 ? count - 18 : count, unanswered: 0,
     })
   })
 
+  it('keeps shared exhibits with the questions that need them and preserves printed IDs', () => {
+    const byId = new Map(plan.flatMap(paper => paper.questions.map(q => [q.id, q] as const)))
+    for (const [id, asset] of Object.entries({
+      'semi-2020-Q24': '20-19-1', 'semi-2022-Q107': '22-39-2', 'semi-2023-Q70': '23-23-1',
+      'semi-2024-Q83': '24-41-1', 'semi-2025-Q21b': '25-08-1', 'semi-2025-Q22': '25-09-1',
+    })) expect(byId.get(id)?.promptMarkdown, id).toContain(asset + '.webp')
+    expect(byId.get('semi-2025-Q57')?.unscored).toBe(true)
+    expect(byId.get('semi-2025-Q80')?.unscored).toBe(true)
+    expect(byId.get('semi-2025-Q62')?.pointsByCorrectCount).toEqual([0, 0, 0.4, 1.2, 2])
+  })
+
   it('scores grouped statements by each key’s rubric, including all-false attempts', () => {
-    const grouped = plan.find(p => p.id === 'semi-2021')!.questions.slice(120)
-    expect(grouped.map(q => q.sheet!.printedNumber)).toEqual(['C1', 'C2', 'C3', 'C4'])
+    const grouped = plan.find(p => p.id === 'semi-2021')!.questions.slice(120, 124)
+    expect(grouped.map(q => q.printedNumber)).toEqual(['C1', 'C2', 'C3', 'C4'])
     expect(mockQuestionPoints(grouped[0]!, ['b'])).toBe(3)
     expect(mockQuestionPoints(grouped[3]!, ['a', 'd'])).toBe(4)
     const first = plan.find(p => p.id === 'semi-2022')!.questions[120]!
