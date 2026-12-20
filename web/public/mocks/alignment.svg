@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 314" font-family="system-ui,sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<title>Coding sequences and codon meanings</title>
+<rect x="1" y="1" width="598" height="312" rx="12" fill="#ffffff" stroke="#d9e6e1" stroke-width="2"/>
+<text x="296" y="34" font-size="20" font-weight="650" fill="#153d36" text-anchor="middle">Coding DNA</text>
+<rect x="28" y="45" width="544" height="39" rx="7" fill="#f5f7fa" stroke="none" stroke-width="1.5"/>
+<text x="46" y="73" font-size="18" font-weight="650" fill="#153d36" text-anchor="start">Reference</text>
+<text x="184" y="73" font-size="18" font-weight="500" fill="#153d36" text-anchor="middle">5′</text>
+<text x="536" y="73" font-size="18" font-weight="500" fill="#153d36" text-anchor="middle">3′</text>
+<text x="235" y="73" font-size="21" font-weight="600" fill="#153d36" text-anchor="middle">ATG</text>
+<text x="318" y="73" font-size="21" font-weight="600" fill="#153d36" text-anchor="middle">TTT</text>
+<text x="401" y="73" font-size="21" font-weight="600" fill="#153d36" text-anchor="middle">GGA</text>
+<text x="484" y="73" font-size="21" font-weight="600" fill="#153d36" text-anchor="middle">TAA</text>
+<rect x="28" y="89" width="544" height="39" rx="7" fill="#e4f4ed" stroke="none" stroke-width="1.5"/>
+<text x="46" y="117" font-size="18" font-weight="650" fill="#153d36" text-anchor="start">I</text>
+<text x="184" y="117" font-size="18" font-weight="500" fill="#153d36" text-anchor="middle">5′</text>
+<text x="536" y="117" font-size="18" font-weight="500" fill="#153d36" text-anchor="middle">3′</text>
+<text x="235" y="117" font-size="21" font-weight="600" fill="#153d36" text-anchor="middle">ATG</text>
+<text x="318" y="117" font-size="21" font-weight="600" fill="#153d36" text-anchor="middle">TTC</text>
+<text x="401" y="117" font-size="21" font-weight="600" fill="#153d36" text-anchor="middle">GGA</text>
+<text x="484" y="117" font-size="21" font-weight="600" fill="#153d36" text-anchor="middle">TAA</text>
+<rect x="28" y="133" width="544" height="39" rx="7" fill="#f5f7fa" stroke="none" stroke-width="1.5"/>
+<text x="46" y="161" font-size="18" font-weight="650" fill="#153d36" text-anchor="start">II</text>
+<text x="184" y="161" font-size="18" font-weight="500" fill="#153d36" text-anchor="middle">5′</text>
+<text x="536" y="161" font-size="18" font-weight="500" fill="#153d36" text-anchor="middle">3′</text>
+<text x="235" y="161" font-size="21" font-weight="600" fill="#153d36" text-anchor="middle">ATG</text>
+<text x="318" y="161" font-size="21" font-weight="600" fill="#153d36" text-anchor="middle">TAT</text>
+<text x="401" y="161" font-size="21" font-weight="600" fill="#153d36" text-anchor="middle">GAA</text>
+<text x="484" y="161" font-size="21" font-weight="600" fill="#153d36" text-anchor="middle">TAA</text>
+<rect x="28" y="177" width="544" height="39" rx="7" fill="#e4f4ed" stroke="none" stroke-width="1.5"/>
+<text x="46" y="205" font-size="18" font-weight="650" fill="#153d36" text-anchor="start">III</text>
+<text x="184" y="205" font-size="18" font-weight="500" fill="#153d36" text-anchor="middle">5′</text>
+<text x="536" y="205" font-size="18" font-weight="500" fill="#153d36" text-anchor="middle">3′</text>
+<text x="235" y="205" font-size="21" font-weight="600" fill="#153d36" text-anchor="middle">ATG</text>
+<text x="318" y="205" font-size="21" font-weight="600" fill="#153d36" text-anchor="middle">TTC</text>
+<text x="401" y="205" font-size="21" font-weight="600" fill="#153d36" text-anchor="middle">GAA</text>
+<text x="484" y="205" font-size="21" font-weight="600" fill="#153d36" text-anchor="middle">TAA</text>
+<text x="300" y="254" font-size="18" font-weight="600" fill="#21679a" text-anchor="middle">TTT / TTC → Phe       ·       TAT → Tyr</text>
+<text x="300" y="283" font-size="18" font-weight="600" fill="#21679a" text-anchor="middle">GGA → Gly       ·       GAA → Glu</text>
+</svg>

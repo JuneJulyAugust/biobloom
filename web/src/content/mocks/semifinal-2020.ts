@@ -1,7 +1,7 @@
 import type { MockQuestion } from '@/lib/study/open-mock'
 
-export const semifinal2020Key = 'https://usabo-trc.org/sites/default/files/2020_USABO_Semifinal_Exam_Answer_Key_6_20.pdf'
-export const semifinal2020Paper = 'https://www.scribd.com/document/793418294/2020-USABO-Semifinal-Exam'
+export const semifinal2020Key = 'https://www.usabo-trc.org/sites/default/files/allfiles/2020%20USABO%20Semifinal%20Exam%20Answer%20Key.pdf'
+export const semifinal2020Paper = 'https://www.usabo-trc.org/sites/default/files/allfiles/2020%20USABO%20Semifinal%20Exam.pdf'
 
 // Page, weight, printed response mode and highlighted letters in the June 24 key.
 // Several select-all items have just one correct option. Q92 says select one but highlights D and E.
@@ -119,6 +119,7 @@ export const semifinal2020: MockQuestion[] = entries.map(([page, points, format,
   const passage = passagePages[number]
   return {
     id: `semi-2020-Q${String(number).padStart(2, '0')}`,
+    sheet: { page: passage ?? page, part: 1, printedNumber: String(number) },
     number, format: format === 'multiple' ? 'partial-multiple' : 'single', points,
     promptMarkdown: `Use question **${number}** on page ${page} of the 2020 semifinal. ${passage ? `Read the shared material on page ${passage} first. ` : ''}**${points} ${points === 1 ? 'point' : 'points'}**`,
     choices: [...'abcde'].map(id => ({

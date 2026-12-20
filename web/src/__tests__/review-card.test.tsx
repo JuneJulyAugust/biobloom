@@ -883,9 +883,12 @@ describe('December review journeys', () => {
 
   it.each([
     ['2026-12-26', 'Timed Open mocks · Dec 26', '2025 USABO Open', '/?study=mock&year=2025'],
-    ['2026-12-27', 'SpringLight USABO Test Prep', 'SpringLight class schedule', 'http://springlighteducation.com/courses/biology/usabo-test-prep/'],
+    ['2026-12-27', 'SpringLight USABO Test Prep', 'SpringLight class schedule', 'https://docs.google.com/document/d/18_5zJEWLf2NPDZbNBxXZY0UDKekpB_oMMRT5OS4Iplc'],
     ['2026-12-28', 'SpringLight USABO Test Prep', '2023 Semifinal', '/?study=mock&paper=semi-2023'],
-    ['2027-01-15', 'SpringLight USABO Test Prep', '2026 USABO Open', '/?study=mock&year=2026'],
+    ['2026-12-27', 'SpringLight USABO Test Prep', '2018 USABO Open', '/?study=mock&year=2018'],
+    ['2027-01-15', 'SpringLight USABO Test Prep', '2020 USABO Open', '/?study=mock&year=2020'],
+    ['2027-01-16', 'SpringLight USABO Test Prep', 'All mock exams', '/?study=mock'],
+    ['2027-01-17', 'SpringLight USABO Test Prep', '2026 USABO Open', '/?study=mock&year=2026'],
   ])('pauses the daily deck on %s', async (date, heading, label, href) => {
     vi.setSystemTime(new Date(date + 'T14:00:00Z'))
     try {
@@ -894,6 +897,8 @@ describe('December review journeys', () => {
       renderDecemberWorkspace()
       expect(await screen.findByRole('heading', { name: heading })).toBeVisible()
       expect(screen.getByRole('link', { name: label })).toHaveAttribute('href', href)
+      if (date === '2026-12-28') expect(screen.getByText('In class today · 10 AM–12:30 PM Pacific · 2024 USABO Open and 2018 USABO Open')).toBeVisible()
+      if (date === '2027-01-16') expect(screen.getByText('In class today · 12:30–3 PM Pacific · 2022 USABO Open and 2020 USABO Open')).toBeVisible()
       expect(screen.queryByRole('progressbar')).toBeNull()
       expect(fetchReviewSnapshot).toHaveBeenCalledWith('release-review-test', date)
     } finally {

@@ -28,11 +28,20 @@ export function emptyMockAttemptsSnapshot() {
   return emptySnapshot
 }
 
+// Keep the first editions intact in browser storage. Their positions or answer
+// options changed, so grading those answers against the class editions is unsafe.
+function attemptKey(id: string) {
+  return id.startsWith('original-') || id === '2019' ? id + '.v2' : id
+}
+
 export function parseMockAttempts(snapshot: string): MockAttempts {
   try {
     const value: unknown = JSON.parse(snapshot)
     if (value && typeof value === 'object' && !Array.isArray(value)) {
-      return Object.fromEntries(Object.entries(value).filter(([, attempt]) => isMockAttempt(attempt)))
+      return Object.fromEntries(Object.entries(value).flatMap(([key, attempt]) => {
+        const id = key.replace(/\.v2$/, '')
+        return key === attemptKey(id) && isMockAttempt(attempt) ? [[id, attempt]] : []
+      }))
     }
   } catch {
     return {}
@@ -67,12 +76,13 @@ export function updateMockAttempt(
   // Preserve every other paper’s original record, even if the reader couldn't load it.
   const stored: unknown = JSON.parse(raw)
   if (!stored || typeof stored !== 'object' || Array.isArray(stored)) throw new Error('Invalid saved mock exams')
-  const current = (stored as Record<string, unknown>)[paperId]
+  const recordKey = attemptKey(String(paperId))
+  const current = (stored as Record<string, unknown>)[recordKey]
   if (current !== undefined && !isMockAttempt(current)) throw new Error('Invalid saved mock exam')
   const changedAt = Date.now()
   const next = update(current, changedAt)
   if (next && next !== current) {
-    window.localStorage.setItem(key, JSON.stringify({ ...stored, [paperId]: next }))
+    window.localStorage.setItem(key, JSON.stringify({ ...stored, [recordKey]: next }))
     window.dispatchEvent(new Event(changeEvent))
   }
   return changedAt
