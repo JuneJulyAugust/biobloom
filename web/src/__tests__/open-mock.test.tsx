@@ -55,7 +55,7 @@ describe('USABO Open mocks', () => {
     }]
 
     const papers = buildOpenMockPapers(chapters)
-    expect(papers.map((paper) => paper.year)).toEqual([2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026])
+    expect(papers.map((paper) => paper.year)).toEqual([2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026])
     const paper2019 = papers.find((paper) => paper.year === 2019)!
     expect(paper2019.questions.map(({ number }) => number)).toEqual([6, 7])
     const trueFalse = paper2019.questions[0]!
@@ -111,7 +111,7 @@ describe('USABO Open mocks', () => {
     await user.click(navigation.getByRole('button', { name: 'Mock exams' }))
     expect(navigation.getByRole('button', { name: 'Mock exams' })).toHaveAttribute('aria-current', 'page')
     expect(within(screen.getByRole('region', { name: 'December 2026' })).getAllByRole('heading', { level: 4 }).map((heading) => heading.textContent))
-      .toEqual(['2025 USABO Open', '2019 USABO Open', '2024 USABO Open', '2020 USABO Open', '2023 Semifinal', '2022 Semifinal', '2020 Semifinal'])
+      .toEqual(['2025 USABO Open', '2019 USABO Open', '2024 USABO Open', '2018 USABO Open', '2023 Semifinal', '2022 Semifinal', '2020 Semifinal'])
     await user.click(screen.getByRole('button', { name: 'Open paper for 2022' }))
     await user.click(screen.getByRole('button', { name: 'Start 50-minute mock' }))
     expect(screen.getByRole('timer')).toHaveTextContent('50:00')
@@ -154,11 +154,11 @@ describe('USABO Open mocks', () => {
     const paperQuestions = (year: number) => Array.from({ length: 50 }, (_, index) =>
       question(`${year}-Q${String(index + 1).padStart(2, '0')}`),
     )
-    const chapters = [{ ...mockChapters[0], officialQuestions: [...paperQuestions(2022), ...paperQuestions(2023)] }]
+    const chapters = [{ ...mockChapters[0], officialQuestions: [...paperQuestions(2022), ...paperQuestions(2021)] }]
     render(<StudentStudyWorkspace chapters={chapters} initialStudyArea="mock" studentId="student-demo" />)
 
     // The January 8 appointment precedes the January 13 paper.
-    const suggestion = screen.getByRole('region', { name: '2023 USABO Open' })
+    const suggestion = screen.getByRole('region', { name: '2021 USABO Open' })
     expect(within(suggestion).getByText('Suggested next paper')).toBeInTheDocument()
     await user.click(within(suggestion).getByRole('button', { name: 'Open paper' }))
     expect(screen.getByRole('heading', { name: 'Keyboard' })).toBeInTheDocument()
@@ -179,7 +179,7 @@ describe('USABO Open mocks', () => {
     expect(screen.getByRole('heading', { name: 'Question 50' })).toBeInTheDocument()
 
     await user.click(screen.getByRole('button', { name: 'All mock exams' }))
-    expect(within(screen.getByRole('region', { name: '2023 USABO Open' })).getByText('1 / 50 answered · 50:00 left'))
+    expect(within(screen.getByRole('region', { name: '2021 USABO Open' })).getByText('1 / 50 answered · 50:00 left'))
       .toBeInTheDocument()
     clock.mockReturnValue(start + 1_000)
     await user.click(screen.getByRole('button', { name: 'Open paper for 2022' }))
@@ -331,7 +331,7 @@ describe('SpringLight mock workspace', () => {
     const { unmount } = mount()
     await user.click(screen.getByRole('button', { name: 'Start 90-minute mock' }))
     expect(screen.getByRole('timer')).toHaveTextContent('90:00')
-    expect(screen.queryByRole('link', { name: /official paper/ })).toBeNull()
+    expect(screen.queryByRole('link', { name: 'View class answer key' })).toBeNull()
     await user.click(screen.getByRole('button', { name: 'Question 9, unanswered' }))
     await user.click(screen.getByRole('checkbox', { name: 'D' }))
     unmount()
@@ -343,7 +343,7 @@ describe('SpringLight mock workspace', () => {
     act(() => fireEvent(window, new Event('focus')))
     expect(screen.getByText('1.05')).toBeVisible()
     expect(screen.getByText('/ 150 points')).toBeVisible()
-    expect(screen.getByRole('link', { name: /official paper/ })).toHaveAttribute('href', expect.stringContaining('usabo-trc.org'))
+    expect(screen.getByRole('link', { name: 'View class answer key' })).toHaveAttribute('href', expect.stringContaining('usabo-trc.org'))
     await user.click(screen.getByRole('button', { name: 'Question 9, missed' }))
     expect(screen.getByText('1.05 / 1.5 points')).toBeVisible()
     expect(JSON.parse(raw)['2020']).toEqual(open)
@@ -356,9 +356,9 @@ describe('SpringLight mock workspace', () => {
       getItem: (key: string) => saved.get(key) ?? null,
       setItem: (key: string, value: string) => saved.set(key, value),
     })
-    render(<StudentStudyWorkspace chapters={mockChapters} studentId="original" initialStudyArea="mock" initialMockId="2018" />)
+    render(<StudentStudyWorkspace chapters={mockChapters} studentId="original" initialStudyArea="mock" initialMockId="2017" />)
     expect(screen.getByRole('heading', { name: 'Mock exam plan' })).toBeVisible()
-    expect(screen.queryByText(/201[4-8] USABO/)).toBeNull()
+    expect(screen.queryByText(/201[4-7] USABO/)).toBeNull()
     await user.click(screen.getByRole('button', { name: 'Open paper for BioBloom original B' }))
     await user.click(screen.getByRole('button', { name: 'Start 50-minute mock' }))
     expect(window.location.search).toBe('?study=mock&paper=original-b')
@@ -433,39 +433,86 @@ describe('SpringLight mock workspace', () => {
       .toHaveAttribute('href', '/?study=mock&paper=original-a')
   })
 
-  it('keeps missing years ungraded and allows a student to fill each private link separately', async () => {
+  it('keeps the two files in the right order across the 2023 Q101 split', async () => {
+    const user = userEvent.setup()
+    let raw: string | null = null
+    vi.stubGlobal('localStorage', {
+      getItem: () => raw, setItem: (_: string, value: string) => { raw = value },
+    })
+    render(<StudentStudyWorkspace chapters={mockChapters} studentId="split" initialStudyArea="mock" initialMockId="semi-2023" />)
+    expect(screen.getByRole('link', { name: 'Open file 1' })).toHaveAttribute('href', expect.stringContaining('2023_USABO_SF_Part_1.pdf'))
+    await user.click(screen.getByRole('button', { name: 'Start 120-minute mock' }))
+    expect(screen.queryByRole('link', { name: /answer key/ })).toBeNull()
+    await user.click(screen.getByRole('button', { name: 'Question 101, unanswered' }))
+    expect(screen.getByRole('link', { name: /Open file 1 at page 35/ })).toHaveAttribute('href', expect.stringMatching(/Part_1.pdf#page=35$/))
+    expect(screen.getByRole('link', { name: 'Continue in file 2' })).toHaveAttribute('href', expect.stringMatching(/Part_2.pdf$/))
+    await user.click(screen.getByRole('button', { name: 'Next' }))
+    expect(screen.getByRole('link', { name: /Open file 2 at page 1/ })).toHaveAttribute('href', expect.stringMatching(/Part_2.pdf#page=1$/))
+    await user.click(screen.getByRole('button', { name: 'Question 121, unanswered' }))
+    await user.click(screen.getByRole('button', { name: 'Record all false' }))
+    await user.click(screen.getByRole('button', { name: 'Finish exam' }))
+    await user.click(screen.getByRole('button', { name: 'Submit exam' }))
+    expect(screen.getByText('0.6')).toBeVisible()
+    expect(screen.getByRole('link', { name: 'View class answer key' })).toHaveAttribute('href', expect.stringContaining('2023%20USABO%20SF%20Key'))
+    await user.click(screen.getByRole('button', { name: 'Question 121, missed' }))
+    expect(screen.getByText('0.6 / 1 point')).toBeVisible()
+    expect(screen.getByText('F · T · F · F')).toBeVisible()
+    expect(screen.queryByText(/0.25 point/)).toBeNull()
+  })
+
+  it('records the 2025 paper without inventing a score and keeps an optional class key private', async () => {
     const user = userEvent.setup()
     const saved = new Map<string, string>()
     const save = vi.fn((key: string, value: string) => saved.set(key, value))
-    vi.stubGlobal('localStorage', {
-      getItem: (key: string) => saved.get(key) ?? null,
-      setItem: save,
-    })
-    render(<StudentStudyWorkspace chapters={mockChapters} studentId="link-test" initialStudyArea="mock" />)
-    expect(screen.getAllByText('Missing paper & key')).toHaveLength(5)
-    const open = () => user.click(screen.getByRole('button', { name: 'Materials for 2021 Semifinal' }))
-    await open()
-    expect(screen.queryByRole('button', { name: /Start .*minute mock/ })).toBeNull()
-    expect(screen.getByRole('link', { name: 'question preview' })).toHaveAttribute('href', expect.stringContaining('studocu.com'))
-    const questions = screen.getByLabelText('Question paper')
-    const submit = screen.getByRole('button', { name: 'Save links' })
-    fireEvent.change(questions, { target: { value: 'http://example.org/test' } })
-    await user.click(submit)
-    expect(screen.getByRole('alert')).toHaveTextContent('Use HTTPS')
-    fireEvent.change(questions, { target: { value: 'https://example.org/test' } })
+    vi.stubGlobal('localStorage', { getItem: (key: string) => saved.get(key) ?? null, setItem: save })
+    const click = (name: string) => user.click(screen.getByRole('button', { name }))
+    const mount = () => render(<StudentStudyWorkspace chapters={mockChapters} studentId="link-test" initialStudyArea="mock" initialMockId="semi-2025" />)
+    const { unmount } = mount()
+    expect(screen.getByText(/no published key/)).toBeVisible()
+    await click('Start 120-minute mock')
+    await click('Question 21b, unanswered')
+    expect(screen.getAllByRole('checkbox')).toHaveLength(5)
+    await click('Question 62, unanswered')
+    expect(screen.getByRole('link', { name: 'Open file 2 at page 1' })).toHaveAttribute('href', expect.stringMatching(/2025_USABO_SF_Part_2.pdf#page=1$/))
+    await click('Record all false')
+    await click('Finish exam')
+    await click('Submit exam')
+    expect(screen.getByText('Self-check only')).toBeVisible()
+    expect(screen.getByText(/1 of 95 answered/)).toBeVisible()
+    expect(screen.queryByText(/fully correct|0 points/)).toBeNull()
+    await click('Question 62, unscored')
+    expect(screen.getAllByText('You marked false')).toHaveLength(4)
+    expect(screen.queryByText(/Key false/)).toBeNull()
+    const input = screen.getByLabelText(/Instructor’s key/)
+    fireEvent.change(input, { target: { value: 'http://example.org/test' } })
+    await click('Save key link')
+    expect(screen.getByRole('alert')).toHaveTextContent('HTTPS')
+    fireEvent.change(input, { target: { value: 'https://example.org/key' } })
     save.mockImplementationOnce(() => { throw new Error('Quota exceeded') })
-    await user.click(submit)
+    await click('Save key link')
     expect(screen.getByRole('alert')).toHaveTextContent('Could not save')
-    await user.click(submit)
-    expect(screen.getByText('Missing key')).toBeVisible()
-    fireEvent.change(screen.getByLabelText('Answer key'), { target: { value: 'https://example.org/key' } })
-    await user.click(submit)
-    await user.click(screen.getByRole('button', { name: 'All mock exams' }))
-    expect(screen.getAllByText('Missing paper & key')).toHaveLength(4)
-    expect(screen.getByText('Self-check')).toBeVisible()
-    await open()
-    expect(screen.getByRole('link', { name: 'Review answer key' })).toHaveAttribute('href', 'https://example.org/key')
-    expect(screen.getByRole('link', { name: 'Open questions' })).toHaveAttribute('href', 'https://example.org/test')
-    expect(save).toHaveBeenLastCalledWith('biobloom.semifinalLinks.v1.link-test.semi-2021', expect.any(String))
+    await click('Save key link')
+    expect(save).toHaveBeenLastCalledWith('biobloom.semifinalLinks.v1.link-test.semi-2025', expect.any(String))
+    unmount()
+    mount()
+    expect(screen.getByRole('link', { name: 'Your saved key' })).toHaveAttribute('href', 'https://example.org/key')
+    await click('All mock exams')
+    expect(screen.getByText('1 / 95 answered · Self-check')).toBeVisible()
+    expect(screen.queryByText(/0 \/ 0 points/)).toBeNull()
+  })
+
+  it('preserves old editions without grading them against revised questions', () => {
+    const old = { startedAt: 42, answers: {}, currentQuestionId: 'original-d-Q01', flagged: [] }
+    let raw = JSON.stringify({ 'original-d': old, 2019: old, 2020: old })
+    vi.stubGlobal('localStorage', {
+      getItem: () => raw, setItem: (_: string, value: string) => { raw = value },
+    })
+    expect(parseMockAttempts(raw)).toEqual({ 2020: old })
+    updateMockAttempt('editions', 'original-d', (saved) => {
+      expect(saved).toBeUndefined()
+      return { ...old, startedAt: 102 }
+    })
+    expect(JSON.parse(raw)['original-d']).toEqual(old)
+    expect(parseMockAttempts(raw)['original-d']?.startedAt).toBe(102)
   })
 })

@@ -41,7 +41,7 @@ import {
   type DailyDeck,
   type ReviewState,
 } from '@/lib/review/scheduler'
-import { mockHref, mockSchedule, mockTitle, springLightScheduleUrl } from '@/lib/study/mock-schedule'
+import { mockHref, mockSchedule, mockTitle, springLightClassTime, springLightScheduleUrl } from '@/lib/study/mock-schedule'
 import { buildDailyTutorPacket } from '@/lib/review/tutor-packet'
 import type { ChapterDetail, StudyQuestion } from '@/lib/study/types'
 
@@ -583,7 +583,7 @@ function TodayHeader({ deck, cursor, date, onSelectDate, children }: {
         <div className="decemberTodaySummary">
           <div>
             <h3>{mockDay ? `Timed Open mocks · ${reviewDateLabel(date)}` : 'SpringLight USABO Test Prep'}</h3>
-            {inClass.length > 0 && <p>In class today · {inClass.map(entry => mockTitle(entry.id)).join(' and ')}</p>}
+            {inClass.length > 0 && <p>In class today · {springLightClassTime(date)} · {inClass.map(entry => mockTitle(entry.id)).join(' and ')}</p>}
             {practice.length > 0 ? (
               <>
                 <p>{practice[0]!.classDate ? `Practice today for the ${reviewDateLabel(practice[0]!.classDate)} class.` : practice[0]!.practiceNote ?? 'Sunday practice'}</p>

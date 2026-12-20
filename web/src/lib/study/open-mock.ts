@@ -4,7 +4,7 @@ import type { ChapterDetail, Choice, Hint, StudyQuestion } from './types'
 export const openMockMinutes = 50
 export const openMockDurationMs = openMockMinutes * 60_000
 export const openMockQuestionCount = 50
-export const openMockYears = [2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026] as const
+export const openMockYears = [2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026] as const
 
 export type OriginalLesson = {
   concept: string
@@ -24,6 +24,9 @@ export type MockQuestion = {
   hints: Hint[]
   explanation: string
   points?: number
+  // Grouped true/false items can award points for the group instead of each statement.
+  pointsByCorrectCount?: readonly number[]
+  sheet?: { page: number; part: number; printedNumber: string; continuation?: boolean }
   unscored?: true
   chapterId?: string
   conceptIds?: string[]
@@ -130,7 +133,8 @@ export function mockQuestionPoints(question: MockQuestion, answer: string[] | un
   const maximum = question.points ?? 1
   const correct = new Set(question.correctChoiceIds)
   if (question.format === 'true-false') {
-    return question.choices.filter((choice) => selected.has(choice.id) === correct.has(choice.id)).length * 0.25
+    const matches = question.choices.filter(choice => selected.has(choice.id) === correct.has(choice.id)).length
+    return question.pointsByCorrectCount ? question.pointsByCorrectCount[matches]! : matches * 0.25
   }
   if (question.format === 'single') {
     return selected.size === 1 && [...selected].every((id) => correct.has(id)) ? maximum : 0
