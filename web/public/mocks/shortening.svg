@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 340" font-family="system-ui,sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<title>Carbon and electron accounting for one round of beta-oxidation</title>
+<rect x="1" y="1" width="598" height="338" rx="12" fill="#ffffff" stroke="#d9e6e1" stroke-width="2"/>
+<text x="64" y="35" font-size="19" font-weight="700" fill="#153d36" text-anchor="start">Fatty acyl-CoA</text>
+<text x="537" y="35" font-size="18" font-weight="650" fill="#187568" text-anchor="end">n carbons</text>
+<path d="M44 31V209m-7 -10 7 10 7 -10" stroke="#153d36" stroke-width="3" fill="none"/>
+<rect x="73" y="56" width="191" height="37" rx="7" fill="#e4f4ed" stroke="none" stroke-width="1.5"/>
+<text x="169" y="81" font-size="18" font-weight="600" fill="#153d36" text-anchor="middle">Oxidation</text>
+<text x="290" y="81" font-size="17" font-weight="550" fill="#21679a" text-anchor="start">FAD accepts electrons</text>
+<rect x="73" y="102" width="191" height="37" rx="7" fill="#e4f4ed" stroke="none" stroke-width="1.5"/>
+<text x="169" y="127" font-size="18" font-weight="600" fill="#153d36" text-anchor="middle">Hydration</text>
+<text x="290" y="127" font-size="17" font-weight="550" fill="#21679a" text-anchor="start">Water is added</text>
+<rect x="73" y="148" width="191" height="37" rx="7" fill="#e4f4ed" stroke="none" stroke-width="1.5"/>
+<text x="169" y="173" font-size="18" font-weight="600" fill="#153d36" text-anchor="middle">Oxidation</text>
+<text x="290" y="173" font-size="17" font-weight="550" fill="#21679a" text-anchor="start">NAD⁺ → NADH + H⁺</text>
+<rect x="73" y="194" width="191" height="37" rx="7" fill="#fcebd8" stroke="none" stroke-width="1.5"/>
+<text x="169" y="219" font-size="18" font-weight="600" fill="#153d36" text-anchor="middle">Cleavage</text>
+<text x="290" y="219" font-size="17" font-weight="550" fill="#ac492e" text-anchor="start">Coenzyme A enters</text>
+<path d="M169 232V249H454V264m-6 -8 6 8 6 -8M169 249V264m-6 -8 6 8 6 -8" stroke="#153d36" stroke-width="2" fill="none"/>
+<text x="169" y="289" font-size="18" font-weight="650" fill="#153d36" text-anchor="middle">Acetyl-CoA</text>
+<text x="169" y="316" font-size="17" font-weight="500" fill="#187568" text-anchor="middle">2 carbons</text>
+<text x="454" y="289" font-size="18" font-weight="650" fill="#153d36" text-anchor="middle">Remaining acyl-CoA</text>
+<text x="454" y="316" font-size="17" font-weight="500" fill="#187568" text-anchor="middle">n − 2 carbons</text>
+</svg>

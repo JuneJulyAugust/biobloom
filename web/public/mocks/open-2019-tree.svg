@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 286" width="480" height="286" font-family="system-ui, sans-serif" font-size="18">
+  <title>Six mammals and their ancestral nodes</title>
+  <rect x="1" y="1" width="478" height="284" rx="12" fill="#fff" stroke="#dfe7df" stroke-width="2"/>
+  <g fill="none" stroke="#196450" stroke-width="3" stroke-linejoin="round">
+    <path d="M20 118H60 M60 52V184H152 M60 52H244"/>
+    <path d="M152 140V228H244 M152 140H244"/>
+    <path d="M326 30H244V74H326 M326 118H244V162H326 M326 206H244V250H326"/>
+  </g>
+  <g fill="#196450">
+    <circle cx="60" cy="118" r="16"/>
+    <circle cx="244" cy="52" r="16"/>
+    <circle cx="152" cy="184" r="16"/>
+    <circle cx="244" cy="140" r="16"/>
+    <circle cx="244" cy="228" r="16"/>
+  </g>
+  <g fill="#fff" text-anchor="middle" font-weight="700">
+    <text x="60" y="124">1</text>
+    <text x="244" y="58">2</text>
+    <text x="152" y="190">3</text>
+    <text x="244" y="146">4</text>
+    <text x="244" y="234">5</text>
+  </g>
+  <g fill="#163a34">
+    <text x="338" y="36">Kangaroo</text>
+    <text x="338" y="80">Koala</text>
+    <text x="338" y="124">Giraffe</text>
+    <text x="338" y="168">Lion</text>
+    <text x="338" y="212">Squirrel</text>
+    <text x="338" y="256">Mouse</text>
+  </g>
+</svg>

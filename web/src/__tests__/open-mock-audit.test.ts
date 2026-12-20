@@ -5,6 +5,7 @@ import { expect, it } from 'vitest'
 import { orderedJustificationChoices } from '@/components/december-review/claim-parts'
 import { loadReviewCorpus } from '@/lib/review/load-review-corpus'
 import { disputedMockKeys } from '@/lib/study/answer-key'
+import { buildMockPlan } from '@/lib/study/mock-plan'
 import { buildOpenMockPapers, mockQuestionPoints } from '@/lib/study/open-mock'
 import { loadStaticStudyAppData } from '@/lib/study/static-study-content'
 
@@ -35,9 +36,9 @@ it('checks every chapter-backed mock against its source key, response format and
   const { cards } = await loadReviewCorpus('src/content/review')
   const papers = buildOpenMockPapers(loadStaticStudyAppData().chapters).filter(paper => paper.year <= 2024)
   const flagged = new Set<string>()
-  expect(papers.flatMap(paper => paper.questions)).toHaveLength(297)
+  expect(papers.flatMap(paper => paper.questions)).toHaveLength(347)
   for (const { year, questions, missingQuestionNumbers } of papers) {
-    const name = 'answer_key.json'
+    const name = year === 2018 ? '2018_answer_key.json' : 'answer_key.json'
     const original = JSON.parse(readFileSync('../raw/usabo-open-exam/markdown/' + year + '/' + name, 'utf8'))
     const keys = original.answers ?? original
     expect(missingQuestionNumbers).toEqual(year === 2019 ? [48, 49, 50] : [])
@@ -61,4 +62,16 @@ it('checks every chapter-backed mock against its source key, response format and
     }
   }
   expect(flagged).toEqual(disputedMockKeys)
+})
+
+it('matches all 50 class positions in the 2019 Open while preserving Chapter Practice IDs', () => {
+  const opens = buildOpenMockPapers(loadStaticStudyAppData().chapters)
+  const paper = buildMockPlan(opens).find(p => p.id === '2019')!
+  expect(paper.playable).toBe(true)
+  expect(paper.questions.map(q => q.number)).toEqual(Array.from({ length: 50 }, (_, index) => index + 1))
+  expect(paper.questions.map(q => q.correctChoiceIds.join('')).join('').toUpperCase())
+    .toBe('BDEDBEDCDBAADCECACDBAADEDACBCDACCAADDCBECEBDECEDEC')
+  expect(paper.questions.filter(q => q.id.startsWith('2019-paper-')).map(q => q.number)).toEqual([17, 45, 49])
+  expect(paper.questions[49]!.id).toBe('2019-Q47')
+  expect(opens.find(p => p.year === 2019)!.questions[46]!.number).toBe(47)
 })

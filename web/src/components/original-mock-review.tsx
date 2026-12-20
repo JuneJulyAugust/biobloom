@@ -17,8 +17,8 @@ export function useMockAttempts(studentId: string) {
   return useMemo(() => parseMockAttempts(snapshot), [snapshot])
 }
 
-const originals = mockSchedule.flatMap(({ id, date, practiceNote }) =>
-  isOriginal(id) ? [{ id, date, practiceNote }] : [])
+const originals = mockSchedule.flatMap(({ id, date }) =>
+  isOriginal(id) ? [{ id, date }] : [])
 
 export function OriginalReviewShelf({ studentId }: { studentId: string }) {
   const attempts = useMockAttempts(studentId)
@@ -37,7 +37,7 @@ export function OriginalReviewShelf({ studentId }: { studentId: string }) {
     <section className="prepSurface originalShelf">
       <h3>BioBloom originals</h3>
       <p>Review missed, unanswered and flagged questions. A missed transfer also adds a question to your list. A correct retry clears it without changing your timed score. Progress saves in this browser.</p>
-      {originals.map(({ id, date, practiceNote }) => {
+      {originals.map(({ id, date }) => {
         const attempt = attempts[id]
         const finished = attempt && isMockFinished(attempt, now)
         const questions = originalQuestions(id)
@@ -51,7 +51,7 @@ export function OriginalReviewShelf({ studentId }: { studentId: string }) {
               {finished ? <>
                 <p>Timed score {mockResult({ questions }, attempt).points} / {questions.length} · <strong>{pending.length} left to review</strong></p>
                 {areas.size > 0 && <p>{[...areas].join(' · ')}</p>}
-              </> : <p>{attempt ? 'In progress' : practiceNote ?? 'Sunday practice · 50 minutes'}</p>}
+              </> : <p>{attempt ? 'In progress' : 'Sunday mock · 50 minutes'}</p>}
             </div>
             <a className="secondaryAction compact" href={mockHref(id)} aria-label={action + ' for ' + mockTitle(id)}>{action}</a>
           </article>

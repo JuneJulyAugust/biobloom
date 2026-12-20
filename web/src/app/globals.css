@@ -3083,9 +3083,10 @@ label.prepChoice:has(input:focus-visible) {
 }
 
 .mockMaterials {
-  max-width: 680px;
-  margin: auto;
-  padding: clamp(14px, 4vw, 30px);
+  padding: 14px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
 }
 
 .mockMaterials p,

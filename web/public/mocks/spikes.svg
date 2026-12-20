@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 391" font-family="system-ui,sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<title>Membrane voltage during two equal intervals</title>
+<rect x="1" y="1" width="598" height="389" rx="12" fill="#ffffff" stroke="#d9e6e1" stroke-width="2"/>
+<text x="27" y="26" font-size="16" font-weight="650" fill="#153d36" text-anchor="start">Voltage (mV)</text>
+<text x="312" y="30" font-size="18" font-weight="650" fill="#153d36" text-anchor="middle">Weaker pressure</text>
+<path d="M74 46V154H554" stroke="#6a8881" stroke-width="1.5" fill="none"/>
+<path d="M74 53v101" stroke="#accac2" stroke-width="1" fill="none"/>
+<text x="74" y="173" font-size="15" font-weight="500" fill="#153d36" text-anchor="middle">0</text>
+<path d="M194 53v101" stroke="#accac2" stroke-width="1" fill="none"/>
+<text x="194" y="173" font-size="15" font-weight="500" fill="#153d36" text-anchor="middle">50</text>
+<path d="M314 53v101" stroke="#accac2" stroke-width="1" fill="none"/>
+<text x="314" y="173" font-size="15" font-weight="500" fill="#153d36" text-anchor="middle">100</text>
+<path d="M434 53v101" stroke="#accac2" stroke-width="1" fill="none"/>
+<text x="434" y="173" font-size="15" font-weight="500" fill="#153d36" text-anchor="middle">150</text>
+<path d="M554 53v101" stroke="#accac2" stroke-width="1" fill="none"/>
+<text x="554" y="173" font-size="15" font-weight="500" fill="#153d36" text-anchor="middle">200</text>
+<path d="M74 53H554" stroke="#accac2" stroke-width="1" fill="none"/>
+<text x="61" y="58" font-size="16" font-weight="500" fill="#153d36" text-anchor="end">+30</text>
+<path d="M74 141H554" stroke="#accac2" stroke-width="1" fill="none"/>
+<text x="61" y="146" font-size="16" font-weight="500" fill="#153d36" text-anchor="end">−70</text>
+<path d="M74 141H155q4 0 5 -12l3 -72q2 -8 4 0l5 89q2 6 6 -5H311q4 0 5 -12l3 -72q2 -8 4 0l5 89q2 6 6 -5H467q4 0 5 -12l3 -72q2 -8 4 0l5 89q2 6 6 -5H554" stroke="#21679a" stroke-width="2.4" fill="none"/>
+<text x="312" y="204" font-size="18" font-weight="650" fill="#153d36" text-anchor="middle">Stronger pressure</text>
+<path d="M74 220V328H554" stroke="#6a8881" stroke-width="1.5" fill="none"/>
+<path d="M74 227v101" stroke="#accac2" stroke-width="1" fill="none"/>
+<text x="74" y="347" font-size="15" font-weight="500" fill="#153d36" text-anchor="middle">0</text>
+<path d="M194 227v101" stroke="#accac2" stroke-width="1" fill="none"/>
+<text x="194" y="347" font-size="15" font-weight="500" fill="#153d36" text-anchor="middle">50</text>
+<path d="M314 227v101" stroke="#accac2" stroke-width="1" fill="none"/>
+<text x="314" y="347" font-size="15" font-weight="500" fill="#153d36" text-anchor="middle">100</text>
+<path d="M434 227v101" stroke="#accac2" stroke-width="1" fill="none"/>
+<text x="434" y="347" font-size="15" font-weight="500" fill="#153d36" text-anchor="middle">150</text>
+<path d="M554 227v101" stroke="#accac2" stroke-width="1" fill="none"/>
+<text x="554" y="347" font-size="15" font-weight="500" fill="#153d36" text-anchor="middle">200</text>
+<path d="M74 227H554" stroke="#accac2" stroke-width="1" fill="none"/>
+<text x="61" y="232" font-size="16" font-weight="500" fill="#153d36" text-anchor="end">+30</text>
+<path d="M74 315H554" stroke="#accac2" stroke-width="1" fill="none"/>
+<text x="61" y="320" font-size="16" font-weight="500" fill="#153d36" text-anchor="end">−70</text>
+<path d="M74 315H95q4 0 5 -12l3 -72q2 -8 4 0l5 89q2 6 6 -5H155q4 0 5 -12l3 -72q2 -8 4 0l5 89q2 6 6 -5H215q4 0 5 -12l3 -72q2 -8 4 0l5 89q2 6 6 -5H275q4 0 5 -12l3 -72q2 -8 4 0l5 89q2 6 6 -5H335q4 0 5 -12l3 -72q2 -8 4 0l5 89q2 6 6 -5H395q4 0 5 -12l3 -72q2 -8 4 0l5 89q2 6 6 -5H455q4 0 5 -12l3 -72q2 -8 4 0l5 89q2 6 6 -5H515q4 0 5 -12l3 -72q2 -8 4 0l5 89q2 6 6 -5H554" stroke="#ac492e" stroke-width="2.4" fill="none"/>
+<text x="312" y="374" font-size="17" font-weight="600" fill="#153d36" text-anchor="middle">Time (ms)</text>
+</svg>

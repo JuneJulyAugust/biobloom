@@ -11,6 +11,6 @@ export function isCorrectChoiceSet(selected: string[], key: string[], questionId
 
 // The mock player loads independently of the guided lessons. The corpus audit checks this small index.
 export const disputedMockKeys = new Set([
-  '2020-Q30', '2023-Q23', '2023-Q25',
+  '2018-Q29', '2020-Q30', '2023-Q23', '2023-Q25',
   '2023-Q27', '2023-Q31', '2023-Q35', '2023-Q41', '2024-Q26', '2024-Q27', '2024-Q34',
 ])

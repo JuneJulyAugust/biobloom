@@ -11,7 +11,7 @@ const plan = buildMockPlan(buildOpenMockPapers([]))
 const empty: MockAttempt = { startedAt: 0, answers: {}, flagged: [], currentQuestionId: '' }
 
 describe('SpringLight preparation for the 2027 Open', () => {
-  it('covers each class at least one day early, with exactly one of each 2019–2026 Open', () => {
+  it('covers each class at least one day early, with exactly one of each 2018–2026 Open', () => {
     const classes: Record<string, string[]> = {}
     for (const { date, id, classDate } of mockSchedule) {
       expect(new Date(date).toISOString().slice(0, 10)).toBe(date)
@@ -23,35 +23,88 @@ describe('SpringLight preparation for the 2027 Open', () => {
     }
     expect(classes).toEqual({
       '2026-12-27': ['2025', '2019'],
-      '2026-12-28': ['2024', '2020'],
+      '2026-12-28': ['2024', '2018'],
       '2026-12-29': ['semi-2023'],
       '2026-12-30': ['semi-2022'],
       '2026-12-31': ['semi-2020'],
-      '2027-01-09': ['2021', '2023'],
-      '2027-01-16': ['2022', '2026'],
+      '2027-01-09': ['2023', '2021'],
+      '2027-01-16': ['2022', '2020'],
       '2027-01-23': ['semi-2025'],
       '2027-01-30': ['semi-2024'],
       '2027-01-31': ['semi-2021'],
     })
-    const originals = mockSchedule.filter(entry => !entry.classDate)
+    const originals = mockSchedule.filter(entry => isOriginal(entry.id))
     expect(originals.map(({ date, id }) => [date, id])).toEqual([
-      ['2027-01-03', 'original-a'], ['2027-01-10', 'original-b'], ['2027-01-17', 'original-c'],
-      ['2027-01-24', 'original-d'], ['2027-01-31', 'original-e'],
+      ['2027-01-03', 'original-a'], ['2027-01-10', 'original-b'], ['2027-01-24', 'original-c'],
     ])
-    expect(originals.every(entry => new Date(entry.date).getUTCDay() === 0)).toBe(true)
-    expect(originals.at(-1)?.practiceNote).toContain('before the 12:30 p.m. Pacific class')
+    expect(plan.find(p => p.id === '2026')?.date).toBe('2027-01-17')
+    expect(plan.find(p => p.id === '2026')?.classDate).toBeUndefined()
+    expect(plan.filter(p => !p.classDate).map(p => p.date)).toEqual([
+      '2027-01-03', '2027-01-10', '2027-01-17', '2027-01-24',
+    ])
+    expect(plan.some(p => p.date >= '2027-01-30')).toBe(false)
     expect(plan.map(p => p.date)).toEqual(plan.map(p => p.date).sort())
-    expect(new Set(plan.map(p => mockHref(p.id))).size).toBe(19)
-    expect(plan.filter(p => p.id.startsWith('semi-') && !p.playable).map(p => p.id).sort())
-      .toEqual(['semi-2021', 'semi-2022', 'semi-2023', 'semi-2024', 'semi-2025'])
+    expect(new Set(plan.map(p => mockHref(p.id))).size).toBe(18)
+    expect(plan.filter(p => /^\d{4}$/.test(p.id)).map(p => p.id).sort())
+      .toEqual(['2018', '2019', '2020', '2021', '2022', '2023', '2024', '2025', '2026'])
   })
 
-  it('requires complete imports except for the two known source gaps', () => {
+  it('only allows a partial Open for the known 2026 scan gap', () => {
     const opens = buildOpenMockPapers([])
-    for (const paper of opens) paper.missingQuestionNumbers = paper.year === 2019 ? [48, 49, 50] : [50]
+    for (const paper of opens) paper.missingQuestionNumbers = [50]
     const partial = buildMockPlan(opens)
-    expect(partial.filter(p => p.sourceGap && p.playable).map(p => p.id)).toEqual(['2019', '2026'])
+    expect(partial.filter(p => p.sourceGap && p.playable).map(p => p.id)).toEqual(['2026'])
     expect(partial.find(p => p.id === '2025')?.playable).toBe(false)
+  })
+
+  it.each([
+    [2020, 100, 150, 1], [2021, 124, 200, 1], [2022, 134, 194, 1],
+    [2023, 125, 185, 2], [2024, 125, 185, 1], [2025, 95, 0, 2],
+  ])('checks the entire %i answer sheet against its length, points and files', (year, count, total, files) => {
+    const paper = plan.find(p => p.id === 'semi-' + year)!
+    expect(paper.playable).toBe(true)
+    expect(paper.minutes).toBe(year === 2020 ? 90 : 120)
+    expect(paper.semifinal!.papers).toHaveLength(files)
+    expect(Boolean(paper.semifinal!.key)).toBe(year !== 2025)
+    expect(new Set(paper.questions.map(q => q.id)).size).toBe(count)
+    const answers: MockAttempt['answers'] = {}
+    for (const [index, q] of paper.questions.entries()) {
+      expect(q.number).toBe(index + 1)
+      expect(q.sheet!.page).toBeGreaterThan(0)
+      expect(paper.semifinal!.papers[q.sheet!.part - 1]).toMatch(/^https:\/\//)
+      expect(q.correctChoiceIds.every(id => q.choices.some(c => c.id === id)), q.id).toBe(true)
+      expect(mockQuestionPoints(q, undefined)).toBe(year === 2025 ? null : 0)
+      if (year === 2025) {
+        expect(q.unscored).toBe(true)
+        expect(q.format).toBe(q.sheet!.printedNumber === '21b' ? 'multiple' : q.number <= 60 ? 'single' : 'true-false')
+        expect(q.correctChoiceIds).toEqual([])
+      } else {
+        expect(q.correctChoiceIds.length).toBeGreaterThan(0)
+        answers[q.id] = q.format === 'single' ? q.correctChoiceIds.slice(0, 1) : q.correctChoiceIds
+      }
+    }
+    expect(mockResult(paper, { ...empty, answers })).toEqual({
+      points: total, maximumPoints: total, fullyCorrect: total ? count : 0, unanswered: 0,
+    })
+  })
+
+  it('scores grouped statements by each key’s rubric, including all-false attempts', () => {
+    const grouped = plan.find(p => p.id === 'semi-2021')!.questions.slice(120)
+    expect(grouped.map(q => q.sheet!.printedNumber)).toEqual(['C1', 'C2', 'C3', 'C4'])
+    expect(mockQuestionPoints(grouped[0]!, ['b'])).toBe(3)
+    expect(mockQuestionPoints(grouped[3]!, ['a', 'd'])).toBe(4)
+    const first = plan.find(p => p.id === 'semi-2022')!.questions[120]!
+    expect(first.correctChoiceIds).toEqual(['a', 'b', 'c', 'd'])
+    expect(mockQuestionPoints(first, ['a', 'b', 'c'])).toBe(0.6)
+    expect(mockQuestionPoints(first, ['a', 'c'])).toBe(0.2)
+    const next = plan.find(p => p.id === 'semi-2023')!.questions[120]!
+    expect(mockQuestionPoints(next, [])).toBe(0.6)
+    expect(mockQuestionPoints(next, undefined)).toBe(0)
+    const short = plan.find(p => p.id === 'semi-2024')!.questions[115]!
+    expect(short.choices).toHaveLength(3)
+    expect(short.format).toBe('multiple')
+    expect(mockQuestionPoints(short, ['c'])).toBe(2)
+    expect(mockQuestionPoints(short, ['b', 'c'])).toBe(0)
   })
 
   it('pairs every original with a distinct concept, transfer and explanations for all choices', () => {
@@ -95,8 +148,8 @@ describe('SpringLight preparation for the 2027 Open', () => {
       const answers = Object.fromEntries(paper.questions.map(q => [q.id, q.correctChoiceIds]))
       expect(mockResult(paper, { ...empty, answers })).toEqual({ points: 50, maximumPoints: 50, fullyCorrect: 50, unanswered: 0 })
     }
-    for (const values of [ids, prompts, concepts, transfers]) expect(values.size).toBe(250)
-    expect(figures.size).toBe(28)
+    for (const values of [ids, prompts, concepts, transfers]) expect(values.size).toBe(150)
+    expect(figures.size).toBe(32)
   })
 
   it('can clear every blank by applying its concept and answering again without adding timed points', () => {
@@ -117,7 +170,7 @@ describe('SpringLight preparation for the 2027 Open', () => {
   })
 
   it('keeps flagged answers in review, requires transfer before retry and guards the timer boundary', () => {
-    const item = plan.find(p => p.id === 'original-e')!.questions[0]!
+    const item = plan.find(p => p.id === 'original-c')!.questions[0]!
     const answer = item.correctChoiceIds[0]!
     const transfer = item.lesson!.transfer[2]
     const timed = { ...empty, answers: { [item.id]: [answer] }, flagged: [item.id] }

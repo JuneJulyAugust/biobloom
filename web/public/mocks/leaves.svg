@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 326" font-family="system-ui,sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<title>Change in color along one shoot</title>
+<rect x="1" y="1" width="598" height="324" rx="12" fill="#ffffff" stroke="#d9e6e1" stroke-width="2"/>
+<path d="M201 291Q211 190 204 37" stroke="#187568" stroke-width="6" fill="none"/>
+<g transform="translate(206 101) scale(-1 1)"><path d="M0 0L19 -10C26 -55 81 -76 143 -51C121 -10 70 14 19 -10" stroke="#153d36" stroke-width="1.8" fill="#2d8a54"/><path d="M0 0Q63 -32 135 -50M49 -22l16 -23M75 -31l32 9M93 -37l14 -15" stroke="#153d36" stroke-width="1.7" fill="none"/></g>
+<g transform="translate(206 101) scale(1 1)"><path d="M0 0L19 -10C26 -55 81 -76 143 -51C121 -10 70 14 19 -10" stroke="#153d36" stroke-width="1.8" fill="#2d8a54"/><path d="M0 0Q63 -32 135 -50M49 -22l16 -23M75 -31l32 9M93 -37l14 -15" stroke="#153d36" stroke-width="1.7" fill="none"/></g>
+<path d="M351 65h31" stroke="#accac2" stroke-width="2" fill="none"/>
+<text x="394" y="59" font-size="18" font-weight="650" fill="#153d36" text-anchor="start">Youngest</text>
+<text x="394" y="83" font-size="18" font-weight="450" fill="#153d36" text-anchor="start">Green</text>
+<g transform="translate(206 189) scale(-1 1)"><path d="M0 0L19 -10C26 -55 81 -76 143 -51C121 -10 70 14 19 -10" stroke="#153d36" stroke-width="1.8" fill="#b2cd72"/><path d="M0 0Q63 -32 135 -50M49 -22l16 -23M75 -31l32 9M93 -37l14 -15" stroke="#153d36" stroke-width="1.7" fill="none"/></g>
+<g transform="translate(206 189) scale(1 1)"><path d="M0 0L19 -10C26 -55 81 -76 143 -51C121 -10 70 14 19 -10" stroke="#153d36" stroke-width="1.8" fill="#b2cd72"/><path d="M0 0Q63 -32 135 -50M49 -22l16 -23M75 -31l32 9M93 -37l14 -15" stroke="#153d36" stroke-width="1.7" fill="none"/></g>
+<path d="M351 153h31" stroke="#accac2" stroke-width="2" fill="none"/>
+<text x="394" y="147" font-size="18" font-weight="650" fill="#153d36" text-anchor="start">Middle</text>
+<text x="394" y="171" font-size="18" font-weight="450" fill="#153d36" text-anchor="start">Pale green</text>
+<g transform="translate(201 277) scale(-1 1)"><path d="M0 0L19 -10C26 -55 81 -76 143 -51C121 -10 70 14 19 -10" stroke="#153d36" stroke-width="1.8" fill="#f5cc56"/><path d="M0 0Q63 -32 135 -50M49 -22l16 -23M75 -31l32 9M93 -37l14 -15" stroke="#153d36" stroke-width="1.7" fill="none"/></g>
+<g transform="translate(201 277) scale(1 1)"><path d="M0 0L19 -10C26 -55 81 -76 143 -51C121 -10 70 14 19 -10" stroke="#153d36" stroke-width="1.8" fill="#f5cc56"/><path d="M0 0Q63 -32 135 -50M49 -22l16 -23M75 -31l32 9M93 -37l14 -15" stroke="#153d36" stroke-width="1.7" fill="none"/></g>
+<path d="M351 241h31" stroke="#accac2" stroke-width="2" fill="none"/>
+<text x="394" y="235" font-size="18" font-weight="650" fill="#153d36" text-anchor="start">Oldest</text>
+<text x="394" y="259" font-size="18" font-weight="450" fill="#153d36" text-anchor="start">Yellow</text>
+</svg>
