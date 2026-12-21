@@ -3407,6 +3407,10 @@ kbd {
   outline-offset: -2px;
 }
 
+.mockQuestionMap button[data-reviewed] {
+  box-shadow: inset 0 -4px var(--accent);
+}
+
 .mockQuestionMap button:hover {
   border-color: var(--accent-strong);
 }
@@ -3700,7 +3704,7 @@ kbd {
   }
 }
 
-/* BioBloom original exam review */
+/* Guided mock review */
 .originalShelf,
 .originalLesson,
 .originalConcept,

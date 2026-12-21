@@ -3,7 +3,7 @@ import { readFileSync } from 'node:fs'
 import { describe, expect, it } from 'vitest'
 
 import { buildMockPlan } from '@/lib/study/mock-plan'
-import { needsReview, recordOriginalReview } from '@/lib/study/original-review'
+import { needsReview, recordMockReview } from '@/lib/study/original-review'
 import { isOriginal, mockHref, mockSchedule } from '@/lib/study/mock-schedule'
 import { buildOpenMockPapers, mockQuestionPoints, mockResult, type MockAttempt } from '@/lib/study/open-mock'
 
@@ -59,7 +59,7 @@ describe('SpringLight preparation for the 2027 Open', () => {
 
   it.each([
     [2020, 100, 0, 150], [2021, 124, 4, 200], [2022, 134, 4, 194],
-    [2023, 125, 4, 185], [2024, 125, 6, 185], [2025, 95, 4, 101],
+    [2023, 125, 4, 185], [2024, 125, 6, 185], [2025, 95, 4, 98],
   ])('checks every %i semifinal prompt, option, image and scoring rule', (year, count, written, total) => {
     const paper = plan.find(p => p.id === 'semi-' + year)!
     expect(paper.playable).toBe(true)
@@ -94,7 +94,7 @@ describe('SpringLight preparation for the 2027 Open', () => {
       answers[q.id] = q.format === 'single' ? q.correctChoiceIds.slice(0, 1) : q.correctChoiceIds
     }
     expect(mockResult(paper, { ...empty, answers })).toEqual({
-      points: total, maximumPoints: total, fullyCorrect: year === 2025 ? count - 18 : count, unanswered: 0,
+      points: total, maximumPoints: total, fullyCorrect: year === 2025 ? count - 20 : count, unanswered: 0,
     })
   })
 
@@ -152,6 +152,7 @@ describe('SpringLight preparation for the 2027 Open', () => {
         expect(new Set(transfer[1].map(choice => choice.trim())).size).toBe(2)
         expect(transfer[1][transfer[2]]).toBeTruthy()
         expect(transfer[3].trim().length).toBeGreaterThan(30)
+        if (!reasons) throw new Error(question.id)
         expect(reasons).toHaveLength(5)
         for (const [i, choice] of question.choices.entries()) {
           if (question.correctChoiceIds.includes(choice.id)) expect(reasons[i]).toBeNull()
@@ -178,11 +179,11 @@ describe('SpringLight preparation for the 2027 Open', () => {
       let attempt: MockAttempt = { ...empty, submittedAt: 1 }
       for (const question of paper.questions) {
         const key = question.lesson!.transfer[2]
-        attempt = recordOriginalReview(attempt, question, 1 - key, 2)
+        attempt = recordMockReview(attempt, question, 1 - key, 2)
         expect(needsReview(question, attempt)).toBe(true)
-        attempt = recordOriginalReview(attempt, question, key, 3)
+        attempt = recordMockReview(attempt, question, key, 3)
         expect(needsReview(question, attempt)).toBe(true)
-        attempt = recordOriginalReview(attempt, question, question.correctChoiceIds[0]!, 4)
+        attempt = recordMockReview(attempt, question, question.correctChoiceIds[0]!, 4)
         expect(needsReview(question, attempt)).toBe(false)
       }
       expect(Object.keys(attempt.review!)).toHaveLength(50)
@@ -197,17 +198,17 @@ describe('SpringLight preparation for the 2027 Open', () => {
     const timed = { ...empty, answers: { [item.id]: [answer] }, flagged: [item.id] }
     const end = 50 * 60_000
     expect(needsReview(item, timed)).toBe(true)
-    expect(recordOriginalReview(timed, item, transfer, end - 1)).toBe(timed)
-    expect(recordOriginalReview(timed, item, answer, end)).toBe(timed)
-    expect(recordOriginalReview(timed, item, 2, end)).toBe(timed)
-    const passed = recordOriginalReview(timed, item, transfer, end)
-    expect(recordOriginalReview(passed, item, transfer, end)).toBe(passed)
-    expect(recordOriginalReview(passed, item, 'z', end)).toBe(passed)
+    expect(recordMockReview(timed, item, transfer, end - 1)).toBe(timed)
+    expect(recordMockReview(timed, item, answer, end)).toBe(timed)
+    expect(recordMockReview(timed, item, 2, end)).toBe(timed)
+    const passed = recordMockReview(timed, item, transfer, end)
+    expect(recordMockReview(passed, item, transfer, end)).toBe(passed)
+    expect(recordMockReview(passed, item, 'z', end)).toBe(passed)
     expect(needsReview(item, passed)).toBe(true)
-    expect(needsReview(item, recordOriginalReview(passed, item, answer, end))).toBe(false)
+    expect(needsReview(item, recordMockReview(passed, item, answer, end))).toBe(false)
     const unflagged = { ...timed, flagged: [] }
     expect(needsReview(item, unflagged)).toBe(false)
-    expect(needsReview(item, recordOriginalReview(unflagged, item, 1 - transfer, end))).toBe(true)
+    expect(needsReview(item, recordMockReview(unflagged, item, 1 - transfer, end))).toBe(true)
   })
 
   it('scores the 2020 sheet using the response mode, weight and mismatch count of each item', () => {

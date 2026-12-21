@@ -1,5 +1,22 @@
 # Changelog
 
+## v1.7.0 - 2026-12-20
+
+### Added
+
+- All six 2020–2025 USABO semifinals now run inside BioBloom, with questions, figures and written responses in the app.
+- All 725 semifinal items have concept guidance, a transfer question with feedback and a worked explanation. Scored items support a retry. Written and practice-only items support self-review.
+- Mock exams can undo an empty start.
+
+### Changed
+
+- Matched practice dates to the SpringLight class schedule and reserved January 17 for the 2026 Open, alongside three BioBloom originals.
+- Marked the 2025 semifinal score as provisional. Twenty disputed objective items remain available for practice and the scored portion is worth 98 points.
+
+### Fixed
+
+- Restored missing passages, figures, tables and formulas. Verified all 608 published objective answers from 2020 through 2024 against the published keys.
+
 ## v1.6.0 - 2026-12-12
 
 ### Added

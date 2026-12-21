@@ -1,24 +1,40 @@
 import { isMockFinished, mockQuestionPoints, type MockAttempt, type MockQuestion } from './open-mock'
 
+export function fullCredit(question: MockQuestion, answer: string[] | undefined) {
+  return mockQuestionPoints(question, answer) === (question.points ?? 1)
+}
+
 export function needsReview(question: MockQuestion, attempt: MockAttempt) {
-  const { id, lesson } = question
-  if (!lesson) return !question.unscored && mockQuestionPoints(question, attempt.answers[id]) !== (question.points ?? 1)
+  const { id } = question
+  const lesson = question.lesson
+  if (!lesson) return !question.unscored && !fullCredit(question, attempt.answers[id])
   const history = attempt.review?.[id]
+  if (question.unscored) return !history?.selfReviewed
   const retry = history?.retries.at(-1)
-  if (retry) return retry !== question.correctChoiceIds[0]
-  return attempt.flagged.includes(id) || attempt.answers[id]?.[0] !== question.correctChoiceIds[0] ||
+  if (retry !== undefined) return !fullCredit(question, [...retry])
+  return attempt.flagged.includes(id) || !fullCredit(question, attempt.answers[id]) ||
     Boolean(history?.transfer.some(index => index !== lesson.transfer[2]))
 }
 
 // Rechecks have their own history. Even after a timeout the exam answers and submission date stay fixed.
-export function recordOriginalReview(attempt: MockAttempt, question: MockQuestion, choice: string | number, now: number) {
-  const { id, lesson } = question
-  if (!lesson || !isMockFinished(attempt, now)) return attempt
+export function recordMockReview(attempt: MockAttempt, question: MockQuestion, choice: string | number, now: number): MockAttempt {
+  const { id } = question
+  const lesson = question.lesson
+  if (!lesson || !isMockFinished(attempt, now, lesson.minutes)) return attempt
   const previous = attempt.review?.[id] ?? { transfer: [], retries: [] }
   const passed = previous.transfer.at(-1) === lesson.transfer[2]
   if (typeof choice === 'number') {
     if (passed || (choice !== 0 && choice !== 1)) return attempt
-  } else if (!passed || !question.choices.some(option => option.id === choice)) return attempt
+  } else {
+    if (!passed) return attempt
+    if (question.unscored) {
+      if (choice !== 'reviewed' || previous.selfReviewed) return attempt
+      return { ...attempt, review: { ...attempt.review, [id]: { ...previous, selfReviewed: true } } }
+    }
+    if (question.format === 'single' && choice.length !== 1) return attempt
+    if (!choice && question.format !== 'true-false') return attempt
+    if (choice !== question.choices.filter(option => choice.includes(option.id)).map(option => option.id).join('')) return attempt
+  }
   const next = typeof choice === 'number'
     ? { ...previous, transfer: [...previous.transfer, choice] }
     : { ...previous, retries: [...previous.retries, choice] }

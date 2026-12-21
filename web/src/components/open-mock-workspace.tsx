@@ -5,11 +5,11 @@ import { memo, useEffect, useMemo, useRef, useState } from 'react'
 
 import { MarkdownContent } from '@/components/markdown-content'
 import { useStudyShortcuts } from '@/components/use-study-shortcuts'
-import { OriginalLessonReview, useMockAttempts } from './original-mock-review'
-import { needsReview, recordOriginalReview } from '@/lib/study/original-review'
+import { MockLessonReview, useMockAttempts } from './original-mock-review'
+import { needsReview, recordMockReview } from '@/lib/study/original-review'
 import { reviewDateInEasternTime, reviewDateLabel } from '@/lib/review/december-inputs'
 import { buildMockPlan, type PlannedPaper } from '@/lib/study/mock-plan'
-import { isOriginal, springLightClassTime, springLightScheduleUrl } from '@/lib/study/mock-schedule'
+import { springLightClassTime, springLightScheduleUrl } from '@/lib/study/mock-schedule'
 import { acceptsEitherChoice, disputedMockKeys } from '@/lib/study/answer-key'
 import { canUndoMockStart, updateMockAttempt } from '@/lib/study/mock-attempt-storage'
 import {
@@ -134,7 +134,7 @@ export function OpenMockWorkspace({ chapters, mockOnlyPapers, studentId, paperId
                 </div>
                 <p className="prepMuted">Practice on {reviewDateLabel(paper.date)}{paper.classDate ? ` · Class on ${reviewDateLabel(paper.classDate)} · ${springLightClassTime(paper.classDate)}` : ' · Sunday mock'}</p>
                 {paper.notice && <p className="prepNotice">{paper.notice}</p>}
-                {isOriginal(paper.id) && <p>After the timer ends, use a concept review and a transfer question to revisit each mistake, blank or flag. Retry the original and compare all five choices. Practice leaves your exam score intact.</p>}
+                {paper.questions[0]?.lesson && <p>After the exam, review the concept and try a new example. Retry missed, blank or flagged questions before seeing the worked solution. Your timed score stays the same.</p>}
                 {paper.sourceGap && <p className="prepNotice">{paper.sourceGap} missing from the source paper. The score uses the {paper.questions.length} available questions.</p>}
                 {unscoredCount > 0 && <p className="prepNotice">The score uses {paper.questions.length - unscoredCount} questions. The {unscoredCount} unscored questions are included in the exam and answer review.</p>}
                 <button type="button" className="primaryAction" onClick={start}><Play aria-hidden="true" size={16} /> Start {paper.minutes}-minute mock</button>
@@ -160,7 +160,7 @@ export function OpenMockWorkspace({ chapters, mockOnlyPapers, studentId, paperId
           ) : finished ? (
             <MockScorecard paper={paper} attempt={attempt} guideHref={guideHref} chapters={chapters}
               onRecord={(question, choice) => write((current, changedAt) =>
-                current && recordOriginalReview(current, question, choice, changedAt))} />
+                current && recordMockReview(current, question, choice, changedAt))} />
           ) : (
             <MockExam
               paper={paper}
@@ -233,7 +233,7 @@ function MockLibrary({ papers, attempts, now, onOpen, onUndo }: {
               const result = finished && paper.playable ? mockResult(paper, attempt) : null
               const status = !paper.playable ? count ? 'Incomplete import' : 'Awaiting import'
                 : finished ? 'Completed' : attempt ? 'In progress' : paper.sourceGap ? 'Partial paper' : 'Ready'
-              const pending = finished && isOriginal(paper.id) ? paper.questions.filter(question => needsReview(question, attempt)).length : 0
+              const pending = finished && paper.questions[0]?.lesson ? paper.questions.filter(question => needsReview(question, attempt)).length : 0
               const action = finished ? pending ? 'Review exam' : 'View results' : attempt ? 'Resume exam' : 'Open paper'
 
               return (
@@ -479,6 +479,8 @@ function MockQuestionMap({ paper, attempt, currentId, onNavigate, scored = false
       {paper.questions.map((question) => {
         const answer = attempt.answers[question.id]
         const flagged = attempt.flagged.includes(question.id)
+        const history = attempt.review?.[question.id]
+        const reviewed = scored && (history?.selfReviewed || (history?.retries.length && !needsReview(question, attempt)))
         const status = scored && question.unscored && answer !== undefined ? 'unscored'
           : answer === undefined ? 'unanswered' : !scored ? 'answered' : mockQuestionPoints(question, answer) === (question.points ?? 1) ? 'correct' : 'missed'
         return (
@@ -487,7 +489,8 @@ function MockQuestionMap({ paper, attempt, currentId, onNavigate, scored = false
             type="button"
             aria-label={`Question ${question.printedNumber ?? question.number}, ${status}${flagged ? ', flagged' : ''}`}
             aria-current={currentId === question.id ? 'step' : undefined}
-            title={scored && disputedMockKeys.has(question.id) ? 'Key under review' : question.id}
+            title={reviewed ? 'Review complete' : scored && disputedMockKeys.has(question.id) ? 'Key under review' : question.id}
+            data-reviewed={reviewed ? true : undefined}
             data-state={status}
             onClick={() => onNavigate(question.id)}
           >
@@ -540,6 +543,59 @@ function MockScorecard({ paper, attempt, guideHref, chapters, onRecord }: {
       .map((choice) => choice.label).join(question.format === 'single' ? ' or ' : ', ') || 'No true statements'
   const answerLabel = answer === undefined ? 'Unanswered' : answer.length === 0 ? 'All false' : formatChoices(answer)
 
+  const solution = question.format === 'written' ? (
+    <section className="prepExplanation" aria-label="Written answer review">
+      <h4>Your response</h4>
+      <p className="mockResponse">{answer?.[0] ?? 'Unanswered'}</p>
+      <h4>{paper.id === 'semi-2021' ? 'Published rubric summary' : 'BioBloom study guide · Unofficial'}</h4>
+      <MarkdownContent markdown={question.explanation} />
+    </section>
+  ) : (
+    <>
+      <ul className="prepChoicesReadOnly">
+        {question.choices.map(choice => {
+          const picked = answer?.includes(choice.id)
+          const keyed = question.correctChoiceIds.includes(choice.id)
+          const statement = question.format === 'true-false'
+          const earned = picked === keyed
+          return (
+            <li className="prepChoice" key={choice.id}
+              data-correct={!question.unscored && (statement ? earned : keyed)}
+              data-incorrect={!question.unscored && (statement ? answer !== undefined && !earned : picked && !keyed)}>
+              <span className="prepChoiceLetter">{choice.label}</span>
+              <div className="prepChoiceText">
+                <MarkdownContent markdown={choice.markdown} />
+                {statement ? <small>
+                  {answer === undefined ? 'Blank' : picked ? 'You marked true' : 'You marked false'}
+                  {paper.id === 'semi-2025' ? <> · Suggested {keyed ? 'true' : 'false'}</> : <> · Key {keyed ? 'true' : 'false'}
+                    {!question.pointsByCorrectCount && <> · {earned ? '0.25' : '0'} point</>}
+                  </>}
+                </small> : picked && <small>Your choice</small>}
+              </div>
+            </li>
+          )
+        })}
+      </ul>
+      <section className="prepExplanation" aria-label={question.lesson ? undefined : 'Answer explanation'}>
+        <dl className="prepAnswerPair">
+          <div><dt>Your answer</dt><dd>{answerLabel}</dd></div>
+          <div>
+            <dt>{paper.id === 'semi-2025' ? 'BioBloom suggestion' : question.correctChoiceIds.length > 1 && question.format === 'single' ? 'Accepted answers' : 'Answer key'}</dt>
+            <dd>{question.correctChoiceIds.length || question.format === 'true-false' ? formatChoices(question.correctChoiceIds) : 'No unambiguous choice'}</dd>
+          </div>
+        </dl>
+        {question.hints.length > 0 && <details>
+          <summary>Show hints</summary>
+          <ul>{question.hints.map((hint) => <li key={hint.title}><MarkdownContent markdown={hint.body} /></li>)}</ul>
+        </details>}
+        {disputedMockKeys.has(question.id) && <p className="prepNotice">Key under review. The score uses the published key. Look up {question.id} in Question browser to see why it is disputed.</p>}
+        {acceptsEitherChoice(question.id, question.correctChoiceIds) && <p className="prepNotice">The published key lists C and E. These combinations are mutually exclusive. Either answer alone earns the point.</p>}
+        {question.explanation && <MarkdownContent markdown={question.explanation} />}
+        {guideLink && <a href={guideLink} target="_blank" rel="noreferrer">Read {guide.title}</a>}
+      </section>
+    </>
+  )
+
   return (
     <>
       <header className="prepHero mockResultHeader">
@@ -548,6 +604,7 @@ function MockScorecard({ paper, attempt, guideHref, chapters, onRecord }: {
           <h2>{paper.title} results</h2>
           <p>{result.fullyCorrect} fully correct · {result.unanswered} unanswered{unscoredCount > 0 ? ` · ${unscoredCount} unscored` : ''}{paper.sourceGap ? ' · Partial paper' : ''}</p>
           {question.lesson && <p>{pending.length} left to review · Practice won’t change your score</p>}
+          {question.printedNumber && paper.id !== 'semi-2025' && <p>Scored with the published key. The worked solutions flag conflicts with the question or figure.</p>}
         </div>
         <div className="mockScore"><strong>{result.points}</strong><span> / {result.maximumPoints} points</span></div>
       </header>
@@ -562,61 +619,12 @@ function MockScorecard({ paper, attempt, guideHref, chapters, onRecord }: {
           </header>
           <a className="mobileMockMapLink" href="#mock-question-map">Jump to answer breakdown</a>
           <MarkdownContent markdown={question.promptMarkdown} />
-          {question.format === 'written' ? (
-            <section className="prepExplanation" aria-label="Written answer review">
-              <h4>Your response</h4>
-              <p className="mockResponse">{answer?.[0] ?? 'Unanswered'}</p>
-              <h4>{paper.id === 'semi-2021' ? 'Published rubric summary' : 'BioBloom study guide · Unofficial'}</h4>
-              <MarkdownContent markdown={question.explanation} />
-            </section>
-          ) : question.lesson ? (
-            <OriginalLessonReview key={question.id} question={question} attempt={attempt}
-              onRecord={choice => onRecord(question, choice)} />
-          ) : (
-            <>
-              <ul className="prepChoicesReadOnly">
-                {question.choices.map(choice => {
-                  const picked = answer?.includes(choice.id)
-                  const keyed = question.correctChoiceIds.includes(choice.id)
-                  const statement = question.format === 'true-false'
-                  const earned = picked === keyed
-                  return (
-                    <li className="prepChoice" key={choice.id}
-                      data-correct={!question.unscored && (statement ? earned : keyed)}
-                      data-incorrect={!question.unscored && (statement ? answer !== undefined && !earned : picked && !keyed)}>
-                      <span className="prepChoiceLetter">{choice.label}</span>
-                      <div className="prepChoiceText">
-                        <MarkdownContent markdown={choice.markdown} />
-                        {statement ? <small>
-                          {answer === undefined ? 'Blank' : picked ? 'You marked true' : 'You marked false'}
-                          {question.unscored ? <> · Suggested {keyed ? 'true' : 'false'}</> : <> · Key {keyed ? 'true' : 'false'}
-                            {!question.pointsByCorrectCount && <> · {earned ? '0.25' : '0'} point</>}
-                          </>}
-                        </small> : picked && <small>Your choice</small>}
-                      </div>
-                    </li>
-                  )
-                })}
-              </ul>
-              <section className="prepExplanation" aria-label="Answer explanation">
-                <dl className="prepAnswerPair">
-                  <div><dt>Your answer</dt><dd>{answerLabel}</dd></div>
-                  <div>
-                    <dt>{paper.id === 'semi-2025' ? 'BioBloom suggestion' : question.correctChoiceIds.length > 1 && question.format === 'single' ? 'Accepted answers' : 'Answer key'}</dt>
-                    <dd>{question.correctChoiceIds.length || question.format === 'true-false' ? formatChoices(question.correctChoiceIds) : 'No unambiguous choice'}</dd>
-                  </div>
-                </dl>
-                {question.hints.length > 0 && <details>
-                  <summary>Show hints</summary>
-                  <ul>{question.hints.map((hint) => <li key={hint.title}><MarkdownContent markdown={hint.body} /></li>)}</ul>
-                </details>}
-                {disputedMockKeys.has(question.id) && <p className="prepNotice">Key under review. The score uses the published key. Look up {question.id} in Question browser to see why it is disputed.</p>}
-                {acceptsEitherChoice(question.id, question.correctChoiceIds) && <p className="prepNotice">The published key lists C and E. These combinations are mutually exclusive. Either answer alone earns the point.</p>}
-                {question.explanation && <MarkdownContent markdown={question.explanation} />}
-                {guideLink && <a href={guideLink} target="_blank" rel="noreferrer">Read {guide.title}</a>}
-              </section>
-            </>
-          )}
+          {question.lesson ? (
+            <MockLessonReview key={question.id} question={question} attempt={attempt}
+              onRecord={choice => onRecord(question, choice)}>
+              {solution}
+            </MockLessonReview>
+          ) : solution}
           <nav className="prepQuestionFooter" aria-label="Result question navigation">
             <span className="prepMuted">{question.id} · {index + 1} of {paper.questions.length}{attempt.flagged.includes(question.id) && ' · Flagged'}</span>
             {missed && <button type="button" className="secondaryAction compact" onClick={() => navigate(missed.id)}>Next to review</button>}
@@ -642,6 +650,7 @@ function MockScorecard({ paper, attempt, guideHref, chapters, onRecord }: {
             </section>
           )}
           <h3>{question.lesson ? 'Timed answers' : 'Answer breakdown'}</h3>
+          {question.lesson && <p className="prepMuted">Colors show the timed result. A green underline marks a completed review.</p>}
           {paper.questions.some(q => disputedMockKeys.has(q.id)) && <p className="prepMuted">* Disputed key. Scored as published.</p>}
           <MockQuestionMap paper={paper} attempt={attempt} currentId={question.id} onNavigate={navigate} scored />
           <div className="mockLegend"><span><i data-state="correct" /> Fully correct</span><span><i data-state="missed" /> {question.lesson ? 'Missed' : 'Needs review'}</span><span><i /> Unanswered</span>{unscoredCount > 0 && <span><i data-state="unscored" /> Unscored</span>}</div>

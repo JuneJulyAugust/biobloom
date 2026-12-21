@@ -17,16 +17,19 @@ function isSemifinal(id: string): id is keyof typeof semifinals {
   return Object.hasOwn(semifinals, id)
 }
 
+export function guidedMock(assignment: MockAssignment): PlannedPaper | undefined {
+  const { id } = assignment
+  const paper = { ...assignment, title: mockTitle(id), playable: true }
+  if (isOriginal(id)) return { ...paper, minutes: openMockMinutes, questions: originalQuestions(id) }
+  if (isSemifinal(id)) return { ...paper, ...semifinals[id] }
+}
+
 export function buildMockPlan(opens: MockPaper[]): PlannedPaper[] {
   return mockSchedule.map(assignment => {
+    const guided = guidedMock(assignment)
+    if (guided) return guided
     const { id } = assignment
     const paper = { ...assignment, title: mockTitle(id), minutes: openMockMinutes }
-    if (isOriginal(id)) {
-      return { ...paper, questions: originalQuestions(id), playable: true }
-    }
-    if (isSemifinal(id)) {
-      return { ...paper, ...semifinals[id], playable: true }
-    }
     const open = opens.find(candidate => String(candidate.year) === id)!
     const missing = open.missingQuestionNumbers.join(',')
     if (id === '2019' && missing === '48,49,50' && open.questions.length === 47) {
