@@ -1,4 +1,5 @@
 import { ArrowLeft, BookOpen, CalendarDays, Check, ClipboardCopy, FlaskConical, ListChecks, Sun, X } from 'lucide-react'
+import dynamic from 'next/dynamic'
 import { useEffect, useMemo, useRef, useState, type ReactNode } from 'react'
 
 import { choiceLabels } from '@/components/december-review/claim-parts'
@@ -8,7 +9,6 @@ import { ReviewQuestionCard, type ReviewCardHandlers } from '@/components/decemb
 import { LabCover } from '@/components/december-review/review-figure'
 import { TransferNotebook, useTransferNotes } from './transfer-reason'
 import { TransferProbeCard } from '@/components/december-review/transfer-probe-card'
-import { OriginalReviewShelf } from '@/components/original-mock-review'
 import { OpenQuestionReview, ReviewQuestion, type QuestionBrowserProps } from '@/components/open-question-review'
 import {
   TRAP_LABELS,
@@ -44,6 +44,8 @@ import {
 import { mockHref, mockSchedule, mockTitle, springLightClassTime, springLightScheduleUrl } from '@/lib/study/mock-schedule'
 import { buildDailyTutorPacket } from '@/lib/review/tutor-packet'
 import type { ChapterDetail, StudyQuestion } from '@/lib/study/types'
+
+const MockReviewShelf = dynamic(() => import('@/components/original-mock-review').then(module => module.MockReviewShelf))
 
 type Tab = 'today' | 'labs' | 'plan' | 'originals' | 'browser'
 
@@ -421,7 +423,7 @@ export function DecemberReviewWorkspace({ chapters, studentId, questionBrowser }
         {saveStatus === 'saving' ? 'Saving answers…' : saveStatus === 'saved' ? 'Answers synced' : 'Answers save automatically'}{!storageError && ' · Unfinished steps resume on this device'}
       </small>}
       {tab === 'originals' ? (
-        <OriginalReviewShelf studentId={studentId} />
+        <MockReviewShelf studentId={studentId} />
       ) : tab === 'browser' ? (
         <>
           {labPlayer}
