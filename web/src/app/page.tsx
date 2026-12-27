@@ -27,6 +27,7 @@ export default async function Page({ searchParams }: PageProps = {}) {
       initialQuestionId={studyParams?.question}
       initialStudyArea={studyParams?.study}
       initialMockId={studyParams?.paper ?? studyParams?.year}
+      syncMocks={process.env.BIOBLOOM_DATA_SOURCE === 'postgres'}
       mockOnlyPapers={appData.mockOnlyPapers}
       parentProgress={appData.parentProgress}
     />

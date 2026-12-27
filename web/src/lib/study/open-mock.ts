@@ -2,6 +2,10 @@ import { acceptsEitherChoice, isCorrectChoiceSet } from './answer-key'
 import type { ChapterDetail, Choice, Hint, StudyQuestion } from './types'
 
 export const openMockMinutes = 50
+export function semifinalMinutes(year: number) {
+  return year === 2020 ? 90 : 120
+}
+
 export const openMockDurationMs = openMockMinutes * 60_000
 export const openMockQuestionCount = 50
 export const openMockYears = [2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026] as const

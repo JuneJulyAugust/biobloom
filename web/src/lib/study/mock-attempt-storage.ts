@@ -3,7 +3,7 @@ import type { MockAttempt, MockAttempts } from './open-mock'
 const changeEvent = 'biobloom-open-mock-change'
 const emptySnapshot = '{}'
 
-function storageKey(studentId: string) {
+export function storageKey(studentId: string) {
   return `biobloom.openMocks.v1.${studentId}`
 }
 
@@ -30,7 +30,7 @@ export function emptyMockAttemptsSnapshot() {
 
 // Keep the first editions intact in browser storage. Their positions or answer
 // options changed, so grading those answers against the class editions is unsafe.
-function attemptKey(id: string) {
+export function attemptKey(id: string) {
   return id.startsWith('original-') || id === '2019' ? id + '.v2' : id
 }
 
@@ -49,7 +49,7 @@ export function parseMockAttempts(snapshot: string): MockAttempts {
   return {}
 }
 
-function isMockAttempt(value: unknown): value is MockAttempt {
+export function isMockAttempt(value: unknown): value is MockAttempt {
   if (!value || typeof value !== 'object') return false
   const attempt = value as Partial<MockAttempt>
   return typeof attempt.startedAt === 'number' &&
@@ -73,26 +73,44 @@ export function canUndoMockStart(attempt: MockAttempt) {
     !Object.keys(attempt.answers).length && !attempt.review
 }
 
+// Keep the answer and its pending write in one localStorage operation, including on reload.
+type SyncState = { revision: number; pending?: { id: string; editedAt: number }; sending?: string }
+type LocalRecords = Record<string, unknown> & { _sync?: Record<string, SyncState> }
+
+export function readMockRecords(studentId: string): LocalRecords {
+  const stored = JSON.parse(window.localStorage.getItem(storageKey(studentId)) ?? emptySnapshot)
+  if (!stored || typeof stored !== 'object' || Array.isArray(stored)) throw new Error('Invalid saved mock exams')
+  return stored
+}
+
+export function writeMockRecords(studentId: string, records: LocalRecords) {
+  window.localStorage.setItem(storageKey(studentId), JSON.stringify(records))
+  window.dispatchEvent(new Event(changeEvent))
+}
+
 export function updateMockAttempt(
   studentId: string,
   paperId: string | number,
   update: (current: MockAttempt | undefined, changedAt: number) => MockAttempt | undefined | null,
+  sync = false,
 ) {
-  const key = storageKey(studentId)
-  const raw = window.localStorage.getItem(key) ?? emptySnapshot
   // Preserve every other paper’s original record, even if the reader couldn't load it.
-  const stored: unknown = JSON.parse(raw)
-  if (!stored || typeof stored !== 'object' || Array.isArray(stored)) throw new Error('Invalid saved mock exams')
+  const stored = readMockRecords(studentId)
   const recordKey = attemptKey(String(paperId))
-  const current = (stored as Record<string, unknown>)[recordKey]
+  const current = stored[recordKey]
   if (current !== undefined && !isMockAttempt(current)) throw new Error('Invalid saved mock exam')
   const changedAt = Date.now()
   const next = update(current, changedAt)
   // Only an explicit undo can remove a record. Recheck the latest saved work before writing.
   if (next === null && (!current || !canUndoMockStart(current))) return changedAt
   if (next !== undefined && next !== current) {
-    window.localStorage.setItem(key, JSON.stringify({ ...stored, [recordKey]: next ?? undefined }))
-    window.dispatchEvent(new Event(changeEvent))
+    if (sync) {
+      const state = stored._sync ??= {}
+      // A review started offline must not make the last timed answer look late.
+      const editedAt = next?.review ? state[recordKey]?.pending?.editedAt ?? changedAt : changedAt
+      state[recordKey] = { ...(state[recordKey] ?? { revision: 0 }), pending: { id: crypto.randomUUID(), editedAt } }
+    }
+    writeMockRecords(studentId, { ...stored, [recordKey]: next ?? undefined })
   }
   return changedAt
 }

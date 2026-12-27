@@ -1,26 +1,17 @@
-import { useEffect, useMemo, useRef, useState, useSyncExternalStore, type ReactNode } from 'react'
+import { useEffect, useRef, useState, type ReactNode } from 'react'
 
 import { MarkdownContent } from '@/components/markdown-content'
 import { guidedMock } from '@/lib/study/mock-plan'
 import { reviewDateLabel } from '@/lib/review/december-inputs'
-import { emptyMockAttemptsSnapshot, mockAttemptsSnapshot, parseMockAttempts, subscribeToMockAttempts } from '@/lib/study/mock-attempt-storage'
+import { useMockAttempts } from './use-mock-attempts'
 import { mockHref, mockSchedule } from '@/lib/study/mock-schedule'
 import { isMockFinished, mockDeadline, mockResult, type MockAttempt, type MockQuestion } from '@/lib/study/open-mock'
 import { fullCredit, needsReview } from '@/lib/study/original-review'
 
-export function useMockAttempts(studentId: string) {
-  const snapshot = useSyncExternalStore(
-    subscribeToMockAttempts,
-    () => mockAttemptsSnapshot(studentId),
-    emptyMockAttemptsSnapshot,
-  )
-  return useMemo(() => parseMockAttempts(snapshot), [snapshot])
-}
-
 const guidedPapers = mockSchedule.map(guidedMock).filter(paper => paper !== undefined)
 
 export function MockReviewShelf({ studentId }: { studentId: string }) {
-  const attempts = useMockAttempts(studentId)
+  const { attempts, notice, loading, offline } = useMockAttempts(studentId)
   const [now, setNow] = useState(() => Date.now())
   useEffect(() => {
     const deadlines = guidedPapers.flatMap(({ id, minutes }) => {
@@ -32,10 +23,12 @@ export function MockReviewShelf({ studentId }: { studentId: string }) {
     return () => window.clearTimeout(timer)
   }, [attempts, now])
 
+  if (loading || offline) return notice
   return (
     <section className="prepSurface originalShelf">
       <h3>Semifinals and BioBloom originals</h3>
-      <p>Review missed, partially correct, unanswered and flagged questions. A correct retry clears each one. Check written and disputed answers yourself. Progress saves in this browser and leaves the timed score unchanged.</p>
+      {notice}
+      <p>Review missed, partially correct, unanswered and flagged questions. A correct retry clears each one. Check written and disputed answers yourself. Review leaves the timed score unchanged.</p>
       {guidedPapers.map(({ id, title, date, minutes, questions }) => {
         const attempt = attempts[id]
         const finished = attempt && isMockFinished(attempt, now, minutes)

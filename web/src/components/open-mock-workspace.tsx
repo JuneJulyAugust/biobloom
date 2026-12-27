@@ -5,7 +5,8 @@ import { memo, useEffect, useMemo, useRef, useState } from 'react'
 
 import { MarkdownContent } from '@/components/markdown-content'
 import { useStudyShortcuts } from '@/components/use-study-shortcuts'
-import { MockLessonReview, useMockAttempts } from './original-mock-review'
+import { MockLessonReview } from './original-mock-review'
+import { useMockAttempts } from './use-mock-attempts'
 import { needsReview, recordMockReview } from '@/lib/study/original-review'
 import { reviewDateInEasternTime, reviewDateLabel } from '@/lib/review/december-inputs'
 import { buildMockPlan, type PlannedPaper } from '@/lib/study/mock-plan'
@@ -48,7 +49,7 @@ function answeredCount(paper: PlannedPaper, attempt: MockAttempt) {
 
 export function OpenMockWorkspace({ chapters, mockOnlyPapers, studentId, paperId, onSelectPaper, guideHref }: MockWorkspaceProps) {
   const papers = useMemo(() => buildMockPlan(buildOpenMockPapers(chapters, mockOnlyPapers)), [chapters, mockOnlyPapers])
-  const attempts = useMockAttempts(studentId)
+  const { attempts, enabled, notice, loading, offline, save } = useMockAttempts(studentId)
   const [now, setNow] = useState(() => Date.now())
   const [storageError, setStorageError] = useState(false)
   const hasRunningAttempt = papers.some(({ id, minutes, playable }) => {
@@ -82,7 +83,8 @@ export function OpenMockWorkspace({ chapters, mockOnlyPapers, studentId, paperId
   function write(update: (current: MockAttempt | undefined, changedAt: number) => MockAttempt | undefined | null, id = paper?.id) {
     if (!id) return
     try {
-      setNow(updateMockAttempt(studentId, id, update))
+      setNow(updateMockAttempt(studentId, id, update, enabled))
+      save()
       setStorageError(false)
     } catch {
       setStorageError(true)
@@ -112,11 +114,16 @@ export function OpenMockWorkspace({ chapters, mockOnlyPapers, studentId, paperId
     onSelectPaper(id)
   }
 
+  if (loading || (offline && !attempt && (paper || !Object.keys(attempts).length))) {
+    return <section className="prepWorkspace" aria-label="Mock exams">{notice}</section>
+  }
+
   return (
     <section ref={workspace} className="prepWorkspace" aria-label="Mock exams">
+      {notice}
       {storageError && <p className="prepNotice" role="alert">The browser could not save this change. Check that local storage is available and try again.</p>}
       {!paper ? (
-        <MockLibrary papers={papers} attempts={attempts} now={now} onOpen={selectPaper}
+        <MockLibrary papers={papers} attempts={attempts} now={now} onOpen={selectPaper} sync={enabled} offline={offline}
           onUndo={(id, startedAt) => write(current => current?.startedAt === startedAt ? null : current, id)} />
       ) : (
         <>
@@ -144,7 +151,7 @@ export function OpenMockWorkspace({ chapters, mockOnlyPapers, studentId, paperId
                 <ul className="mockRules">
                   {writtenCount > 0 && <li>Reserve time for {writtenCount} written questions. Type your answers and check them after submission. They are self-graded.</li>}
                   <li>Jump between questions and flag any you want to revisit.</li>
-                  <li>Your answers save in this browser. The timer keeps running if you leave or reload.</li>
+                  <li>{enabled ? 'Wait for “Synced to account” before switching devices.' : 'Your answers save in this browser.'} The timer keeps running if you leave or reload.</li>
                   <li>Submit when ready. When time runs out, your saved answers become final.</li>
                 </ul>
                 <div className="mockKeyboardHelp">
@@ -187,7 +194,9 @@ export function OpenMockWorkspace({ chapters, mockOnlyPapers, studentId, paperId
   )
 }
 
-function MockLibrary({ papers, attempts, now, onOpen, onUndo }: {
+function MockLibrary({ papers, attempts, now, onOpen, onUndo, sync, offline }: {
+  sync: boolean
+  offline: boolean
   onUndo: (id: PlannedPaper['id'], startedAt: number) => void
   papers: PlannedPaper[]
   attempts: MockAttempts
@@ -220,8 +229,8 @@ function MockLibrary({ papers, attempts, now, onOpen, onUndo }: {
           <p>{completed} of {playable.length} timed exams complete</p>
         </div>
       </header>
-      {next && <MockNextStepCard paper={next} attempt={attempts[next.id]} now={now} onOpen={onOpen} />}
-      <p className="mockScheduleNote">Practice dates come first. <a href={springLightScheduleUrl} target="_blank" rel="noreferrer">SpringLight class dates</a> appear below each paper. Progress saves in this browser.</p>
+      {next && !offline && <MockNextStepCard paper={next} attempt={attempts[next.id]} now={now} onOpen={onOpen} />}
+      <p className="mockScheduleNote">Practice dates come first. <a href={springLightScheduleUrl} target="_blank" rel="noreferrer">SpringLight class dates</a> appear below each paper. {sync ? 'Missing a past result? Open BioBloom once in the browser you used for that exam.' : 'Progress saves in this browser.'}</p>
       {groups.map(({ title, month }) => (
         <section className="mockShelf" aria-label={title} key={month}>
           <h3>{title}</h3>
@@ -232,7 +241,7 @@ function MockLibrary({ papers, attempts, now, onOpen, onUndo }: {
               const count = paper.questions.length
               const result = finished && paper.playable ? mockResult(paper, attempt) : null
               const status = !paper.playable ? count ? 'Incomplete import' : 'Awaiting import'
-                : finished ? 'Completed' : attempt ? 'In progress' : paper.sourceGap ? 'Partial paper' : 'Ready'
+                : finished ? 'Completed' : attempt ? 'In progress' : offline ? 'Sync needed' : paper.sourceGap ? 'Partial paper' : 'Ready'
               const pending = finished && paper.questions[0]?.lesson ? paper.questions.filter(question => needsReview(question, attempt)).length : 0
               const action = finished ? pending ? 'Review exam' : 'View results' : attempt ? 'Resume exam' : 'Open paper'
 
@@ -256,7 +265,7 @@ function MockLibrary({ papers, attempts, now, onOpen, onUndo }: {
                   </div>
                   <span className="prepBadge" data-tone={finished ? 'green' : attempt || paper.sourceGap ? 'amber' : 'neutral'}>{status}</span>
                   {paper.playable ? (
-                    <button type="button" className="secondaryAction" aria-label={`${action} for ${paper.title.replace(' USABO Open', '')}`} onClick={() => onOpen(paper.id)}>
+                    <button type="button" disabled={offline && !attempt} className="secondaryAction" aria-label={`${action} for ${paper.title.replace(' USABO Open', '')}`} onClick={() => onOpen(paper.id)}>
                       {action}<ArrowRight aria-hidden="true" size={16} />
                     </button>
                   ) : <span className="mockUnavailable"><LockKeyhole aria-hidden="true" size={15} /> Unavailable</span>}
