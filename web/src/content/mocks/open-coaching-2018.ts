@@ -1,0 +1,527 @@
+import type { OpenCoaching } from './open-coaching'
+
+export const coaching2018: Record<number, OpenCoaching> = {
+  1: {
+    aim: 'Follow the mechanical connection from the matrix into the cell.',
+    steps: [
+      'Integrins span the membrane and bind matrix proteins outside.',
+      'Inside a focal adhesion, linker proteins couple integrins to actin filaments, which carry tension.',
+    ],
+    trap: 'Myosin can pull on actin but is a motor, not the supporting filament.',
+    check: 'Which side contains the actin?',
+    answer: 'The cytoplasmic side.',
+    caution: 'The choices concern the intracellular connection. Actin is not an extracellular ligand.',
+  },
+  2: {
+    aim: 'Find the motor that tightens the ring during animal cell division.',
+    steps: [
+      'Actin filaments form a belt beneath the membrane.',
+      'Myosin uses ATP to slide those filaments past one another, narrowing the cleavage furrow.',
+    ],
+    trap: 'Both proteins occur in the ring. Only one supplies the motor activity.',
+    check: 'What tracks do kinesin and dynein usually use?',
+    answer: 'Microtubules.',
+  },
+  3: {
+    aim: 'Write the requested ratio with the protonated form first.',
+    steps: [
+      'The pH exceeds the pKa by 6.8 − 4.76 = 2.04 units.',
+      'The deprotonated form is about 10² times more abundant. In the requested order that gives roughly one to a hundred.',
+    ],
+    trap: 'The usual logarithm formula puts the deprotonated form on top.',
+    check: 'What if pH equals pKa?',
+    answer: 'The forms are equally abundant.',
+    focus: true,
+  },
+  4: {
+    aim: 'Track the electrons first and then follow the phosphate.',
+    steps: [
+      'NADH and FADH₂ lose electrons, so they undergo oxidation. Oxygen gains electrons and forms water.',
+      'The proton gradient drives ATP synthase, which adds phosphate to ADP.',
+    ],
+    trap: 'ATP is the product. The question asks which molecule receives phosphate.',
+    check: 'Which compound is reduced at the end of the chain?',
+    answer: 'Oxygen.',
+  },
+  5: {
+    aim: 'Find the historical pairing with the wrong mechanism.',
+    steps: [
+      'Griffith showed that bacteria could acquire an inherited trait through transformation.',
+      'The bacteriophage experiments belong to Hershey and Chase. That extra detail makes the Griffith pairing incorrect.',
+    ],
+    trap: 'A familiar scientist and discovery can still have a false qualifier.',
+    check: 'Who established that DNA replication is semiconservative?',
+    answer: 'Meselson and Stahl.',
+  },
+  6: {
+    aim: 'Find a helix that can face both lipid and water.',
+    steps: [
+      'An α-helix turns roughly every 3.6 residues. Look for similar side chains three or four positions apart.',
+      'In A, polar residues recur along one face while nonpolar residues can contact the membrane.',
+    ],
+    trap: 'An entirely hydrophobic helix fits lipid well but offers little polarity to a water-filled pore.',
+    check: 'What can repeated prolines do?',
+    answer: 'They can disrupt a regular helix.',
+    focus: true,
+  },
+  7: {
+    aim: 'Check both the identity and chemistry of ubiquinone.',
+    steps: [
+      'Ubiquinone is a small lipid-soluble carrier that moves within the membrane.',
+      'Its quinone group carries electrons. Heme belongs to cytochromes, so the statement is false.',
+    ],
+    trap: 'Carrying electrons does not make every carrier a heme protein.',
+    check: 'Which mobile carrier between complexes III and IV contains heme?',
+    answer: 'Cytochrome c.',
+  },
+  8: {
+    aim: 'Check each entry point separately before marking the statement true.',
+    steps: [
+      'NADH supplies electrons to complex I. That half is correct.',
+      'In the succinate pathway, electrons pass through FAD in complex II and then ubiquinone before reaching III.',
+    ],
+    trap: 'Reaching III later differs from entering directly at III. One false clause makes the whole claim false.',
+    check: 'Which carrier links II to III?',
+    answer: 'Ubiquinone.',
+  },
+  9: {
+    aim: 'Compare electron affinity along the respiratory chain.',
+    steps: [
+      'Cytochrome b belongs to complex III. Cytochrome a is in complex IV, nearer the terminal acceptor.',
+      'The textbook trend toward stronger electron acceptance supports the stated ordering of a above b.',
+    ],
+    trap: 'The letters are names, not a sequence of electron transfer.',
+    check: 'Which molecule ultimately receives the electrons?',
+    answer: 'Oxygen.',
+    caution: 'For redox carriers, reduction potential is the more precise term.',
+  },
+  10: {
+    aim: 'Locate cytochrome c relative to cytochrome b.',
+    steps: [
+      'Complex III contains cytochrome b and passes electrons to cytochrome c through cytochrome c₁.',
+      'Cytochrome c carries them onward to IV. Its stronger tendency to accept electrons than b fits the stated comparison.',
+    ],
+    trap: 'Cytochrome c is mobile, while b remains part of III.',
+    check: 'Does c deliver electrons to complex II or IV?',
+    answer: 'Complex IV.',
+  },
+  11: {
+    aim: 'Separate a blocked response from a response that stays switched on.',
+    steps: [
+      'An active ethylene receptor normally keeps the inhibitory kinase CTR1 active.',
+      'Removing that brake can produce a persistent triple response even without added hormone.',
+    ],
+    trap: 'Failure to change after treatment can mean that the response is already present.',
+    check: 'If CTR1 stays active, what happens to the response?',
+    answer: 'It remains suppressed.',
+    caution: 'The key selects I, III and V. III predicts release of inhibition, which conflicts with V’s claim of no triple response. Ask about this in class.',
+    focus: true,
+  },
+  12: {
+    aim: 'Find the group that escapes ethylene’s inhibition of elongation.',
+    steps: [
+      'Ethylene normally makes seedlings shorter and thicker. The insensitive seedlings in A escape that signal.',
+      'The constitutive mutants already show the shortening response, and extra abscisic acid can also inhibit growth.',
+    ],
+    trap: 'A strong hormone response here produces less height.',
+    check: 'Which group stays short even without ethylene?',
+    answer: 'The constitutive mutants in B.',
+  },
+  13: {
+    aim: 'Test both branching and ear production before accepting a claim.',
+    steps: [
+      'Low tb1 expression allows teosinte to branch while retaining enough function to produce ears.',
+      'Deleting tb1 could restore branching but also removes a function required for ears. C fails on production.',
+    ],
+    trap: 'Reduced expression and complete loss can give different outcomes.',
+    check: 'What changed during domestication in this account?',
+    answer: 'Regulatory DNA increased tb1 expression.',
+    focus: true,
+  },
+  14: {
+    aim: 'Identify which proposed mechanism misses the measured quantity.',
+    steps: [
+      'The microarray measures RNA abundance. Lower transcription or faster RNA decay could lower its signal.',
+      'The ubiquitin ligase in C acts on protein products, so its direct effect is on protein lifetime.',
+    ],
+    trap: 'An indirect feedback explanation would need an extra assumption.',
+    check: 'Could altered RNA stability change the signal without changing transcription?',
+    answer: 'Yes. Faster degradation leaves less RNA.',
+    focus: true,
+  },
+  15: {
+    aim: 'Find the tissue containing one chromosome set.',
+    steps: [
+      'The diploid plant produces haploid spores through meiosis. A pollen grain represents the male gametophyte.',
+      'Meristems belong to the diploid plant, while typical flowering-plant endosperm is triploid.',
+    ],
+    trap: 'A reproductive organ can contain tissues of several ploidies. A whole flower bud is too broad.',
+    check: 'What does doubling one haploid genome yield?',
+    answer: 'Two matching chromosome sets.',
+  },
+  16: {
+    aim: 'Find the claim that reverses the electrical effect of acetylation.',
+    steps: [
+      'DNA carries negative charges. Lysine side chains on histones normally carry positive charges.',
+      'Acetylation neutralizes those lysine charges, weakening attraction and usually increasing DNA accessibility.',
+    ],
+    trap: 'The question asks for the incorrect statement. Tighter binding reverses the expected direction.',
+    check: 'Would a more accessible promoter generally favor transcription?',
+    answer: 'Yes, by making binding sites easier to reach.',
+  },
+  17: {
+    aim: 'Compare both inputs in units of complete reactions.',
+    steps: [
+      'ATP supports (1,000/507.2)/16 ≈ 0.123 mol of reactions. Nitrogen supports 3/28 ≈ 0.107 mol.',
+      'Nitrogen limits the yield. Each mole gives two moles of ammonia, so 0.107 × 2 × 17 ≈ 3.6 g.',
+    ],
+    trap: 'The ATP-only calculation gives the tempting 4.2 g.',
+    check: 'Would extra ATP increase this yield?',
+    answer: 'No. Nitrogen already runs out first.',
+    focus: true,
+  },
+  18: {
+    aim: 'Use the vascular cambium as the boundary between wood and phloem.',
+    steps: [
+      'The oldest xylem forms central heartwood. Younger conducting sapwood surrounds it.',
+      'Cross the cambium into secondary phloem, then reach the protective periderm. The order is 4, 1, 3, 2, 5.',
+    ],
+    trap: 'Both kinds of wood lie on the same side of the cambium.',
+    check: 'Where does new secondary xylem form?',
+    answer: 'Just inside the cambium.',
+  },
+  19: {
+    aim: 'Connect a vitamin deficiency to poor bone mineralization.',
+    steps: [
+      'Vitamin D helps the intestine absorb calcium and phosphate. Deficiency can impair mineral deposition in growing bones.',
+      'Among the listed foods, butter can supply a small amount of vitamin D.',
+    ],
+    trap: 'Carrots supply provitamin A. Being rich in one fat-soluble vitamin does not imply another.',
+    check: 'Which vitamin is especially associated with citrus fruits?',
+    answer: 'Vitamin C.',
+    caution: 'Butter’s vitamin D content varies. This is a comparison among the listed choices.',
+  },
+  20: {
+    aim: 'Find the part of a bound antibody still available to a macrophage.',
+    steps: [
+      'The variable tips of the Y bind the target, leaving the stem exposed.',
+      'A macrophage’s Fc receptors recognize that constant stem, labeled D, which helps the cell engulf the coated target.',
+    ],
+    trap: 'The question asks what the macrophage recognizes after antigen binding.',
+    check: 'Which region determines antigen specificity?',
+    answer: 'The variable regions at the tips.',
+  },
+  21: {
+    aim: 'Find the exception where fertilization can still occur.',
+    steps: [
+      'Distinguish the sperm’s acrosomal response from the egg’s cortical response. The first helps recognition and the second blocks additional entry.',
+      'C describes a sperm whose activation has already occurred and an egg still receptive to binding.',
+    ],
+    trap: 'The same calcium signal has different effects in the two cells.',
+    check: 'Would a premature cortical response help entry?',
+    answer: 'No. It would establish a barrier.',
+    focus: true,
+  },
+  22: {
+    aim: 'Locate the named stages on the early developmental timeline.',
+    steps: [
+      'Cleavage doubles the cell count through two, four and eight cells while the embryo remains roughly the same size.',
+      'Compaction follows during early development. The later blastocyst contains a fluid-filled cavity.',
+    ],
+    trap: 'An eight-cell embryo and a blastocyst are distinct developmental stages.',
+    check: 'How many divisions lead from one cell to eight?',
+    answer: 'Three successive doublings.',
+    caution: 'The key gives C. Cleavage order alone does not establish a universal timing for the procedure described.',
+  },
+  23: {
+    aim: 'Identify how fish sense a neighbor’s movement in water.',
+    steps: [
+      'The lateral line detects local water motion. Flow displaces a gelatinous cupula that bends sensory hair bundles.',
+      'Damage to this structure interrupts a cue used for matching nearby fish movements.',
+    ],
+    trap: 'The fovea is visual. Blindfolding leaves the relevant mechanical signal available.',
+    check: 'Would darkness eliminate water displacement cues?',
+    answer: 'No. A moving neighbor still displaces water.',
+  },
+  24: {
+    aim: 'Find the cell least dependent on CD4 helper-cell signaling.',
+    steps: [
+      'Dendritic cells and macrophages present antigen to helper cells. B cells also rely on helper signals in many responses.',
+      'Neutrophils can rapidly engulf targets using innate recognition, making their core function the least affected.',
+    ],
+    trap: 'Macrophages are innate too, but also participate directly in antigen presentation.',
+    check: 'Which presentation pathway normally engages CD4 cells?',
+    answer: 'MHC class II.',
+  },
+  25: {
+    aim: 'Identify the vessel property that buffers heartbeat pressure pulses.',
+    steps: [
+      'Large arteries stretch when blood enters during systole. Elastic fibers in their middle layer recoil between beats.',
+      'Veins operate under lower pressure and generally have much less elastic tissue in that layer.',
+    ],
+    trap: 'Arterial smooth muscle changes vessel diameter. The heart supplies the main driving pressure.',
+    check: 'What happens to flow during elastic recoil?',
+    answer: 'Recoil helps sustain forward flow.',
+  },
+  26: {
+    aim: 'Identify the relay shared by most sensory pathways before the cortex.',
+    steps: [
+      'Visual, auditory and somatic signals pass through specific thalamic nuclei. The thalamus develops from the diencephalon.',
+      'Smell can reach primary olfactory cortex without this initial thalamic relay.',
+    ],
+    trap: 'Occipital cortex fits vision but cannot explain the range of senses.',
+    check: 'Does smell completely bypass the thalamus at every stage?',
+    answer: 'No. Later olfactory processing can involve it.',
+  },
+  27: {
+    aim: 'Distinguish the two main sources of circulating triglycerides.',
+    steps: [
+      'The intestine packages dietary triglycerides into chylomicrons after a meal.',
+      'The liver exports triglycerides in very-low-density lipoproteins (VLDL). Together these cover both major sources.',
+    ],
+    trap: 'Low-density lipoprotein is better known for delivering cholesterol. Similar names conceal different cargo proportions.',
+    check: 'Which particle carries newly absorbed dietary fat?',
+    answer: 'A chylomicron.',
+  },
+  28: {
+    aim: 'Identify the normal inhibitory signal for prolactin release.',
+    steps: [
+      'Hypothalamic dopamine reaches the anterior pituitary through portal blood.',
+      'Dopamine inhibits prolactin secretion by lactotrophs. Removing that inhibition allows prolactin to rise.',
+    ],
+    trap: 'Many hypothalamic signals stimulate pituitary secretion, but this pathway has the opposite sign.',
+    check: 'What if less dopamine reached the pituitary?',
+    answer: 'Prolactin release would tend to increase.',
+    caution: 'The answer identifies the physiological signal. The wording conflates that signal with prescribing a medication.',
+  },
+  29: {
+    aim: 'Trace the carbon skeleton before trusting the keyed amino acid.',
+    steps: [
+      'α-Ketoglutarate is closely linked to glutamate, a precursor in the arginine biosynthetic family.',
+      'The standard histidine pathway uses a different starting skeleton. Low α-ketoglutarate alone does not specifically identify histidine.',
+    ],
+    trap: 'An organism’s dietary requirements also limit which synthetic pathways it possesses.',
+    check: 'Which amino acid directly corresponds to α-ketoglutarate?',
+    answer: 'Glutamate.',
+    caution: 'The key selects D. Ask in class why histidine was selected. Avoid memorizing that link.',
+  },
+  30: {
+    aim: 'Find two residues that interfere with a regular helical backbone.',
+    steps: [
+      'Glycine is especially flexible, making a fixed helical shape less favorable.',
+      'Proline restricts backbone angles and lacks a backbone hydrogen donor within the chain. It often introduces a kink.',
+    ],
+    trap: 'Opposite structural properties can both destabilize a helix. Side-chain charge is a different issue.',
+    check: 'Which residue imposes the more rigid angle?',
+    answer: 'Proline.',
+  },
+  31: {
+    aim: 'Find the explanation that answers an evolutionary question.',
+    steps: [
+      'Knowledge of water sources or recognition of rivals explains how an older female can guide the herd now.',
+      'Greater reproductive success describes why selection might favor such leadership over generations. That is an ultimate explanation.',
+    ],
+    trap: 'The question excludes proximate causes even if they sound plausible.',
+    check: 'Is learning a route through experience proximate or ultimate?',
+    answer: 'Proximate.',
+  },
+  32: {
+    aim: 'Identify the social cue that distinguishes the two dull males.',
+    steps: [
+      'Male 3 already attracts another female. An observer could use that choice as information and copy it.',
+      'This explains a preference for 3 without assuming dull color itself is attractive.',
+    ],
+    trap: 'Sharing a mate is a possible outcome. Observing another female’s choice is the proposed mechanism.',
+    check: 'What if no courtship were visible?',
+    answer: 'The copying cue would disappear.',
+    caution: 'The key assumes copying outweighs color preference here. It is not a universal prediction.',
+  },
+  33: {
+    aim: 'Separate competition between rivals from choosing a partner.',
+    steps: [
+      'Kangaroo boxing is direct competition. Comparing eye stalks and fluffing feathers are displays that can settle contests without fighting.',
+      'The female guppy evaluates potential mates rather than confronting a rival. Keep II, III and IV.',
+    ],
+    trap: 'Agonistic behavior includes threats and displays even without contact.',
+    check: 'Does a territorial warning count?',
+    answer: 'Yes, it addresses a competitor.',
+  },
+  34: {
+    aim: 'Find the replacement that best preserves side-chain chemistry.',
+    steps: [
+      'Alanine and valine both carry nonpolar hydrocarbon side chains. Valine is bulkier, but neither introduces a charge.',
+      'Aspartate to valine removes a negative charge. Introducing proline can change the backbone itself.',
+    ],
+    trap: 'Least disruptive does not mean harmless. A larger side chain may clash in a confined pocket.',
+    check: 'Which listed change could remove a disulfide bond?',
+    answer: 'Cysteine to leucine.',
+  },
+  35: {
+    aim: 'Explain why the same chromosomal deletion can produce two different outcomes.',
+    steps: [
+      'Genomic imprinting can silence one parental copy. Deleting the expressed copy then removes a function the silent copy cannot replace.',
+      'Mouse Igf2 is a familiar example, with expression mainly from the paternal allele.',
+    ],
+    trap: 'Parent of origin differs from sex linkage. Chromosome 15 is an autosome.',
+    check: 'Which copy of an imprinted gene matters most for expression?',
+    answer: 'The active one.',
+  },
+  36: {
+    aim: 'Condition the carrier probability on the woman being unaffected.',
+    steps: [
+      'An affected brother implies two carrier parents under the usual recessive model. Their offspring possibilities are AA, Aa, aA and aa.',
+      'Exclude aa because she is unaffected. Two of the three remaining possibilities are carriers, giving 2/3.',
+    ],
+    trap: 'One-half applies before her phenotype is known.',
+    check: 'Does her brother’s birth use up the affected outcome?',
+    answer: 'No. Each conception is independent given the parents’ genotypes.',
+    focus: true,
+  },
+  37: {
+    aim: 'Separate the lac repressor from the activator CAP.',
+    steps: [
+      'Lactose can relieve repressor binding. Strong activation also requires CAP bound to cyclic AMP.',
+      'D reverses that binding condition, making it the intended incorrect statement.',
+    ],
+    trap: 'A promoter can lose its repressor and still have low transcription because activation is weak.',
+    check: 'Which sugar lowers cyclic AMP in the textbook model?',
+    answer: 'Glucose.',
+    caution: 'C uses “repressed” narrowly. Glucose can still cause catabolite repression.',
+  },
+  38: {
+    aim: 'Use the displayed formula to interpret the ratio.',
+    steps: [
+      'The numerator counts amino-acid-changing substitutions per relevant site. Purifying selection removes many harmful changes.',
+      'Most functional genes therefore have dN/dS below one. D wrongly treats neutrality as typical.',
+    ],
+    trap: 'There may be more opportunities to change amino acids. The ratio already corrects for site counts.',
+    check: 'What value suggests neutral evolution?',
+    answer: 'Approximately one.',
+    caution: 'The opening sentence reverses the order. Follow the explicit dN/dS formula.',
+  },
+  39: {
+    aim: 'Compare the immediate relatives of F in each drawing.',
+    steps: [
+      'In B through E, F joins G first. Their shared branch then joins H.',
+      'In A, F joins H first and G enters farther back. This changes the ancestry represented by the tree.',
+    ],
+    trap: 'Rotating a node changes tip order but keeps its descendants together.',
+    check: 'Could rotating the F–G pair make F and H sisters?',
+    answer: 'No. That requires changing a branch connection.',
+    focus: true,
+  },
+  40: {
+    aim: 'Predict sons and daughters separately for an X-linked recessive trait.',
+    steps: [
+      'A white-eyed mother has only white alleles to pass on. Sons receive their single X from her and have white eyes.',
+      'Daughters also receive the father’s dominant red allele, so all are red carriers.',
+    ],
+    trap: 'A father passes his Y to sons. His eye color cannot supply their X allele.',
+    check: 'Who supplies every daughter’s second X?',
+    answer: 'Her father.',
+  },
+  41: {
+    aim: 'Distinguish a proposed explanation from observed antibody binding.',
+    steps: [
+      'An antibody recognizes a three-dimensional surface. A list of sequences does not show the measured strength of that interaction.',
+      'The stem makes an assumption about biological function, which is a different property from recognition.',
+    ],
+    trap: 'A prediction alone cannot establish loss of immune protection.',
+    check: 'Does binding by one antibody describe the entire immune response?',
+    answer: 'No. Many immune components contribute.',
+  },
+  42: {
+    aim: 'Identify the process that accounts for shared parts in distinct proteins.',
+    steps: [
+      'Some exons encode independently functioning domains. Evolution can combine these domains in new arrangements.',
+      'Exon shuffling explains why a domain occurs in several proteins while the remaining regions differ.',
+    ],
+    trap: 'Clonal selection concerns expansion of selected cells. It does not explain a mosaic gene structure.',
+    check: 'Must two proteins sharing a domain have identical functions?',
+    answer: 'No. Their other domains can differ.',
+  },
+  43: {
+    aim: 'Find the middle marker using the two rarest classes.',
+    steps: [
+      'Compare 3 and 5 with the parentals 580 and 592. Only ct switches, so it sits between v and cv.',
+      'Of 1,448 offspring, v–ct has 89 + 94 + 8 = 191 recombinants and ct–cv has 45 + 40 + 8 = 93. That gives 13.2 and 6.4 cM.',
+    ],
+    trap: 'Count double crossovers in both intervals.',
+    check: 'How many double crossovers are there?',
+    answer: 'Eight.',
+    focus: true,
+  },
+  44: {
+    aim: 'Check the graph scale before describing its slope.',
+    steps: [
+      'Equal doubling times mean progressively larger absolute increases. On a linear population axis the initial curve therefore steepens.',
+      'E claims a constant early slope. The later plateau does indicate approximately zero net growth.',
+    ],
+    trap: 'Constant proportional growth differs from adding a fixed number each hour.',
+    check: 'What scale would straighten the exponential phase?',
+    answer: 'A logarithmic population axis.',
+  },
+  45: {
+    aim: 'Assign a benefit or cost to each partner.',
+    steps: [
+      'The bacteria receive nutrients and a habitat in the squid’s light organ.',
+      'Their light helps conceal the squid’s silhouette. Both partners benefit, which defines mutualism.',
+    ],
+    trap: 'Commensalism requires one partner to remain effectively unaffected. Camouflage is a benefit to the host.',
+    check: 'What if only the bacteria benefited and the squid was unaffected?',
+    answer: 'That would be commensalism.',
+  },
+  46: {
+    aim: 'Find the claim that treats nutrient cycling as fixed.',
+    steps: [
+      'Vegetation takes up nutrients and returns them in litter. Decomposers change the forms available again.',
+      'Seasonal shifts in growth or decomposition can therefore change nutrient proportions and turnover within one ecosystem. D is false.',
+    ],
+    trap: 'Conservation of matter does not keep each chemical form constant.',
+    check: 'Could total nitrogen remain stable while nitrate changes?',
+    answer: 'Yes. Nitrogen can move among forms.',
+  },
+  47: {
+    aim: 'Put effective population size and genetic drift in causal order.',
+    steps: [
+      'If few individuals contribute most offspring, the next generation samples alleles from fewer parents. Effective size falls.',
+      'Random allele-frequency changes then become stronger. E reverses this usual causal explanation.',
+    ],
+    trap: 'A head count can remain high even while breeding contributions are highly unequal.',
+    check: 'Would more equal contributions generally weaken drift?',
+    answer: 'Yes, by increasing effective size.',
+    caution: 'The other statements simplify the ideal population model. More general models allow overlapping generations.',
+  },
+  48: {
+    aim: 'Track how much energy enters the caterpillar before calculating production.',
+    steps: [
+      'It eats half of 900 calories, so intake is 450 calories.',
+      'Gross production efficiency already combines assimilation and net production. Multiply 450 by 0.1092 to get 49.14 calories.',
+    ],
+    trap: 'Multiplying by 39% and 28% again would count both losses twice.',
+    check: 'Can you recover gross efficiency from those two rates?',
+    answer: 'Yes. 0.39 × 0.28 = 0.1092.',
+    focus: true,
+  },
+  49: {
+    aim: 'Distinguish typical domain features from absolute rules.',
+    steps: [
+      'Bacterial cell walls often contain peptidoglycan. Archaeal walls lack true peptidoglycan, and many archaea have histones.',
+      'The key treats all four options as broad textbook contrasts and selects E.',
+    ],
+    trap: 'Extreme habitats do not uniquely identify archaea. Bacteria can also thrive in extreme conditions.',
+    check: 'Is every archaeon an extremophile?',
+    answer: 'No. Many live in ordinary environments.',
+    caution: 'The wording admits exceptions, especially for introns and extreme growth. Treat E as the intended convention.',
+  },
+  50: {
+    aim: 'Find the feature associated with reinforcement of vascular tissue.',
+    steps: [
+      'Land plants share several cellular features with their closest green algal relatives, including aspects of cell division.',
+      'Lignin strengthens the secondary walls of water-conducting cells in vascular plants. That is the distinctive feature here.',
+    ],
+    trap: 'Cellulose and lignin serve different roles. Sharing cellulose synthesis does not imply lignified walls.',
+    check: 'Do all land plants have lignified xylem?',
+    answer: 'No. Mosses lack true xylem.',
+  },
+}

@@ -144,9 +144,10 @@ it('refreshes the review shelf on focus and displays an actual conflict', async 
   const active = { ...blank, currentQuestionId: id, flagged: [id] }
   localStorage.setItem(key, JSON.stringify({ 'original-c.v2': active }))
   const remote = { ...row, paperKey: 'original-c.v2', attempt: { ...active, submittedAt: blank.startedAt + 1 } }
-  fetchMock.mockResolvedValueOnce(Response.json([remote]))
+  fetchMock.mockResolvedValueOnce(Response.json([remote, row]))
   render(<MockSyncEnabled value><MockReviewShelf studentId={student} /></MockSyncEnabled>)
   expect(await screen.findByRole('alert')).toHaveTextContent(/backup/)
+  expect(screen.getByRole('link', { name: 'Review 2025 USABO Open' })).toHaveAttribute('href', '/?study=mock&year=2025')
   expect(screen.getByRole('link', { name: /Resume review for BioBloom original C/ })).toBeVisible()
   fetchMock.mockResolvedValueOnce(Response.json([remote]))
   await act(async () => window.dispatchEvent(new Event('focus')))

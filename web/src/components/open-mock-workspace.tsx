@@ -6,10 +6,12 @@ import { memo, useEffect, useMemo, useRef, useState } from 'react'
 import { MarkdownContent } from '@/components/markdown-content'
 import { useStudyShortcuts } from '@/components/use-study-shortcuts'
 import { MockLessonReview } from './original-mock-review'
+import { OpenResultReview } from './open-result-review'
+import { openReviewPlan } from '@/lib/study/open-review'
 import { useMockAttempts } from './use-mock-attempts'
 import { needsReview, recordMockReview } from '@/lib/study/original-review'
 import { reviewDateInEasternTime, reviewDateLabel } from '@/lib/review/december-inputs'
-import { buildMockPlan, type PlannedPaper } from '@/lib/study/mock-plan'
+import { buildMockPlan, paperForAttempt, timedResult, type PlannedPaper } from '@/lib/study/mock-plan'
 import { springLightClassTime, springLightScheduleUrl } from '@/lib/study/mock-schedule'
 import { acceptsEitherChoice, disputedMockKeys } from '@/lib/study/answer-key'
 import { canUndoMockStart, updateMockAttempt } from '@/lib/study/mock-attempt-storage'
@@ -18,7 +20,6 @@ import {
   isMockFinished,
   mockQuestionPoints,
   mockRemainingSeconds,
-  mockResult,
   openMockQuestionCount,
   type MockAttempt,
   type MockAttempts,
@@ -48,9 +49,10 @@ function answeredCount(paper: PlannedPaper, attempt: MockAttempt) {
 }
 
 export function OpenMockWorkspace({ chapters, mockOnlyPapers, studentId, paperId, onSelectPaper, guideHref }: MockWorkspaceProps) {
-  const papers = useMemo(() => buildMockPlan(buildOpenMockPapers(chapters, mockOnlyPapers)), [chapters, mockOnlyPapers])
+  const catalog = useMemo(() => buildMockPlan(buildOpenMockPapers(chapters, mockOnlyPapers)), [chapters, mockOnlyPapers])
   const { attempts, enabled, notice, loading, offline, save } = useMockAttempts(studentId)
   const [now, setNow] = useState(() => Date.now())
+  const papers = catalog.map(paper => paperForAttempt(paper, attempts[paper.id], now))
   const [storageError, setStorageError] = useState(false)
   const hasRunningAttempt = papers.some(({ id, minutes, playable }) => {
     const saved = attempts[id]
@@ -94,6 +96,7 @@ export function OpenMockWorkspace({ chapters, mockOnlyPapers, studentId, paperId
   function start() {
     if (!paper) return
     write((current, changedAt) => current ?? {
+      ...(paper.previousQuestions && { edition: 'class' as const }),
       startedAt: changedAt,
       answers: {},
       flagged: [],
@@ -166,7 +169,7 @@ export function OpenMockWorkspace({ chapters, mockOnlyPapers, studentId, paperId
             </section>
           ) : finished ? (
             <MockScorecard paper={paper} attempt={attempt} guideHref={guideHref} chapters={chapters}
-              onRecord={(question, choice) => write((current, changedAt) =>
+              key={paper.id} onRecord={(question, choice) => write((current, changedAt) =>
                 current && recordMockReview(current, question, choice, changedAt))} />
           ) : (
             <MockExam
@@ -239,11 +242,11 @@ function MockLibrary({ papers, attempts, now, onOpen, onUndo, sync, offline }: {
               const attempt = attempts[paper.id]
               const finished = attempt && isMockFinished(attempt, now, paper.minutes)
               const count = paper.questions.length
-              const result = finished && paper.playable ? mockResult(paper, attempt) : null
+              const result = finished && paper.playable ? timedResult(paper, attempt) : null
               const status = !paper.playable ? count ? 'Incomplete import' : 'Awaiting import'
                 : finished ? 'Completed' : attempt ? 'In progress' : offline ? 'Sync needed' : paper.sourceGap ? 'Partial paper' : 'Ready'
-              const pending = finished && paper.questions[0]?.lesson ? paper.questions.filter(question => needsReview(question, attempt)).length : 0
-              const action = finished ? pending ? 'Review exam' : 'View results' : attempt ? 'Resume exam' : 'Open paper'
+              const pending = finished ? paper.questions.filter(question => needsReview(question, attempt)).length : 0
+              const action = finished ? pending && paper.questions[0]?.lesson ? 'Review exam' : 'View results' : attempt ? 'Resume exam' : 'Open paper'
 
               return (
                 <article className="mockPaperCard" key={paper.id} data-unavailable={!paper.playable} data-today={paper.date === today}>
@@ -255,7 +258,7 @@ function MockLibrary({ papers, attempts, now, onOpen, onUndo, sync, offline }: {
                     <h4>{paper.title}</h4>
                     <p>{paper.classDate ? `Class on ${reviewDateLabel(paper.classDate)} · ${springLightClassTime(paper.classDate)}` : 'Sunday mock'}
                       {count > 0 && (paper.playable ? ` · ${count} questions · ${paper.minutes} min` : ` · ${count} of ${openMockQuestionCount} questions loaded`)}</p>
-                    {result && <strong className="mockCardScore">{result.points} / {result.maximumPoints} points{(paper.id === '2021' || paper.id === 'semi-2025') && ' · Provisional'}{pending > 0 && ' · ' + pending + ' to review'}</strong>}
+                    {result && <strong className="mockCardScore">{result.points} / {result.maximumPoints} points{(paper.id === '2021' || paper.id === '2024' || paper.id === 'semi-2025') && ' · Provisional'}{pending > 0 && ' · ' + pending + ' to review'}</strong>}
                     {attempt && !finished && paper.playable && <span className="mockCardScore">{answeredCount(paper, attempt)} / {count} answered</span>}
                     {attempt && canUndoMockStart(attempt) && (
                       <button type="button" className="prepTextButton" aria-label={'Undo empty start for ' + paper.title}
@@ -266,7 +269,7 @@ function MockLibrary({ papers, attempts, now, onOpen, onUndo, sync, offline }: {
                   <span className="prepBadge" data-tone={finished ? 'green' : attempt || paper.sourceGap ? 'amber' : 'neutral'}>{status}</span>
                   {paper.playable ? (
                     <button type="button" disabled={offline && !attempt} className="secondaryAction" aria-label={`${action} for ${paper.title.replace(' USABO Open', '')}`} onClick={() => onOpen(paper.id)}>
-                      {action}<ArrowRight aria-hidden="true" size={16} />
+                      {finished && pending && !paper.questions[0]?.lesson ? '30 min review' : action}<ArrowRight aria-hidden="true" size={16} />
                     </button>
                   ) : <span className="mockUnavailable"><LockKeyhole aria-hidden="true" size={15} /> Unavailable</span>}
                 </article>
@@ -335,9 +338,9 @@ function MockExam({ paper, attempt, remainingSeconds, onNavigate, onFlag, onAnsw
   const answer = attempt.answers[question.id]
   const answered = answeredCount(paper, attempt)
   const unanswered = paper.questions.length - answered
-  const flagged = attempt.flagged.includes(question.id)
+  const flagged = !question.newForClass && attempt.flagged.includes(question.id)
   const blank = nextMatching(paper.questions, index, q => attempt.answers[q.id] === undefined)
-  const marked = nextMatching(paper.questions, index, q => attempt.flagged.includes(q.id))
+  const marked = nextMatching(paper.questions, index, q => !q.newForClass && attempt.flagged.includes(q.id))
 
   function navigate(id: string) {
     setConfirming(false)
@@ -487,23 +490,25 @@ function MockQuestionMap({ paper, attempt, currentId, onNavigate, scored = false
     <div className="mockQuestionMap">
       {paper.questions.map((question) => {
         const answer = attempt.answers[question.id]
-        const flagged = attempt.flagged.includes(question.id)
+        const flagged = !question.newForClass && attempt.flagged.includes(question.id)
         const history = attempt.review?.[question.id]
-        const reviewed = scored && (history?.selfReviewed || (history?.retries.length && !needsReview(question, attempt)))
-        const status = scored && question.unscored && answer !== undefined ? 'unscored'
+        const reviewed = scored && (history?.reflection || history?.selfReviewed || (history?.retries.length && !needsReview(question, attempt)))
+        const status = question.newForClass ? 'new for class' : question.originalCredit !== undefined ? 'different key'
+          : scored && question.unscored && (!question.lesson || answer !== undefined) ? 'unscored'
           : answer === undefined ? 'unanswered' : !scored ? 'answered' : mockQuestionPoints(question, answer) === (question.points ?? 1) ? 'correct' : 'missed'
         return (
           <button
             key={question.id}
             type="button"
-            aria-label={`Question ${question.printedNumber ?? question.number}, ${status}${flagged ? ', flagged' : ''}`}
+            aria-label={`Question ${question.printedNumber ?? question.number}, ${status}${flagged ? ', flagged' : ''}${history?.reflection === 'ask' ? ', ask in class' : history?.reflection ? ', reviewed' : ''}`}
             aria-current={currentId === question.id ? 'step' : undefined}
-            title={reviewed ? 'Review complete' : scored && disputedMockKeys.has(question.id) ? 'Key under review' : question.id}
+            title={reviewed ? 'Review complete' : scored && paper.id !== '2023' && disputedMockKeys.has(question.id) ? 'Key under review' : `Question ${question.printedNumber ?? question.number}`}
             data-reviewed={reviewed ? true : undefined}
+            data-reflection={history?.reflection}
             data-state={status}
             onClick={() => onNavigate(question.id)}
           >
-            {question.printedNumber ?? question.number}{scored && disputedMockKeys.has(question.id) && <sup aria-hidden="true">*</sup>}{flagged && <Flag aria-hidden="true" size={10} />}
+            {question.printedNumber ?? question.number}{scored && paper.id !== '2023' && disputedMockKeys.has(question.id) && <sup aria-hidden="true">*</sup>}{flagged && <Flag aria-hidden="true" size={10} />}
           </button>
         )
       })}
@@ -518,16 +523,19 @@ function MockScorecard({ paper, attempt, guideHref, chapters, onRecord }: {
   guideHref: MockWorkspaceProps['guideHref']
   chapters: ChapterDetail[]
 }) {
-  const result = mockResult(paper, attempt)
+  const result = timedResult(paper, attempt)
   const unscoredCount = paper.questions.filter(q => q.unscored).length
   const pending = paper.questions.filter(question => needsReview(question, attempt))
-  const [id, setId] = useState(() => (pending[0] ?? paper.questions[0]!).id)
+  const plan = paper.questions[0]!.lesson ? null : openReviewPlan(paper.id, paper.questions, attempt)
+  const [id, setId] = useState(() =>
+    (plan?.pending[0]?.question ?? plan?.forClass[0]?.question ?? pending[0] ?? paper.questions[0]!).id)
   const questionHeading = useRef<HTMLHeadingElement>(null)
   const moveFocus = useRef(false)
   useEffect(() => {
     if (!moveFocus.current) return
     moveFocus.current = false
-    questionHeading.current?.focus()
+    questionHeading.current?.focus({ preventScroll: true })
+    questionHeading.current?.scrollIntoView?.({ block: 'start' })
   }, [id])
 
   function navigate(nextId: string) {
@@ -538,11 +546,11 @@ function MockScorecard({ paper, attempt, guideHref, chapters, onRecord }: {
 
   const index = Math.max(0, paper.questions.findIndex((candidate) => candidate.id === id))
   const question = paper.questions[index]!
-  const answer = attempt.answers[question.id]
+  const answer = question.newForClass ? undefined : attempt.answers[question.id]
   const points = mockQuestionPoints(question, answer)
   const maximum = question.points ?? 1
   const missed = nextMatching(paper.questions, index, q => needsReview(q, attempt))
-  const marked = nextMatching(paper.questions, index, q => attempt.flagged.includes(q.id))
+  const marked = nextMatching(paper.questions, index, q => !q.newForClass && attempt.flagged.includes(q.id))
   const chapter = chapters.find((candidate) => candidate.id === question.chapterId)
   const guide = chapter?.studyGuide?.concepts.find((document) => question.conceptIds?.includes(document.id))
   const guideLink = guide && chapter && guideHref(chapter.id, guide.id)
@@ -551,6 +559,40 @@ function MockScorecard({ paper, attempt, guideHref, chapters, onRecord }: {
     : question.choices.filter((choice) => choiceIds.includes(choice.id))
       .map((choice) => choice.label).join(question.format === 'single' ? ' or ' : ', ') || 'No true statements'
   const answerLabel = answer === undefined ? 'Unanswered' : answer.length === 0 ? 'All false' : formatChoices(answer)
+
+  const choices = (
+    <ul className="prepChoicesReadOnly">
+      {question.choices.map(choice => {
+        const picked = answer?.includes(choice.id)
+        const keyed = question.correctChoiceIds.includes(choice.id)
+        const statement = question.format === 'true-false'
+        const earned = picked === keyed
+        return (
+          <li className="prepChoice" key={choice.id}
+            data-correct={!question.unscored && (statement ? earned : keyed)}
+            data-incorrect={!question.unscored && (statement ? answer !== undefined && !earned : picked && !keyed)}>
+            <span className="prepChoiceLetter">{choice.label}</span>
+            <div className="prepChoiceText">
+              <MarkdownContent markdown={choice.markdown} />
+              {statement ? <small>
+                {answer === undefined ? 'Blank' : picked ? 'You marked true' : 'You marked false'}
+                {paper.id === 'semi-2025' ? <> · Suggested {keyed ? 'true' : 'false'}</> : <> · Key {keyed ? 'true' : 'false'}
+                  {!question.pointsByCorrectCount && <> · {earned ? '0.25' : '0'} point</>}
+                </>}
+              </small> : <>{picked && <small>Your choice</small>}{plan && keyed && <small>{paper.id === '2021' || paper.id === '2024' ? 'Suggested' : 'Key'}</small>}</>}
+            </div>
+          </li>
+        )
+      })}
+    </ul>
+  )
+  const map = <MockQuestionMap paper={paper} attempt={attempt} currentId={question.id} onNavigate={navigate} scored />
+  if (plan) {
+    return <OpenResultReview paper={paper} attempt={attempt} plan={plan} current={plan.entries[index]!}
+      heading={questionHeading} navigate={navigate} onRecord={onRecord} choices={choices} map={map}
+      answer={answerLabel} keyLabel={formatChoices(question.correctChoiceIds)} score={result}
+      nextFlagged={marked} guide={guide && guideLink ? <a href={guideLink} target="_blank" rel="noreferrer">Read {guide.title}</a> : null} />
+  }
 
   const solution = question.format === 'written' ? (
     <section className="prepExplanation" aria-label="Written answer review">
@@ -561,31 +603,8 @@ function MockScorecard({ paper, attempt, guideHref, chapters, onRecord }: {
     </section>
   ) : (
     <>
-      <ul className="prepChoicesReadOnly">
-        {question.choices.map(choice => {
-          const picked = answer?.includes(choice.id)
-          const keyed = question.correctChoiceIds.includes(choice.id)
-          const statement = question.format === 'true-false'
-          const earned = picked === keyed
-          return (
-            <li className="prepChoice" key={choice.id}
-              data-correct={!question.unscored && (statement ? earned : keyed)}
-              data-incorrect={!question.unscored && (statement ? answer !== undefined && !earned : picked && !keyed)}>
-              <span className="prepChoiceLetter">{choice.label}</span>
-              <div className="prepChoiceText">
-                <MarkdownContent markdown={choice.markdown} />
-                {statement ? <small>
-                  {answer === undefined ? 'Blank' : picked ? 'You marked true' : 'You marked false'}
-                  {paper.id === 'semi-2025' ? <> · Suggested {keyed ? 'true' : 'false'}</> : <> · Key {keyed ? 'true' : 'false'}
-                    {!question.pointsByCorrectCount && <> · {earned ? '0.25' : '0'} point</>}
-                  </>}
-                </small> : picked && <small>Your choice</small>}
-              </div>
-            </li>
-          )
-        })}
-      </ul>
-      <section className="prepExplanation" aria-label={question.lesson ? undefined : 'Answer explanation'}>
+      {choices}
+      <section className="prepExplanation">
         <dl className="prepAnswerPair">
           <div><dt>Your answer</dt><dd>{answerLabel}</dd></div>
           <div>
@@ -628,12 +647,10 @@ function MockScorecard({ paper, attempt, guideHref, chapters, onRecord }: {
           </header>
           <a className="mobileMockMapLink" href="#mock-question-map">Jump to answer breakdown</a>
           <MarkdownContent markdown={question.promptMarkdown} />
-          {question.lesson ? (
-            <MockLessonReview key={question.id} question={question} attempt={attempt}
+          <MockLessonReview key={question.id} question={question} attempt={attempt}
               onRecord={choice => onRecord(question, choice)}>
               {solution}
-            </MockLessonReview>
-          ) : solution}
+          </MockLessonReview>
           <nav className="prepQuestionFooter" aria-label="Result question navigation">
             <span className="prepMuted">{question.id} · {index + 1} of {paper.questions.length}{attempt.flagged.includes(question.id) && ' · Flagged'}</span>
             {missed && <button type="button" className="secondaryAction compact" onClick={() => navigate(missed.id)}>Next to review</button>}
@@ -658,11 +675,11 @@ function MockScorecard({ paper, attempt, guideHref, chapters, onRecord }: {
               })}
             </section>
           )}
-          <h3>{question.lesson ? 'Timed answers' : 'Answer breakdown'}</h3>
+          <h3>Timed answers</h3>
           {question.lesson && <p className="prepMuted">Colors show the timed result. A green underline marks a completed review.</p>}
           {paper.questions.some(q => disputedMockKeys.has(q.id)) && <p className="prepMuted">* Disputed key. Scored as published.</p>}
-          <MockQuestionMap paper={paper} attempt={attempt} currentId={question.id} onNavigate={navigate} scored />
-          <div className="mockLegend"><span><i data-state="correct" /> Fully correct</span><span><i data-state="missed" /> {question.lesson ? 'Missed' : 'Needs review'}</span><span><i /> Unanswered</span>{unscoredCount > 0 && <span><i data-state="unscored" /> Unscored</span>}</div>
+          {map}
+          <div className="mockLegend"><span><i data-state="correct" /> Fully correct</span><span><i data-state="missed" /> Missed</span><span><i /> Unanswered</span>{unscoredCount > 0 && <span><i data-state="unscored" /> Unscored</span>}</div>
         </aside>
       </div>
     </>
