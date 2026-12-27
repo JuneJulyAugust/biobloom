@@ -1,4 +1,4 @@
-import type { MockQuestion } from '@/lib/study/open-mock'
+import { semifinalMinutes, type MockQuestion } from '@/lib/study/open-mock'
 import { semifinalReview } from './semifinal-lessons'
 import { entries2020 } from './semifinal-2020'
 import { entries2021 } from './semifinal-2021'
@@ -29,7 +29,7 @@ function statementRubric(year: number, count: number, points: number) {
 }
 
 function paper(year: number, entries: SemifinalEntry[]) {
-  const minutes = year === 2020 ? 90 : 120
+  const minutes = semifinalMinutes(year)
   const questions = entries.map((entry, index): MockQuestion => {
     const { lesson, worked } = semifinalReview(year, entry.label, minutes)
     // Keep saved responses aligned across editions, including the unnumbered item after 2025 Q21.

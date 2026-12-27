@@ -14,6 +14,8 @@ place while the databases stay separate.
 Finish dev end-to-end before production. Dev uses the light import profile for
 fast testing. Production uses the full import profile.
 
+For an existing deployment upgrading to v1.7.1, run `npm run db:migrate` with the target `DATABASE_URL` before deploying the web change. Migration 008 creates the private `mock_attempts` table. Run `npm run deploy:check` with that environment's settings. No content import or data reset is needed. Open the site in the original browser with the student signed in to import earlier mock attempts, then check that the same paper shows the same result in a different browser.
+
 ## Quick Checklist
 
 ```text

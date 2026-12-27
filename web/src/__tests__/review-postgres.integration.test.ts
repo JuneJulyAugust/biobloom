@@ -7,6 +7,8 @@ import pg from 'pg'
 import { afterAll, afterEach, beforeAll, describe, expect, it, vi } from 'vitest'
 
 import { GET, POST } from '@/app/api/study/review/route'
+import { GET as getMocks, POST as saveMock } from '@/app/api/study/mock-attempts/route'
+import type { MockAttempt } from '@/lib/study/open-mock'
 import { loadStudentReviewSnapshot, recordReviewEvent } from '@/lib/review/postgres-review'
 import { REVIEW_START_DATE } from '@/lib/review/scheduler'
 
@@ -50,7 +52,7 @@ describe.skipIf(!testDatabaseUrl)('review migrations and PostgreSQL persistence'
       ' grant all on tables to anon, authenticated, service_role')
     await database.query('alter default privileges in schema ' + schema +
       ' grant all on sequences to anon, authenticated, service_role')
-    expect((await migrate()).stdout).toContain('Applied 007_private_review_tables.sql')
+    expect((await migrate()).stdout).toContain('Applied 008_mock_attempts.sql')
   })
 
   afterEach(() => vi.unstubAllEnvs())
@@ -72,9 +74,9 @@ describe.skipIf(!testDatabaseUrl)('review migrations and PostgreSQL persistence'
             has_table_privilege(role.name, pg_class.oid, 'SELECT,INSERT,UPDATE,DELETE,TRUNCATE') as has_access
           from pg_class cross join unnest($1::text[]) role(name)
           where pg_class.relnamespace = $2::regnamespace and pg_class.relname = any($3::text[])`,
-        [apiRoles, schema, tables],
+        [apiRoles, schema, [...tables, 'mock_attempts']],
       )
-      expect(rows).toHaveLength(9)
+      expect(rows).toHaveLength(12)
       expect(rows.every(row => row.relrowsecurity && !row.has_access)).toBe(true)
       const sequence = await database.query(
         "select has_sequence_privilege(name, 'review_events_id_seq', 'USAGE,SELECT,UPDATE') as has_access from unnest($1::text[]) role(name)",
@@ -95,6 +97,57 @@ describe.skipIf(!testDatabaseUrl)('review migrations and PostgreSQL persistence'
     expect((await database.query("select client_event_id from review_events where student_id = 'upgrade'")).rows)
       .toEqual([{ client_event_id: 'prior-event' }])
     expect((await migrate()).stdout).toContain('Skipping 007_private_review_tables.sql')
+  })
+
+  it('stores a single attempt per paper and protects submitted work against stale clients', async () => {
+    const url = 'http://localhost/api/study/mock-attempts?studentId=student-demo'
+    const startedAt = Date.now() - 1000
+    const empty = { startedAt, currentQuestionId: '2025-Q01', flagged: [], answers: {} }
+    const done = { ...empty, submittedAt: Date.now(), answers: { '2025-Q01': ['c'] } }
+    function save(attempt: MockAttempt | null, revision = 0, paperKey = '2025', editedAt = Date.now()) {
+      return saveMock(new Request(url, {
+        method: 'POST', headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ attempt, paperKey, revision, saveId: crypto.randomUUID(), editedAt }),
+      }))
+    }
+    vi.stubEnv('BIOBLOOM_DATA_SOURCE', 'mock')
+    expect((await save(empty)).status).toBe(503)
+    expect((await getMocks(new Request(url))).status).toBe(503)
+    vi.stubEnv('BIOBLOOM_DATA_SOURCE', 'postgres')
+    vi.stubEnv('DATABASE_URL', databaseUrl)
+    expect((await getMocks(new Request(url.replace('student-demo', 'admin-demo')))).status).toBe(400)
+    expect((await saveMock(new Request(url, { method: 'POST', body: 'bad' }))).status).toBe(400)
+    expect((await save(empty, 0, '2019')).status).toBe(400)
+    expect((await save(empty, 0, '2024')).status).toBe(400)
+    expect((await save({ ...empty, submittedAt: 1 })).status).toBe(400)
+    expect((await save(empty)).status).toBe(200)
+    expect((await save(null, 1)).status).toBe(200)
+    expect((await save(empty, 1)).status).toBe(409)
+    expect((await save(empty, 2)).status).toBe(200)
+    // A completed browser-only paper takes precedence over a later empty start.
+    expect(await (await save(done)).json()).toEqual({ revision: 4 })
+    expect((await save(empty, 3)).status).toBe(409)
+    expect((await save(null, 4)).status).toBe(409)
+    expect((await save({ ...done, startedAt: 1 }, 4)).status).toBe(409)
+    expect((await save({ ...done, answers: {} }, 4)).status).toBe(409)
+    const loaded = await getMocks(new Request(url))
+    expect(loaded.headers.get('cache-control')).toContain('no-store')
+    expect(await loaded.json()).toEqual([expect.objectContaining({ paperKey: '2025', revision: 4, attempt: done })])
+
+    const id = 'semi-2023-Q01'
+    const active = { ...empty, currentQuestionId: id }
+    const paper = 'semi-2023'
+    expect((await save(active, 0, paper)).status).toBe(200)
+    const answered = { ...active, answers: { [id]: ['a'] } }
+    const results = await Promise.all([save(answered, 1, paper), save(answered, 1, paper)])
+    expect(results.map(response => response.status).sort()).toEqual([200, 409])
+    const deadline = startedAt + 120 * 60_000
+    expect((await save(active, 2, paper, deadline)).status).toBe(409)
+    const review = { [id]: { retries: ['b'], transfer: [1, 0] } }
+    expect((await save({ ...answered, review }, 2, paper, deadline)).status).toBe(200)
+    expect((await save(answered, 3, paper, deadline)).status).toBe(409)
+    const reviewed = { [id]: { retries: ['b', 'a'], transfer: [1, 0] } }
+    expect((await save({ ...answered, review: reviewed }, 3, paper, deadline)).status).toBe(200)
   })
 
   it('persists review state, deduplicates retries, and resumes a saved lab', async () => {

@@ -6,6 +6,7 @@ import { useMemo, useSyncExternalStore } from 'react'
 import { AdminPanel } from '@/components/admin-panel'
 import { BioBloomLogo, UserAvatar } from '@/components/brand'
 import { LocalLogin } from '@/components/local-login'
+import { MockSyncEnabled, useImportSavedMocks } from '@/components/use-mock-attempts'
 import { ParentProgressPanel } from '@/components/parent-progress'
 import { StudentStudyWorkspace } from '@/components/student-study-workspace'
 import {
@@ -30,6 +31,7 @@ type AppShellProps = {
   initialQuestionId?: string
   initialStudyArea?: string
   initialMockId?: string
+  syncMocks?: boolean
   mockOnlyPapers?: MockOnlyPaper[]
   parentProgress: ParentProgress
 }
@@ -42,6 +44,7 @@ export function AppShell({
   initialQuestionId,
   initialStudyArea,
   initialMockId,
+  syncMocks = false,
   mockOnlyPapers,
   parentProgress,
 }: AppShellProps) {
@@ -55,6 +58,7 @@ export function AppShell({
     () => (localSessionId ? findMockSessionById(localSessionId) ?? null : null),
     [localSessionId],
   )
+  useImportSavedMocks(syncMocks && initialStudyArea !== 'mock' && activeSession?.role === 'student' ? activeSession.id : null)
   const activeParentProgress = useMemo(
     () => ({
       ...parentProgress,
@@ -114,17 +118,19 @@ export function AppShell({
       ) : activeSession.role === 'parent' ? (
         <ParentProgressPanel progress={activeParentProgress} />
       ) : (
-        <StudentStudyWorkspace
-          chapters={chapters}
-          initialChapterId={initialChapterId}
-          initialGuideId={initialGuideId}
-          initialQuestionId={initialQuestionId}
-          initialStudyArea={initialStudyArea}
-          initialMockId={initialMockId}
-          mockOnlyPapers={mockOnlyPapers}
-          key={initialGuideId ? `guide:${initialChapterId ?? ''}:${initialGuideId}` : 'workspace'}
-          studentId={activeSession.id}
-        />
+        <MockSyncEnabled value={syncMocks}>
+          <StudentStudyWorkspace
+            chapters={chapters}
+            initialChapterId={initialChapterId}
+            initialGuideId={initialGuideId}
+            initialQuestionId={initialQuestionId}
+            initialStudyArea={initialStudyArea}
+            initialMockId={initialMockId}
+            mockOnlyPapers={mockOnlyPapers}
+            key={initialGuideId ? `guide:${initialChapterId ?? ''}:${initialGuideId}` : 'workspace'}
+            studentId={activeSession.id}
+          />
+        </MockSyncEnabled>
       )}
     </main>
   )
