@@ -1,16 +1,45 @@
 import { originalQuestions } from '@/content/mocks/originals'
 import { complete2019Open } from '@/content/mocks/open-2019'
+import { decemberClassQuestions } from '@/content/mocks/class-opens-december'
+import { januaryClassQuestions } from '@/content/mocks/class-opens-january'
 import { semifinals } from '@/content/mocks/semifinals'
 import { isOriginal, mockSchedule, mockTitle, type MockAssignment } from './mock-schedule'
-import { openMockMinutes, type MockPaper, type MockQuestion } from './open-mock'
+import { isMockFinished, mockQuestionPoints, mockResult, openMockMinutes, type MockAttempt, type MockPaper, type MockQuestion } from './open-mock'
+import { inClassOrder2025 } from './class-order'
 
 export type PlannedPaper = MockAssignment & {
   title: string
   questions: MockQuestion[]
+  previousQuestions?: MockQuestion[]
   minutes: number
   playable: boolean
   sourceGap?: string
   notice?: string
+}
+
+// Never change a running paper or calculate a historical score with the classroom key.
+export function timedResult(paper: PlannedPaper, attempt: MockAttempt) {
+  const questions = attempt.edition ? paper.questions : paper.previousQuestions ?? paper.questions
+  return mockResult({ questions }, attempt)
+}
+
+export function paperForAttempt(paper: PlannedPaper, attempt: MockAttempt | undefined, now: number): PlannedPaper {
+  if (!attempt || attempt.edition || !paper.previousQuestions) return paper
+  if (!isMockFinished(attempt, now, paper.minutes)) {
+    return { ...paper, questions: paper.previousQuestions }
+  }
+  const originals = new Map(paper.previousQuestions.map(q => [q.id, q]))
+  const questions = paper.questions.map(q => {
+    const answer = attempt.answers[q.id]
+    const original = originals.get(q.id)
+    if (!original || answer?.some(id => !q.choices.some(choice => choice.id === id))) {
+      return { ...q, newForClass: true as const }
+    }
+    if (!answer) return q
+    const originalCredit = mockQuestionPoints(original, answer)
+    return originalCredit === mockQuestionPoints(q, answer) ? q : { ...q, originalCredit }
+  })
+  return { ...paper, questions }
 }
 
 function isSemifinal(id: string): id is keyof typeof semifinals {
@@ -33,15 +62,25 @@ export function buildMockPlan(opens: MockPaper[]): PlannedPaper[] {
     const open = opens.find(candidate => String(candidate.year) === id)!
     const missing = open.missingQuestionNumbers.join(',')
     if (id === '2019' && missing === '48,49,50' && open.questions.length === 47) {
-      return {
-        ...paper, questions: complete2019Open(open.questions), playable: true,
-        notice: 'Questions 17, 45 and 49 use BioBloom versions of the class questions. The order follows the class paper. Chapter Practice IDs keep their original numbering.',
-      }
+      const previousQuestions = complete2019Open(open.questions)
+      return { ...paper, questions: decemberClassQuestions(id, previousQuestions), previousQuestions, playable: true }
     }
-    const sourceGap = id === '2026' && missing === '50' ? 'Question 50' : undefined
+    if (missing) {
+      const sourceGap = id === '2026' && missing === '50' ? 'Question 50' : undefined
+      return { ...paper, questions: open.questions, sourceGap, playable: !!sourceGap }
+    }
+    const questions = id === '2025' ? inClassOrder2025(open.questions)
+      : id === '2024' ? decemberClassQuestions(id, open.questions)
+      : januaryClassQuestions(id, open.questions)
     const notice = id === '2021'
-      ? 'Provisional score. The instructor flagged errors in the 2021 Open key. Check disagreements against the corrected class key when available.'
+      ? 'Provisional score. The instructor flagged errors in the published key. Use the corrected class key when available.'
+      : id === '2024'
+      ? 'Provisional score. The linked key does not match this paper. BioBloom suggests answers for 45 questions and leaves five open for discussion.'
+      : id === '2022'
+      ? 'The class paper skips Q48. Follow the printed numbers. The answers for Q33–47 use the next row in the key.'
       : undefined
-    return { ...paper, questions: open.questions, sourceGap, notice, playable: !missing || !!sourceGap }
+    return { ...paper, questions, playable: true, notice,
+      previousQuestions: questions === open.questions ? undefined : open.questions,
+      sourceGap: id === '2022' ? 'Question 48' : undefined }
   })
 }

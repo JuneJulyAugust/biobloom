@@ -20,7 +20,7 @@ const mockWrite = z.strictObject({
   const ids = [attempt.currentQuestionId, ...attempt.flagged, ...Object.keys(attempt.answers), ...Object.keys(attempt.review ?? {})]
   return Number.isSafeInteger(attempt.startedAt) && attempt.startedAt > 0 &&
     (attempt.submittedAt === undefined || (Number.isSafeInteger(attempt.submittedAt) && attempt.submittedAt >= attempt.startedAt)) &&
-    ids.every(id => (id.startsWith(paper.id + '-Q') || (paper.id === '2019' && id.startsWith('2019-paper-Q'))) &&
+    ids.every(id => (id.startsWith(paper.id + '-Q') || (/^\d{4}$/.test(paper.id) && id.startsWith(paper.id + '-paper-Q'))) &&
       /^[a-z0-9-]+-Q[A-Za-z0-9]+$/.test(id))
 })
 

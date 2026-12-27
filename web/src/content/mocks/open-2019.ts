@@ -61,5 +61,9 @@ export function complete2019Open(questions: MockQuestion[]): MockQuestion[] {
   // The chapter bank numbered its 47 entries consecutively. Retain their IDs for saved answers.
   const ordered = [...questions]
   for (const item of additions) ordered.splice(item.number - 1, 0, item)
-  return ordered.map((question, index) => ({ ...question, number: index + 1 }))
+  return ordered.map((question, index) => ({
+    ...question,
+    number: index + 1,
+    promptMarkdown: question.promptMarkdown.replace(/^## Questions (?:34 to 35|14 and 15)\. /, ''),
+  }))
 }

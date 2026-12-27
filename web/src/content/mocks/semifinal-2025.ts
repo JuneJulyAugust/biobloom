@@ -169,8 +169,8 @@ export const entries2025: SemifinalEntry[] = [
   {
     label: '27', points: 1, format: 'single', key: 'c',
     prompt: "Three babies were recently mixed up in a hospital. After consideration of the data below, which of the following represents the correct baby / parent combinations?\n\n![2025 semifinal, question 27, exhibit 11-1](/mocks/semifinals/25-11-1.webp)",
-    choices: ["I-1, III-3, II-2.", "I-3, II-1, III-2.", "I-2, II-3, III-1.", "I-2, II-1, III-3.", "I-3, II-2, III-1."],
-    explanation: "Couple I cannot produce B or AB. Couple III has an O parent and cannot produce AB. This leaves I–2, II–3, III–1.",
+    choices: ["I-1, III-3, III-2.", "I-3, II-1, III-2.", "I-2, II-3, III-1.", "I-2, III-1, III-3.", "I-3, III-2, III-1."],
+    explanation: "Couple I cannot produce B or AB, so baby 2 belongs to them. Couple III has an O parent and cannot produce AB. That leaves baby 3 with couple II and baby 1 with couple III. The printed choices A, D and E each list couple III twice.",
   },
   {
     label: '28', points: 1, format: 'single', key: 'c',

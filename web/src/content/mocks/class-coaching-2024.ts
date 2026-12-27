@@ -1,0 +1,528 @@
+import type { OpenCoaching } from './open-coaching'
+
+export const classCoaching2024: Record<number, OpenCoaching> = {
+  1: {
+    aim: 'Count complete codons in the reading frame set by the first ATG.',
+    steps: [
+      'Read the coding strand directly from 5′ to 3′. Start at ATG, skipping the preceding bases.',
+      'Group ATG CGT CCA GTC AAT TAC GAG, then TAA. Seven codons specify residues.',
+    ],
+    trap: 'The start contributes methionine. The stop contributes no residue.',
+    check: 'What if GAG became TAG?',
+    answer: 'The peptide would contain six residues.',
+    focus: true,
+  },
+  2: {
+    aim: 'Find the hydrogen whose removal leaves the most stable negative charge.',
+    steps: [
+      'Locate the ring N–H immediately beside the carbonyl on guanine.',
+      'After proton loss, resonance spreads the charge toward the carbonyl oxygen. The ribose alcohols lack that stabilization.',
+    ],
+    trap: 'The exocyclic amino group and ring N–H have different neighbors.',
+    check: 'Which atom besides nitrogen helps stabilize the charge?',
+    answer: 'The adjacent carbonyl oxygen.',
+  },
+  3: {
+    aim: 'Count chromosomes by the joined sister pairs in metaphase.',
+    steps: [
+      'Each replicated chromosome has two sister chromatids. Forty chromatids therefore represent twenty chromosomes.',
+      'The preceding G1 cell had twenty unreplicated chromosomes. Replication doubled DNA quantity while preserving the chromosome count.',
+    ],
+    trap: 'Chromatids only count as separate chromosomes after separation.',
+    check: 'How many chromatids were present in G1?',
+    answer: 'Twenty, one per chromosome.',
+  },
+  4: {
+    aim: 'Find the exception to the repeated-subunit pattern.',
+    steps: [
+      'DNA and RNA are nucleotide chains. Polypeptides are amino acid chains and glycogen consists of glucose units.',
+      'Typical lipids such as triglycerides join three fatty acids to one glycerol without building a repeating chain of monomers.',
+    ],
+    trap: 'Many carbon atoms in a tail do not make that tail a polymer.',
+    check: 'What repeats in glycogen?',
+    answer: 'Glucose.',
+  },
+  5: {
+    aim: 'Use electric charge to predict which side chains bind DNA.',
+    steps: [
+      'The phosphates along the DNA backbone carry negative charges at physiological pH.',
+      'Lysine has a protonated amino group at the end of its side chain, so it attracts those phosphates.',
+    ],
+    trap: 'Aspartate is also charged, but its negative charge would repel the backbone.',
+    check: 'Which other basic residue is common in histones?',
+    answer: 'Arginine.',
+  },
+  6: {
+    aim: 'Decide where a hydrophobic signal can reach its receptor.',
+    steps: [
+      'Estradiol can cross a lipid bilayer and bind an intracellular receptor.',
+      'Circulating hormone can therefore affect distant cells that express the receptor. No membrane channel or kinase is obligatory.',
+    ],
+    trap: 'A hormone in blood reaches many cells. Only responsive targets change their behavior.',
+    check: 'Would an unrelated cell without estrogen receptors respond specifically?',
+    answer: 'No.',
+    caution: 'C is the best fit for endocrine signaling. Hydrophobicity alone does not establish that every exposure triggers a response.',
+  },
+  7: {
+    aim: 'Include the surrounding water when comparing entropy.',
+    steps: [
+      'An isolated palmitic acid molecule exposes a long nonpolar tail to water, limiting nearby water arrangements.',
+      'Clustering tails inside a micelle releases much of this water. Exposing individual tails has the larger solvent entropy cost.',
+    ],
+    trap: 'Counting only the dispersed solute misses the surrounding solvent.',
+    check: 'What changes if the tail is shorter?',
+    answer: 'Less nonpolar surface needs hydration.',
+    caution: 'B is the usual hydrophobic-effect comparison. The chloride gradient and other thermodynamic conditions are unspecified.',
+  },
+  8: {
+    aim: 'Identify the molecule that actually accepts electrons in the final step.',
+    steps: [
+      'In lactic fermentation, pyruvate accepts electrons. In alcoholic fermentation, pyruvate loses CO₂ first and acetaldehyde accepts electrons.',
+      'That difference breaks C. Mature human red cells also disprove D because they lack mitochondria.',
+    ],
+    trap: 'A common precursor need not be the final electron acceptor.',
+    check: 'Can plant cells also respire aerobically?',
+    answer: 'Yes, plants have mitochondria.',
+    caution: 'No choice is fully accurate. C would need acetaldehyde for the yeast reaction.',
+    focus: true,
+  },
+  9: {
+    aim: 'Look for oxygen-bearing groups in the side chains only.',
+    steps: [
+      'Glutamine and asparagine have amide carbonyls. Glutamate and aspartate have carboxylate oxygens.',
+      'Histidine has a nitrogen-containing ring with no side-chain oxygen to mimic the filter’s carbonyl oxygen.',
+    ],
+    trap: 'Every residue contributes a backbone carbonyl. That cannot distinguish the options.',
+    check: 'Would shortening glutamine to asparagine remove the oxygen?',
+    answer: 'No, both have an amide.',
+  },
+  10: {
+    aim: 'Match the substitution constraint to a shorter protein.',
+    steps: [
+      'In a size-separating protein gel, greater migration suggests a smaller protein.',
+      'One base substitution can convert a sense codon to a stop. Translation ends early, producing a shorter chain.',
+    ],
+    trap: 'A deletion can shorten a chain but violates the stated mutation type.',
+    check: 'Would an ordinary missense substitution remove the remaining residues?',
+    answer: 'No, it usually changes one residue.',
+  },
+  11: {
+    aim: 'Find the incorrect hormone pairing by testing a counterexample.',
+    steps: [
+      'Strigolactones suppress axillary bud outgrowth, which reduces shoot branching.',
+      'They can also stimulate germination of certain parasitic plant seeds. A blanket claim that they prevent germination fails.',
+    ],
+    trap: 'Restricting branch growth and suppressing seed germination are separate processes.',
+    check: 'Which hormone promotes fruit ripening?',
+    answer: 'Ethylene.',
+  },
+  12: {
+    aim: 'Identify what must fit between adjacent thylakoid membranes.',
+    steps: [
+      'Photosystem I has a large stromal face and participates in cyclic electron flow. Unstacked regions give it room.',
+      'ATP synthase also projects into the stroma, where its catalytic head uses ADP and phosphate.',
+    ],
+    trap: 'The important constraint is space for protein complexes. Protons themselves are tiny.',
+    check: 'Which photosystem is enriched in tightly stacked regions?',
+    answer: 'Photosystem II.',
+    caution: 'B identifies a bulky complex. D points to another process requiring stromal access. The question does not separate them cleanly.',
+    focus: true,
+  },
+  13: {
+    aim: 'Predict which change contradicts an electron backup after photosystem II.',
+    steps: [
+      'Blocking electron exit from plastoquinone leaves fewer oxidized carriers to accept more electrons. Photosystem II slows and evolves less oxygen.',
+      'Less proton transfer raises lumen pH. Less NADPH and ATP limit sugar production. Persistent accumulation of oxidized P680 is unexpected.',
+    ],
+    trap: 'P680⁺ has lost an electron. A downstream block leaves upstream carriers reduced.',
+    check: 'What if water could no longer supply electrons to P680⁺?',
+    answer: 'Its re-reduction would slow.',
+    focus: true,
+  },
+  14: {
+    aim: 'Identify which leaf function depends most directly on internal air spaces.',
+    steps: [
+      'Spongy mesophyll creates connected air spaces that let carbon dioxide diffuse toward photosynthetic cells.',
+      'A compact leaf can restrict that diffusion. Its light scattering and evaporative cooling may also change.',
+    ],
+    trap: 'Palisade cells still have thylakoids and stroma for the two stages of photosynthesis.',
+    check: 'Would the Calvin cycle lose its compartment?',
+    answer: 'No, chloroplast stroma remains.',
+    caution: 'None of the choices names the main diffusion effect. A is plausible if scattering decreases, but the optical and thermal outcomes depend on leaf structure.',
+  },
+  15: {
+    aim: 'Find a structural material specific to the plant wall in this comparison.',
+    steps: [
+      'Plant cell walls contain cellulose microfibrils made of linked glucose residues.',
+      'Animal plasma membranes contain phospholipids, proteins and cholesterol. They lack the cellulose framework.',
+    ],
+    trap: 'Glucose derivatives occur on animal cell surfaces too, so the broad sugar category is insufficient.',
+    check: 'Which structure resists plant cell expansion under turgor?',
+    answer: 'The cell wall.',
+  },
+  16: {
+    aim: 'Separate the source of the proton gradient from the use of it.',
+    steps: [
+      'A high proton concentration in the thylakoid lumen provides stored energy even in the dark.',
+      'Protons flowing through ATP synthase can drive ATP formation from ADP and phosphate until the gradient dissipates.',
+    ],
+    trap: 'Without light-driven electron transfer, this gradient alone cannot produce NADPH or split water.',
+    check: 'What if proton concentrations equilibrate and no voltage remains?',
+    answer: 'ATP synthesis stops.',
+  },
+  17: {
+    aim: 'Put the drought signal, pore movement and water loss in causal order.',
+    steps: [
+      'Abscisic acid accumulates in leaves. Guard cells lose solutes and water, so their turgor falls.',
+      'Stomata close, reducing the path for water vapor to escape. The sequence is I, II, III.',
+    ],
+    trap: 'Lower transpiration is the result of narrowing pores in this pathway.',
+    check: 'What else enters a leaf more slowly through closed pores?',
+    answer: 'Carbon dioxide.',
+  },
+  18: {
+    aim: 'Choose the feature least useful for moving pollen by wind.',
+    steps: [
+      'Abundant dry pollen disperses in air. Large feathery stigmas intercept grains passing by.',
+      'Bright flowers attract animal visitors and clumped pollen can travel on their bodies. Those features fit animal pollination.',
+    ],
+    trap: 'Separate the structure that releases pollen from the structure that receives it.',
+    check: 'Which floral part catches airborne pollen?',
+    answer: 'The stigma.',
+  },
+  19: {
+    aim: 'Draw separate arrows for salt and water at the gills.',
+    steps: [
+      'The fish has a higher internal ion concentration than its freshwater surroundings, so ions tend to diffuse outward.',
+      'Water enters by osmosis. The fish compensates by taking up ions actively and releasing dilute urine.',
+    ],
+    trap: 'The question asks what happens passively. Compensation runs in the opposite direction.',
+    check: 'Which process replaces lost ions?',
+    answer: 'Active uptake at the gills.',
+  },
+  20: {
+    aim: 'Compare the gaits at a single speed on the correct axis.',
+    steps: [
+      'Use the upper points and the left axis for oxygen cost per meter. Near 1 m/s the trot points lie above the walk points.',
+      'At about 5 m/s galloping costs less than trotting. Several gaits are possible at one speed.',
+    ],
+    trap: 'The lower bars show how often horses chose each gait, measured on the right axis.',
+    check: 'Which gait costs less near 1 m/s?',
+    answer: 'Walking.',
+    focus: true,
+  },
+  21: {
+    aim: 'Trace the sympathetic pathway only as far as its first synapse.',
+    steps: [
+      'The first neuron starts in the lateral horn of the upper thoracic spinal cord. Myelinated fibers enter the sympathetic chain through white rami.',
+      'This neuron releases acetylcholine in the ganglion. The next neuron typically releases norepinephrine at the heart.',
+    ],
+    trap: 'The word preganglionic fixes which synapse matters.',
+    check: 'What would change at the cardiac target?',
+    answer: 'The transmitter is usually norepinephrine.',
+  },
+  22: {
+    aim: 'Compare solutes that can maintain a lasting osmotic difference.',
+    steps: [
+      'Urea can cross, so its concentration difference can dissipate. Sucrose remains trapped on each side.',
+      'Outside sucrose starts at 5 M versus 1 M inside. Water exits the cell, reducing its volume.',
+    ],
+    trap: 'Sucrose concentration inside can rise even though no sucrose enters.',
+    check: 'How can the same number of sucrose molecules become more concentrated?',
+    answer: 'They occupy a smaller volume.',
+    caution: 'B describes the immediate response. If sucrose is the only impermeant solute and there is no pressure difference, its concentrations can also equalize as water moves.',
+  },
+  23: {
+    aim: 'Track the sign of the voltage change after potassium channels close.',
+    steps: [
+      'As glucose metabolism raises ATP, less positive charge escapes through potassium channels. The cell interior becomes less negative.',
+      'This depolarization opens voltage-gated calcium channels. Incoming calcium triggers vesicle fusion, so the hyperpolarization claim is false.',
+    ],
+    trap: 'Closing an outward current has the opposite effect of closing an inward current.',
+    check: 'What if more potassium leaves instead?',
+    answer: 'The membrane tends to hyperpolarize.',
+    focus: true,
+  },
+  24: {
+    aim: 'Separate taste receptor mechanisms from predictions about a chemical mixture.',
+    steps: [
+      'Sodium ions can signal saltiness through ion channels, matching the mechanism in E.',
+      'Bitter receptors can signal through gustducin. Listing ingredients alone cannot establish which taste would dominate.',
+    ],
+    trap: 'An ingredient can activate one pathway without determining the whole mixture’s perception. Never taste laboratory chemicals.',
+    check: 'Which option links sodium chloride to a channel?',
+    answer: 'E.',
+    caution: 'No unique taste follows from the information given. Treat this as a receptor question only.',
+  },
+  25: {
+    aim: 'Trace cortisol feedback across all three endocrine organs.',
+    steps: [
+      'External cortisol suppresses hypothalamic releasing hormone and pituitary ACTH. Prolonged loss of ACTH stimulation can weaken adrenal cortisol output.',
+      'The hypothalamus and pituitary both contribute upstream. The adrenal cortex produces the final hormone.',
+    ],
+    trap: 'Skin darkening can suggest high ACTH, which conflicts with the expected suppression here.',
+    check: 'Which pituitary region releases ACTH?',
+    answer: 'The anterior pituitary.',
+    caution: 'The history and pigmentation clue point in different directions. No single organ is uniquely established.',
+    focus: true,
+  },
+  26: {
+    aim: 'Express the annual fraction of new cases per thousand people.',
+    steps: [
+      'Divide 500 new cases by 100,000 people to obtain 0.005 for that year.',
+      'Multiply by 1,000 to get 5 new cases per 1,000 people.',
+    ],
+    trap: 'A expresses the same fraction per hundred. B uses the requested denominator.',
+    check: 'How many cases would the same fraction predict among 2,000 people?',
+    answer: 'Ten.',
+  },
+  27: {
+    aim: 'Check the direction of each hormone’s effect.',
+    steps: [
+      'Thyroxine generally increases basal metabolic activity and promotes heat production.',
+      'The option claiming a decrease reverses that effect. Insulin promoting storage and ACTH stimulating adrenal glucocorticoid release both fit.',
+    ],
+    trap: 'A hormone that increases energy use can reduce energy stores. Those two changes move in opposite directions.',
+    check: 'Which listed hormone helps set daily rhythms?',
+    answer: 'Melatonin.',
+  },
+  28: {
+    aim: 'Follow the signal until a muscle cross-bridge can form.',
+    steps: [
+      'Acetylcholine release triggers muscle depolarization, which leads to calcium release from the sarcoplasmic reticulum.',
+      'Calcium changes troponin’s shape. Tropomyosin moves aside, exposing actin sites where myosin heads can finally bind.',
+    ],
+    trap: 'The calcium signal prepares the binding sites. Cross-bridge formation follows.',
+    check: 'What stays blocked if troponin cannot bind calcium?',
+    answer: 'The myosin-binding sites on actin.',
+  },
+  29: {
+    aim: 'Test whether timing requires a particular wiring pattern.',
+    steps: [
+      'Repeated signals at a single synapse can produce postsynaptic potentials close enough in time to overlap.',
+      'That can happen even on a simple pathway, so restricting temporal summation to B, C and E fails.',
+    ],
+    trap: 'Postsynaptic potentials add together. Individual all-or-none action potentials do not grow by summing.',
+    check: 'What if several different synapses contribute simultaneously?',
+    answer: 'That is spatial summation.',
+  },
+  30: {
+    aim: 'Check the cell marker and the immune response separately.',
+    steps: [
+      'Population 3 displays major histocompatibility complex molecules, even though the observed response does not depend on them.',
+      'Mature human red blood cells lack these markers. That alone rules out the proposed pairing in E.',
+    ],
+    trap: 'B cells can recognize intact antigen directly, but that fact cannot supply a missing marker.',
+    check: 'What might recognize a cell missing class I markers?',
+    answer: 'A natural killer cell.',
+    caution: 'Vial 1 is best read as recognition of a missing inhibitory signal.',
+    focus: true,
+  },
+  31: {
+    aim: 'Identify what the scent communicates about space.',
+    steps: [
+      'An armadillo marks the burrow it occupies. Other individuals can detect the mark and avoid overlapping nesting areas.',
+      'A signal that advertises occupancy of a particular site is territorial behavior.',
+    ],
+    trap: 'An occasional shared burrow does not erase the general spatial pattern. No fight is required.',
+    check: 'Would a scent marking a food patch also fit?',
+    answer: 'Yes, if it signals occupancy or defense.',
+  },
+  32: {
+    aim: 'Connect spacing to the resource the animals share.',
+    steps: [
+      'Individuals of the same armadillo species use burrows for shelter and raising young.',
+      'Less overlap reduces competition between those individuals for nesting space. Competition within one species is intraspecific.',
+    ],
+    trap: 'The observations tell us about access to burrows. They do not establish a population growth limit.',
+    check: 'What if two different species competed for the burrows?',
+    answer: 'That would be interspecific competition.',
+  },
+  33: {
+    aim: 'Distinguish learning a command from ignoring a repeated stimulus.',
+    steps: [
+      'A dog learns an association between a cue, an action and its outcome.',
+      'When a reward makes the action more likely, that is operant conditioning. Conditioning is the matching general term.',
+    ],
+    trap: 'Habituation is a waning response to repeated stimulation, which would not explain learning to sit on command.',
+    check: 'What if the dog gradually ignored a harmless sound?',
+    answer: 'Habituation.',
+  },
+  34: {
+    aim: 'Choose the chromosome change most easily missed at low resolution.',
+    steps: [
+      'A whole missing or extra chromosome is visible by counting chromosomes in a karyotype.',
+      'A microdeletion can be too small to see there. A missing fluorescent signal at a particular region can reveal its absence.',
+    ],
+    trap: 'A normal chromosome count does not guarantee that every chromosome segment remains intact.',
+    check: 'Does a microdeletion necessarily change chromosome number?',
+    answer: 'No.',
+  },
+  35: {
+    aim: 'Locate the normal conduction delay on an electrocardiogram.',
+    steps: [
+      'The PR interval spans the beginning of atrial depolarization to the beginning of ventricular depolarization.',
+      'An accessory pathway bypasses the atrioventricular node’s delay. Ventricular activation begins earlier, shortening PR.',
+    ],
+    trap: 'The QRS complex measures ventricular depolarization itself. An earlier start need not shorten its duration.',
+    check: 'Which wave begins the PR interval?',
+    answer: 'The P wave.',
+    caution: 'The bypass is an accessory muscular conduction pathway, despite the wording in the stem.',
+  },
+  36: {
+    aim: 'Match the measurement to single-base variation across the genome.',
+    steps: [
+      'Body length is already recorded. The missing information is which nucleotide variants each mouse carries.',
+      'Next-generation sequencing can reveal variants across many sites. Their association with body length can then be evaluated.',
+    ],
+    trap: 'A variant near a causal gene may show an association through linkage.',
+    check: 'Would a protein abundance measurement directly identify the DNA base at each site?',
+    answer: 'No.',
+  },
+  37: {
+    aim: 'Apply survival after calculating the genotype ratio at conception.',
+    steps: [
+      'Two Aa parents yield 1 AA to 2 Aa to 1 aa at conception. Picture 40 conceptions, with counts 10, 20 and 10.',
+      'Only 30% of the last ten survive. The birth counts become 10 AA, 20 Aa and 3 aa.',
+    ],
+    trap: 'Seventy percent mortality applies only to aa. Multiplying every group would preserve the original ratio.',
+    check: 'What fraction of live births are aa?',
+    answer: '3 out of 33, or 1/11.',
+    focus: true,
+  },
+  38: {
+    aim: 'Explain why diversity fell near one gene in particular.',
+    steps: [
+      'A highly beneficial allele can rise rapidly and carry nearby DNA variants with it because recombination rarely separates close neighbors.',
+      'This selective sweep reduces variation near the favored allele. A vestigial neighbor can therefore show low diversity.',
+    ],
+    trap: 'A population bottleneck usually affects many regions. Synonymous changes remain detectable in DNA.',
+    check: 'What if the two genes were far apart?',
+    answer: 'Recombination would weaken the effect.',
+  },
+  39: {
+    aim: 'Update III-3’s genotype odds before calculating the child’s risk.',
+    steps: [
+      'II-2 is Aa from AA × aa. With an aa partner, an unaffected III-3 has odds 2 Aa to 1 aa because half of aa individuals show disease.',
+      'III-3 passes a with probability ⅔. III-4 always passes a. Multiply ⅔ by ½ for expression and ½ for a son to get ⅙.',
+    ],
+    trap: 'An unaffected person can still be aa here.',
+    check: 'What if the child is already known to be male?',
+    answer: 'The risk is ⅓.',
+    focus: true,
+  },
+  40: {
+    aim: 'Count copies of A directly from the genotypes.',
+    steps: [
+      'The 350 AA individuals contribute 700 copies. The 100 heterozygotes add another 100.',
+      'There are 500 diploid individuals, giving 1,000 copies total. The frequency is 800/1,000 = 0.8.',
+    ],
+    trap: 'Taking the square root of the observed AA fraction assumes equilibrium unnecessarily.',
+    check: 'How many copies of a are present?',
+    answer: 'Two hundred.',
+    caution: 'The observed genotype counts do not fit exact Hardy–Weinberg proportions. Direct counting still works.',
+  },
+  41: {
+    aim: 'Read the table as a conditional proportion.',
+    steps: [
+      'Every row contains A⁺, so the denominator is 10 + 30 + 20 + 40 = 100 observations.',
+      'Count both rows that also contain B⁺, regardless of C. The fraction is (10 + 30)/100 = 0.40.',
+    ],
+    trap: 'Counting only the first row also imposes a C⁺ condition the question never asks for.',
+    check: 'What fraction of the table has B⁻?',
+    answer: '60 out of 100.',
+  },
+  42: {
+    aim: 'Connect shared ancestry to the chance of two matching alleles.',
+    steps: [
+      'Related parents are more likely to transmit copies of the same ancestral allele.',
+      'As the inbreeding coefficient rises, homozygosity increases and heterozygosity falls at a given allele frequency.',
+    ],
+    trap: 'Physical linkage depends on chromosome positions. Relatedness does not move genes closer together.',
+    check: 'Must allele frequencies change for heterozygosity to fall?',
+    answer: 'No. Alleles can be paired differently.',
+  },
+  43: {
+    aim: 'Compare survival against the two different backgrounds.',
+    steps: [
+      'Hawks can more easily detect mice that contrast with the ground. Gray fur blends with rocks, while brown fur blends with soil.',
+      'If fur color is inherited and survivors reproduce, each region tends to gain more mice matching its background.',
+    ],
+    trap: 'Predation changes which individuals leave descendants. The background need not recolor any mouse.',
+    check: 'What could weaken the difference between regions?',
+    answer: 'Frequent migration between them.',
+  },
+  44: {
+    aim: 'Work out why offspring form but cannot reproduce.',
+    steps: [
+      'A tetraploid produces diploid gametes and a diploid produces haploid gametes. Combining them yields a triploid.',
+      'Three chromosome sets often segregate unevenly in meiosis. Polyploidy can therefore isolate populations in the same area, making C the closest choice.',
+    ],
+    trap: 'The observed barrier acts after fertilization because offspring exist.',
+    check: 'What is the directly observed barrier?',
+    answer: 'Hybrid sterility.',
+    caution: 'Sharing a field today does not establish where the species first diverged.',
+    focus: true,
+  },
+  45: {
+    aim: 'Test the broad habitat-loss claim against the marine exception.',
+    steps: [
+      'Heavy harvesting can dominate threats in marine environments. That supports II and undermines the universal claim in I.',
+      'Species interactions can threaten populations across all three environments. IV assumes a terrestrial ranking that the question does not support.',
+    ],
+    trap: 'A cause can occur in every ecosystem without being the leading cause in each.',
+    check: 'Which statement directly challenges I?',
+    answer: 'II, because it names a different leading marine threat.',
+    caution: 'C assumes the unusual phrase “eliminative species” in III refers to harmful introduced species. Check that wording in class.',
+  },
+  46: {
+    aim: 'Follow the direction of energy transfer from X.',
+    steps: [
+      'Use the arrows leading from food to consumers. X supplies several animals, including sheep and rabbits.',
+      'A shared food source for herbivores and omnivores fits primary producers. Autotrophs supply organic matter at the base of this web.',
+    ],
+    trap: 'A node feeding many consumers need not be a predator. Read the arrowheads first.',
+    check: 'What animal role would require arrows from prey into X?',
+    answer: 'A predator.',
+  },
+  47: {
+    aim: 'Use the taxonomic clue to distinguish bloom organisms.',
+    steps: [
+      'Many harmful coastal red tides involve dinoflagellates. These belong to the alveolates within the SAR group.',
+      'Red algae are a separate lineage. The color of a bloom alone does not identify its taxonomic group.',
+    ],
+    trap: 'A red tide is an event, so its name need not match the name of the organism.',
+    check: 'Do all dinoflagellates cause harmful blooms?',
+    answer: 'No.',
+  },
+  48: {
+    aim: 'Match each person to the evidence they used, in the requested order.',
+    steps: [
+      'Your evidence is that offspring themselves reproduce, supporting a biological species definition.',
+      'The professor separates the groups by body form and appearance, a morphological definition. Read the choices in that order.',
+    ],
+    trap: 'Producing an egg alone would leave open the possibility of sterile hybrids.',
+    check: 'What observation rules out hybrid sterility here?',
+    answer: 'The offspring produce another generation.',
+  },
+  49: {
+    aim: 'Use the stinging structure to identify the phylum, then find the false trait.',
+    steps: [
+      'A nematocyst is a capsule inside a cnidocyte. Its presence points to cnidarians, which have a gastrovascular cavity.',
+      'Collar-cell filtration belongs to sponges. Their cells are choanocytes, while choanoflagellates are separate organisms.',
+    ],
+    trap: 'The question asks for the false statement. A medusa stage occurs in some cnidarians.',
+    check: 'Which term names the whole stinging cell?',
+    answer: 'Cnidocyte.',
+  },
+  50: {
+    aim: 'Count individuals using the definition in the question.',
+    steps: [
+      'Each virus particle counts separately, including viruses that infect bacteria and archaea.',
+      'These phages are extraordinarily abundant across microbial habitats. Their tiny size matters little when each particle counts as one.',
+    ],
+    trap: 'An abundance ranking by particle count can differ sharply from a ranking by biomass.',
+    check: 'Would a multicellular animal count once per cell?',
+    answer: 'No. The animal counts once.',
+  },
+}
