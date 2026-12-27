@@ -20,6 +20,18 @@ function question(id: string, overrides: Partial<StudyQuestion> = {}): StudyQues
 }
 
 describe('USABO Open mocks', () => {
+  it('ends a choice before the next subject heading in older chapter imports', () => {
+    for (const heading of ['5% Biosystematics (1 Question)', 'BIOSYSTEMATICS (5%, 2 questions) ## Questions49 and 50: ![tree](tree.png)']) {
+      const text = 'Natural selection. ## ' + heading
+      const choices = [{ id: 'e', label: 'E', text, markdown: text }]
+      const source = question('2019-Q46', { choices, correctChoiceIds: ['e'] })
+      const paper = buildOpenMockPapers([{ ...mockChapters[0], officialQuestions: [source] }]).find(p => p.year === 2019)!
+      expect(paper.questions[0]!.choices[0]).toEqual({ id: 'e', label: 'E', text: 'Natural selection.', markdown: 'Natural selection.' })
+      expect(source.choices[0]!.markdown).toBe(text)
+      expect(mockQuestionPoints(paper.questions[0]!, ['e'])).toBe(1)
+    }
+  })
+
   it('isolates an unreadable year without overwriting the damaged record', () => {
     const damaged = { startedAt: 'unknown' }
     let raw = JSON.stringify({ 2023: damaged })

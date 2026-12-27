@@ -104,8 +104,11 @@ function mockQuestionFromStudyQuestion(question: StudyQuestion, chapterId: strin
   // When these choices are printed as options, the key AB denotes one option.
   const combinedMarkers = /\s+- \[ \] \*\*([A-H]{2,3})\.\*\*\s+/g
   const choices = question.choices.flatMap((choice): Choice[] => {
-    const parts = choice.markdown.split(combinedMarkers)
-    if (parts.length === 1) return [choice]
+    // Older imports appended the next section heading and sometimes its figure to option E.
+    const markdown = choice.markdown.split(/\s+##\s+/, 1)[0]!
+    const parts = markdown.split(combinedMarkers)
+    if (parts.length === 1) return markdown === choice.markdown ? [choice]
+      : [{ ...choice, markdown, text: choice.text.split(/\s+##\s+/, 1)[0]! }]
     const expanded = [{ ...choice, markdown: parts[0]!, text: parts[0]! }]
     for (let index = 1; index < parts.length; index += 2) {
       const label = parts[index]!
