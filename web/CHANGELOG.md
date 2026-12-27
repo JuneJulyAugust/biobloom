@@ -1,5 +1,12 @@
 # Changelog
 
+## v1.7.1 - 2026-12-26
+
+### Fixed
+
+- Open, semifinal and BioBloom mock exams now share answers, flags, timing, results and review progress across browsers on the same site. For older exams, open BioBloom once in the original browser with the same student selected.
+- The mock library checks saved progress before offering a new start. It shows when a save needs to be retried, and an empty or stale start cannot replace a submitted exam.
+
 ## v1.7.0 - 2026-12-20
 
 ### Added

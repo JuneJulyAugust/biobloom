@@ -1,22 +1,38 @@
+import { execFileSync } from 'node:child_process'
 import { expect, test } from '@playwright/test'
 
 import {
   clearDatabase,
+  databaseUrl,
   importContent,
   migrateDatabase,
+  queryText,
   tableCounts,
 } from './support/local-db.mjs'
 import { signInAs } from './support/local-auth.mjs'
 
 test.describe.configure({ mode: 'serial' })
 
+const testPapers = "student_id = 'student-demo' and paper_key in ('2024','2025','semi-2023')"
+
 test.beforeAll(() => {
+  if (!['localhost', '127.0.0.1'].includes(new URL(databaseUrl).hostname)) throw new Error('Use a local test database')
   migrateDatabase()
+  if (queryText('select 1 from mock_attempts where ' + testPapers).trim()) throw new Error('Use an empty test database')
+  if (!queryText('select year from open_mock_papers where year=2025').trim()) {
+    execFileSync(process.execPath, ['scripts/db/import-open-mock-paper.mjs', '2025', '../raw/usabo-open-exam/markdown/2025/2025_OpenExam.md'], {
+      env: { ...process.env, DATABASE_URL: databaseUrl },
+    })
+  }
 })
 
 test.beforeEach(() => {
   clearDatabase()
   importContent('db:import:full')
+})
+
+test.afterEach(() => {
+  queryText('delete from mock_attempts where ' + testPapers)
 })
 
 test.afterAll(() => {
@@ -53,7 +69,43 @@ test('student can open the dashboard and practice from the full question databas
   await expect(page.getByLabel('Overall student progress')).toContainText('0 / 2050')
 })
 
-test('student can undo an empty start and take an illustrated semifinal entirely in the app', async ({ page }) => {
+test('a completed 2025 Open from the old browser replaces a blank start and opens as results in a fresh browser', async ({ page, browser }) => {
+  const other = await browser.newPage()
+  await other.goto('/?study=mock&year=2025')
+  await signInAs(other, 'cindy')
+  await other.getByRole('button', { name: 'Start 50-minute mock' }).click()
+  await expect(other.getByText('Synced to account')).toBeVisible()
+
+  await page.goto('/?study=mock')
+  await page.evaluate(() => {
+    localStorage.setItem('biobloom.openMocks.v1.student-demo', JSON.stringify({
+      2025: {
+        startedAt: Date.now() - 2_400_000, submittedAt: Date.now() - 1_000, currentQuestionId: '2025-Q50',
+        answers: { '2025-Q01': ['c'] }, flagged: ['2025-Q01'],
+      },
+    }))
+  })
+  await signInAs(page, 'cindy')
+  await expect(page.getByText('Synced to account')).toBeVisible()
+  await expect(page.getByRole('button', { name: 'View results for 2025', exact: true })).toBeVisible()
+
+  await other.reload()
+  await expect(other.getByText('Submitted', { exact: true })).toBeVisible()
+  // Questions 18, 19 and 49 are unscored.
+  await expect(other.locator('.mockScore')).toContainText('1 / 47')
+  await expect(other.getByRole('button', { name: 'Question 1, correct, flagged' })).toBeVisible()
+  await expect(other.getByText('Start 50-minute mock')).toHaveCount(0)
+  await other.close()
+
+  const fresh = await browser.newPage()
+  await fresh.goto('/?study=mock')
+  await signInAs(fresh, 'cindy')
+  await expect(fresh.getByRole('button', { name: 'View results for 2025', exact: true })).toBeVisible()
+  await expect(fresh.getByText(/^1 of \d+ timed exams complete$/)).toBeVisible()
+  await fresh.close()
+})
+
+test('student can undo an empty start and take an illustrated semifinal entirely in the app', async ({ page, browser }) => {
   await page.goto('/')
   await signInAs(page, 'cindy')
   const click = name => page.getByRole('button', { name, exact: true }).click()
@@ -109,4 +161,13 @@ test('student can undo an empty start and take an illustrated semifinal entirely
   await page.reload()
   await expect(page.getByRole('heading', { name: 'Question 3', exact: true })).toBeVisible()
   await expect(page.getByRole('button', { name: 'Question 2, unanswered' })).toHaveAccessibleDescription('Review complete')
+  await expect(page.getByText('Synced to account')).toBeVisible()
+  const fresh = await browser.newPage()
+  await fresh.goto('/?study=mock&paper=semi-2023')
+  await signInAs(fresh, 'cindy')
+  await expect(fresh.locator('.mockScore')).toHaveText(score)
+  await expect(fresh.getByRole('button', { name: 'Question 2, unanswered' })).toHaveAccessibleDescription('Review complete')
+  await fresh.getByRole('button', { name: 'Question C1, unscored' }).click()
+  await expect(fresh.getByText('My explanation')).toBeVisible()
+  await fresh.close()
 })

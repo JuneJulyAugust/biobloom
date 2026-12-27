@@ -29,6 +29,7 @@ try {
     order by table_name
   `, [[
     'chapters',
+    'mock_attempts',
     'question_analysis_sections',
     'question_attempts',
     'question_choices',
@@ -40,6 +41,7 @@ try {
 
   for (const tableName of [
     'chapters',
+    'mock_attempts',
     'question_analysis_sections',
     'question_attempts',
     'question_choices',
