@@ -133,6 +133,18 @@ describe.skipIf(!testDatabaseUrl)('review migrations and PostgreSQL persistence'
     const loaded = await getMocks(new Request(url))
     expect(loaded.headers.get('cache-control')).toContain('no-store')
     expect(await loaded.json()).toEqual([expect.objectContaining({ paperKey: '2025', revision: 4, attempt: done })])
+    const ask = { ...done, review: { '2025-paper-Q1': { retries: [], transfer: [], reflection: 'ask' as const } } }
+    expect((await save(ask, 4)).status).toBe(200)
+    expect((await save({ ...ask, answers: { '2025-Q01': ['d'] } }, 5)).status).toBe(409)
+    const resolved = { ...done, review: { '2025-paper-Q1': { retries: [], transfer: [], reflection: 'got-it' as const } } }
+    expect((await save(resolved, 5)).status).toBe(200)
+    expect(await (await getMocks(new Request(url))).json()).toEqual([expect.objectContaining({ revision: 6, attempt: resolved })])
+    for (const year of ['2021', '2024']) {
+      const currentQuestionId = year + '-paper-Q01'
+      const classroom: MockAttempt = { ...empty, currentQuestionId, edition: 'class', answers: { [currentQuestionId]: ['a'] } }
+      expect((await save(classroom, 0, '2025')).status).toBe(400)
+      expect((await save(classroom, 0, year)).status).toBe(200)
+    }
 
     const id = 'semi-2023-Q01'
     const active = { ...empty, currentQuestionId: id }

@@ -7,8 +7,8 @@ export function fullCredit(question: MockQuestion, answer: string[] | undefined)
 export function needsReview(question: MockQuestion, attempt: MockAttempt) {
   const { id } = question
   const lesson = question.lesson
-  if (!lesson) return !question.unscored && !fullCredit(question, attempt.answers[id])
   const history = attempt.review?.[id]
+  if (!lesson) return !history?.reflection && !question.unscored && (question.newForClass || !fullCredit(question, attempt.answers[id]))
   if (question.unscored) return !history?.selfReviewed
   const retry = history?.retries.at(-1)
   if (retry !== undefined) return !fullCredit(question, [...retry])
@@ -20,8 +20,12 @@ export function needsReview(question: MockQuestion, attempt: MockAttempt) {
 export function recordMockReview(attempt: MockAttempt, question: MockQuestion, choice: string | number, now: number): MockAttempt {
   const { id } = question
   const lesson = question.lesson
-  if (!lesson || !isMockFinished(attempt, now, lesson.minutes)) return attempt
+  if (!isMockFinished(attempt, now, lesson?.minutes)) return attempt
   const previous = attempt.review?.[id] ?? { transfer: [], retries: [] }
+  if (!lesson) {
+    if ((choice !== 'got-it' && choice !== 'ask') || previous.reflection === choice) return attempt
+    return { ...attempt, review: { ...attempt.review, [id]: { ...previous, reflection: choice } } }
+  }
   const passed = previous.transfer.at(-1) === lesson.transfer[2]
   if (typeof choice === 'number') {
     if (passed || (choice !== 0 && choice !== 1)) return attempt

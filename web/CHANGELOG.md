@@ -1,5 +1,21 @@
 # Changelog
 
+## v1.8.0 - 2026-12-26
+
+### Added
+
+- Each 2018–2026 Open now has a 30-minute review plan. See the question, your choice, the reasoning, a common trap and a quick mental check together. Use Got it or Ask in class to save progress.
+- Completed Open papers also appear in Mock review. Questions missed without a flag come first.
+
+### Changed
+
+- Matched the eight SpringLight Open assignments to their classroom papers. Restored three 2019 figures, updated the 2021 and 2024 papers, followed the 2022 numbering gap, and reconciled the 2023 answer key. The 2021 and 2024 scores are provisional. Five disputed 2024 items remain unscored.
+- Rebuilt the 2025 Open in classroom order. Saved choices follow equivalent options. New or incompatible questions appear separately in the review queue. Existing timed scores and in-progress papers keep their original editions.
+
+### Fixed
+
+- Corrected three transcribed choices on the 2025 semifinal and removed stray page references from the 2022 Open.
+
 ## v1.7.1 - 2026-12-26
 
 ### Fixed

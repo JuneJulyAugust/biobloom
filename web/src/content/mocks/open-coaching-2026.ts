@@ -1,0 +1,515 @@
+import type { OpenCoaching } from './open-coaching'
+
+export const coaching2026: Record<number, OpenCoaching> = {
+  1: {
+    aim: 'Find a feature that slows water loss even when the pore is open.',
+    steps: [
+      'In A, the stomata sit in depressions that shelter them from moving air.',
+      'Water vapor accumulates in each pocket. The smaller humidity difference between the leaf interior and the pocket slows diffusion outward.',
+    ],
+    trap: 'A large-looking pore may simply be more magnified. Compare its position relative to the surface.',
+    check: 'What would wind do to an exposed pore?',
+    answer: 'It would sweep humid air away and speed water loss.',
+  },
+  2: {
+    aim: 'Track which end of the mouse size distribution survives.',
+    steps: [
+      'The largest mice are more likely to escape the traps. That survival advantage shifts the mean toward larger sizes.',
+      'Favoring one extreme is directional selection. If size is heritable, descendants can inherit the advantage.',
+    ],
+    trap: 'Humans set the traps, but they did not deliberately choose breeding pairs for a desired trait.',
+    check: 'What if both very large and very small mice survived best?',
+    answer: 'That would favor both extremes, giving disruptive selection.',
+  },
+  3: {
+    aim: 'Count red alleles before testing for equilibrium.',
+    steps: [
+      'Each red plant has two red alleles and each pink plant has one. Thus p = 0.35 + 0.50/2 = 0.60.',
+      'With q = 0.40, equilibrium predicts p², 2pq and q² of 36%, 48% and 16%. These differ from the stated true frequencies.',
+    ],
+    trap: 'Taking √0.35 would assume the very equilibrium you need to test.',
+    check: 'What if the percentages came from a small sample?',
+    answer: 'Sampling variation could explain small discrepancies.',
+    focus: true,
+  },
+  4: {
+    aim: 'Find the behavior whose target depends on early experience.',
+    steps: [
+      'The gosling follows whichever large moving object it encounters first. That encounter determines what it later recognizes.',
+      'This learning during a sensitive period is imprinting. Compare the fish responding to a particular red cue with a stereotyped attack.',
+    ],
+    trap: 'An innate tendency to follow can coexist with a learned preference for whom to follow.',
+    check: 'What if the first moving object were a person?',
+    answer: 'The gosling could imprint on that person.',
+  },
+  5: {
+    aim: 'Check both chromosome number and the length of each chromosome arm.',
+    steps: [
+      'The sex chromosomes are XY, and chromosomes 18 and 21 each appear twice. The listed whole-chromosome abnormalities do not fit.',
+      'Compare the short arms in pair 5. One is shortened, consistent with the 5p deletion in cri du chat syndrome.',
+    ],
+    trap: 'A deletion can remove many genes while leaving the total chromosome count unchanged.',
+    check: 'Which syndrome would an extra chromosome 18 suggest?',
+    answer: 'Edwards syndrome.',
+  },
+  6: {
+    aim: 'Find one gland that explains both the electrolytes and the pigmentation.',
+    steps: [
+      'Low aldosterone causes sodium loss and potassium retention. Water follows sodium out, lowering blood volume and pressure.',
+      'Low cortisol removes feedback inhibition. Rising ACTH helps explain the darker skin.',
+      'Both hormone deficits point to primary adrenal failure, or Addison’s disease.',
+    ],
+    trap: 'Excess antidiuretic hormone can dilute sodium but leaves the high potassium and ACTH unexplained.',
+    check: 'What if the pituitary failed to release ACTH?',
+    answer: 'ACTH would be low and aldosterone largely preserved.',
+    focus: true,
+  },
+  7: {
+    aim: 'Translate yellow and wrinkled into separate genotype requirements.',
+    steps: [
+      'Yellow allows YY or Yy. Only yy fails, so the probability of yellow is 1 − 1/4 = 3/4.',
+      'Wrinkled requires rr, with probability 1/4. Independent assortment gives (3/4)(1/4) = 3/16 for both traits.',
+    ],
+    trap: 'The familiar 9/16 counts offspring showing both dominant traits. Round is dominant here.',
+    check: 'What fraction should be green and wrinkled?',
+    answer: 'Both traits require recessive pairs, giving (1/4)² = 1/16.',
+  },
+  8: {
+    aim: 'Read the small voltage changes immediately before a spike.',
+    steps: [
+      'A depolarization can linger as the next input arrives. Their effects add and bring the membrane closer to threshold.',
+      'The intended reading is temporal summation, with inputs close together in time triggering a spike.',
+    ],
+    trap: 'The dip below resting voltage follows the spike. It cannot explain the earlier buildup.',
+    check: 'What if each input decayed completely before the next?',
+    answer: 'They would no longer add across time.',
+    caution: 'Voltage alone cannot establish whether the inputs came from one synapse or several.',
+  },
+  9: {
+    aim: 'Identify what the shark’s dark patch resembles.',
+    steps: [
+      'The conspicuous patch resembles an eye, so a viewer may mistake it for the position of the head.',
+      'Both the imitation and the real eye belong to the same animal. This is automimicry.',
+    ],
+    trap: 'Batesian mimicry requires a harmless mimic resembling a defended model. The image supplies no such second species.',
+    check: 'What if the markings matched the surrounding sand?',
+    answer: 'Blending into the background would suggest cryptic coloration.',
+  },
+  10: {
+    aim: 'Find the step that does not multiply the signal.',
+    steps: [
+      'One epinephrine molecule binding one receptor creates one occupied receptor.',
+      'That activated receptor can engage many G proteins. Downstream, each active cyclase can produce many cyclic AMP molecules.',
+    ],
+    trap: 'Starting the cascade and amplifying it are distinct events. Count outputs per input at each step.',
+    check: 'Does one enzyme making many products amplify the signal?',
+    answer: 'Yes, repeated turnover creates multiple outputs.',
+    caution: 'Option B skips phosphorylase kinase, the usual intermediary between protein kinase A and glycogen phosphorylase.',
+  },
+  11: {
+    aim: 'Compare substitutions per available site for the two classes.',
+    steps: [
+      'Divide the 18 amino-acid-changing substitutions by 600 nonsynonymous sites to get 0.03 per site.',
+      'The synonymous rate is 3/300 = 0.01. Divide in the requested order to get dN/dS = 0.03/0.01 = 3.',
+    ],
+    trap: 'The raw ratio of six ignores twice as many opportunities for nonsynonymous change.',
+    check: 'What if there were six synonymous substitutions instead?',
+    answer: 'The denominator would double to 0.02 and the ratio would fall to 1.5.',
+  },
+  12: {
+    aim: 'Match the measurement to a changing distance of just a few nanometers.',
+    steps: [
+      'The subunits could move closer while protein size and abundance stay constant.',
+      'Förster resonance energy transfer is sensitive to donor–acceptor separation over this range, so changes in transfer can track relative motion in living cells.',
+    ],
+    trap: 'Fluorescence recovery after bleaching measures how quickly fluorescent molecules repopulate a region. That answers a mobility question.',
+    check: 'If the pair moves closer with orientation fixed, what happens?',
+    answer: 'Energy transfer becomes more efficient.',
+  },
+  13: {
+    aim: 'Follow the loop of Henle back upward to find the water barrier.',
+    steps: [
+      'Water can leave the descending limb at B as the surrounding medulla becomes more concentrated.',
+      'At C, the ascending limb loses salt while retaining water. This dilutes the fluid inside the tubule.',
+    ],
+    trap: 'Salt movement does not guarantee that water follows. Water must have a permeable route across the epithelium.',
+    check: 'Which limb concentrates the filtrate as water leaves?',
+    answer: 'The descending limb.',
+  },
+  14: {
+    aim: 'Find the sugar with no free anomeric carbon.',
+    steps: [
+      'On each ring, locate the carbon bonded to the ring oxygen and a second oxygen.',
+      'In A the bridge joins both of those carbons. Neither end can open to a reducing form, so Fehling’s test is negative.',
+    ],
+    trap: 'Many ordinary hydroxyl groups remain visible. Only the anomeric positions decide whether a reducing end is available.',
+    check: 'Would one free anomeric hydroxyl be enough?',
+    answer: 'Yes. One accessible reducing end can give a positive result.',
+    focus: true,
+  },
+  15: {
+    aim: 'Look for a minimum population size needed for recovery.',
+    steps: [
+      'Read the vertical axis as growth per individual. In D, small positive populations have negative growth and shrink further.',
+      'The first upward crossing of zero marks the threshold. Just above it, the population grows.',
+    ],
+    trap: 'A rise with density alone can indicate a weak Allee effect. The strong form requires negative growth below the threshold.',
+    check: 'What does the later downward crossing represent?',
+    answer: 'A stable carrying capacity where crowding limits growth.',
+    focus: true,
+  },
+  16: {
+    aim: 'Find the incorrect match by locating the center and edges of a sarcomere.',
+    steps: [
+      'The M line sits in the middle and organizes thick myosin filaments.',
+      'The two Z lines bound a sarcomere and anchor thin actin filaments. D assigns that anchoring job to the wrong line.',
+    ],
+    trap: 'Where actin overlaps myosin is different from where actin attaches. Trace a thin filament toward the edge.',
+    check: 'Do the thick filaments shorten in contraction?',
+    answer: 'They retain their length, so the A band stays the same width.',
+  },
+  17: {
+    aim: 'Identify the chemical group added in the first step of glycolysis.',
+    steps: [
+      'Glucose becomes glucose-6-phosphate. The 6 identifies the carbon that receives phosphate.',
+      'ATP donates the phosphate and becomes ADP. Hexokinase belongs to the kinase class because it catalyzes this transfer.',
+    ],
+    trap: 'A phosphatase removes a phosphate by hydrolysis. Seeing phosphate in a name does not tell you which direction it moves.',
+    check: 'Does this step earn or spend ATP?',
+    answer: 'It spends one ATP per glucose.',
+  },
+  18: {
+    aim: 'Use the rarest classes to place the middle gene before calculating distances.',
+    steps: [
+      'Compare the double crossovers (14 and 16) with the parentals (321 and 349). Only vg switches, placing it in the middle.',
+      'For b–vg, count 90 + 100 + 30 = 220 of 1,000. For vg–cn, count 59 + 51 + 30 = 140. That gives 22 and 14 cM.',
+    ],
+    trap: 'Each double crossover contributes once to each interval.',
+    check: 'Do double crossovers separate the two outer markers?',
+    answer: 'No. They restore the parental outer pairing.',
+    focus: true,
+  },
+  19: {
+    aim: 'Name the role defined by when lupine appears after the eruption.',
+    steps: [
+      'Bare volcanic material offers little established soil. A plant that settles there early is a pioneer species.',
+      'Lupine’s nitrogen-fixing partners can enrich the substrate, making it easier for later species to establish.',
+    ],
+    trap: 'Rapid arrival alone says nothing about whether a plant was introduced from elsewhere or harms native species.',
+    check: 'What if intact soil remained after a fire?',
+    answer: 'Recovery would usually be secondary succession, still with early colonizers.',
+  },
+  20: {
+    aim: 'Pair each junction with its intracellular support in the order asked.',
+    steps: [
+      'At focal adhesions, integrins bind the extracellular matrix. Linker proteins connect their inner ends to actin microfilaments.',
+      'Desmosomes join neighboring cells and anchor intermediate filaments, spreading mechanical stress across a tissue.',
+    ],
+    trap: 'Integrins also occur in hemidesmosomes, where they connect to intermediate filaments. The word “focal” matters.',
+    check: 'Which junction in the question directly links two neighboring cells?',
+    answer: 'The desmosome.',
+  },
+  21: {
+    aim: 'Explain how making caffeine can increase the plant’s reproductive success.',
+    steps: [
+      'A compound that harms or deters leaf eaters can reduce damage to the plant.',
+      'Retaining more photosynthetic tissue can leave more resources for growth and reproduction. That supports a defensive role for caffeine.',
+    ],
+    trap: 'Being a secondary metabolite does not by itself identify a function. Look for a concrete benefit in the environment.',
+    check: 'Would fewer leaf bites require the herbivore to die?',
+    answer: 'No. Deterring feeding can also protect leaves.',
+  },
+  22: {
+    aim: 'Update Bob’s carrier probability using the first child.',
+    steps: [
+      'Alice is a carrier because her father is affected. Bob’s parents are both carriers. For their unaffected son, carrier odds start at 2 to 1.',
+      'An unaffected child weights those possibilities by 3/4 and 1. The odds become 3 to 2, so Bob’s carrier probability is 3/5.',
+      'Multiply by 1/4 for the next child to get 3/20.',
+    ],
+    trap: 'Births are independent given parental genotypes. Bob’s genotype is uncertain.',
+    check: 'What if Bob were confirmed as a carrier?',
+    answer: 'Risk would be 1/4.',
+    caution: 'The stem contradicts itself about relatedness. This calculation uses the explicit family histories.',
+    focus: true,
+  },
+  23: {
+    aim: 'Count children whose paternal marker allele is unambiguous.',
+    steps: [
+      'With two A/B parents, an A/A or B/B child identifies the father’s contribution. Six qualify. Three A/B children are ambiguous.',
+      'With the A/C mother, B must come from Dad. Any child without B got his A. All six qualify, giving 12 total.',
+    ],
+    trap: 'Disease status alone cannot tell which marker traveled with the disease allele.',
+    check: 'With the A/C mother, who supplied C in A/C?',
+    answer: 'Mom, so Dad supplied A.',
+    focus: true,
+  },
+  24: {
+    aim: 'Find the chain that cannot split entirely into two-carbon units.',
+    steps: [
+      'Count each vertex and end, including the carboxyl carbon. B has 15 carbons.',
+      'Removing six two-carbon acetyl groups leaves three carbons as propionyl-CoA. The pathway shown has no step that resolves that remainder into pairs.',
+    ],
+    trap: 'A double bond can change which reactions occur, but it does not change whether the carbon count is odd.',
+    check: 'How many acetyl units could a 16-carbon chain yield?',
+    answer: 'Eight, with no three-carbon remainder.',
+  },
+  25: {
+    aim: 'Connect the reducing environment to the shape of a single chain.',
+    steps: [
+      'The cytoplasm favors reduced cysteine groups. Disulfide bridges that normally stabilize distant parts of the protein may fail to form.',
+      'The resulting loss of the overall fold within one polypeptide affects tertiary structure.',
+    ],
+    trap: 'A disulfide bond can connect two regions of one chain. Quaternary structure requires separate polypeptides.',
+    check: 'What level describes a local α-helix?',
+    answer: 'Secondary structure, stabilized by backbone hydrogen bonds.',
+  },
+  26: {
+    aim: 'Compare how completely the lower pumping chamber is divided.',
+    steps: [
+      'III has two fully separated ventricles, fitting the bird. I has one shared ventricle beneath two atria, fitting the frog.',
+      'The incomplete internal partition in II fits the lizard.',
+    ],
+    trap: 'Counting just the atria cannot separate these animals. All three have two atria.',
+    check: 'Would a crocodilian also show the partial partition in II?',
+    answer: 'No. Crocodilians have fully separated ventricles, an important exception among reptiles.',
+  },
+  27: {
+    aim: 'Identify where the disturbance begins and follow each feeding link.',
+    steps: [
+      'Disease removes otters. Fewer predators allow more urchins to survive.',
+      'More urchins consume more kelp. The initiating change moves down two feeding levels, which is a top-down trophic cascade.',
+    ],
+    trap: 'Kelp loss alone could suggest nutrient limitation. Here light and nutrients stay constant while grazing changes.',
+    check: 'If otters recover, what should happen to kelp, all else equal?',
+    answer: 'Less urchin grazing should allow kelp to recover.',
+  },
+  28: {
+    aim: 'Use the pattern of discoloration to distinguish nutrient deficiencies.',
+    steps: [
+      'Look for the red-purple color against darker green tissue. Phosphorus stress can lead to accumulation of purple anthocyanin pigments.',
+      'Compare that with generalized yellowing in nitrogen deficiency or yellow tissue between green veins in magnesium deficiency.',
+    ],
+    trap: 'Older leaves can show several different deficiencies first. Leaf age alone cannot separate these choices.',
+    check: 'Which alternative fits older leaves with yellow areas between green veins?',
+    answer: 'Magnesium deficiency.',
+    caution: 'Purple coloration is suggestive. Other stresses can also cause it.',
+  },
+  29: {
+    aim: 'Explain why many unrelated proteins lose their proper shape together.',
+    steps: [
+      'The cells still contain protein chains. The striking change is that many of those chains accumulate in misfolded forms.',
+      'Chaperonins help numerous proteins fold and avoid aggregation. A temperature-sensitive failure could affect many clients at once.',
+    ],
+    trap: 'Ribosomes assemble chains. A question about the shape those chains acquire specifically points toward folding assistance.',
+    check: 'Would one altered enzyme sequence usually explain this broad pattern?',
+    answer: 'No. A shared folding defect fits better.',
+  },
+  30: {
+    aim: 'Identify the carrier by its chemical resemblance to chlorophyll.',
+    steps: [
+      'Picture the chlorophyll ring surrounding a central magnesium ion. Pheophytin retains the ring but lacks that magnesium.',
+      'In photosystem II, pheophytin accepts an electron early in charge separation.',
+    ],
+    trap: 'Plastoquinone also receives electrons along this route, but it has a quinone structure. Sharing a pathway does not imply sharing a molecular skeleton.',
+    check: 'Which mobile carrier takes electrons toward cytochrome b₆f?',
+    answer: 'Reduced plastoquinone, called plastoquinol.',
+  },
+  31: {
+    aim: 'Find a residue suited to both the lipid core and a regular helix.',
+    steps: [
+      'Serine, threonine and asparagine carry polar groups. Phenylalanine’s nonpolar aromatic ring fits among lipid tails.',
+      'Proline is also relatively nonpolar, but its constrained backbone frequently bends helices. Phenylalanine satisfies both clues.',
+    ],
+    trap: '“Most likely” allows exceptions. A real membrane protein can contain a strategically placed proline.',
+    check: 'Could polar residues face the inside of a water-filled channel?',
+    answer: 'Yes. They could interact with water in the pore.',
+  },
+  32: {
+    aim: 'Explain why unrelated proteins extend beyond their usual ends.',
+    steps: [
+      'A stop codon normally recruits a release factor, ending the chain. A suppressor transfer RNA can instead supply an amino acid there.',
+      'Translation then continues farther along the message. Many different messages can share the same stop signal.',
+    ],
+    trap: 'A change confined to one protein’s coding sequence would usually affect only that protein.',
+    check: 'Would slower translation alone make every completed chain longer?',
+    answer: 'No. Speed and the point where translation ends are separate properties.',
+  },
+  33: {
+    aim: 'Identify the fruit in the same botanical family as cotton and cacao.',
+    steps: [
+      'Malvaceae is the mallow family. Durian belongs to this group along with cacao, cotton and hibiscus.',
+      'Eliminate cherry from the rose family and watermelon from the gourd family. Pineapple is a bromeliad and banana belongs to Musaceae.',
+    ],
+    trap: 'A shared tropical habitat is a weak clue to common ancestry. Several choices are tropical fruits.',
+    check: 'Would cacao also satisfy the family requirement?',
+    answer: 'Yes. Cacao belongs to Malvaceae.',
+  },
+  34: {
+    aim: 'Solve for the substrate concentration giving one-third of maximum speed.',
+    steps: [
+      'Divide by maximum speed to get 1/3 = [S]/(Kₘ + [S]).',
+      'Cross-multiply to obtain Kₘ + [S] = 3[S]. Subtract [S] from both sides, leaving [S] = Kₘ/2.',
+    ],
+    trap: 'The rate does not scale linearly with substrate. At [S] = Kₘ, the enzyme is already at half its maximum rate.',
+    check: 'What fraction of maximum occurs at [S] = 2Kₘ?',
+    answer: '2/(1 + 2) = 2/3.',
+  },
+  35: {
+    aim: 'Find the crop whose pollen is likely to differ from the grass pattern.',
+    steps: [
+      'Rice, sugarcane, barley and corn belong to one monocot family, the grasses. Grass pollen typically has a single pore.',
+      'Soybean belongs to the legume family. As a eudicot, it typically has pollen with three apertures.',
+    ],
+    trap: 'Sugarcane looks different from a cereal crop but shares its family. Group by ancestry before appearance.',
+    check: 'Would wheat fit better with rice or soybean?',
+    answer: 'Rice. Both wheat and rice are grasses.',
+  },
+  36: {
+    aim: 'Put chromosome alignment, separation and enclosure in physical order.',
+    steps: [
+      'In metaphase the duplicated chromosomes line up at the equator (I). Sister chromatids then move to opposite poles in anaphase (III).',
+      'Once the two sets are apart, nuclear envelopes form around them in telophase (II). The sequence is I, III, II.',
+    ],
+    trap: 'The nuclear envelope breaks down early. The question asks when it forms again.',
+    check: 'Which event first sends sisters to opposite poles?',
+    answer: 'Anaphase, event III.',
+  },
+  37: {
+    aim: 'Place both faces of the helix in chemically favorable surroundings.',
+    steps: [
+      'Read around the wheel. Polar glutamine (Q) and serine (S) cluster on one face, with mostly nonpolar residues opposite.',
+      'Lying parallel to the surface lets one face contact lipid tails while the other stays near hydrated headgroups in the same leaflet.',
+    ],
+    trap: 'Length alone can suggest a spanning helix. That orientation would expose the polar face to lipid tails.',
+    check: 'What pattern would better support an isolated spanning helix?',
+    answer: 'Nonpolar residues around most of the circumference.',
+    focus: true,
+  },
+  38: {
+    aim: 'Maximize the gap between fixed-position mismatches and minimum edits.',
+    steps: [
+      'In B, positions 4 through 8 all differ, so the Hamming distance is five.',
+      'Delete the fourth base (C) from ATGCATGC to get ATGATGC, then append A. One edit cannot do both, so the gap is 5 − 2 = 3.',
+      'E differs at eight positions but takes six edits, leaving a gap of only two.',
+    ],
+    trap: 'Most mismatches need not mean the largest gap.',
+    check: 'What gap does one substitution create?',
+    answer: 'Zero. Both distances are one.',
+    focus: true,
+  },
+  39: {
+    aim: 'Compare the longest uninterrupted dark period in each schedule.',
+    steps: [
+      'A short-day plant needs a sufficiently long night to flower. A offers 14 continuous hours of darkness.',
+      'B offers 15 dark hours in total, but the light break splits them into eight and seven. Its longest night is only eight hours.',
+    ],
+    trap: 'Adding dark intervals across a light break hides the cue the plant senses.',
+    check: 'What if B’s two dark intervals were contiguous?',
+    answer: 'Together they would give 15 uninterrupted hours, exceeding A.',
+  },
+  40: {
+    aim: 'Test each pair for a direct developmental relationship.',
+    steps: [
+      'Megakaryocytes shed fragments that become platelets, so I counts even though platelets are cell fragments.',
+      'Monocytes can enter tissues and become macrophages, supporting II. Basophils and B cells belong to distinct branches, eliminating III.',
+    ],
+    trap: 'Sharing a blood stem cell ancestor does not make one mature cell the precursor of another.',
+    check: 'Does II require every tissue macrophage to come from circulating monocytes?',
+    answer: 'No. Some populations originate earlier and renew locally.',
+  },
+  41: {
+    aim: 'Read the circular diagram as one continuous coordinate system.',
+    steps: [
+      'The numbers mark positions around the ring. Turning the drawing would leave their order unchanged.',
+      'Compare the labeled interval with the rest of the circle. A label that appears again at a different coordinate represents a second location.',
+    ],
+    trap: 'Labels grouped together on the page may point to different arcs. Follow the leader lines to their endpoints.',
+    check: 'Are the last and first positions far apart on a circle?',
+    answer: 'No. They are neighbors across the numbering boundary.',
+  },
+  42: {
+    aim: 'Separate what the visible band supports from what the missing band leaves unknown.',
+    steps: [
+      'One kilobase is 1,000 base pairs. The observed band is about 25 base pairs, only one-fortieth of that length.',
+      'That scale is consistent with short primer-derived material. It provides evidence for the presence of primers.',
+    ],
+    trap: 'The missing large band does not establish which component was absent, or even that one was absent.',
+    check: 'Does band size alone establish the exact sequence?',
+    answer: 'No. Different sequences can have the same length.',
+  },
+  43: {
+    aim: 'Account for unequal numbers of breeding males and females.',
+    steps: [
+      'There are 8 + 24 = 32 breeders. Under the stated model, effective size is four times the product of the two counts divided by their sum.',
+      'Compute 4 × 8 × 24 / 32 = 24. Fewer fathers share the paternal contribution, increasing genetic drift.',
+    ],
+    trap: 'The census count ignores the imbalance between the two groups of parents.',
+    check: 'What if 16 males and 16 females reproduced?',
+    answer: 'The estimate would rise to 32.',
+  },
+  44: {
+    aim: 'Identify the chemical that links a reward pathway to pituitary inhibition.',
+    steps: [
+      'Neurons in the ventral tegmental area release dopamine in the nucleus accumbens.',
+      'A different group of neurons in the hypothalamus supplies dopamine to the anterior pituitary, where it inhibits prolactin release.',
+    ],
+    trap: 'Epinephrine is also a catecholamine. The continuing inhibition of prolactin distinguishes dopamine.',
+    check: 'What would happen to prolactin if that inhibitory signal weakened?',
+    answer: 'Prolactin secretion would tend to rise.',
+  },
+  45: {
+    aim: 'Find the opponent mix that makes Hawk and Dove equally rewarding.',
+    steps: [
+      'Against another Hawk, Hawk earns (6 − 10)/2 = −2. Against Dove it earns 6. Its average is −2p + 6(1 − p).',
+      'Dove earns zero against Hawk and 3 against Dove, averaging 3(1 − p).',
+      'Set 6 − 8p = 3 − 3p. Then 5p = 3 and p = 0.6.',
+    ],
+    trap: 'The complementary 0.4 is the probability of Dove.',
+    check: 'If all opponents played Dove, which strategy would pay more?',
+    answer: 'Hawk would earn 6 versus 3.',
+    focus: true,
+  },
+  46: {
+    aim: 'Find the exception among roles attributed to abscisic acid.',
+    steps: [
+      'Abscisic acid helps seeds stay dormant and closes stomata during water shortage. Both are established roles.',
+      'The growing shoot tip suppresses lateral bud growth through auxin and other branching signals. This makes apical dominance the intended exception.',
+    ],
+    trap: 'The name suggests leaf shedding, but ethylene is central to that process.',
+    check: 'What often happens after removal of the shoot tip?',
+    answer: 'Lateral buds begin growing more freely.',
+    caution: 'Effects on ripening and immunity vary by species and tissue. Avoid treating the other options as universal rules.',
+  },
+  47: {
+    aim: 'Order the enzymes by where each first acts on a meal.',
+    steps: [
+      'Salivary amylase starts starch digestion in the mouth (I). Pepsin digests proteins in the acidic stomach (III).',
+      'The pancreas supplies an inactive precursor of chymotrypsin. It becomes active in the small intestine (II), giving I, III, II.',
+    ],
+    trap: 'Pancreatic amylase also acts in the intestine. The salivary form puts amylase first.',
+    check: 'Which of these enzymes first digests protein?',
+    answer: 'Pepsin in the stomach.',
+  },
+  48: {
+    aim: 'Explain why thirst and weight loss are followed by deep breathing.',
+    steps: [
+      'Severe insulin deficiency raises blood glucose. Glucose spills into urine and draws water with it, causing thirst and frequent urination.',
+      'Fat breakdown fuels ketone production. Acetone gives fruity breath, and deep breathing removes carbon dioxide to compensate for acidity.',
+      'Together these clues favor type 1 diabetes with ketoacidosis.',
+    ],
+    trap: 'Diabetes insipidus explains water loss but leaves the ketone clues unexplained.',
+    check: 'Would age alone establish diabetes type?',
+    answer: 'No. The pattern of findings carries more weight.',
+    focus: true,
+  },
+  49: {
+    aim: 'Find a group containing every descendant of one ancestral node.',
+    steps: [
+      'Trace A and B back until their branches first meet. Follow all branches outward from that node. They end at just A and B.',
+      'For A and C, tracing back far enough to include C also brings in B. Leaving B out breaks the group.',
+    ],
+    trap: 'Adjacent tips can look related even when their common ancestor has other descendants.',
+    check: 'Would rotating a branch at its node change the group?',
+    answer: 'No. The branching connections stay the same.',
+  },
+}

@@ -4,7 +4,7 @@ import { MarkdownContent } from '@/components/markdown-content'
 import { guidedMock } from '@/lib/study/mock-plan'
 import { reviewDateLabel } from '@/lib/review/december-inputs'
 import { useMockAttempts } from './use-mock-attempts'
-import { mockHref, mockSchedule } from '@/lib/study/mock-schedule'
+import { mockHref, mockSchedule, mockTitle } from '@/lib/study/mock-schedule'
 import { isMockFinished, mockDeadline, mockResult, type MockAttempt, type MockQuestion } from '@/lib/study/open-mock'
 import { fullCredit, needsReview } from '@/lib/study/original-review'
 
@@ -24,10 +24,24 @@ export function MockReviewShelf({ studentId }: { studentId: string }) {
   }, [attempts, now])
 
   if (loading || offline) return notice
+  const opens = mockSchedule.filter(({ id }) => {
+    const attempt = attempts[id]
+    return /^\d{4}$/.test(id) && attempt && isMockFinished(attempt, now)
+  })
   return (
     <section className="prepSurface originalShelf">
-      <h3>Semifinals and BioBloom originals</h3>
       {notice}
+      {opens.length > 0 && <>
+        <h3>Open exams</h3>
+        <p>Spend 30 minutes per paper. Start with missed questions and save anything unclear for class.</p>
+        {opens.map(({ id }) => (
+          <article key={id}>
+            <h4>{mockTitle(id)}</h4>
+            <a className="secondaryAction compact" href={mockHref(id)} aria-label={'Review ' + mockTitle(id)}>Review paper</a>
+          </article>
+        ))}
+      </>}
+      <h3>Semifinals and BioBloom originals</h3>
       <p>Review missed, partially correct, unanswered and flagged questions. A correct retry clears each one. Check written and disputed answers yourself. Review leaves the timed score unchanged.</p>
       {guidedPapers.map(({ id, title, date, minutes, questions }) => {
         const attempt = attempts[id]

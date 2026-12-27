@@ -26,6 +26,8 @@ export type SemifinalLesson = {
 }
 
 export type MockQuestion = {
+  newForClass?: true
+  originalCredit?: number | null
   lesson?: (OriginalLesson & { area: string; minutes?: never }) | SemifinalLesson
   id: string
   number: number
@@ -56,9 +58,15 @@ export type MockPaper = {
 }
 
 // Each retry is a set of letters in printed order. The empty string records all false.
-export type MockReviewRecord = { transfer: number[]; retries: string[]; selfReviewed?: true }
+export type MockReviewRecord = {
+  transfer: number[]
+  retries: string[]
+  selfReviewed?: true
+  reflection?: 'got-it' | 'ask'
+}
 
 export type MockAttempt = {
+  edition?: 'class'
   review?: Record<string, MockReviewRecord>
   startedAt: number
   submittedAt?: number

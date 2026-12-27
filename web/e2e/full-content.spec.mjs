@@ -13,7 +13,7 @@ import { signInAs } from './support/local-auth.mjs'
 
 test.describe.configure({ mode: 'serial' })
 
-const testPapers = "student_id = 'student-demo' and paper_key in ('2024','2025','semi-2023')"
+const testPapers = "student_id = 'student-demo' and paper_key in ('2019.v2','2024','2025','semi-2023')"
 
 test.beforeAll(() => {
   if (!['localhost', '127.0.0.1'].includes(new URL(databaseUrl).hostname)) throw new Error('Use a local test database')
@@ -93,7 +93,16 @@ test('a completed 2025 Open from the old browser replaces a blank start and open
   await expect(other.getByText('Submitted', { exact: true })).toBeVisible()
   // Questions 18, 19 and 49 are unscored.
   await expect(other.locator('.mockScore')).toContainText('1 / 47')
-  await expect(other.getByRole('button', { name: 'Question 1, correct, flagged' })).toBeVisible()
+  await other.getByRole('button', { name: 'Question 3, different key, flagged' }).click()
+  await expect(other.getByText('Which side chain usually carries a charge at pH 7.4?')).toBeVisible()
+  await expect(other.locator('.prepChoice[data-incorrect="true"]')).toContainText('Glutamic acid')
+  await expect(other.locator('.prepChoice[data-incorrect="true"] .prepChoiceLetter')).toHaveText('D')
+  await expect(other.getByText('You earned credit on your timed paper.')).toBeVisible()
+  await expect(other.locator('.openAnswers')).toContainText('Your answer D')
+  await other.getByRole('button', { name: 'Question 30, unanswered' }).click()
+  await expect(other.locator('.openAnswers')).toContainText('Class key B')
+  await other.getByRole('button', { name: 'Ask in class', exact: true }).click()
+  await expect(other.getByText('Synced to account')).toBeVisible()
   await expect(other.getByText('Start 50-minute mock')).toHaveCount(0)
   await other.close()
 
@@ -102,7 +111,38 @@ test('a completed 2025 Open from the old browser replaces a blank start and open
   await signInAs(fresh, 'cindy')
   await expect(fresh.getByRole('button', { name: 'View results for 2025', exact: true })).toBeVisible()
   await expect(fresh.getByText(/^1 of \d+ timed exams complete$/)).toBeVisible()
+  await fresh.getByRole('button', { name: 'View results for 2025' }).click()
+  await fresh.getByRole('button', { name: 'Q30', exact: true }).click()
+  await expect(fresh.getByRole('heading', { name: 'Question 30' })).toBeVisible()
+  await fresh.getByRole('button', { name: 'Got it' }).click()
+  await expect(fresh.getByRole('button', { name: 'Q30', exact: true })).toHaveCount(0)
+  await expect(fresh.locator('.mockScore')).toContainText('1 / 47')
+  await expect(fresh.getByText('Synced to account')).toBeVisible()
   await fresh.close()
+})
+
+test('2019 uses class numbers, keeps the original score and resumes at the next miss', async ({ page }) => {
+  await page.goto('/?study=mock&year=2019')
+  await page.evaluate(() => {
+    localStorage.setItem('biobloom.openMocks.v1.student-demo', JSON.stringify({
+      '2019.v2': {
+        startedAt: Date.now() - 2_400_000, submittedAt: Date.now() - 1_000, currentQuestionId: '2019-Q20',
+        answers: { '2019-Q20': ['b'] }, flagged: [],
+      },
+    }))
+  })
+  await signInAs(page, 'cindy')
+  await expect(page.getByRole('heading', { name: 'Question 21' })).toBeVisible()
+  await expect(page.locator('.openCaution')).toContainText('β₁ and cAMP')
+  await expect(page.locator('.mockScore')).toContainText('0 / 50')
+  await page.getByRole('button', { name: 'Got it' }).click()
+  await expect(page.getByText('Synced to account')).toBeVisible()
+  await page.reload()
+  await expect(page.getByRole('heading', { name: 'Question 1', exact: true })).toBeVisible()
+  await expect(page.getByText('30 min review · 49 left')).toBeVisible()
+  await page.getByRole('button', { name: 'Question 21, missed, reviewed' }).click()
+  await expect(page.locator('.openAnswers')).toContainText('Your answer B')
+  await expect(page.locator('.mockScore')).toContainText('0 / 50')
 })
 
 test('student can undo an empty start and take an illustrated semifinal entirely in the app', async ({ page, browser }) => {
