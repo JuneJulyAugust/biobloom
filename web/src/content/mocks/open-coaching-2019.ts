@@ -3,6 +3,12 @@ import type { OpenCoaching } from './open-coaching'
 // Follow the 50-question class paper. Chapter practice has 47 consecutively numbered IDs.
 export const coaching2019: Record<number, OpenCoaching> = {
   1: {
+    distractors: {
+      A: 'Helical side chains project outward. The interior backbone hydrogen bonds offer no obvious reason to concentrate basic residues.',
+      C: 'Magnesium is itself positively charged. Negatively charged oxygens provide more favorable contacts than clustered lysines.',
+      D: 'A steroid core consists of fused hydrocarbon rings. It contains no amino acid sequence.',
+      E: 'A cluster of charged side chains would pay a large energetic cost facing the membrane’s hydrocarbon interior.',
+    },
     aim: 'Find an environment that rewards many positive charges.',
     steps: [
       'At cellular pH, most lysine side chains carry a positive charge. A stretch rich in lysine will attract a negative surface.',
@@ -13,6 +19,11 @@ export const coaching2019: Record<number, OpenCoaching> = {
     answer: 'It weakens locally because acetylation neutralizes the positive charge.',
   },
   2: {
+    distractors: {
+      A: 'Read the direction of the colchicine curve. The measured tubulin decreases as concentration rises.',
+      B: 'The rising curve fits Taxol. More measured tubulin alone cannot establish that a spindle fails to assemble.',
+      C: 'The downward slope fits, but depleting spindle material gives no reason to predict easier assembly.',
+    },
     aim: 'Read the two slopes before inferring anything about division.',
     steps: [
       'As drug concentration rises, the Taxol curve climbs from about 125 to 350. The colchicine curve drops from about 95 to 30.',
@@ -24,6 +35,12 @@ export const coaching2019: Record<number, OpenCoaching> = {
     answer: 'Yes. Chromosome movement depends on microtubules growing and shortening.',
   },
   3: {
+    distractors: {
+      A: 'The stem identifies backbone groups. R groups are the variable side chains attached to that backbone.',
+      B: 'Hydrogen bonds can stabilize a folded protein overall, but regular backbone contacts specifically build helices and sheets.',
+      C: 'Primary structure specifies residue order. Nonpolar interactions cannot join successive amino acids into that sequence.',
+      D: 'Covalent peptide bonds establish the sequence. The question asks about weaker attractions between existing backbone groups.',
+    },
     aim: 'Identify the part of the polypeptide that makes each bond.',
     steps: [
       'Every peptide backbone repeats carbonyl oxygens and, at most residues, N–H groups. They can hydrogen-bond along or between stretches of the chain.',
@@ -34,6 +51,12 @@ export const coaching2019: Record<number, OpenCoaching> = {
     answer: 'Primary structure, held together by covalent peptide bonds.',
   },
   4: {
+    distractors: {
+      A: 'The arrow points to the hydrocarbon tail. Its ordinary carbon-bound hydrogens are poor hydrogen-bond donors.',
+      B: 'The bond leading up and right from nitrogen ends at carbon. No N–H donor is drawn there.',
+      C: 'This vertical line joins nitrogen to a ring carbon. The nearby H belongs to that carbon.',
+      E: 'Trace the wedge back to its atom. This H is attached to carbon, which polarizes it much less than oxygen would.',
+    },
     aim: 'Find a hydrogen attached directly to an electronegative atom.',
     steps: [
       'Follow the arrows to the bonds they indicate. The explicitly drawn H near E belongs to carbon.',
@@ -44,6 +67,12 @@ export const coaching2019: Record<number, OpenCoaching> = {
     answer: 'Yes. It has available lone pairs.',
   },
   5: {
+    distractors: {
+      A: 'The first reaction shows electron transfer and oxygen incorporation. No ADP-to-ATP conversion is depicted.',
+      C: 'Glycolysis breaks down glucose to pyruvate. The endpoint shown is already acetyl-CoA, downstream of pyruvate.',
+      D: 'Beta-oxidation shortens fatty acyl chains and releases acetyl-CoA. The diagram already ends at that product.',
+      E: 'Follow the carbon skeleton. The ring is broken down, contradicting the proposed assembly of larger molecules from monomers.',
+    },
     aim: 'Track the electron donor and the ring carbons separately.',
     steps: [
       'At step 1, NADH becomes NAD⁺. It gives up electrons, and O₂ accepts electrons as two hydroxyl groups appear on the ring.',
@@ -55,28 +84,46 @@ export const coaching2019: Record<number, OpenCoaching> = {
     answer: 'NADH. It becomes NAD⁺.',
   },
   6: {
-    aim: 'Test whether a smaller signal justifies the word “none.”',
+    distractors: {
+      A: 'Neither alternative addresses the central error. Lower fluorescence can coexist with residual expression, as III explains.',
+      B: 'III identifies the overclaim. Nothing in the result requires either replacement in I or II.',
+      C: 'Accepting III and the usual duplex model still gives no basis to require both alternative techniques.',
+      D: 'This is the closest pair of choices. II adds a mandatory peptide replacement without evidence that another method is needed.',
+    },
+    aim: 'Reduce the long claim to one test. Does a smaller signal mean a knockout?',
     steps: [
-      'A general fluorescence probe gives a lower signal. That supports a decrease in reactive oxygen species, without identifying their only source.',
-      'RNA interference may leave some target messenger RNA intact (III). In the standard small interfering RNA model, a duplex supplies the guide strand (IV).',
+      'A knockout disables a gene. A knockdown reduces its expression. Some messenger RNA may survive (III), so lower fluorescence cannot establish zero production.',
+      'Drop I and only D and E remain. Both include IV, so decide on II. The result gives no reason to require a replacement technique. That leaves E.',
     ],
-    trap: 'I and II propose alternatives. Neither explains why a decrease would establish complete loss of function.',
+    trap: 'IV assumes the usual small interfering RNA duplex. A single RNA strand can also fold back on itself to form a paired hairpin.',
     check: 'If the signal fell by 90%, what could you still detect?',
     answer: 'A residual signal of 10% of the starting value, assuming the same background correction.',
     focus: true,
   },
   7: {
-    aim: 'Explain how one stimulus can activate many different T cells.',
+    distractors: {
+      A: 'I fits. II puts the bridge at the usual recognition site, which misses how many unrelated clones respond.',
+      B: 'Compare II with IV. They describe different contact sites. Broad activation favors the external bridge in IV.',
+      C: 'III proposes ordinary peptide display, and II conflicts with the outside contact in IV. All three cannot explain one bridge.',
+      E: 'Both claims place the stimulus in the ordinary peptide-recognition pathway. That misses the bypass responsible for broad activation.',
+    },
+    aim: 'Compare II and IV first. What changes when one stimulus activates many different T-cell clones?',
     steps: [
-      'Normally a T-cell receptor recognizes a particular peptide held in a groove of an MHC molecule.',
-      'A bacterial superantigen can bridge MHC class II outside that groove to a shared region of many T-cell receptors. This explains broad activation and fits I and IV.',
+      'A T-cell receptor normally recognizes a particular peptide held in a groove of a major histocompatibility complex (MHC) molecule. That limits which clones respond.',
+      'A superantigen can act as a secreted toxin (I). It bridges MHC class II outside the groove to a region shared by many receptors (IV), bypassing the usual peptide requirement.',
     ],
     trap: 'II names the right partners but puts the contact in the usual peptide-binding site. That would miss the reason so many clones respond.',
     check: 'Would all activated cells have to recognize the same ordinary peptide?',
     answer: 'No. The bridge bypasses that usual specificity.',
   },
   8: {
-    aim: 'Separate the need for tight packing from the chemistry of stabilization.',
+    distractors: {
+      A: 'A defective strand can join two normal partners and distort the entire trimer. Recessive inheritance is not guaranteed.',
+      B: 'Glycine’s side chain is one hydrogen attached to carbon. Its small size permits close packing and backbone hydrogen bonds.',
+      D: 'Cross-links reinforce neighboring collagen molecules. The repeating helical regions themselves form the three-strand assembly.',
+      E: 'The overall bundle is right-handed, but its three chains are left-handed helices with a different geometry from alpha helices.',
+    },
+    aim: 'Decode “hydroxyproline” first. What does adding an –OH let a proline do?',
     steps: [
       'Every third residue faces the crowded center of the collagen triple helix. Glycine fits because its side chain is a single H.',
       'Hydroxyproline adds an –OH group that can participate in hydrogen bonding with water. It also favors a stable chain geometry.',
@@ -86,10 +133,16 @@ export const coaching2019: Record<number, OpenCoaching> = {
     answer: 'A side chain pointing into the shared center can force neighboring chains apart.',
   },
   9: {
-    aim: 'Look for a proton carrier that can also move through a lipid membrane.',
+    distractors: {
+      A: 'A lipid tail can sit in the bilayer. Moving the charged head through the hydrophobic center is a different requirement.',
+      B: 'The two hydrocarbon rings favor membrane entry but have no readily reversible proton-binding group at cellular pH.',
+      C: 'This is a plausible weak acid. Its OH sits on a carboxyl group and the ring lacks the two nitro groups of DNP.',
+      E: 'The amines can bind protons, but the resulting charges strongly favor water over the membrane interior.',
+    },
+    aim: 'Test each drawing twice. Can it carry a proton? Can it cross the oily membrane interior?',
     steps: [
-      'A phenolic –OH can take up and release H⁺. Its aromatic ring helps the neutral form enter the membrane.',
-      'In D, two electron-withdrawing nitro groups help spread the negative charge left after proton loss. These are the two nitro groups of dinitrophenol.',
+      'B has hydrophobic rings but lacks a suitable proton-binding group. E has basic amines but becomes highly charged. In D, the neutral phenol can enter the membrane.',
+      'When the phenol releases H⁺, its ring and two nitro groups spread the remaining negative charge. Those two nitro groups also explain the name dinitrophenol.',
     ],
     trap: 'C also has an acidic hydrogen, but it belongs to a carboxyl group. C is benzoic acid.',
     check: 'What happens to ATP yield if protons bypass ATP synthase?',
@@ -97,6 +150,12 @@ export const coaching2019: Record<number, OpenCoaching> = {
     focus: true,
   },
   10: {
+    distractors: {
+      A: 'The eye fits the protected-site clue. Inflammation there can interfere with vision, so this is a possible consequence.',
+      C: 'Persistence in breast milk is a recognized concern after recovery. The key asks for the exception.',
+      D: 'The testes are a classic site of restricted immune activity, so this pairing fits the protected-site premise.',
+      E: 'Material can remain detectable in body fluids after illness. Detection alone leaves the duration of infectivity uncertain.',
+    },
     aim: 'Find the exception to the protected-site explanation.',
     steps: [
       'Immune activity is regulated especially tightly inside the eye. Persistence there can cause inflammation that affects vision, so A fits the premise.',
@@ -107,6 +166,12 @@ export const coaching2019: Record<number, OpenCoaching> = {
     answer: 'No. Fragments can remain after intact infectious particles are gone.',
   },
   11: {
+    distractors: {
+      B: 'III reverses the channel linings. V also assigns polar residues to the portions facing hydrophobic membrane tails.',
+      C: 'IV fits plant intercellular transport. III assigns the continuous membrane lining to the wrong channel type.',
+      D: 'II fits, but III reverses the pore linings and V ignores the lipid-facing environment of membrane spans.',
+      E: 'II and IV fit. The decisive problem is V, which predicts polar side chains throughout membrane-crossing regions.',
+    },
     aim: 'Use channel structure to eliminate two statements first.',
     steps: [
       'Plasmodesmata connect plant cells through membrane-lined channels that can pass certain proteins and RNAs (II, IV). Animal gap junctions have protein-lined pores, ruling out III.',
@@ -118,6 +183,12 @@ export const coaching2019: Record<number, OpenCoaching> = {
     answer: 'Inward toward the water.',
   },
   12: {
+    distractors: {
+      B: 'A small amount of signal can activate many downstream molecules, so low effective concentrations fit hormones.',
+      C: 'Hormones coordinate environmental responses. Abscisic acid signaling during drought is a familiar example.',
+      D: 'Signals can move between cells by diffusion or transport. Easy passage varies with the molecule, making this wording broad.',
+      E: 'Across the hormone family, signals regulate germination, growth, reproduction and senescence. No single hormone must perform every role.',
+    },
     aim: 'Find the weakest generalization about plant hormones.',
     steps: [
       'Hormones can act at low concentrations and collectively coordinate growth, development and stress responses.',
@@ -128,6 +199,12 @@ export const coaching2019: Record<number, OpenCoaching> = {
     answer: 'No. Some, such as auxin, also depend on transport proteins.',
   },
   13: {
+    distractors: {
+      A: 'Oxaloacetate participates in several pathways. The bleaching and high ADP specifically implicate light-driven energy conversion.',
+      B: 'A shortage of ATP can slow carbon fixation while existing Rubisco protein remains abundant.',
+      C: 'The electron acceptor of the chloroplast light reactions has an additional phosphate. Track NADP⁺.',
+      E: 'Regenerating RuBP consumes ATP. High ADP points to an energy shortage that makes RuBP accumulation less likely.',
+    },
     aim: 'Use the organelle to choose the correct electron carrier.',
     steps: [
       'Pale leaves and accumulated ADP suggest poor light capture and less ATP production in the chloroplast.',
@@ -139,6 +216,12 @@ export const coaching2019: Record<number, OpenCoaching> = {
     focus: true,
   },
   14: {
+    distractors: {
+      A: 'Dissolved salt lowers solute potential. Convert 50 millimolar to 0.050 molar before multiplying.',
+      B: 'The negative sign fits. Substituting 50 instead of 0.050 molar inflates the magnitude a thousandfold.',
+      D: 'This is the value for one particle per formula unit. Sodium chloride produces two ions here.',
+      E: 'This value uses 20 as absolute temperature. The gas constant requires 20 + 273 = 293 K.',
+    },
     aim: 'Convert both units before multiplying by the particle count.',
     steps: [
       'The extra 50 mM NaCl is 0.050 mol/L. At 20 °C, the absolute temperature is 293 K.',
@@ -149,6 +232,12 @@ export const coaching2019: Record<number, OpenCoaching> = {
     answer: 'One particle per molecule gives about −0.122 MPa.',
   },
   15: {
+    distractors: {
+      A: 'The added ions change the soil’s solute potential even though other soil components remain identical.',
+      B: 'With pressure held fixed, adding solute makes water potential more negative, weakening the inward gradient.',
+      C: 'A higher external potential would favor water entry under the usual gradient. Salt lowers that external potential.',
+      D: 'The first half fits. Lowering the soil potential makes it harder for roots to draw water inward.',
+    },
     aim: 'Trace how adding salt outside a root changes the water gradient.',
     steps: [
       'The extra 50 mM salt lowers soil solute potential by about 0.243 MPa. At fixed pressure, soil water potential falls by the same amount.',
@@ -159,6 +248,12 @@ export const coaching2019: Record<number, OpenCoaching> = {
     answer: 'Into the root, where water potential is lower.',
   },
   16: {
+    distractors: {
+      A: 'The key assumes year-round growth. Distinct rings can still form where tropical rainfall varies seasonally.',
+      B: 'The transient band predicts where the cell plate will meet the parent wall, even after the band disappears.',
+      D: 'Shoot and root tips typically maintain active meristems while individual leaves reach a finite size.',
+      E: 'Xylem carries root-derived water to leaves and phloem exports leaf sugars, coupling growth of the two organs.',
+    },
     aim: 'Test the claim about simultaneous growth on a single tree.',
     steps: [
       'A shoot tip can lengthen as its apical meristem adds cells. This is primary growth.',
@@ -169,6 +264,12 @@ export const coaching2019: Record<number, OpenCoaching> = {
     answer: 'Yes. A seasonal dry period can also interrupt growth.',
   },
   17: {
+    distractors: {
+      B: 'Chloride deficiency can cause wilting and chlorosis. Distortion of developing tissue favors a wall-growth defect.',
+      C: 'Iron shortage typically leaves a green vein network against yellow young leaves. The main clue here is altered shape.',
+      D: 'Manganese deficiency often gives interveinal yellowing with small dead spots. Compare the malformed growing leaves instead.',
+      E: 'Zinc shortage can produce small leaves and compressed internodes. The key favors the severe distortion associated with boron deficiency.',
+    },
     aim: 'Use the location and texture of the leaf damage together.',
     steps: [
       'Notice the puckered, misshapen new leaves. Ask what rapidly expanding cells need to build as they grow.',
@@ -179,6 +280,12 @@ export const coaching2019: Record<number, OpenCoaching> = {
     answer: 'Yellow tissue between veins that remain green on the youngest leaves.',
   },
   18: {
+    distractors: {
+      A: 'Xylem and phloem both include living parenchyma involved in storage or lateral transport.',
+      B: 'Thin primary walls and limited specialization are common features of parenchyma cells.',
+      D: 'Living parenchyma can reenter division and help replace injured tissue or regenerate a plant.',
+      E: 'Many mature parenchyma cells retain the capacity to resume division, even while temporarily inactive.',
+    },
     aim: 'Distinguish a plant cell category from the tissues that contain it.',
     steps: [
       'Living, thin-walled parenchyma cells can store food, photosynthesize or resume division during repair. Some also occur in xylem and phloem.',
@@ -190,6 +297,12 @@ export const coaching2019: Record<number, OpenCoaching> = {
     answer: 'Yes. Xylem parenchyma can store starch.',
   },
   19: {
+    distractors: {
+      A: 'Cattle process fibrous plant material and absorb products through a long digestive tract. Foregut fermentation does not eliminate that need.',
+      B: 'An omnivore processes both plant and animal foods. Compare it with the specialized meat eater.',
+      C: 'Horses rely on plant material and hindgut fermentation, with a substantial small intestine for earlier absorption.',
+      E: 'Rabbits are small, but the question scales length to body size. Their fiber-rich diet favors a relatively long tract.',
+    },
     aim: 'Rank the diets by how much processing their main food requires.',
     steps: [
       'A lion eats animal tissue rich in proteins and fats that its enzymes can digest. A plant eater must also deal with fibrous cell walls.',
@@ -200,6 +313,12 @@ export const coaching2019: Record<number, OpenCoaching> = {
     answer: 'It reduces the effect of simply comparing large animals with small ones.',
   },
   20: {
+    distractors: {
+      A: 'Intercalated discs join adjacent cardiac cells. A skeletal fiber is already one long multinucleated cell.',
+      C: 'Nuclei generally lie centrally in cardiac cells and near the edge in mature skeletal fibers.',
+      D: 'Cardiac muscle develops greater passive tension as it stretches. The question asks for a shared feature.',
+      E: 'Cardiac cells typically have one or sometimes two nuclei. Mature skeletal fibers contain many.',
+    },
     aim: 'Turn “does NOT distinguish” into “which feature do both share?”',
     steps: [
       'Both cardiac and skeletal muscle need calcium to bind troponin. In both, ryanodine receptors release calcium from the sarcoplasmic reticulum.',
@@ -211,33 +330,51 @@ export const coaching2019: Record<number, OpenCoaching> = {
     focus: true,
   },
   21: {
-    aim: 'Trace the signal from the β₁ receptor to the pacemaker channels.',
+    distractors: {
+      B: 'This is the standard physiological pairing. The key identifies a later calcium response instead of the immediate cyclic AMP signal.',
+      C: 'Beta-2 is a less prominent cardiac target, and the earliest messenger from adenylyl cyclase is cyclic AMP.',
+      D: 'Cyclic AMP fits both beta receptors. The word “primarily” favors beta-1 in cardiac pacemaker cells.',
+      E: 'Epinephrine’s usual beta pathway activates adenylyl cyclase, which makes cyclic AMP. The main cardiac subtype is beta-1.',
+    },
+    aim: 'Separate two decisions. Which messenger is made first, and which receptor dominates in the heart?',
     steps: [
-      'Epinephrine binds β₁ receptors on pacemaker cells. The G protein Gs activates adenylyl cyclase, which produces cAMP.',
-      'cAMP affects pacemaker channels directly and also activates protein kinase A. Changes in ion currents and calcium handling speed up firing.',
+      'Both β₁ and β₂ can signal through the G protein Gs. It activates adenylyl cyclase, which produces cyclic AMP (cAMP). That narrows the physiological choices to B and D.',
+      'Cardiac pacemaker cells respond primarily through β₁. Cyclic AMP changes pacemaker currents directly and through protein kinase A, speeding up firing.',
     ],
-    trap: 'Calcium is important downstream. Its involvement does not exclude the earlier cAMP signal.',
-    caution: 'The published key gives A. B (β₁ and cAMP) is the standard receptor–messenger pairing. Ask the instructor which step the key intends.',
+    trap: 'Epinephrine also activates receptors in other organs. Use the target tissue to separate the two cyclic AMP choices.',
+    caution: 'The published key gives A. B pairs β₁ and cAMP, the standard cardiac pathway discussed in class. Calcium handling changes downstream.',
     check: 'What does adenylyl cyclase make from ATP?',
     answer: 'Cyclic AMP (cAMP).',
     focus: true,
   },
   22: {
-    aim: 'Put the amount excreted over the amount filtered in one day.',
+    distractors: {
+      B: 'Two percent of the filtered 25,200 mmol would be 504 mmol. The urine contains only 150 mmol.',
+      C: 'Fifteen percent would mean losing 3,780 mmol per day, far more than 1.2 liters of this urine contains.',
+      D: 'The concentrations look similar, but the volumes differ 150-fold. Concentration alone cannot yield the excreted fraction.',
+      E: 'The 150 mmol excreted matches daily intake. The denominator here is the much larger amount filtered before reabsorption.',
+    },
+    aim: 'Sketch the two ends of a nephron. What fraction of the sodium entering the filter leaves in urine?',
     steps: [
-      'Urine carries out 1.2 L × 125 mmol/L = 150 mmol of sodium per day.',
-      'The glomeruli filter 180 L × 140 mmol/L = 25,200 mmol per day.',
-      'Divide 150 by 25,200 and multiply by 100. About 0.60% leaves in urine.',
+      'At the outlet, urine carries 1.2 L × 125 mmol/L = 150 mmol of sodium per day. That is the numerator.',
+      'At the inlet, the glomeruli filter 180 L × 140 mmol/L = 25,200 mmol per day. That is the denominator.',
+      'One percent of 25,200 is 252. Since 150 is smaller, choose A without long division. The exact fraction is about 0.60%.',
     ],
     trap: 'Intake also equals 150 mmol. Using intake as the denominator would answer a different question about sodium balance.',
     check: 'Approximately what percentage was reabsorbed?',
     answer: 'About 99.4%, assuming negligible tubular sodium secretion.',
   },
   23: {
+    distractors: {
+      A: 'Ultraviolet disruption of the rotation machinery can interfere with dorsal specification, so axis defects are plausible.',
+      B: 'This is the competing prediction for experiment 1. A second dorsal region can form while the first persists.',
+      C: 'Losing microtubule-dependent rotation impairs dorsal specification. The resulting ventralized pattern fits the prediction.',
+      E: 'Pigment is a visible marker of the movement. Tracking surface spots can reveal that movement without a visible crescent.',
+    },
     aim: 'Find the false prediction by separating a second rotation from a blocked first rotation.',
     steps: [
-      'Normal cortical rotation redistributes signals that specify the dorsal side. Blocking this initial movement can impair axis formation.',
-      'Once those signals have moved, a second rotation can establish another dorsal region. D incorrectly assumes that equal and opposite movements erase the first signal.',
+      'In frogs, the egg’s outer layer shifts after fertilization. The gray crescent opposite sperm entry marks the future dorsal side. Blocking that first shift can disrupt the body axis.',
+      'B and D predict different outcomes for the same embryo. After the first dorsal signals localize, a second rotation can establish another dorsal region. The first one can persist.',
     ],
     trap: 'Two heads in B sound unlikely, yet a duplicated body axis can give that outcome. The timing matters.',
     check: 'If the first rotation never happens, which structures should be reduced?',
@@ -245,17 +382,29 @@ export const coaching2019: Record<number, OpenCoaching> = {
     focus: true,
   },
   24: {
+    distractors: {
+      A: 'Relatedness between viruses alone cannot establish which antigen a T-cell receptor recognizes.',
+      B: 'The statement confuses antibody recognition of intact antigen with T-cell recognition of a displayed peptide.',
+      C: 'Class II is the wrong restriction for a conventional CD8 response. The claimed CD4 target is also absent from the description.',
+      D: 'Naming an antigen-presenting cell does not fix the class II mismatch or explain the unexplained switch to a CD4 target.',
+    },
     aim: 'Identify the two features a cytotoxic T cell must recognize on a target.',
     steps: [
       'CD8 identifies a T-cell subset. Each clone has its own receptor specificity for a particular peptide bound to a compatible class I MHC molecule.',
       'A CD4 T cell is nucleated and displays class I MHC too. It can be a target if it displays the matching peptide, as in E.',
     ],
-    trap: 'B confuses antibody recognition of a viral antigen with the peptide–MHC recognition that defines a T-cell clone.',
+    trap: 'Check the subject of each claim. C and D name one target at the start and switch to an unexplained CD4 target at the end.',
     check: 'Is sharing the right class I molecule alone enough?',
     answer: 'No. The displayed peptide also has to match.',
     focus: true,
   },
   25: {
+    distractors: {
+      A: 'The small intestine absorbs more water overall. Reclaiming the remaining water is still an important colonic function.',
+      B: 'In normal digestion, compartmentalization and inactive enzyme precursors help protect secretory cells from their own enzymes.',
+      C: 'Salivary amylase starts digestion in many mammals, and pancreatic and intestinal enzymes complete it downstream.',
+      E: 'The folds and projections expose additional membrane to intestinal contents, increasing the surface available for absorption.',
+    },
     aim: 'Find the false claim by separating unfolding from bond cleavage.',
     steps: [
       'In the stomach, acid helps unfold proteins and promotes activation of pepsinogen. Unfolding exposes peptide bonds to enzymes.',
@@ -266,6 +415,12 @@ export const coaching2019: Record<number, OpenCoaching> = {
     answer: 'No. The sequence remains intact until peptide bonds break.',
   },
   26: {
+    distractors: {
+      B: 'At the same total flow, the larger combined cross-sectional area of capillaries gives a lower average velocity.',
+      C: 'Blood loses pressure as it encounters resistance along arterioles before entering capillaries. This direction fits.',
+      D: 'When fluid moves back into a capillary, protein-driven osmotic pressure can favor that movement without a water pump.',
+      E: 'Plasma proteins generate oncotic pressure and help retain water in vessels. That is a genuine contribution to fluid balance.',
+    },
     aim: 'Find the claim that requires a pump for water.',
     steps: [
       'Blood pressure tends to push fluid out of capillaries. Plasma proteins exert an osmotic pull that opposes this filtration.',
@@ -276,6 +431,12 @@ export const coaching2019: Record<number, OpenCoaching> = {
     answer: 'With other pressures fixed, less inward osmotic pull allows more filtration.',
   },
   27: {
+    distractors: {
+      A: 'Direct sympathetic stimulation chiefly controls the adrenal medulla. The question concerns feedback from cortical hormones.',
+      B: 'Lower cortisol relieves negative feedback, freeing the hypothalamus and pituitary to increase their signals.',
+      D: 'The feedback sign is reversed. Less cortisol inhibition allows the hypothalamus to release more corticotropin-releasing hormone.',
+      E: 'Cortisol helps sustain gluconeogenesis. Lower cortisol would remove some of that stimulation.',
+    },
     aim: 'Follow the negative feedback loop backward from low cortisol.',
     steps: [
       'The hypothalamus releases CRH, which stimulates the anterior pituitary to release ACTH. ACTH stimulates cortisol secretion by the adrenal cortex.',
@@ -287,6 +448,12 @@ export const coaching2019: Record<number, OpenCoaching> = {
     focus: true,
   },
   28: {
+    distractors: {
+      A: 'Occupying the receptor reduces the response to a given amount of noradrenaline, consistent with reduced arousal.',
+      C: 'Reducing synthesis lowers the transmitter supply available for future release. That could dampen signaling.',
+      D: 'Fewer transmitter molecules enter each vesicle, so an impulse can release less noradrenaline.',
+      E: 'Preventing release interrupts signaling across the synapse. The question seeks a change that would preserve or amplify arousal.',
+    },
     aim: 'Look for the change that would preserve or amplify arousal.',
     steps: [
       'In this model, noradrenaline promotes alertness. Reducing its production, vesicle loading, release or receptor binding can weaken that signal.',
@@ -297,6 +464,12 @@ export const coaching2019: Record<number, OpenCoaching> = {
     answer: 'No. Less transmitter would be available to release.',
   },
   29: {
+    distractors: {
+      A: 'Ten centimeters is a distance, with no rule dividing voltage by that number. Each segment regenerates the spike.',
+      B: 'Passive voltage signals decay with distance. An action potential recruits fresh voltage-gated channels along the axon.',
+      D: 'Regeneration restores the local spike amplitude. It does not compound voltage from upstream segments.',
+      E: 'Multiplying by axon length ignores the ionic gradients that bound the voltage at each point.',
+    },
     aim: 'Decide whether the electrical event regenerates as it travels.',
     steps: [
       'An action potential brings the next excitable region of the axon to threshold. Local voltage-gated channels then generate another full spike.',
@@ -307,16 +480,28 @@ export const coaching2019: Record<number, OpenCoaching> = {
     answer: 'The delay would halve. The spike amplitude would stay about the same.',
   },
   30: {
+    distractors: {
+      A: 'The corpora allata supply juvenile hormone. The pair still needs the steroid that initiates each molt.',
+      B: 'The brain signal promotes ecdysone release. These are successive steps, so neither supplies the opposing juvenile signal.',
+      C: 'The prothoracic gland makes ecdysone in response to a brain hormone. This pairing describes stimulation rather than antagonism.',
+      E: 'Thyroxine is a familiar vertebrate metamorphosis signal. A moth uses a different endocrine system.',
+    },
     aim: 'Separate the hormone that triggers a molt from the one that preserves larval identity.',
     steps: [
-      'A pulse of ecdysteroids, including the active form of ecdysone, initiates molting.',
+      'The brain signals the prothoracic gland to release ecdysone. Its active form initiates a molt. That puts the brain signal and ecdysone on the same side of the pathway.',
       'High juvenile hormone favors another larval stage. As juvenile hormone falls, a molt can advance the insect toward the pupal and adult stages.',
     ],
-    trap: 'The brain signal can stimulate ecdysone production. That makes it an upstream trigger. Juvenile hormone determines the developmental outcome.',
+    trap: 'The hormones can act during the same molt. Juvenile hormone opposes the developmental transition while the molt still proceeds.',
     check: 'What would high juvenile hormone favor during an early larval molt?',
     answer: 'A larger larva with larval features retained.',
   },
   31: {
+    distractors: {
+      B: 'No animal learns by watching another. Each experiences light together with shock.',
+      C: 'Habituation weakens a response to a repeated cue. Here light acquires the ability to trigger contraction.',
+      D: 'Imprinting usually involves learning during a sensitive period. The decisive event here is repeated pairing of two stimuli.',
+      E: 'The worm’s action changes no outcome. Light predicts the shock independently of what the worm does.',
+    },
     aim: 'Identify what the flatworm learns to associate.',
     steps: [
       'Shock already elicits contraction. Repeated pairing lets the light predict the shock.',
@@ -327,6 +512,12 @@ export const coaching2019: Record<number, OpenCoaching> = {
     answer: 'That would suggest habituation.',
   },
   32: {
+    distractors: {
+      A: 'Kinesis changes activity level with stimulus intensity. This specific contact triggers one distinct action.',
+      B: 'The event concerns delivery of food. It gives no evidence of mate choice or differences in mating success.',
+      D: 'A supernormal cue would be exaggerated and unusually effective. The example shows ordinary contact between the animals.',
+      E: 'A tropism is oriented growth in relation to a stimulus. The beetle immediately releases its load.',
+    },
     aim: 'Identify the specific cue that releases the behavior.',
     steps: [
       'Follow the sequence to the exact instant the male drops the load. His abdomen makes contact with the female’s head.',
@@ -337,6 +528,12 @@ export const coaching2019: Record<number, OpenCoaching> = {
     answer: 'The tactile cue itself could be sufficient to trigger the response.',
   },
   33: {
+    distractors: {
+      A: 'Hormones act inside the animal producing them. The clue is a signal persisting after the original mice leave.',
+      B: 'Bedding could carry a signal, but its composition does not name the chemical communication between individuals.',
+      D: 'Releasers usually elicit immediate behavior. Temporary reproductive and metabolic changes instead suggest a longer physiological effect.',
+      E: 'A sign stimulus usually triggers a specific behavior. The reproductive changes suggest a chemical signal acting over time.',
+    },
     aim: 'Trace how a signal could pass between animals that never meet.',
     steps: [
       'The original mice leave before the next mice arrive. A chemical left in the cage can persist after its sender has gone.',
@@ -347,6 +544,12 @@ export const coaching2019: Record<number, OpenCoaching> = {
     answer: 'A releaser pheromone, if the same chemical route were involved.',
   },
   34: {
+    distractors: {
+      B: 'Efficient limbs may accompany directed movement. Cephalization specifically concentrates sensory and neural processing at the front.',
+      C: 'A diffuse nerve net spreads processing across the body, opposite to concentration at one end.',
+      D: 'Greater hormonal coordination says nothing about where neural and sensory structures are located.',
+      E: 'A longer spinal cord extends along the body. It does not imply greater concentration in the head.',
+    },
     aim: 'Predict where sensory organs are most useful in an animal moving headfirst.',
     steps: [
       'The front end encounters food, obstacles and predators first. Concentrating receptors there allows early detection.',
@@ -357,6 +560,12 @@ export const coaching2019: Record<number, OpenCoaching> = {
     answer: 'Bilateral symmetry with a consistent direction of travel.',
   },
   35: {
+    distractors: {
+      B: 'Multiplying allele frequencies estimates one ordering under random mating. The question supplies the observed Aa count directly.',
+      C: 'That is 95/200, the observed frequency of AA individuals. Medium tusks identify the heterozygotes.',
+      D: 'This counts A copies among all alleles. The requested unit is whole individuals carrying two different alleles.',
+      E: 'That is 70/200, the frequency of short-tusked aa individuals. Only 35 have medium tusks.',
+    },
     aim: 'Count warthogs with the requested genotype.',
     steps: [
       'The census includes 95 AA, 35 Aa and 70 aa animals. Only the 35 Aa individuals are heterozygotes.',
@@ -367,6 +576,12 @@ export const coaching2019: Record<number, OpenCoaching> = {
     answer: '95 ÷ 200 = 0.475.',
   },
   36: {
+    distractors: {
+      A: 'This is approximately the frequency of a. The 70 aa and 35 Aa individuals contribute 175 lowercase copies.',
+      B: 'The fraction 95/200 counts AA individuals. Include both their A copies and one from each heterozygote.',
+      C: 'Count each allele directly. The 95 homozygotes supply 190 copies and the 35 heterozygotes add another 35.',
+      E: 'Taking the square root of 95/200 assumes equilibrium. The actual heterozygote count is given and permits direct counting.',
+    },
     aim: 'Switch the counting unit from animals to copies of A.',
     steps: [
       'The 95 AA animals contribute 190 copies of A. The 35 Aa animals contribute 35 more. The 70 aa animals contribute zero.',
@@ -378,6 +593,12 @@ export const coaching2019: Record<number, OpenCoaching> = {
     focus: true,
   },
   37: {
+    distractors: {
+      A: 'This is close to the frequency of the alternative allele. Its copies total 2 × 16 + 35.',
+      B: 'Taking the square root of 0.16 assumes equilibrium and estimates the alternative allele’s frequency.',
+      C: 'The 49 homozygotes supply 98 A copies. The 35 heterozygotes also contribute one A each.',
+      E: 'The square root of 0.49 assumes equilibrium. The observed genotypes instead give 133 A copies out of 200.',
+    },
     aim: 'Recover the missing genotype count before estimating allele frequency.',
     steps: [
       'Of 100 salamanders, 49 are AA and 16 are A′A′. The remaining 35 are AA′.',
@@ -388,6 +609,12 @@ export const coaching2019: Record<number, OpenCoaching> = {
     answer: '2 × 16 + 35 = 67, which brings the total to 200.',
   },
   38: {
+    distractors: {
+      A: 'One egg carries one allele. The question counts different possibilities across the products of meiosis.',
+      B: 'Two versions existed before replication. A change in only one copy leaves its unaltered sister available too.',
+      D: 'Four chromatids do not imply four sequences. The unaffected homolog still has two identical copies.',
+      E: 'Only four chromatids exist at the replicated locus, and a single new change adds just one sequence.',
+    },
     aim: 'Count distinct sequences among possible gametes.',
     steps: [
       'Call the two starting alleles A and B. Replication before meiosis normally gives four chromatids carrying A, A, B and B.',
@@ -398,9 +625,15 @@ export const coaching2019: Record<number, OpenCoaching> = {
     answer: 'One. The three are alternative outcomes.',
   },
   39: {
+    distractors: {
+      A: 'Compare time points. The signal begins widespread and becomes confined toward the posterior, so an anterior shift fails.',
+      C: 'Both the starting point and direction are reversed. Localization becomes stronger as development proceeds.',
+      D: 'The posterior concentration is the later pattern. Subsequent divisions restrict the signal instead of dispersing it.',
+      E: 'The broad start fits. The posterior daughter inherits the germline granules, fixing the direction of enrichment.',
+    },
     aim: 'Follow the labeled granules as the embryo develops a front and a back.',
     steps: [
-      'The green signal tracks P-granule protein. Initially the granules are broadly distributed in the newly fertilized egg.',
+      'The goat antibody binds P-granule protein. The green secondary antibody binds that first antibody, so green marks the granules. Expect it throughout the newly fertilized egg.',
       'As polarity develops, granules become enriched toward the posterior. Successive divisions concentrate them in the germline lineage, including P₂ at the four-cell stage.',
     ],
     trap: 'C reverses the pattern. An initially broad distribution becomes more localized as cell fates diverge.',
@@ -408,16 +641,28 @@ export const coaching2019: Record<number, OpenCoaching> = {
     answer: 'The posterior daughter, P₁.',
   },
   40: {
+    distractors: {
+      A: 'The third codon base can vary. The molecule that recognizes several such codons supplies the flexible partner.',
+      B: 'Ribosomal RNA helps position the two partners, but it supplies neither the codon nor its anticodon.',
+      C: 'RNA interference concerns regulation of gene expression. Wobble describes codon recognition during translation.',
+      D: 'Small nuclear RNA participates in splicing. The question concerns pairing when the mature message is translated.',
+    },
     aim: 'Locate the flexible base pair between a codon and an anticodon.',
     steps: [
-      'A ribosome reads the messenger RNA codon. A transfer RNA supplies a complementary anticodon and carries the corresponding amino acid.',
-      'Inosine at the first position of the anticodon can pair with U, C or A at the third position of a codon. This is wobble.',
+      'Wobble lets one reader recognize several codons. A codon table shows the message in A, U, G and C. Which molecule supplies the flexible partner?',
+      'Transfer RNA carries the anticodon. The strands run in opposite directions, so inosine at the anticodon’s first position can pair with U, C or A at the codon’s third position.',
     ],
-    trap: 'Messenger RNA carries the codon. The inosine involved in this particular pairing is on the opposite strand.',
+    trap: 'Several RNAs take part in translation. Only one of these candidates brings an anticodon matched to the message.',
     check: 'Can one transfer RNA recognize several synonymous codons?',
     answer: 'Yes, when their differences occur at a compatible wobble position.',
   },
   41: {
+    distractors: {
+      A: 'C activity remains and can specify carpel identity throughout the flower when A is absent.',
+      B: 'Removing B also removes normal stamen specification. Removing A rules out normal sepals as well.',
+      D: 'Petal identity requires A and B together. Neither activity remains to produce even a normal petal domain.',
+      E: 'The three functions specify different organ combinations. C alone cannot replace A and B in those combinations.',
+    },
     aim: 'Redraw the active gene combinations in all four floral whorls.',
     steps: [
       'A and C normally restrict each other. Loss of A allows C activity to extend into the two outer whorls.',
@@ -428,6 +673,12 @@ export const coaching2019: Record<number, OpenCoaching> = {
     answer: 'Both would form sepals under A activity alone.',
   },
   42: {
+    distractors: {
+      A: 'With B between A and C, the A–C interval would exceed A–B. Here it is ten units shorter.',
+      B: 'D between B and C would make B–C at least 25 units. It is only ten.',
+      C: 'Placing B between C and D makes C–D exceed B–D. The given C–D interval is shorter.',
+      D: 'D between C and B would require a C–B span of 15 + 25. The given distance is ten.',
+    },
     aim: 'Place the closest pair first and check every distance.',
     steps: [
       'Put B and C 10 units apart. D lies 15 from C and 25 from B, giving B–10–C–15–D.',
@@ -439,6 +690,12 @@ export const coaching2019: Record<number, OpenCoaching> = {
     focus: true,
   },
   43: {
+    distractors: {
+      A: 'There is only one transmission factor of ½. The dominant variant need come from just the affected father.',
+      C: 'Half inherit the variant. Only 90% of those children express at least one feature.',
+      D: 'A three-quarters inheritance probability assumes two heterozygous parents. The intended model treats the mother as a noncarrier.',
+      E: 'Ninety percent describes expression among carriers. A child must first inherit the variant from the father.',
+    },
     aim: 'Calculate inheritance first, then expression among the children who inherit the allele.',
     steps: [
       'The exam assumes a heterozygous affected father and a mother without the allele. Each child has a 1/2 chance of inheriting it.',
@@ -449,6 +706,12 @@ export const coaching2019: Record<number, OpenCoaching> = {
     answer: '50%. Every child who inherits the allele would express it.',
   },
   44: {
+    distractors: {
+      A: 'Anemones capture prey and take it into a digestive cavity before absorbing nutrients. That feeding step matters.',
+      B: 'Photosynthetic partners can provide sugars, but the animal itself captures and digests organic food.',
+      C: 'Stinging tentacles capture small animals. A plant-only diet misses this characteristic feeding behavior.',
+      E: 'The question gives no evidence for feeding on both plants and animals. Ingestion of organic matter is the stronger classification.',
+    },
     aim: 'Classify how an anemone obtains organic material.',
     steps: [
       'A sea anemone catches prey with tentacles and draws it into a digestive cavity.',
@@ -459,6 +722,12 @@ export const coaching2019: Record<number, OpenCoaching> = {
     answer: 'No. The anemone still ingests the prey it captures.',
   },
   45: {
+    distractors: {
+      A: 'The curve stays high through early life. Broadcast eggs left without parental care face substantial losses well before adulthood.',
+      B: 'B postpones much of the decline until later ages. The unguarded egg stage predicts a large immediate loss.',
+      C: 'This steady decline misses the especially vulnerable interval between external fertilization and juvenile establishment.',
+      D: 'The steepest decline begins after an early shoulder. Here the greatest losses are expected immediately after spawning.',
+    },
     aim: 'Predict when the largest fraction of the original cohort disappears.',
     steps: [
       'The fish produce many offspring and provide little early protection. Predators and other hazards can remove a large fraction of the young.',
@@ -469,6 +738,12 @@ export const coaching2019: Record<number, OpenCoaching> = {
     answer: 'Type I, with most of the decline late in life.',
   },
   46: {
+    distractors: {
+      A: 'Mutualism would require evidence that two partners both benefit. The comparison concerns replacement of a lost ecological role.',
+      B: 'A keystone predator helps explain northern collapse. It leaves unexplained why southern kelp survived the same loss.',
+      D: 'Release from predation describes the northern urchin increase. The question asks why this increase was limited in the south.',
+      E: 'The otter–urchin–kelp chain explains how collapse spreads. Persistence requires another species to maintain grazing control.',
+    },
     aim: 'Explain why the second kelp forest survived the same loss.',
     steps: [
       'In the first region, losing otters lets urchins multiply and consume the kelp. That chain explains the collapse.',
@@ -480,9 +755,15 @@ export const coaching2019: Record<number, OpenCoaching> = {
     focus: true,
   },
   47: {
-    aim: 'Determine whether the question concerns first exposure or a later encounter.',
+    distractors: {
+      A: 'Suppressing immune activity would reduce the animal’s ability to recognize and eliminate foreign tumor cells.',
+      B: 'Passive immunity means receiving ready-made protection such as antibodies. The vaccinated animal builds its own antigen-specific memory.',
+      C: 'Receiving activated cells is a different intervention. Vaccination stimulates the animal’s own response to an antigen.',
+      D: 'Innate signals can help initiate vaccination responses. The enhanced response on later exposure is explained by adaptive memory.',
+    },
+    aim: 'Draw a timeline from vaccination to the devil’s later encounter with the tumor.',
     steps: [
-      'Vaccination gives the animal’s adaptive immune system an initial encounter with antigen and can establish memory cells.',
+      'The vaccine exposes the animal to tumor antigens. The devil’s own lymphocytes mount a primary response, and some become memory cells.',
       'When the same antigen appears again, those cells respond more quickly. This enhanced response on re-exposure is the secondary immune response.',
     ],
     trap: 'Passive immunity supplies ready-made protection. The benefit described here depends on the recipient developing its own memory.',
@@ -490,6 +771,12 @@ export const coaching2019: Record<number, OpenCoaching> = {
     answer: 'No. The transferred antibodies can provide temporary protection.',
   },
   48: {
+    distractors: {
+      A: 'Inherited improvement across generations would support adaptation. These particular corals changed performance after relocation.',
+      B: 'Coevolution requires reciprocal evolutionary change in interacting species. The comparison involves habitats within one coral species.',
+      C: 'Convergence involves independent lineages evolving similar traits. The observation is a response to a shared environment.',
+      E: 'The experiment reports growth after transfer without demonstrating differential reproduction among inherited variants.',
+    },
     aim: 'Ask whether the evidence tracks individuals or successive generations.',
     steps: [
       'Corals moved from the cool pool can grow as fast as local corals in the hot pool. The comparison concerns the transplanted organisms.',
@@ -500,6 +787,12 @@ export const coaching2019: Record<number, OpenCoaching> = {
     answer: 'The same genotype showing different growth or physiology in different conditions.',
   },
   49: {
+    distractors: {
+      A: 'Trace the shaded ancestor toward the lower branches. Squirrel and mouse also descend from it but are left out.',
+      B: 'The shaded ancestor of squirrel also gives rise to mouse. Leaving out that sister tip breaks the group.',
+      C: 'Giraffe and lion are sisters, but the shaded box begins after their split. It excludes their common ancestor.',
+      D: 'The ancestor connecting koala to giraffe and lion also leads to kangaroo and both rodents outside the box.',
+    },
     aim: 'Start at one ancestor and follow every branch below it.',
     steps: [
       'Trace giraffe and mouse backward to their shared ancestor. Follow both branches forward again. One leads to giraffe and lion, the other to squirrel and mouse.',
@@ -510,6 +803,12 @@ export const coaching2019: Record<number, OpenCoaching> = {
     answer: 'Yes. It contains their common ancestor and every descendant shown beneath it.',
   },
   50: {
+    distractors: {
+      A: 'Many nematodes live freely, and some annelids are parasites. Both uses of “exclusively” fail.',
+      B: 'Both groups have a mouth and an anus, so a complete digestive tract cannot distinguish them.',
+      D: 'Both belong to protostome lineages. The usual protostome–deuterostome contrast cannot separate these two groups.',
+      E: 'Annelids have a true coelom. Nematodes have a pseudocoelom, so neither side of this pairing fits.',
+    },
     aim: 'Compare body-wall muscles and predict the movement each allows.',
     steps: [
       'An earthworm uses circular muscles to narrow and lengthen a segment. Longitudinal muscles then shorten it.',

@@ -2,10 +2,12 @@ import { ArrowLeft, ArrowRight, Check, MessageCircleQuestion } from 'lucide-reac
 import { useState, type ReactNode, type Ref } from 'react'
 
 import { MarkdownContent } from '@/components/markdown-content'
+import { originalClues } from '@/content/mocks/original-clues'
 import { disputedMockKeys } from '@/lib/study/answer-key'
 import type { PlannedPaper } from '@/lib/study/mock-plan'
-import type { MockAttempt, MockQuestion, mockResult } from '@/lib/study/open-mock'
-import type { openReviewPlan } from '@/lib/study/open-review'
+import { mockQuestionPoints, type MockAttempt, type MockQuestion, type mockResult } from '@/lib/study/open-mock'
+import { MockLessonReview } from './original-mock-review'
+import { choiceFeedback, type openReviewPlan } from '@/lib/study/open-review'
 import './open-result-review.css'
 
 type Plan = ReturnType<typeof openReviewPlan>
@@ -16,7 +18,7 @@ type Props = {
   current: Plan['entries'][number]
   heading: Ref<HTMLHeadingElement>
   navigate: (id: string) => void
-  onRecord: (question: MockQuestion, choice: string) => void
+  onRecord: (question: MockQuestion, choice: string | number) => void
   choices: ReactNode
   map: ReactNode
   answer: string
@@ -29,7 +31,15 @@ type Props = {
 export function OpenResultReview({ paper, attempt, plan, current, heading, navigate, onRecord, choices, map, answer, keyLabel, score, nextFlagged, guide }: Props) {
   const { question, missed, lesson, unflagged, instruction, seconds, reflection } = current
   const { id, number, printedNumber } = question
-  const { pending, queue, forClass } = plan
+  const { pending, queue, forClass, session } = plan
+  const selected = attempt.answers[id]
+  const feedback = choiceFeedback(question, selected, lesson)
+  const points = mockQuestionPoints(question, selected)
+  const maximum = question.points ?? 1
+  const written = question.format === 'written'
+  const keySource = paper.id === 'semi-2025' ? 'BioBloom suggestion' : paper.id === '2025' ? 'Class key'
+    : paper.id === '2021' || paper.id === '2024' ? 'Suggested answer'
+    : question.correctChoiceIds.length > 1 && question.format === 'single' ? 'Accepted answers' : 'Answer key'
   const [trail, setTrail] = useState<string[]>([])
   const index = paper.questions.indexOf(question)
   const original = !attempt.edition && paper.id !== '2019' ? paper.previousQuestions : undefined
@@ -38,18 +48,65 @@ export function OpenResultReview({ paper, attempt, plan, current, heading, navig
   const newPending = pending.filter(item => item.question.newForClass).length
   const unmarked = queue.filter(item => item.unflagged).length
   const reversed = queue.filter(item => item.instruction).length
-  const remaining = Math.ceil(pending.reduce((sum, entry) => sum + entry.seconds, 0) / 60)
-  const next = pending[pending.indexOf(current) + 1] ?? pending.find(item => item !== current)
+  const remaining = Math.ceil(session.reduce((sum, entry) => sum + entry.seconds, 0) / 60)
+  const areas = new Set(pending.flatMap(item => item.question.lesson ? [item.question.lesson.area] : []))
+  const itinerary = pending.length ? pending : queue
+  const next = itinerary[itinerary.indexOf(current) + 1] ?? itinerary.find(item => item !== current)
   const previous = trail.at(-1) ?? paper.questions[index - 1]?.id
-  const disputed = paper.id !== '2023' && disputedMockKeys.has(id)
+  const disputed = paper.id !== '2023' && paper.id !== '2024' && disputedMockKeys.has(id)
 
   function advance(choice?: 'ask' | 'got-it') {
     if (choice) onRecord(question, choice)
-    if (next) {
+    if (next && (!choice || pending.length)) {
       setTrail([...trail, id])
       navigate(next.question.id)
     }
   }
+
+  const explanation = (
+    <>
+      <div className="openAnswers">
+        {!question.newForClass && !written && <span>Your answer <strong>{answer}</strong></span>}
+        {question.unscored
+          ? <span><span>{written ? paper.id === 'semi-2021' ? 'Published rubric summary' : 'BioBloom study guide · Unofficial' : 'No unambiguous choice'}</span> · Unscored</span>
+          : <span><span>{keySource}</span> <strong>{keyLabel}</strong></span>}
+        {question.lesson && points !== null && <span>{points} / {maximum} {maximum === 1 ? 'point' : 'points'}</span>}
+      </div>
+      {question.originalCredit !== undefined && <p className="openCaution">
+        {question.originalCredit === null ? 'Your timed paper left this question unscored.' : question.originalCredit ? 'You earned credit on your timed paper.' : 'Your answer matches the class key. Your timed paper used a different key.'}
+      </p>}
+      {lesson ? <>
+        <h4>{lesson.aim}</h4>
+        <ol>{lesson.steps.map(step => <li key={step}>{step}</li>)}</ol>
+      </> : <>
+        {question.lesson && <>
+          <h4>Concept review · {question.lesson.area}</h4>
+          {originalClues[id] && <strong>{originalClues[id]}</strong>}
+          <p>{question.lesson.concept}</p>
+        </>}
+        <div className="openSolution">
+          <strong>{question.unscored ? 'Compare your reasoning' : 'Worked solution'}</strong>
+          <MarkdownContent markdown={question.explanation} />
+        </div>
+      </>}
+      {feedback.length > 0 && <div className="openTrap">
+        <strong>Check your choice</strong>
+        {feedback.map(({ label, action, reason }) =>
+          <p key={label}><b>{question.format === 'true-false' ? label + ' · ' + action : action + ' ' + label}</b> — {reason}</p>)}
+      </div>}
+      {lesson && <>
+        {feedback.length === 0 && <div className="openTrap"><strong>Watch for this</strong><p>{lesson.trap}</p></div>}
+        {lesson.caution && <p className="openCaution"><strong>Key check</strong> · {lesson.caution}</p>}
+        <div className="openCheck">
+          <strong>Try it mentally</strong>
+          <p>{lesson.check}</p>
+          <p>{lesson.answer}</p>
+        </div>
+      </>}
+      {disputed && <p className="openCaution">Disputed answer. Your score uses the published key.</p>}
+      {guide}
+    </>
+  )
 
   return (
     <div className="openReview">
@@ -64,9 +121,9 @@ export function OpenResultReview({ paper, attempt, plan, current, heading, navig
       {paper.notice && <p className="openEdition">{paper.notice}</p>}
       <section className="openProgress" aria-label="30 minute review">
         <div>
-          <strong role="status">{pending.length ? `30 min review · ${pending.length} left` : queue.length ? 'Review complete' : 'Full credit'}</strong>
+          <strong role="status">{pending.length ? `30 min review · ${pending.length} left to review` : queue.length ? 'Review complete' : 'Full credit'}</strong>
           {newPending > 0 ? <span>{pending.length - newPending} answers to check · {newPending} new for class</span>
-            : pending.length > 0 && <span>About {remaining} min left at the suggested pace</span>}
+            : pending.length > 0 && <span>{pending.length > session.length && <>{session.length} this round · </>}About {remaining} min left at the suggested pace</span>}
           {queue.length > 0 && <progress value={queue.length - pending.length} max={queue.length} aria-label="Questions reviewed" />}
         </div>
         <p>{unmarked > 0 && <span>{unmarked} unflagged misses</span>}{reversed > 0 && <span>{reversed} wording checks</span>}<a href="#mock-question-map">All questions ↓</a></p>
@@ -83,7 +140,7 @@ export function OpenResultReview({ paper, attempt, plan, current, heading, navig
         <header>
           <h3 ref={heading} tabIndex={-1}>Question {printedNumber ?? number}</h3>
           <span className="prepBadge" data-tone={question.unscored || question.newForClass || question.originalCredit !== undefined ? 'neutral' : missed ? 'amber' : 'green'}>
-            {question.newForClass ? 'New for class' : question.unscored ? 'Unscored' : question.originalCredit !== undefined ? 'Different key' : unflagged ? 'Missed · No flag' : missed ? 'Check this answer' : 'Matches key'}
+            {question.newForClass ? 'New for class' : question.unscored ? 'Unscored' : question.originalCredit !== undefined ? 'Different key' : unflagged ? 'Check answer · No flag' : missed ? 'Check this answer' : 'Matches key'}
           </span>
           {instruction && <strong className="openDirection">{instruction === 'True / false' ? 'Check each statement' : instruction === 'TRUE' ? 'Find what is TRUE' : instruction === 'Least' ? 'Look for the minimum' : `Find the exception · ${instruction}`}</strong>}
           {seconds > 0 && <small>Target {Math.floor(seconds / 60)}:{String(seconds % 60).padStart(2, '0')}</small>}
@@ -95,26 +152,11 @@ export function OpenResultReview({ paper, attempt, plan, current, heading, navig
           </div>
 
           <section className="openMethod" aria-label="Answer explanation">
-            <div className="openAnswers">
-              {!question.newForClass && <span>Your answer <strong>{answer}</strong></span>}
-              {question.unscored ? <span>For discussion · No score</span> : <span>{paper.id === '2025' ? 'Class key' : paper.id === '2021' || paper.id === '2024' ? 'Suggested answer' : 'Answer key'} <strong>{keyLabel}</strong></span>}
-            </div>
-            {question.originalCredit !== undefined && <p className="openCaution">
-              {question.originalCredit === null ? 'Your timed paper left this question unscored.' : question.originalCredit ? 'You earned credit on your timed paper.' : 'Your answer matches the class key. Your timed paper used a different key.'}
-            </p>}
-            {lesson ? <>
-              <h4>{lesson.aim}</h4>
-              <ol>{lesson.steps.map(step => <li key={step}>{step}</li>)}</ol>
-              <div className="openTrap"><strong>Watch for this</strong><p>{lesson.trap}</p></div>
-              {lesson.caution && <p className="openCaution"><strong>Key check</strong> · {lesson.caution}</p>}
-              <div className="openCheck">
-                <strong>Try it mentally</strong>
-                <p>{lesson.check}</p>
-                <p>{lesson.answer}</p>
-              </div>
-            </> : <MarkdownContent markdown={question.explanation} />}
-            {disputed && <p className="openCaution">Disputed answer. Your score uses the published key.</p>}
-            {guide}
+            {question.lesson
+              ? <MockLessonReview key={id} question={question} attempt={attempt} onRecord={choice => onRecord(question, choice)}>
+                  {explanation}
+                </MockLessonReview>
+              : explanation}
           </section>
         </div>
         <nav className="openActions" aria-label="Result question navigation">
@@ -122,12 +164,12 @@ export function OpenResultReview({ paper, attempt, plan, current, heading, navig
             setTrail(trail.slice(0, -1))
             navigate(previous!)
           }}><ArrowLeft size={16} /> Previous</button>
-          {next && <button className="prepTextButton" type="button" onClick={() => advance()}>Next to review</button>}
+          {next && <button className="prepTextButton" type="button" onClick={() => advance()}>{pending.length ? 'Next to review' : 'Revisit next'}</button>}
           <button className="secondaryAction" type="button" aria-pressed={reflection === 'ask'} onClick={() => advance('ask')}>
             <MessageCircleQuestion size={17} /> Ask in class
           </button>
           <button className="primaryAction" type="button" aria-pressed={reflection === 'got-it'} onClick={() => advance('got-it')}>
-            <Check size={17} /> Got it {next && <ArrowRight size={16} />}
+            <Check size={17} /> Got it {next && pending.length > 0 && <ArrowRight size={16} />}
           </button>
         </nav>
       </article>
@@ -144,6 +186,16 @@ export function OpenResultReview({ paper, attempt, plan, current, heading, navig
           </div>
           {nextFlagged && <button type="button" className="prepTextButton" onClick={() => { setTrail([]); navigate(nextFlagged.id) }}>Next flagged</button>}
         </div>
+        {areas.size > 1 && <div className="openAsk">
+          <strong>Review by subject</strong>
+          {[...areas].map(area => {
+            const group = pending.filter(item => item.question.lesson?.area === area)
+            return <button key={area} type="button" className="secondaryAction compact"
+              onClick={() => navigate((group.find(item => item !== current) ?? group[0]!).question.id)}>
+              {area} · {group.length}
+            </button>
+          })}
+        </div>}
         {map}
         <small>Review marks leave your timed answers and score unchanged.</small>
         {original && <details className="openArchive">

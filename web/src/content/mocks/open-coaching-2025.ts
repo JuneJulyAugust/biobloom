@@ -2,6 +2,12 @@ import type { OpenCoaching } from './open-coaching'
 
 export const coaching2025: Record<number, OpenCoaching> = {
   1: {
+    distractors: {
+      A: 'Pyruvate dehydrogenase produces acetyl-CoA and NADH before the cycle begins.',
+      B: 'Carboxylating pyruvate spends ATP to replenish oxaloacetate.',
+      C: 'Malate oxidation reduces NAD⁺. GDP is absent from that reaction.',
+      D: 'Releasing CO₂ from isocitrate also makes NADH. Look for an energy-rich thioester instead.',
+    },
     aim: 'Where does a phosphate move directly onto GDP?',
     steps: [
       'Succinyl-CoA carries energy in its thioester bond. Succinyl-CoA synthetase uses that energy to form succinate and GTP.',
@@ -12,6 +18,12 @@ export const coaching2025: Record<number, OpenCoaching> = {
     answer: 'No. A phosphorylated enzyme intermediate transfers phosphate to GDP.',
   },
   2: {
+    distractors: {
+      A: 'Complex I accepts electrons from NADH. The flavin here belongs to a different enzyme.',
+      C: 'Ubiquinol reaches III after the electrons have already entered at II.',
+      D: 'I and III pump protons. Which of them contains the flavin that oxidizes succinate?',
+      E: 'Both lie on the route, but only II is the entry point. III receives electrons from ubiquinol.',
+    },
     aim: 'Where do electrons from succinate first join the respiratory chain?',
     steps: [
       'When succinate becomes fumarate, FAD bound to succinate dehydrogenase gains electrons.',
@@ -22,6 +34,12 @@ export const coaching2025: Record<number, OpenCoaching> = {
     answer: 'Complex I. Both routes then converge on ubiquinone.',
   },
   3: {
+    distractors: {
+      A: 'Serine has a polar OH. Ask whether it usually loses its proton at pH 7.4. It stays neutral.',
+      B: 'Most cysteine thiols are protonated near physiological pH. A sulfur atom alone does not imply a charge.',
+      D: 'Glutamate is charged and a reasonable candidate. The ambiguous C label makes a unique size comparison unreliable.',
+      E: 'Proline loops back to the backbone nitrogen. The ring restricts backbone motion without providing the requested charge.',
+    },
     aim: 'Which side chain usually carries a charge at pH 7.4?',
     steps: [
       'Compare the side chains. The backbone groups at position 39 are already in peptide bonds.',
@@ -33,10 +51,16 @@ export const coaching2025: Record<number, OpenCoaching> = {
     answer: 'COO⁻ gains a proton and becomes neutral COOH.',
   },
   4: {
+    distractors: {
+      A: 'A has some conjugation, but its left-hand acid group is separated from the double bonds by a saturated carbon.',
+      C: 'The benzene ring is a good clue. Follow it toward the protein. A saturated bridge stops the conjugated path that continues in B.',
+      D: 'The indole ring makes D a strong candidate near 280 nm. Without a specified wavelength the drawing cannot settle B versus D.',
+      E: 'The carbonyls are separated by saturated bonds. Their electrons cannot delocalize across a long chain.',
+    },
     aim: 'Which molecular feature can absorb the excitation light?',
     steps: [
-      'Trace the alternating bonds connecting a phenolic ring to a five-membered ring. This green fluorescent protein chromophore can absorb near 395 nm.',
-      'The fused indole rings identify tryptophan, a strong source of protein fluorescence with shorter UV near 280 nm.',
+      'Follow alternating bonds, ignoring the unspecified R group. B and D both have large conjugated systems. Can you separate them using the light source?',
+      'B has a continuous path from the phenolic ring to the five-membered ring, typical of a green fluorescent protein chromophore excited near 395 nm. The indole in D favors shorter UV near 280 nm.',
     ],
     trap: 'Phenylalanine also has an aromatic ring but fluoresces much more weakly than tryptophan.',
     caution: 'Brightness depends on wavelength and environment. The class key assumes the conditions favor structure B.',
@@ -44,16 +68,28 @@ export const coaching2025: Record<number, OpenCoaching> = {
     answer: 'The extended conjugated chromophore of green fluorescent protein.',
   },
   5: {
-    aim: 'Count the independent left-or-right choices in the open chain.',
+    distractors: {
+      A: 'Two counts the configurations at one center. How many centers can change independently?',
+      B: 'Four is the number of centers you found. Each can face either way, so the four choices multiply.',
+      C: 'Eight would require three variable centers. C5 also has four distinct substituents.',
+      E: 'C1 becomes an extra stereocenter when the ring closes. The drawing specifies the open chain.',
+    },
+    aim: 'Before counting, is the drawing an open chain or a ring?',
     steps: [
       'C1 is a planar aldehyde and C6 bears two identical hydrogens. C2 through C5 each carry four different groups.',
       'Each of those four centers can take two configurations. The ends differ, so symmetry removes none. That gives 2⁴ = 16.',
     ],
-    trap: 'Four counts the adjustable centers. The question asks how many configurations those centers can form together.',
+    trap: 'Ring closure creates a new center at C1. Rotating a single bond in the open chain cannot invert any of its existing centers.',
     check: 'How many remain if one center is fixed?',
     answer: 'Three centers can vary, giving 2³ = 8.',
   },
   6: {
+    distractors: {
+      A: 'Water-soluble hormones usually need a surface receptor because the lipid core impedes their passage.',
+      B: 'Steroids generally diffuse out of the producing cell. Peptides are the familiar vesicle cargo.',
+      C: 'A carrier helps a poorly soluble hormone travel in blood. A peptide can circulate in plasma yet still need a receptor at the target cell.',
+      D: 'Some lipids do act at surface receptors, but intracellular receptors are typical for steroids. Solubility alone cannot specify a G protein pathway.',
+    },
     aim: 'Can two hormones in the same chemical family use receptors in different places?',
     steps: [
       'Epinephrine signals through receptors at the cell surface. Thyroid hormone enters target cells and acts mainly through nuclear receptors.',
@@ -64,6 +100,12 @@ export const coaching2025: Record<number, OpenCoaching> = {
     answer: 'Thyroid hormone needs access to its intracellular receptor.',
   },
   7: {
+    distractors: {
+      A: 'This counts nine two-way decisions. Three of those positions are N, with four possibilities each.',
+      B: 'This loses a factor of four. Check all three N positions, including the one in GCN.',
+      C: 'A factor of two is missing. The final GAR can choose its own purine even though GAR appeared earlier.',
+      E: 'An extra two-way choice slipped in. The printed CGN already fixes the first two bases.',
+    },
     aim: 'How many independent base choices are in the printed pattern?',
     steps: [
       'CCN, CGN and GCN each contain one N with four possibilities. The two GAR groups each contain one R with two possibilities.',
@@ -74,6 +116,12 @@ export const coaching2025: Record<number, OpenCoaching> = {
     answer: 'One fewer two-way choice gives 2,048.',
   },
   8: {
+    distractors: {
+      A: 'At three bases per residue this would allow only about 467 residues per protein. The mass supports about 583.',
+      B: 'Keep 583 through the multiplication. The resulting 43.75 million lies nearer 45 than 40.',
+      D: 'This would require about 733 residues per protein. Recheck the conversion from kDa to Da.',
+      E: 'This implies about 800 residues. Use the specified 120 Da per residue before multiplying by three.',
+    },
     aim: 'Convert protein mass into coding bases, then scale up to the whole gene set.',
     steps: [
       '70 kDa is 70,000 Da. Divide by 120 Da per amino acid to estimate 583 residues per protein.',
@@ -84,10 +132,16 @@ export const coaching2025: Record<number, OpenCoaching> = {
     answer: 'It would halve to about 22 million base pairs.',
   },
   9: {
+    distractors: {
+      A: 'Losing serine removes a phosphate attachment site. Now check what replaced it. Aspartate already supplies negative charge, which can favor nuclear entry.',
+      B: 'This is the normal ligand switch. The substitution imitates the state downstream of that switch even before ligand arrives.',
+      C: 'Ligand would have to undo the negative charge for this reversal. The substituted side chain remains acidic.',
+      E: 'A uniform distribution would fit a loss of targeting. The model predicts a persistent signal favoring nuclear import.',
+    },
     focus: true,
     aim: 'Which state does the substitution imitate before any ligand arrives?',
     steps: [
-      'In the model, ligand activates a kinase cascade. Phosphorylation then favors movement of Orange into the nucleus.',
+      'First run the normal switch. Ligand activates a kinase cascade. A phosphate adds negative charge to Orange, favoring a shape that permits nuclear entry.',
       'Aspartate adds negative charge at the substituted sites. If that mimics the active state, Orange can enter the nucleus even without ligand.',
       'Adding ligand leaves the predicted location unchanged.',
     ],
@@ -96,6 +150,12 @@ export const coaching2025: Record<number, OpenCoaching> = {
     answer: 'No. Its neutral side chain lacks that feature.',
   },
   10: {
+    distractors: {
+      A: 'CO₂ acidifies the surroundings and promotes unloading. This pair also omits the stronger binding of fetal hemoglobin.',
+      C: 'At a fixed oxygen pressure, extra CO₂ lowers saturation. Crossing out I removes this combination.',
+      D: 'Both increased CO₂ and oxidation work against oxygen loading at the affected sites. The pair also misses III.',
+      E: 'A ferric site cannot bind oxygen. Tighter binding at remaining ferrous sites is a separate effect from the lost carrying capacity.',
+    },
     focus: true,
     aim: 'Which changes favor tighter oxygen binding at a given oxygen pressure?',
     steps: [
@@ -104,11 +164,17 @@ export const coaching2025: Record<number, OpenCoaching> = {
       'On rapid ascent, hyperventilation can lower CO₂ and raise pH, favoring tighter binding. Pair acute ascent with fetal hemoglobin.',
     ],
     trap: 'A low oxygen supply and low binding affinity describe different things.',
-    caution: 'The altitude effect depends on acclimatization.',
+    caution: 'The key assumes an acute response. During acclimatization, rising 2,3-BPG favors unloading and can oppose the left shift. Altitude alone is ambiguous.',
     check: 'Which direction does increased affinity shift the curve?',
     answer: 'Left. Half saturation occurs at lower oxygen pressure.',
   },
   11: {
+    distractors: {
+      A: 'Garlic is an Allium. Its bulb is a modified shoot of a monocot.',
+      B: 'Onions and garlic share the same monocot lineage. Their bulbs can look quite different from grass seeds.',
+      D: 'Maize belongs to the grasses. Grinding the grain leaves its lineage unchanged.',
+      E: 'Wheat and corn are both grasses. Look outside that pair for the exception.',
+    },
     aim: 'Find the one ingredient outside the monocot lineages.',
     steps: [
       'Group corn and wheat together as grasses. Group garlic and onion together as close relatives in the genus Allium.',
@@ -119,10 +185,16 @@ export const coaching2025: Record<number, OpenCoaching> = {
     answer: 'No. Rice is also a grass.',
   },
   12: {
+    distractors: {
+      A: 'Without B the four positions become sepal, sepal, carpel, carpel. Compare the two ends.',
+      B: 'Loss of C alone actually gives a palindrome in the simple four-whorl model. The class key is disputed.',
+      D: 'Losing B makes the middle identities differ, and deleting D removes ovule identity without fixing the two ends.',
+      E: 'This is a defensible classroom alternative. C loss allows A to extend inward, and D loss removes ovule identity. The printed key treats D loss alone as sufficient.',
+    },
     focus: true,
     aim: 'Make the two ends match, then check the two middle whorls.',
     steps: [
-      'Start outside and move inward through sepal, petal, stamen and carpel.',
+      'Write the normal pattern from outside in. Sepal, petal, stamen, carpel. A and C normally keep each other out of opposite ends.',
       'Loss of C lets A function extend inward. B still acts in the middle pair, giving sepal, petal, petal, sepal.',
       'D specifies ovules. Removing it along with C preserves that four-whorl answer.',
     ],
@@ -132,6 +204,12 @@ export const coaching2025: Record<number, OpenCoaching> = {
     answer: 'Loss of C function alone.',
   },
   13: {
+    distractors: {
+      A: 'Glycolysis breaks a six-carbon sugar into three-carbon products. Follow carbon in the direction requested.',
+      B: 'The two decarboxylations prevent a net gain of four-carbon intermediates from acetyl-CoA in the ordinary cycle.',
+      C: 'The Calvin cycle supplies carbon from CO₂. The question starts with two-carbon acetyl groups.',
+      E: 'This route uses sugar phosphates to supply NADPH and pentoses. Where would acetyl-CoA enter it?',
+    },
     aim: 'How can a seed turn stored fat into a net supply of sugar?',
     steps: [
       'Fat breakdown supplies two-carbon acetyl-CoA. The ordinary citric acid cycle releases two CO₂ per turn, leaving no net gain of four-carbon intermediates.',
@@ -142,6 +220,12 @@ export const coaching2025: Record<number, OpenCoaching> = {
     answer: 'Succinate, which can be converted to a precursor for sugar synthesis.',
   },
   14: {
+    distractors: {
+      A: 'An average gives no reason to expect identical growth in different years. Look for a structural explanation of the bands.',
+      C: 'Xylem is deposited inside the vascular cambium. Bark includes tissues outside it.',
+      D: 'Dividing circumference by 2π gives a 45 cm radius. Subtract bark before dividing by ring width. About 86 is close to 90, so the wording is loose.',
+      E: 'Earlywood and latewood form during different parts of the same growing season. The band widens as xylem accumulates.',
+    },
     aim: 'Which wood would look lighter in a growth ring?',
     steps: [
       'Wide earlywood vessels leave more open space and appear lighter. Denser latewood contains smaller lumens.',
@@ -153,6 +237,12 @@ export const coaching2025: Record<number, OpenCoaching> = {
     caution: 'The key favors B. “Approximately 90” is loose enough to be debatable.',
   },
   15: {
+    distractors: {
+      A: 'Young shoots are major auxin sources. The prompt emphasizes a signal traveling from roots to shoots.',
+      C: 'Gibberellins promote stem elongation and germination. The root signal here promotes cell division.',
+      D: 'Abscisic acid fits drought and dormancy. Ask which root signal encourages cells to divide in growing shoots.',
+      E: 'Ethylene is a gas involved in ripening and stress responses. The prompt describes a mobile division signal.',
+    },
     aim: 'Connect the root-to-shoot signal with its effect on dividing cells.',
     steps: [
       'Roots are an important source of cytokinins. Some travel upward in the xylem to growing shoots.',
@@ -163,6 +253,12 @@ export const coaching2025: Record<number, OpenCoaching> = {
     answer: 'No. Several tissues can produce cytokinins.',
   },
   16: {
+    distractors: {
+      A: 'Gibberellins help break dormancy. Raising their effect moves germination in the wrong direction.',
+      B: 'Ethylene can promote germination by opposing dormancy in many seeds.',
+      D: 'Brassinosteroids often promote growth and can counter the dormancy signal.',
+      E: 'Jasmonates are prominent in wound and defense responses. The key clue is maintaining seed dormancy despite warmth.',
+    },
     aim: 'Which signal keeps the embryo dormant through a brief warm spell?',
     steps: [
       'The crop needs to delay germination even when the temperature briefly becomes favorable.',
@@ -173,6 +269,12 @@ export const coaching2025: Record<number, OpenCoaching> = {
     answer: 'A shift toward gibberellin activity relative to abscisic acid.',
   },
   17: {
+    distractors: {
+      A: 'Both conduct through hollow dead cells. Keep that shared trait fixed and compare the openings between cells.',
+      B: 'The typical short, wide cells are vessel elements. Tracheids are slender and taper at their ends.',
+      C: 'Conifers rely heavily on tracheids. Many vascular plants lack vessels.',
+      D: 'Both need lignified walls to resist collapse under tension in the water column.',
+    },
     aim: 'Follow water across the boundary between two mature conducting cells.',
     steps: [
       'Both cell types lose their living contents and retain strong, lignified walls. Eliminate any choice that requires one to stay alive.',
@@ -183,10 +285,16 @@ export const coaching2025: Record<number, OpenCoaching> = {
     answer: 'A perforation plate with one or more openings.',
   },
   18: {
-    aim: 'Check each statement against what the light treatment actually establishes.',
+    distractors: {
+      A: 'The last far-red pulse reverses the red pulse, so I fails. That already eliminates A, B and E.',
+      B: 'Test I first. Far-red reverses the red night break. Then test III. A peak at 480 nm is in the blue, far from red.',
+      D: 'C and D differ only in III. Pr absorbs red light near 660 nm. A blue wavelength eliminates D.',
+      E: 'A final far-red pulse cancels the red night break in this model. One false statement rules out an all-true set.',
+    },
+    aim: 'Can you decide between the last two combinations by checking just one wavelength?',
     steps: [
-      'Pr absorbs red light near 660 nm. A final far-red flash can reverse the effect of a red flash in the usual night-break model.',
-      'Losing one light sensor cannot establish that every route to flowering fails.',
+      'Translate long day into short night. A final far-red flash reverses the red night break. I fails, eliminating A, B and E.',
+      'C and D share II and IV. Only III separates them. Pr absorbs red near 660 nm, well away from 480 nm. Cross out D.',
       'Florigen travels long distances in phloem and can cross local cell boundaries through plasmodesmata.',
     ],
     trap: '“Never” requires evidence about every flowering pathway.',
@@ -195,6 +303,12 @@ export const coaching2025: Record<number, OpenCoaching> = {
     answer: 'Pfr, formed when Pr absorbs red light.',
   },
   19: {
+    distractors: {
+      A: 'Barnacles build calcified plates. The animal inside is a crustacean, but its covering still contains carbonate.',
+      B: 'The cuttlebone is internal, yet it contains calcium carbonate. The question does not require an external shell.',
+      C: 'Many foraminiferans make calcium carbonate tests. Contrast those with the glassy skeletons of radiolarians.',
+      E: 'Oyster shells are mineralized with calcium carbonate. Look for a skeleton rich in silica.',
+    },
     aim: 'Which skeleton is usually made of silica?',
     steps: [
       'Barnacle plates, cuttlebones, foraminiferan tests and oyster shells can all contain calcium carbonate.',
@@ -205,6 +319,12 @@ export const coaching2025: Record<number, OpenCoaching> = {
     answer: 'Foraminiferans. Their carbonate shells can accumulate on the seafloor.',
   },
   20: {
+    distractors: {
+      A: 'The adrenal medulla comes from neural crest. The adrenal cortex has a different origin.',
+      B: 'The neural tube forms the spinal cord and arises from ectoderm.',
+      C: 'Melanocytes migrate into skin from neural crest. Trace those cells back one more step to ectoderm.',
+      E: 'Sweat glands grow inward from epidermis. Their depth in the adult skin can hide that ectodermal origin.',
+    },
     aim: 'Find the exception by tracing the origin of each tissue.',
     steps: [
       'Neural crest cells produce melanocytes and adrenal medulla cells. The spinal cord develops from the neural tube, and sweat glands arise from surface ectoderm.',
@@ -215,6 +335,12 @@ export const coaching2025: Record<number, OpenCoaching> = {
     answer: 'No. The cortex comes from mesoderm.',
   },
   21: {
+    distractors: {
+      B: 'Faster breathing removes CO₂. That shifts the buffer equilibrium toward less free H⁺ and helps correct the disturbance.',
+      C: 'Bone mineral can buffer acid at a long-term cost. A harmful consequence can still accompany compensation.',
+      D: 'Follow H⁺ from blood into urine. Excreting more removes acid from blood. The question asks which change fails to help.',
+      E: 'Less CO₂ reduces carbonic acid. This is the same compensating direction as faster ventilation.',
+    },
     focus: true,
     aim: 'The word NOT asks for a change that would hinder acid removal.',
     steps: [
@@ -227,6 +353,12 @@ export const coaching2025: Record<number, OpenCoaching> = {
     answer: 'Up, so more H⁺ can be excreted as NH₄⁺.',
   },
   22: {
+    distractors: {
+      B: 'Both cell types can attack tumor cells and infected cells. The distinguishing clue is how they recognize a target.',
+      C: 'Cytotoxic T cells use their own T-cell receptors. NK cells can also recognize antibody-coated targets.',
+      D: 'Both can act in tissues. Location alone cannot separate their recognition mechanisms.',
+      E: 'Class II pairs with helper CD4 T cells. The cytotoxic CD8 cell here recognizes a peptide on class I.',
+    },
     focus: true,
     aim: 'What happens to each immune cell’s signal when a target loses MHC class I?',
     steps: [
@@ -238,6 +370,12 @@ export const coaching2025: Record<number, OpenCoaching> = {
     answer: 'No. The balance of activating and inhibitory inputs matters.',
   },
   23: {
+    distractors: {
+      A: 'Methylation can vary with cell type and measurement. The clearest large difference is how many genomes each compartment contains.',
+      B: 'Some mitochondrial codons are read differently. That involves only part of the code, whereas genome counts can differ by orders of magnitude.',
+      C: 'Both use double-stranded DNA. A different genome size does not require a different helical pitch.',
+      D: 'Base composition can differ between genomes. Compare that modest shift with many mitochondrial DNA copies in one cell.',
+    },
     aim: 'Compare copies of each genome within one typical diploid cell.',
     steps: [
       'Before DNA replication, most human somatic cells have two copies of each autosome.',
@@ -248,6 +386,12 @@ export const coaching2025: Record<number, OpenCoaching> = {
     answer: 'No. Each mitochondrial genome is much smaller than a nuclear chromosome.',
   },
   24: {
+    distractors: {
+      B: 'The external water is more dilute. Passive salt movement follows the higher concentration inside toward the outside.',
+      C: 'Water moves toward the more concentrated body fluids. Salt and water move in opposite directions here.',
+      D: 'A freshwater fish gains water by osmosis and must shed the excess as dilute urine.',
+      E: 'The fish already loses ions down their gradient. Active transport at the gill must replace them.',
+    },
     focus: true,
     aim: 'Which way would salt move if the fish stopped spending energy on transport?',
     steps: [
@@ -259,6 +403,12 @@ export const coaching2025: Record<number, OpenCoaching> = {
     answer: 'The osmotic tendency would reverse. Water would leave the fish.',
   },
   25: {
+    distractors: {
+      A: 'Cooling generally slows channel gating. It delays propagation instead of speeding it.',
+      B: 'Length changes the distance to travel. Speed describes the time per unit distance.',
+      C: 'Dendrite number affects input integration. The question asks how fast an impulse moves once in the axon.',
+      E: 'Thinner insulation can increase current leak. Increasing axon caliber instead lowers internal resistance.',
+    },
     aim: 'Which change helps current reach the next segment of the axon faster?',
     steps: [
       'Imagine two equal lengths of axon. The wider one provides more cross-sectional area for current inside the axon.',
@@ -269,6 +419,12 @@ export const coaching2025: Record<number, OpenCoaching> = {
     answer: 'It doubles. Travel time equals distance divided by speed.',
   },
   26: {
+    distractors: {
+      A: 'A chemical synapse is fast, but release, diffusion and receptor binding take time. A gap junction lets current cross directly.',
+      C: 'Endocrine signaling adds transport through the circulation before the target responds.',
+      D: 'Even a nearby paracrine target must wait for messenger diffusion and binding.',
+      E: 'Touching cells can still use a ligand and receptor. A gap junction supplies an open path for ions.',
+    },
     aim: 'Compare the delay at the boundary between two cells.',
     steps: [
       'At a chemical synapse, the first cell releases transmitter. It diffuses across the cleft and binds receptors on the second cell.',
@@ -279,6 +435,12 @@ export const coaching2025: Record<number, OpenCoaching> = {
     answer: 'A gap junction channel.',
   },
   27: {
+    distractors: {
+      A: 'Chief cells release pepsinogen. The B₁₂ binding protein comes from the acid-secreting cell.',
+      C: 'Mucous neck cells make mucus. Intrinsic factor stays with B₁₂ on its journey to the ileum.',
+      D: 'These cells release histamine, a signal to the parietal cell. Follow the signal to the cell making intrinsic factor.',
+      E: 'G cells make gastrin. They stimulate the secretory response indirectly.',
+    },
     aim: 'Which stomach cell supplies the protein that accompanies vitamin B12 to its absorption site?',
     steps: [
       'Parietal cells have two important products, hydrochloric acid and intrinsic factor.',
@@ -289,6 +451,12 @@ export const coaching2025: Record<number, OpenCoaching> = {
     answer: 'No. Secretion starts in the stomach and uptake occurs in the terminal ileum.',
   },
   28: {
+    distractors: {
+      A: 'The thyroid is already overstimulated. Replacement would add to the excess hormone.',
+      B: 'A change in immune-cell production is far upstream. The question offers a direct way to limit hormone synthesis.',
+      D: 'T₃ is the more active product. Speeding its formation pushes activity in the wrong direction.',
+      E: 'Adding immunoglobulin does not specifically prevent stimulation of the thyroid receptor.',
+    },
     aim: 'Does the antibody push thyroid hormone production up or down?',
     steps: [
       'In Graves’ disease the antibody activates the thyroid-stimulating hormone receptor. The thyroid receives a persistent signal to make more hormone.',
@@ -299,6 +467,12 @@ export const coaching2025: Record<number, OpenCoaching> = {
     answer: 'Negative feedback lowers TSH, even while the antibody continues to stimulate the receptor.',
   },
   29: {
+    distractors: {
+      A: 'The question concerns exposure to infectious mosquito bites. Increased vaccination would not predict that rise.',
+      C: 'Mosquitoes account for ordinary transmission. The premise gives no switch to routine direct spread between people.',
+      D: 'Better detection can increase reported cases even if the actual number of infections stays fixed.',
+      E: 'A seasonal peak explains when cases occur within a year. What changed across years to expose more people?',
+    },
     aim: 'Which factor could change infections from year to year?',
     steps: [
       'A seasonal peak tells you when cases cluster within a year. A multiyear trend needs a factor that changes across years.',
@@ -310,11 +484,17 @@ export const coaching2025: Record<number, OpenCoaching> = {
     answer: 'No. Timing alone leaves the annual total unknown.',
   },
   30: {
+    distractors: {
+      A: 'Equal resistance gives equal flow only for equal pressure drops. Y shares its endpoints with Z. X feeds both.',
+      C: 'Two to one compares Y with Z. Add the two branch flows to obtain X before forming X:Y.',
+      D: 'Three to one is X:Z. The denominator asked for is Y, the higher-flow branch.',
+      E: 'Set Z to one unit. Y has half its resistance, so Y carries two units and X must carry three.',
+    },
     focus: true,
     aim: 'Which vessels share a pressure drop, and which vessel carries the total flow?',
     steps: [
-      'Y and Z connect the same two junctions. They experience the same pressure drop.',
-      'Flow equals pressure drop divided by resistance. With resistances 1 and 2, Y carries two units for every one in Z.',
+      'Trace where the blood splits. Y and Z share both junctions, so they experience the same pressure drop. X feeds the split.',
+      'Give Y two units of flow. Z has twice the resistance, so at the same pressure drop it carries one unit.',
       'At the split, X supplies both branches. X:Y = (2 + 1):2 = 3:2.',
     ],
     trap: 'X and Y have equal resistance. Predicting 1:1 also assumes equal pressure drops, which they do not share.',
@@ -322,6 +502,12 @@ export const coaching2025: Record<number, OpenCoaching> = {
     answer: '3:1. X carries all three units and Z carries one.',
   },
   31: {
+    distractors: {
+      A: 'Five G or C bases give 28 + 10 = 38°C.',
+      B: 'Nine G or C bases give 28 + 18 = 46°C.',
+      C: 'Six G or C bases give 28 + 12 = 40°C.',
+      E: 'Seven G or C bases give 28 + 14 = 42°C.',
+    },
     aim: 'How many G or C bases would put a 14-base sequence above 50°C?',
     steps: [
       'Give each base two degrees to start. That gives 28°C. Every G or C adds two more degrees.',
@@ -332,6 +518,12 @@ export const coaching2025: Record<number, OpenCoaching> = {
     answer: '28 + 2 × 10 = 48°C.',
   },
   32: {
+    distractors: {
+      B: 'Multiple nuclei in fungal tissue are a different clue from extra chromosome sets per nucleus. The key assumes cultivated octoploid strawberry.',
+      C: 'A large animal cell need not have more DNA. Compare genome sizes and chromosome sets, not body size.',
+      D: 'Fern genomes can be very large. This is plausible, and the missing species and genome sizes limit the key.',
+      E: 'A vertebrate label alone gives no DNA mass per cell. The key relies on a known polyploid crop.',
+    },
     aim: 'What does “per cell” require you to compare?',
     steps: [
       'Estimate the DNA in one typical somatic nucleus, accounting for chromosome sets. The size of the food portion drops out.',
@@ -343,6 +535,12 @@ export const coaching2025: Record<number, OpenCoaching> = {
     answer: 'No. It increases total DNA while leaving the per-cell value unchanged.',
   },
   33: {
+    distractors: {
+      A: 'An inducer should favor transcription when present. Here expression is reported during starvation.',
+      B: 'A corepressor can help switch the genes off. Under the standard model that describes a repressible operon.',
+      D: 'This is the natural textbook prediction if starch activates a repressor. The printed key conflicts with that assumption.',
+      E: 'The operator is a segment of DNA. A nutrient could regulate binding there without being the operator.',
+    },
     aim: 'What changes when starch is scarce?',
     steps: [
       'The genes are active during starvation. If abundant starch turns them off, expression fits a repressible system.',
@@ -354,6 +552,12 @@ export const coaching2025: Record<number, OpenCoaching> = {
     caution: 'The class key gives C, but repression by starch would favor D. Starvation alone does not establish direct binding.',
   },
   34: {
+    distractors: {
+      A: 'Count both recombinant classes. Even the smaller class alone contributes 67 of 1,058 offspring.',
+      C: 'Dividing 135 by 923 uses only parental offspring. The denominator must include the recombinants too.',
+      D: 'The two rare groups should give a small fraction. Also check that all four classes enter the denominator.',
+      E: 'This is the parental fraction, 923 of 1,058. Subtract it from one to get the recombinant fraction.',
+    },
     aim: 'Which offspring reveal new combinations, and which belong in the denominator?',
     steps: [
       'A testcross reveals the gametes of the double heterozygote. The two abundant classes, 453 and 470, identify the parental combinations.',
@@ -366,6 +570,12 @@ export const coaching2025: Record<number, OpenCoaching> = {
     answer: 'About 87.2%, the complement of 12.8%.',
   },
   35: {
+    distractors: {
+      B: 'Bulk RNA sequencing can compare transcript abundance between affected and comparison tissue before choosing one target.',
+      C: 'Accessibility is an indirect clue to regulation. Unlike a targeted probe, this survey can point to candidate regions without naming the transcript first.',
+      D: 'Protein occupancy is indirect evidence, but it can implicate regulatory regions. The key asks which approach needs a known target sequence.',
+      E: 'A regulatory perturbation can provide indirect evidence when paired with an expression readout. The key focuses on the unknown transcript.',
+    },
     focus: true,
     aim: 'Which choice assumes the target sequence is already known?',
     steps: [
@@ -378,6 +588,12 @@ export const coaching2025: Record<number, OpenCoaching> = {
     answer: 'Which cells contain that RNA and where it is located.',
   },
   36: {
+    distractors: {
+      B: 'Bacteria lack a membrane-bound nucleus. Their ribosomes can reach a transcript as it is made.',
+      C: 'Several ribosomes can translate one eukaryotic messenger RNA at the same time.',
+      D: 'Both groups form polysomes. The meaningful contrast is whether transcription and translation share a compartment.',
+      E: 'Both commonly start at AUG. The initiating amino acid can be modified even when the codon matches.',
+    },
     aim: 'Can a ribosome reach the message while it is being transcribed?',
     steps: [
       'In bacteria, a ribosome can start reading the emerging RNA while RNA polymerase is still making it.',
@@ -388,6 +604,12 @@ export const coaching2025: Record<number, OpenCoaching> = {
     answer: 'A polysome, also called a polyribosome.',
   },
   37: {
+    distractors: {
+      A: 'Separation by breeding season is temporal. Mechanical isolation requires a physical mismatch.',
+      B: 'Courtship recognition is behavioral. The bodies could still fit together.',
+      D: 'Gamete recognition occurs after gametes meet. The physical alignment in the snail example fails earlier.',
+      E: 'A sterile hybrid has already passed the zygote stage. This is a postzygotic barrier.',
+    },
     aim: 'When does reproduction fail, and what physically prevents it?',
     steps: [
       'Prezygotic barriers act before a zygote forms. Eliminate hybrid sterility because hybrids already exist.',
@@ -398,6 +620,12 @@ export const coaching2025: Record<number, OpenCoaching> = {
     answer: 'That would be temporal isolation.',
   },
   38: {
+    distractors: {
+      A: 'Prophase condenses chromosomes while sisters are still held together. Which later event requires that link to break?',
+      B: 'Sisters normally remain paired while they line up. Failure becomes decisive when they must move apart.',
+      C: 'New nuclei normally form after sister separation. Find the first event the inhibitor prevents.',
+      D: 'Splitting the cytoplasm follows the blocked chromosome movement.',
+    },
     aim: 'Which transition requires sister chromatids to separate?',
     steps: [
       'During prophase chromosomes condense. Joined sisters can then align at the metaphase plate.',
@@ -409,6 +637,12 @@ export const coaching2025: Record<number, OpenCoaching> = {
     answer: 'Anaphase.',
   },
   39: {
+    distractors: {
+      A: 'A first cousin gives ⅛ × 1.5 = 0.1875, below the cost of 0.5.',
+      B: 'Half-siblings share one parent. Weight the benefit by ¼. The resulting 0.375 cannot cover a cost of 0.5.',
+      D: 'A nephew has relatedness ¼, giving only 0.375 in weighted benefit.',
+      E: 'With relatedness zero this model gives no indirect fitness benefit.',
+    },
     focus: true,
     aim: 'How closely related must the recipient be for the benefit to exceed the cost?',
     steps: [
@@ -420,6 +654,12 @@ export const coaching2025: Record<number, OpenCoaching> = {
     answer: 'No. ¼ × 2 equals 0.5. The rule requires a strict gain.',
   },
   40: {
+    distractors: {
+      A: 'Gene flow would require migrants or gametes moving between populations. The pond group became isolated.',
+      C: 'Selection would require different reproductive success. No advantage is described.',
+      D: 'A bottleneck shrinks an existing population. Here a small sample starts another population.',
+      E: 'Yellow was already present. Its frequency can change without a new allele arising.',
+    },
     aim: 'Did a few fish start a separate population or survive a crash?',
     steps: [
       'A few fish were isolated in a new pond. Their alleles form a small chance sample of the lake population.',
@@ -430,6 +670,12 @@ export const coaching2025: Record<number, OpenCoaching> = {
     answer: 'Gene flow requires alleles to pass between populations.',
   },
   41: {
+    distractors: {
+      A: 'Look at overcast controls. They still cluster toward home without the Sun.',
+      C: 'Overcast controls retain orientation. A solar compass alone cannot account for that group.',
+      D: 'Birds with magnets still orient in sunshine, so they can compensate for a disrupted magnetic cue.',
+      E: 'Compare magnet treatments in both weather conditions. Disorientation appears only when the Sun is also unavailable.',
+    },
     aim: 'Which pair of circles isolates the effect of losing a magnetic cue?',
     steps: [
       'Compare the sunny groups first. Both cluster toward home even when magnets interfere with magnetic sensing.',
@@ -441,6 +687,12 @@ export const coaching2025: Record<number, OpenCoaching> = {
     answer: 'Magnets under overcast skies.',
   },
   42: {
+    distractors: {
+      B: 'An alarm benefits other animals. The behavior is not a contest between rivals.',
+      C: 'An innate call can also cost the caller. The question gives evidence about costs and benefits rather than development.',
+      D: 'Imprinting requires learning during a sensitive period. No early exposure is described.',
+      E: 'Operant conditioning requires a consequence that changes future behavior. Only the effect of this call is given.',
+    },
     aim: 'Whose chances of survival could the alarm change?',
     steps: [
       'Foragers hear the warning and can take cover. They gain a potential survival benefit.',
@@ -451,6 +703,12 @@ export const coaching2025: Record<number, OpenCoaching> = {
     answer: 'No. The cost to the actor is part of the definition.',
   },
   43: {
+    distractors: {
+      A: 'A small group starting a new island population illustrates founding. Look for the loss of most members of an existing population.',
+      C: 'Pollen brings alleles across a population boundary. This is gene flow.',
+      D: 'Survival depends on phenotype here. A random loss of individuals would indicate a bottleneck.',
+      E: 'A new allele changes the gene pool without requiring a sudden population crash.',
+    },
     aim: 'What happened to the original population before its allele frequencies changed?',
     steps: [
       'The flood sharply reduced the beetle population. The surviving few carried only a sample of the original genetic diversity.',
@@ -461,6 +719,12 @@ export const coaching2025: Record<number, OpenCoaching> = {
     answer: 'No. More descendants can carry the same limited set of alleles.',
   },
   44: {
+    distractors: {
+      B: 'Elevation can create alpine conditions locally. Compare the seasonal rainfall at the two coasts.',
+      C: 'The deciduous forest pattern misses the dry summers of the Mediterranean and Cape regions.',
+      D: 'Tropical forest requires sustained moisture. Both end regions experience seasonal summer drought.',
+      E: 'Savanna is widespread in Africa. The clue is the two extreme coasts, where summer drought favors shrubs.',
+    },
     aim: 'What climate do the far north and the southwestern Cape share?',
     steps: [
       'Both include Mediterranean climates with wet winters and dry summers. Summer drought favors shrubs with small, tough leaves.',
@@ -471,6 +735,12 @@ export const coaching2025: Record<number, OpenCoaching> = {
     answer: 'Summer, because water becomes scarce despite strong sunlight.',
   },
   45: {
+    distractors: {
+      A: 'Amensalism would require harm to one partner. The fern gains support.',
+      B: 'A saprotroph uses dead organic matter. This fern grows on a living support.',
+      D: 'The tree receives no stated benefit, and the fern draws no nutrition from it.',
+      E: 'Attachment alone does not show resource extraction. The tree provides a perch.',
+    },
     aim: 'Answer two questions separately. Where does the fern grow, and who benefits?',
     steps: [
       'The fern uses the tree as a surface. A plant that grows on another plant this way is an epiphyte.',
@@ -481,6 +751,12 @@ export const coaching2025: Record<number, OpenCoaching> = {
     answer: 'That would support mutualism.',
   },
   46: {
+    distractors: {
+      A: 'Type I predicts a sharp increase in risk late in life. The annual survival ratios stay near 0.92.',
+      C: 'Type III predicts especially high juvenile losses. The first interval has about the same survival fraction as the last.',
+      D: 'Annual censuses give discrete counts. The trend in conditional survival still fits a standard curve.',
+      E: 'Compare consecutive counts as ratios. Their nearly constant value is precisely the Type II pattern.',
+    },
     aim: 'Does each survivor face roughly the same chance of dying next year?',
     steps: [
       'Of the original 1,000, 920 survive one year. That is 92%. Of those 920, another 846 survive the next year, also about 92%.',
@@ -491,6 +767,12 @@ export const coaching2025: Record<number, OpenCoaching> = {
     answer: 'About 606, from 659 × 0.92.',
   },
   47: {
+    distractors: {
+      A: 'Some fish have unisexual lineages. Check whether sperm is required to trigger development before classifying a particular example.',
+      C: 'Your objection is reasonable. Occasional parthenogenesis in frogs would not establish a species that reproduces only that way. The key is disputed.',
+      D: 'Some whiptail species have all-female lineages maintained by parthenogenesis.',
+      E: 'Bdelloid rotifers are a standard example of lineages reproducing by parthenogenesis.',
+    },
     aim: 'Which group lacks a clear example of a naturally obligate asexual species?',
     steps: [
       'Some whiptail lizards, fish and rotifers have unisexual lineages. A fruit fly, Drosophila mangabeirai, also shows obligate parthenogenesis.',
@@ -502,6 +784,12 @@ export const coaching2025: Record<number, OpenCoaching> = {
     answer: 'Yes. The question asks whether the group contains any such species.',
   },
   48: {
+    distractors: {
+      A: 'Amensalism means one loses and the other is unaffected. The feeder gains food.',
+      C: 'One benefit is clear. For mutualism you would also need evidence that the lobster benefits.',
+      D: 'An unaffected lobster accounts for only half of the relationship. The other organism gains food.',
+      E: 'Eating leftovers provides no evidence of harm to the lobster.',
+    },
     aim: 'Assign a sign to each partner before naming the relationship.',
     steps: [
       'The small animal gets food from scraps. Give it a plus sign.',
@@ -512,6 +800,12 @@ export const coaching2025: Record<number, OpenCoaching> = {
     answer: 'That would give (+, −), consistent with parasitism in this close association.',
   },
   49: {
+    distractors: {
+      B: 'The label says sac fungi, but corn smut is a basidiomycete. Check both halves of the pair.',
+      C: 'Maitake is a club fungus. Its spores form on basidia rather than inside asci.',
+      D: 'Morels fit the sac clue, but the printed classification assigns them to the wrong group.',
+      E: 'The species and its group match, but a basidium bears spores externally. The question requires spores inside a sac.',
+    },
     aim: 'Can you find a choice where both the fungus and its phylum fit the spore clue?',
     steps: [
       'Sexual spores inside a sac called an ascus point to Ascomycota. Black truffles belong to that phylum.',
@@ -522,6 +816,12 @@ export const coaching2025: Record<number, OpenCoaching> = {
     answer: 'A basidium bearing spores on its outer surface.',
   },
   50: {
+    distractors: {
+      A: 'A blood fluke shares the flatworm phylum with the planarian. It must come before a roundworm.',
+      B: 'The word worm hides two lineages. A fluke is a fellow flatworm, while a nematode belongs to the molting animals.',
+      C: 'Octopus shares the spiralian branch with flatworms. Nematodes split off earlier.',
+      D: 'A nematode is still a fellow protostome. The sea cucumber lies across the deeper deuterostome split.',
+    },
     focus: true,
     aim: 'Which animals share successively older common ancestors with a planarian?',
     steps: [

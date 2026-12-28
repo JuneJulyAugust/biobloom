@@ -2,6 +2,12 @@ import type { OpenCoaching } from './open-coaching'
 
 export const coaching2021: Record<number, OpenCoaching> = {
   1: {
+    distractors: {
+      A: 'A rapid mutation rate tells you little about physical access to the DNA.',
+      B: 'High transcription usually requires exposed DNA, making the coding region relatively accessible.',
+      C: 'Noncoding segments can be transcribed too. Their position within an active gene matters here.',
+      D: 'Acetylation neutralizes positive lysine charges and generally loosens histone–DNA contacts.',
+    },
     aim: 'Find the DNA least accessible to tagging.',
     steps: [
       'A DNA segment must be physically exposed before a protein can reach it.',
@@ -12,16 +18,28 @@ export const coaching2021: Record<number, OpenCoaching> = {
     answer: 'Histone acetylation, which neutralizes lysine charges.',
   },
   2: {
+    distractors: {
+      A: 'Topoisomerase II changes DNA topology. The trace measures separation of paired strands.',
+      B: 'Two subunits fit the active assembly, but hairpin opening points to helicase activity.',
+      C: 'The monomer opens only a short stretch. Compare the number of base pairs at each peak.',
+      E: 'Polymerase extends a strand. The vertical axis measures unwinding, with the dimer showing the larger effect.',
+    },
     aim: 'Read the extent of unwinding in each trace.',
     steps: [
       'Breaking base pairs along a duplex describes helicase activity.',
-      'The two-protein assembly makes much larger excursions than the single protein. This favors a helicase dimer for sustained unwinding.',
+      'The two-protein assembly opens many more base pairs than the single protein. This favors a helicase dimer for sustained unwinding.',
     ],
     trap: 'The horizontal axis is time. A long recording alone tells you little about the amount unwound.',
     check: 'What would a falling trace mean?',
     answer: 'Previously separated bases are pairing again.',
   },
   3: {
+    distractors: {
+      A: 'The hydroxyl oxygen accepts phosphate. Replacing it with ethyl removes that site.',
+      B: 'Closing the ring restricts backbone rotation, making a regular helix harder to maintain.',
+      C: 'The change exposes a thiol. Two such groups can oxidize to a disulfide.',
+      D: 'An ester on the side chain would mask its charge. The drawing appears to modify the backbone carboxyl instead, so this option is ambiguous.',
+    },
     aim: 'Look for an effect with the wrong direction.',
     steps: [
       'An extra carboxyl group can lose a proton, adding negative charge at a given pH.',
@@ -32,6 +50,12 @@ export const coaching2021: Record<number, OpenCoaching> = {
     answer: 'The isoelectric point tends to rise.',
   },
   4: {
+    distractors: {
+      A: 'A dense gel can slow migration, but omitting the blocking protein tends to add background fluorescence.',
+      B: 'III fits. A dense gel can impede migration, but IV directly limits protein reaching the membrane.',
+      C: 'III fits. Skipping blocking generally increases nonspecific binding and background signal.',
+      D: 'IV fits. An unblocked membrane tends to attract extra antibody, increasing background.',
+    },
     aim: 'Distinguish missing signal from excess background.',
     steps: [
       'Without the primary antibody the target loses specific recognition. With insufficient transfer too little target reaches the membrane.',
@@ -42,6 +66,12 @@ export const coaching2021: Record<number, OpenCoaching> = {
     answer: 'No. It can obscure a real signal.',
   },
   5: {
+    distractors: {
+      B: 'Bacteria can translate many eukaryotic proteins on free ribosomes despite lacking a rough endoplasmic reticulum.',
+      C: 'A constant signal gives the same reading with and without the substance.',
+      D: 'Gram staining describes envelope structure. That observation alone cannot establish uptake efficiency.',
+      E: 'A corepressor promotes repression, so the predicted direction of the signal is reversed.',
+    },
     aim: 'Ask whether a dark sensor rules out a toxin.',
     steps: [
       'Making fluorescent protein takes energy. A toxin that impairs energy production can suppress the signal.',
@@ -52,6 +82,12 @@ export const coaching2021: Record<number, OpenCoaching> = {
     answer: 'Light in the absence of toxin.',
   },
   6: {
+    distractors: {
+      B: 'B rises from the reactant level to the black peak, the uncatalyzed forward barrier.',
+      C: 'The reverse reaction starts on the right. C spans the gap to the black peak.',
+      D: 'Starting from products, D reaches the highest red transition state.',
+      E: 'Both curves share endpoints. E measures their difference, which catalysis leaves unchanged.',
+    },
     focus: true,
     aim: 'Compare the heights of both red peaks.',
     steps: [
@@ -63,6 +99,12 @@ export const coaching2021: Record<number, OpenCoaching> = {
     answer: 'At the product energy level.',
   },
   7: {
+    distractors: {
+      A: 'In most somatic cells, incomplete end replication shortens the telomeres as divisions accumulate.',
+      C: 'Germ cells help preserve telomere length across generations. Most somatic cells have much lower activity.',
+      D: 'Protective proteins shield intact chromosome ends from the machinery that recognizes breaks.',
+      E: 'Telomerase copies its built-in RNA template to add DNA repeats.',
+    },
     aim: 'Find the claim that conflicts with continued division.',
     steps: [
       'Repeated replication tends to shorten the ends of linear chromosomes.',
@@ -73,6 +115,12 @@ export const coaching2021: Record<number, OpenCoaching> = {
     answer: 'The germ line.',
   },
   8: {
+    distractors: {
+      A: 'Gene 1 has only two bypasses. The first block should have all four.',
+      B: 'Only G bypasses the loss of gene 3, placing it last.',
+      C: 'Four compounds bypass gene 4, while just one bypasses gene 3. Their positions are reversed.',
+      E: 'Gene 3 must come after gene 1 because fewer products bypass its loss.',
+    },
     focus: true,
     aim: 'Count the plus signs in each row.',
     steps: [
@@ -84,6 +132,12 @@ export const coaching2021: Record<number, OpenCoaching> = {
     answer: 'Row 3, since only G bypasses the block.',
   },
   9: {
+    distractors: {
+      B: 'ATP synthase inhibition builds proton backpressure and slows oxidation of upstream carriers.',
+      C: 'I fits, but blocking complex IV prevents cytochrome c from handing off electrons.',
+      D: 'I fits. III slows electron transfer as the proton gradient builds, favoring reduced carriers.',
+      E: 'Both blocks hinder electron flow toward oxygen, leaving more electrons upstream.',
+    },
     focus: true,
     aim: 'Track electrons entering and leaving cytochrome c.',
     steps: [
@@ -95,6 +149,12 @@ export const coaching2021: Record<number, OpenCoaching> = {
     answer: 'Complex IV.',
   },
   10: {
+    distractors: {
+      A: 'C reaches D, but the missing first step leaves no B to feed the F branch.',
+      B: 'E reaches F, but the missing step prevents B from reaching C and then D.',
+      D: 'Even with B present, the final conversion of C to D remains blocked.',
+      E: 'D covers one requirement. The missing final enzyme still prevents production of F.',
+    },
     aim: 'Check both branch endpoints for every proposal.',
     steps: [
       'Without enzyme 3 the branch to F fails. The route to D still works.',
@@ -105,6 +165,12 @@ export const coaching2021: Record<number, OpenCoaching> = {
     answer: 'No. The other branch still lacks its input.',
   },
   11: {
+    distractors: {
+      A: 'A points to the outer layer. C is the likely starting point for lipid carbon.',
+      B: 'B indicates the starchy endosperm. D fits the destination, but the question starts with oil.',
+      C: 'The large endosperm at B stores mainly starch, whereas the question traces carbon from stored oil.',
+      E: 'C fits the oil reserve. D appears to mark the growing axis more directly than E.',
+    },
     aim: 'Follow stored carbon into a growing seedling.',
     steps: [
       'In a maize grain the scutellum stores oil. Its carbon can enter sugars through the glyoxylate cycle and gluconeogenesis.',
@@ -116,6 +182,12 @@ export const coaching2021: Record<number, OpenCoaching> = {
     answer: 'The seedling cannot yet photosynthesize enough to fuel growth.',
   },
   12: {
+    distractors: {
+      A: 'Returning protons make the stroma more acidic, lowering its pH.',
+      B: 'The lumen loses protons as the gradient dissipates, raising its pH.',
+      C: 'Those directions describe continued proton accumulation in the lumen. The block weakens that input.',
+      E: 'With less proton input to the lumen, return flow raises lumen pH and acidifies the stroma.',
+    },
     aim: 'Follow protons as the light-driven gradient weakens.',
     steps: [
       'Light normally concentrates protons in the thylakoid lumen. Blocking electron flow reduces that input.',
@@ -126,6 +198,12 @@ export const coaching2021: Record<number, OpenCoaching> = {
     answer: 'The lumen, where protons accumulate.',
   },
   13: {
+    distractors: {
+      A: 'The outer whorl lacks B, so change I leaves A active there and sepals persist.',
+      C: 'III works alone. I still leaves the outermost whorl with sepal identity.',
+      D: 'Widespread A activity favors sepals and petals, the structures the breeder wants to exclude.',
+      E: 'Replacing A throughout the mutant gives C alone or B with C in every whorl.',
+    },
     focus: true,
     aim: 'Write the four whorls before changing any gene.',
     steps: [
@@ -137,6 +215,12 @@ export const coaching2021: Record<number, OpenCoaching> = {
     answer: 'A stamen.',
   },
   14: {
+    distractors: {
+      A: 'The red flash breaks the night, which inhibits flowering in the short-day plant in I.',
+      B: 'Both assignments reverse the expected response. Red favors long-day plants, far-red favors short-day plants.',
+      D: 'II fits, but far-red gives the long-day plant little of the night-breaking signal.',
+      E: 'Only the red flash supplies the effective break for a long-day plant. IV uses far-red.',
+    },
     aim: 'Ask which flash interrupts a long night.',
     steps: [
       'Red light at 660 nm raises active phytochrome and mimics a night break. This favors the long-day plant.',
@@ -147,6 +231,12 @@ export const coaching2021: Record<number, OpenCoaching> = {
     answer: 'A subsequent far-red flash.',
   },
   15: {
+    distractors: {
+      B: 'Cytokinins commonly move upward from roots. The deficits below the arrow suggest a downward signal.',
+      C: 'Gibberellin supports elongation, but downward control of vascular regeneration points more directly to auxin.',
+      D: 'Strigolactone suppresses branching. The strongest clues here concern vascular repair and fruit development.',
+      E: 'Ethylene diffuses as a gas. A sharp boundary in downward transport fits auxin better.',
+    },
     aim: 'Read the changes on opposite sides of the block.',
     steps: [
       'Auxin moving down the shoot supports vascular differentiation and fruit development. Both slow when less hormone reaches the lower region.',
@@ -157,6 +247,12 @@ export const coaching2021: Record<number, OpenCoaching> = {
     answer: 'Immediately above the block.',
   },
   16: {
+    distractors: {
+      A: 'The cuticle thickness is unclear. The bundle sheath rings and turgor prediction deserve inclusion.',
+      B: 'The image gives weak support for III. Water moving toward lower potential directly supports IV.',
+      D: 'This drops the monocot clue from stomatal rows while inferring an unusually thick cuticle without clear evidence.',
+      E: 'III adds an unsupported inference. A visible leaf surface alone cannot establish a thick cuticle or arid habitat.',
+    },
     aim: 'Match each image to the claim it supports.',
     steps: [
       'Rows of stomata suggest a monocot. Prominent rings of bundle sheath cells suggest C₄ anatomy.',
@@ -167,6 +263,12 @@ export const coaching2021: Record<number, OpenCoaching> = {
     answer: 'Leaf rolling that reduces exposed area.',
   },
   17: {
+    distractors: {
+      A: 'Cork forms outside the second cambium. The circled tissue lies on its inner side.',
+      B: 'The cambium is the source of new cells at the age minimum. The interval contains its older products.',
+      C: 'Secondary xylem lies inside the first cambium, closer to the stem center.',
+      D: 'Secondary phloem ages outward from the first cambium. Here ages fall toward the second.',
+    },
     aim: 'Locate the second region of young dividing cells.',
     steps: [
       'Moving outward, the first cambium produces vascular tissues. The second is the cork cambium.',
@@ -177,6 +279,12 @@ export const coaching2021: Record<number, OpenCoaching> = {
     answer: 'Those next to the cambium that produced them.',
   },
   18: {
+    distractors: {
+      A: 'Water in conducting xylem is typically under tension, matching III’s negative pressure.',
+      B: 'Phloem’s transported sugars fit IV’s high concentration better than II’s moderate level.',
+      C: 'Parenchyma varies widely. In this comparison, row I’s starch accumulation and photosynthesis make it the better match.',
+      D: 'Mature sclerenchyma cells typically die, leaving no active photosynthesis or turgor as seen in V.',
+    },
     focus: true,
     aim: 'Identify the most distinctive rows first.',
     steps: [
@@ -188,6 +296,12 @@ export const coaching2021: Record<number, OpenCoaching> = {
     answer: 'Phloem in IV.',
   },
   19: {
+    distractors: {
+      B: 'The left shift fits. Fetal hemoglobin also limits sickle polymer formation, which tends to relieve symptoms.',
+      C: 'Reduced symptoms fit, but higher oxygen affinity moves the curve left.',
+      D: 'Fetal hemoglobin both increases oxygen affinity and impedes sickle polymer formation. Both predictions reverse.',
+      E: 'Persistent fetal hemoglobin changes oxygen binding and can reduce sickling despite two mutant copies.',
+    },
     aim: 'Predict oxygen binding and sickling separately.',
     steps: [
       'Fetal hemoglobin holds oxygen more tightly, reaching the same saturation at lower oxygen pressure. Its curve shifts left.',
@@ -198,6 +312,12 @@ export const coaching2021: Record<number, OpenCoaching> = {
     answer: 'It falls as affinity rises.',
   },
   20: {
+    distractors: {
+      A: 'Dorsal fate fits the inhibitor’s effect, but cortical rotation carries it away from sperm entry.',
+      B: 'The entry side is usually ventral. The question asks where the dorsal determinants arrive.',
+      D: 'The location fits. Inhibiting the kinase protects β-catenin, promoting dorsal development.',
+      E: 'Active GSK3 promotes β-catenin destruction. Dorsal development follows its local inhibition.',
+    },
     focus: true,
     aim: 'Follow two successive inhibitory effects.',
     steps: [
@@ -209,6 +329,12 @@ export const coaching2021: Record<number, OpenCoaching> = {
     answer: 'On the side with less inhibitor.',
   },
   21: {
+    distractors: {
+      A: 'Low thyroid activity can explain fatigue. The sodium and glucose clues point together to aldosterone and cortisol.',
+      C: 'The medulla supplies catecholamines. It lacks the aldosterone needed to explain sodium loss.',
+      D: 'Losing antidiuretic hormone causes water loss, which tends to concentrate sodium.',
+      E: 'Loss of pancreatic insulin tends to raise blood glucose, opposite the observation.',
+    },
     aim: 'Find one gland that links salt balance to glucose.',
     steps: [
       'Reduced aldosterone lowers sodium retention and can lower blood volume and pressure.',
@@ -219,6 +345,12 @@ export const coaching2021: Record<number, OpenCoaching> = {
     answer: 'Aldosterone.',
   },
   22: {
+    distractors: {
+      A: 'Filtration delivers 420 mg each minute, exceeding the 375 mg the kidney can reclaim.',
+      B: 'Plasma glucose is only 3 mg/mL. Excreted glucose ends up in a much smaller fluid volume.',
+      C: 'At 1.25 mL/min, even 30 mg/mL would carry only 37.5 mg/min of the 45 remaining.',
+      E: 'The 45 is mg per minute. Dividing by 1.25 mL per minute gives a smaller concentration.',
+    },
     focus: true,
     aim: 'Convert every rate to minutes before dividing.',
     steps: [
@@ -230,6 +362,12 @@ export const coaching2021: Record<number, OpenCoaching> = {
     answer: '18 mg/mL.',
   },
   23: {
+    distractors: {
+      B: 'Excess plasma cells crowd normal red cell precursors out of marrow.',
+      C: 'The cells expanding are abnormal plasma cells. Healthy white cell production can suffer.',
+      D: 'Abnormal plasma cells can release enough monoclonal protein to increase total blood protein.',
+      E: 'Large quantities of one antibody cannot replace the diverse antibodies needed against many infections.',
+    },
     aim: 'Follow a mineral released from damaged bone.',
     steps: [
       'Bone stores large quantities of calcium. Increased breakdown can raise calcium in blood.',
@@ -240,6 +378,12 @@ export const coaching2021: Record<number, OpenCoaching> = {
     answer: 'Anemia can develop.',
   },
   24: {
+    distractors: {
+      A: 'The snake has two atria and one incompletely divided ventricle. Rib expansion draws air in.',
+      B: 'Birds have separate ventricles and use expanding air sacs to draw air in.',
+      C: 'Crocodilians have a fully divided heart and can expand the body cavity to draw in air.',
+      E: 'A panda has four chambers. Diaphragm contraction lowers pressure and draws air in.',
+    },
     aim: 'Check the heart and ventilation claims independently.',
     steps: [
       'A toad pushes air into the lungs by raising pressure in its mouth.',
@@ -250,6 +394,12 @@ export const coaching2021: Record<number, OpenCoaching> = {
     answer: 'One.',
   },
   25: {
+    distractors: {
+      A: 'With negative z, a negative potential requires a positive logarithm, so outside concentration is higher.',
+      B: 'Zero net chloride flux occurs at −40 mV. Reversing the sign changes the driving force.',
+      C: 'Direction depends on resting voltage relative to −40 mV. The stem gives no resting voltage.',
+      E: 'Chloride channels drive voltage toward −40 mV. This can depolarize a cell resting below that level.',
+    },
     focus: true,
     aim: 'Keep the negative sign of chloride in the equation.',
     steps: [
@@ -261,6 +411,12 @@ export const coaching2021: Record<number, OpenCoaching> = {
     answer: '−40 mV.',
   },
   26: {
+    distractors: {
+      A: 'Rapid early filling can cause the low-pitched third heart sound during diastole.',
+      B: 'Fluid accumulation interferes with lung function and can produce both symptoms.',
+      C: 'Echocardiography shows chamber structure and pumping function, both relevant in an initial assessment.',
+      D: 'Fluid overload and vascular pressure can differ across patients, so the distinction is reasonable.',
+    },
     aim: 'Separate signs of congestion from a claim about prevention.',
     steps: [
       'Elevated filling pressures can promote fluid accumulation in the lungs. Pulmonary crackles and breathlessness fit that mechanism.',
@@ -271,6 +427,12 @@ export const coaching2021: Record<number, OpenCoaching> = {
     answer: 'Echocardiography.',
   },
   27: {
+    distractors: {
+      A: 'B begins dropping in the stomach, where pepsin acts on protein. Most lipid digestion comes later.',
+      C: 'A falls before the stomach, matching salivary amylase. Protein digestion fits the later drop at B.',
+      D: 'Carbohydrate digestion begins in the mouth, so placing it last misses the earliest decline.',
+      E: 'The sequence reverses the two extremes. Starch digestion begins early and most fat digestion occurs later.',
+    },
     aim: 'Locate the first major decline in each curve.',
     steps: [
       'Salivary amylase starts carbohydrate digestion in the mouth. Pepsin begins substantial protein digestion in the stomach.',
@@ -281,6 +443,12 @@ export const coaching2021: Record<number, OpenCoaching> = {
     answer: 'B, the protein curve.',
   },
   28: {
+    distractors: {
+      A: 'Dendritic cells carry antigens to lymph nodes, where they can activate antigen-specific T cells.',
+      B: 'Natural killer cells can induce apoptosis before the antigen-specific response has expanded.',
+      C: 'Activated B cells give rise to antibody-secreting plasma cells and can switch from IgM to IgG.',
+      E: 'Type I interferons alert neighboring cells and induce antiviral defenses.',
+    },
     aim: 'Find the incorrect pairing of T cell and display molecule.',
     steps: [
       'Infected cells typically display internal viral peptides on MHC I. Cytotoxic CD8 T cells recognize them and kill the cell.',
@@ -291,6 +459,12 @@ export const coaching2021: Record<number, OpenCoaching> = {
     answer: 'A natural killer cell.',
   },
   29: {
+    distractors: {
+      A: 'A wider gap increases the distance acetylcholine must diffuse, which would delay transmission.',
+      B: 'Slower breakdown prolongs acetylcholine action. A lower peak does not follow for a single twitch.',
+      C: 'Tubule width alone gives no evidence that excitation reaches calcium stores later.',
+      D: 'Without calcium on troponin, tropomyosin keeps binding sites covered and peak tension falls.',
+    },
     aim: 'Ask what lets a muscle fiber relax.',
     steps: [
       'Calcium binding to troponin permits contraction. Pumps then return calcium to the sarcoplasmic reticulum.',
@@ -301,6 +475,12 @@ export const coaching2021: Record<number, OpenCoaching> = {
     answer: 'Cytosolic calcium rises before force.',
   },
   30: {
+    distractors: {
+      A: 'A long effort arm increases torque. A short load arm moves the load a smaller distance per rotation.',
+      B: 'Third-class levers have the shorter effort arm, so they sacrifice lifting force for speed.',
+      C: 'During a kick the quadriceps pulls between the knee pivot and the load at the foot.',
+      D: 'In elbow extension the pivot lies between the triceps pull and the hand, giving first class.',
+    },
     aim: 'Put the pivot, effort and load in order.',
     steps: [
       'The elbow is the pivot. The biceps pulls on the forearm close to the elbow, while resistance acts at the hand.',
@@ -311,6 +491,12 @@ export const coaching2021: Record<number, OpenCoaching> = {
     answer: 'The load.',
   },
   31: {
+    distractors: {
+      A: 'Monogamy can increase relatedness among nestmates, allowing a helper to benefit full siblings.',
+      B: 'A survival gain for related chicks would supply the indirect benefit required by kin selection.',
+      C: 'Recognizing kin by their calls would allow helpers to direct aid toward relatives.',
+      E: 'Lifelong nonbreeders gain no offspring of their own, making indirect benefits worth investigating.',
+    },
     aim: 'Find a benefit that bypasses kin selection.',
     steps: [
       'Helping relatives raise more chicks can pass on alleles the helper shares with them.',
@@ -321,6 +507,12 @@ export const coaching2021: Record<number, OpenCoaching> = {
     answer: 'Helpers preferentially raising close relatives’ chicks.',
   },
   32: {
+    distractors: {
+      A: 'Habituation requires a weakening response to repeated stimulation. The fish become more coordinated after feeding begins.',
+      C: 'There is no evidence that reward depended on the fish first performing a particular behavior.',
+      D: 'Behavior can be flexible, but the clearest feature here is coordination across multiple fish.',
+      E: 'The fish direct their movement toward the food itself, with no substitute target evident.',
+    },
     aim: 'Compare the direction of the arrows before and after feeding.',
     steps: [
       'Initially the fish scatter or circle. After food appears, they align toward a food location.',
@@ -331,6 +523,12 @@ export const coaching2021: Record<number, OpenCoaching> = {
     answer: 'A weaker response after repeated harmless stimulation.',
   },
   33: {
+    distractors: {
+      A: 'Leaving is sensible on average. In the slow case, 1,000/330 falls below 100/30.',
+      C: 'The slow case occurs only 20% of the time. The question asks for overall return.',
+      D: 'Weighting the two search times gives 94 minutes, so the expected rate exceeds 3.33.',
+      E: 'Even after including the 80-minute search, 1,000/260 gives 3.85 calories per minute.',
+    },
     focus: true,
     aim: 'Compare calories per minute including time spent searching.',
     steps: [
@@ -342,6 +540,12 @@ export const coaching2021: Record<number, OpenCoaching> = {
     answer: '120 minutes, making 300 minutes total.',
   },
   34: {
+    distractors: {
+      A: 'A dominant activator rescues three quarters of ww offspring, leaving only 100 nonresponders.',
+      C: 'A single Mendelian switch predicts 400 nonresponders. The observed 300 suggest rescue of one quarter of ww.',
+      D: 'A dominant inhibitor from the DD mother would also affect every F1, yet all respond.',
+      E: 'Of 400 expected ww offspring, 300 lack a response. That requires 75% expression of the recessive phenotype.',
+    },
     focus: true,
     aim: 'Explain why only 3 of 16 offspring lack the response.',
     steps: [
@@ -353,6 +557,12 @@ export const coaching2021: Record<number, OpenCoaching> = {
     answer: '100 of 1,600.',
   },
   35: {
+    distractors: {
+      A: 'One match would require odds near one in six million. The six probabilities multiply to one in 62,500.',
+      B: 'G and C each have probability 0.4. Treating all six letters as rare undercounts matches.',
+      D: 'Four of the six positions require rare A or T. Equal base frequencies would overestimate hits.',
+      E: 'Eighty percent is the combined GC frequency. Each specified G or C contributes only 0.4.',
+    },
     focus: true,
     aim: 'Compute the probability of the entire six-base pattern.',
     steps: [
@@ -364,6 +574,12 @@ export const coaching2021: Record<number, OpenCoaching> = {
     answer: '0.1.',
   },
   36: {
+    distractors: {
+      A: 'A straight line misses the slowing as most remaining FISH2 copies become hidden in heterozygotes.',
+      C: 'A long early lag fits a recessive advantage better. FISH1 already helps heterozygotes.',
+      D: 'Late acceleration is unlikely because selection sees fewer and fewer FISH2 homozygotes.',
+      E: 'The prolonged low-frequency phase overlooks the immediate advantage expressed by heterozygotes.',
+    },
     focus: true,
     aim: 'Ask when selection can see the new allele.',
     steps: [
@@ -375,6 +591,12 @@ export const coaching2021: Record<number, OpenCoaching> = {
     answer: 'An advantage expressed only in homozygotes.',
   },
   37: {
+    distractors: {
+      A: 'All three functions are intact here. That pattern alone gives no evidence for a local interruption.',
+      B: 'This loses a function outside the gene identified in the question.',
+      D: 'Loss of all three functions would require more than a change confined to one gene.',
+      E: 'This leaves the named function intact while losing both neighboring functions.',
+    },
     aim: 'Distinguish inheritance of DNA from expression of each gene.',
     steps: [
       'A DNA segment can remain present even when one of its genes has lost function.',
@@ -385,6 +607,12 @@ export const coaching2021: Record<number, OpenCoaching> = {
     answer: 'No. Gene function and physical presence are separate questions.',
   },
   38: {
+    distractors: {
+      A: 'Preferential removal of long-tusked elephants can shift the mean toward shorter tusks.',
+      B: 'Small clutches yield few offspring and very large ones strain parental care, favoring intermediate sizes.',
+      D: 'Predators learn common warning patterns, so protection can depend on how frequent a color is.',
+      E: 'Under the proposed benefit, carriers gain protection while avoiding the disorder of two affected copies.',
+    },
     aim: 'Find the event mislabeled as disruptive selection.',
     steps: [
       'Disruptive selection favors both extremes over intermediates of a trait.',
@@ -395,6 +623,12 @@ export const coaching2021: Record<number, OpenCoaching> = {
     answer: 'Both light and dark mice surviving better than intermediate mice.',
   },
   39: {
+    distractors: {
+      A: 'B lies between A and C here, making AD much larger than the stated 11.',
+      B: 'Placing C between A and B makes AB exceed BC’s 17, contradicting AB = 5.',
+      C: 'With C between B and A, AB would exceed 17, far beyond the given 5.',
+      E: 'A lies five units beyond B here, leaving only one unit between A and D.',
+    },
     focus: true,
     aim: 'Place the outermost pair on a number line.',
     steps: [
@@ -406,6 +640,12 @@ export const coaching2021: Record<number, OpenCoaching> = {
     answer: 'About 12 map units.',
   },
   40: {
+    distractors: {
+      B: 'Epigenetic marks can affect gene expression in descendants without adding another DNA copy.',
+      C: 'Somatic marks affect expression in body cells and ordinarily cannot reach offspring.',
+      D: 'Shortening removes terminal DNA in body cells. Neither duplication nor germline transmission follows.',
+      E: 'A somatic rearrangement stays in the affected cell lineage, even if DNA copy number changes.',
+    },
     aim: 'Require both extra DNA and inheritance.',
     steps: [
       'Misaligned homologs can exchange unequal segments during crossing over. One resulting chromosome carries a duplication.',
@@ -416,6 +656,12 @@ export const coaching2021: Record<number, OpenCoaching> = {
     answer: 'It loses the corresponding segment.',
   },
   41: {
+    distractors: {
+      A: 'A healthy woman can still carry one disease allele and pass it to a son.',
+      B: 'The affected brother identifies their mother as a carrier under the usual model. No extra half is needed.',
+      D: 'One quarter is the risk if the woman definitely carries the allele. Her carrier probability is ½.',
+      E: 'One half describes her chance of carrying the allele. A child must also be male and inherit it.',
+    },
     aim: 'Include the chance that the mother carries the allele.',
     steps: [
       'Her affected brother implies their mother is a carrier under the usual assumptions. The woman’s carrier chance is ½.',
@@ -426,6 +672,12 @@ export const coaching2021: Record<number, OpenCoaching> = {
     answer: 'The risk becomes ¼.',
   },
   42: {
+    distractors: {
+      B: 'An affected daughter would ordinarily need an affected father for X-linked recessive Duchenne muscular dystrophy.',
+      C: 'Tay-Sachs fits, but the unaffected father of an affected daughter argues against Duchenne muscular dystrophy.',
+      D: 'Achondroplasia usually shows dominant inheritance. Repeated affected children of unaffected parents favor recessive inheritance.',
+      E: 'II conflicts with the unaffected father. III requires repeated exceptions to ordinary dominant transmission.',
+    },
     aim: 'Use the daughter and her father to test inheritance.',
     steps: [
       'Unaffected parents repeatedly have affected children, suggesting recessive inheritance. An affected daughter with an unaffected father argues against ordinary X-linked recessive transmission.',
@@ -436,6 +688,12 @@ export const coaching2021: Record<number, OpenCoaching> = {
     answer: 'Her father.',
   },
   43: {
+    distractors: {
+      A: 'Black is 1 − √0.49 = 0.30. Gray accounts for just 0.70 − 0.50 = 0.20.',
+      B: 'Gray cannot be most frequent. Brown alone accounts for 0.50 of the combined 0.70 nonblack alleles.',
+      D: 'Gray is least common, but the 25% brown homozygotes imply 50% brown alleles, exceeding black.',
+      E: 'Brown mice require two brown copies, so the allele is more common than the visible phenotype.',
+    },
     focus: true,
     aim: 'Recover hidden alleles from nested phenotype groups.',
     steps: [
@@ -447,6 +705,12 @@ export const coaching2021: Record<number, OpenCoaching> = {
     answer: '0.20² = 4%.',
   },
   44: {
+    distractors: {
+      B: 'The temperature is above the usual mesophile range, even though growth in air fits.',
+      C: 'Cryophiles favor cold conditions. The observation instead points to heat tolerance.',
+      D: 'Growth in air gives no positive evidence for anaerobic metabolism, though oxygen tolerance alone cannot exclude it.',
+      E: 'The high temperature favors a heat-tolerant organism, and air exposure gives no evidence of oxygen exclusion.',
+    },
     aim: 'Separate temperature tolerance from oxygen use.',
     steps: [
       'Growth at 55 °C favors the thermophile description among the choices.',
@@ -457,6 +721,12 @@ export const coaching2021: Record<number, OpenCoaching> = {
     answer: 'Yes. It can grow with or without oxygen.',
   },
   45: {
+    distractors: {
+      A: 'Cloudier water fits. Decomposition can consume oxygen even as primary production rises.',
+      C: 'Production may rise, but dominance by a few algae can reduce biodiversity.',
+      D: 'II and III fit. Respiration and decay can offset the oxygen produced in daylight.',
+      E: 'Decomposition can deplete oxygen and exclude sensitive species. Neither I nor IV is assured.',
+    },
     aim: 'Follow the nutrient pulse through time.',
     steps: [
       'Extra nutrients can increase algal production. Suspended algae also make the water cloudier, raising turbidity.',
@@ -467,6 +737,12 @@ export const coaching2021: Record<number, OpenCoaching> = {
     answer: 'Respiration.',
   },
   46: {
+    distractors: {
+      A: 'Adding figs helps, but reducing the most abundant species also makes the distribution more even.',
+      B: 'Removing four poplars leaves just two, further concentrating the shares in dominant species.',
+      D: 'I helps. Removing poplars makes a less common species scarcer, whereas adding figs improves balance.',
+      E: 'II helps. III makes poplars scarce and omits the gain from reducing pine dominance.',
+    },
     focus: true,
     aim: 'Compare the evenness of the five species.',
     steps: [
@@ -478,6 +754,12 @@ export const coaching2021: Record<number, OpenCoaching> = {
     answer: 'When each accounts for one fifth of all trees.',
   },
   47: {
+    distractors: {
+      A: 'One large early reproductive effort can help colonize newly available ground.',
+      B: 'Rapid reproduction can spread a pioneer before stronger competitors become established.',
+      D: 'Bare volcanic deposits offer few nutrients, favoring species that can grow with little available.',
+      E: 'Weather and disturbance can dominate mortality while the colonizing population is still sparse.',
+    },
     aim: 'Find the least typical trait of an early colonizer.',
     steps: [
       'Bare volcanic ground favors rapid establishment, many offspring and tolerance of poor soil.',
@@ -488,6 +770,12 @@ export const coaching2021: Record<number, OpenCoaching> = {
     answer: 'Type III.',
   },
   48: {
+    distractors: {
+      A: 'Seasonal cold may favor compactness, but ordinary forest elevations give little reason for increased oxygen affinity.',
+      B: 'Hot, dry summers offer little explanation for conserving heat and loading oxygen at low pressure.',
+      C: 'A warm lowland forest offers little advantage to conserving body heat with short limbs.',
+      E: 'Water can be oxygen-poor, but a freshwater lake alone does not imply both cold and low oxygen.',
+    },
     aim: 'Find one habitat that explains both heat and oxygen demands.',
     steps: [
       'A compact body with short limbs exposes less surface per unit volume, limiting heat loss in the cold.',
@@ -498,6 +786,12 @@ export const coaching2021: Record<number, OpenCoaching> = {
     answer: 'Oxygen may be harder to release to tissues.',
   },
   49: {
+    distractors: {
+      A: 'Omitting II would make C another exception alongside B, requiring an additional change.',
+      C: 'Adding III would extend a D-specific trait to C, while omitting the otherwise widespread II.',
+      D: 'Omitting I adds a second exception alongside E. Trait III can remain confined to D.',
+      E: 'III occurs only in D among the known species. Giving it to C requires another change.',
+    },
     focus: true,
     aim: 'Minimize changes on the branches for each trait.',
     steps: [
@@ -509,6 +803,12 @@ export const coaching2021: Record<number, OpenCoaching> = {
     answer: 'D.',
   },
   50: {
+    distractors: {
+      B: 'The coiled shell and tentacles identify a nautilus, a cephalopod mollusk in the protostomes.',
+      C: 'Eight jointed legs identify a spider. Arthropods belong to the protostomes.',
+      D: 'The bell and trailing tentacles identify a jellyfish. Cnidarians fall outside the two bilaterian groups.',
+      E: 'The fan-shaped shell belongs to a scallop, a bivalve mollusk within the protostomes.',
+    },
     aim: 'Classify the specimen before using development.',
     steps: [
       'The spiny sea urchin is an echinoderm. Echinoderms and chordates belong to the deuterostomes.',
