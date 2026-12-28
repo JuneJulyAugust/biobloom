@@ -28,7 +28,7 @@
 .openSummary p { font-size: 14px; color: #d9e7df; margin-top: 4px; }
 .openSummary .mockScore strong { font-size: 30px; }
 .openProgress { justify-content: space-between; padding: 1px 4px; }
-.openProgress :is(span, a) { font-size: 14px; }
+.openProgress :is(span, a, .prepTextButton) { font-size: 14px; }
 .openProgress span { color: var(--muted); }
 .openProgress strong + span { margin-left: 12px; }
 .openProgress progress { display: block; width: 100%; height: 7px; accent-color: var(--accent); margin-top: 4px; }
@@ -66,6 +66,14 @@
 .openAnswers { font-size: 14px; color: var(--muted); }
 .openAnswers strong { color: var(--pine); font-size: 17px; padding-left: 3px; }
 .openTrap { background: var(--amber-soft); color: #5c3b1c; border-left: 3px solid var(--amber-border); padding: 9px 13px; }
+.openSolution { font-size: 16px; line-height: 1.5; }
+.openSolution .markdownContent, .openSolution .markdownContent p { font: inherit; }
+.openSolution strong { color: var(--pine); }
+.openTrap p + p { margin-top: 8px; }
+.openColumns:has(.originalRetry) .openStem .prepChoicesReadOnly { display: none; }
+.openMethod .originalLesson { padding-top: 12px; border-top: 1px solid var(--border); }
+.openMethod .originalTransfer h4 { font-size: 16px; }
+.openMethod .originalTransfer p { font-size: 15px; }
 .openCheck, .openTrap { font-size: 15px; }
 .openCheck strong { color: var(--accent); }
 .openCheck p + p { color: var(--muted); margin-top: 3px; }

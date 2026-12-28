@@ -2,6 +2,8 @@ import { act, fireEvent, render, screen, within } from '@testing-library/react'
 import userEvent from '@testing-library/user-event'
 import { afterEach, describe, expect, it, vi } from 'vitest'
 
+// Compile the large lazy-loaded exam bank before starting the DOM query timeout.
+import '@/components/open-mock-workspace'
 import { StudentStudyWorkspace } from '@/components/student-study-workspace'
 import { ch05AuthoredQuestions } from '@/lib/study/generated-question-fixtures'
 import { parseMockAttempts, updateMockAttempt } from '@/lib/study/mock-attempt-storage'
@@ -170,7 +172,7 @@ describe('USABO Open mocks', () => {
     render(<StudentStudyWorkspace chapters={chapters} initialStudyArea="mock" studentId="student-demo" />)
 
     // The January 8 appointment precedes the January 13 paper.
-    const suggestion = screen.getByRole('region', { name: '2021 USABO Open' })
+    const suggestion = await screen.findByRole('region', { name: '2021 USABO Open' })
     expect(within(suggestion).getByText('Suggested next paper')).toBeInTheDocument()
     await user.click(within(suggestion).getByRole('button', { name: 'Open paper' }))
     expect(screen.getByRole('heading', { name: 'Keyboard' })).toBeInTheDocument()
@@ -204,18 +206,47 @@ describe('USABO Open mocks', () => {
     expect(screen.getByRole('heading', { name: 'Question 1' })).toBeInTheDocument()
   })
 
-  it('keeps original mocks available when the chapter bank is empty', () => {
+  it('keeps original mocks available when the chapter bank is empty', async () => {
     render(<StudentStudyWorkspace
       chapters={[{ ...mockChapters[0], officialQuestions: [] }]}
       initialStudyArea="mock"
       studentId="student-demo"
     />)
 
-    expect(screen.getByRole('heading', { name: 'Mock exam plan' })).toBeInTheDocument()
+    expect(await screen.findByRole('heading', { name: 'Mock exam plan' })).toBeInTheDocument()
     expect(screen.getByRole('button', { name: 'Open paper for BioBloom original A' })).toBeEnabled()
     expect(screen.getByRole('button', { name: 'Open paper for BioBloom original B' })).toBeEnabled()
     expect(screen.getByText('4 Sunday mocks')).toBeVisible()
     expect(screen.getAllByRole('button', { name: /Open paper for BioBloom original/ })).toHaveLength(3)
+  })
+
+  it('cycles through exception misses and unflagged misses without modifying saved answers', async () => {
+    const user = userEvent.setup()
+    const questions = Array.from({ length: 49 }, (_, index): MockQuestion => ({
+      id: `2026-Q${String(index + 1).padStart(2, '0')}`,
+      number: index + 1,
+      format: 'single',
+      choices: ['a', 'b'].map(id => ({ id, label: id.toUpperCase(), text: id, markdown: id })),
+      correctChoiceIds: ['a'],
+      promptMarkdown: index === 0 ? 'Identify the receptor.' : `Which statement in group ${index} is FALSE?`,
+      hints: [],
+      explanation: 'Worked example',
+    }))
+    const answers = { '2026-Q01': ['b'], '2026-Q02': ['b'], '2026-Q03': ['b'], '2026-Q04': ['a'] }
+    const attempt = { startedAt: 1, submittedAt: 2, currentQuestionId: '2026-Q01', answers, flagged: ['2026-Q02', '2026-Q03'] }
+    const store = JSON.stringify({ 2026: attempt })
+    vi.stubGlobal('localStorage', { getItem: (key: string) => key.includes('openMocks') ? store : null, setItem: vi.fn() })
+    render(<StudentStudyWorkspace chapters={mockChapters} initialStudyArea="mock" initialMockId="2026"
+      mockOnlyPapers={[{ year: 2026, questions }]} studentId="review-navigation" />)
+    const exceptions = await screen.findByRole('button', { name: 'Exception questions · 2 of 3 missed' })
+    expect(screen.getByText('Identify the receptor.')).toBeVisible()
+    await user.click(exceptions)
+    expect(screen.getByText('Which statement in group 1 is FALSE?')).toBeVisible()
+    await user.click(exceptions)
+    expect(screen.getByText('Which statement in group 2 is FALSE?')).toBeVisible()
+    await user.click(screen.getByRole('button', { name: 'Unflagged misses · 1' }))
+    expect(screen.getByText('Identify the receptor.')).toBeVisible()
+    expect(localStorage.setItem).not.toHaveBeenCalled()
   })
 
   it('runs the 49-question 2026 import without chapter membership and shows help after submission', async () => {
@@ -238,7 +269,7 @@ describe('USABO Open mocks', () => {
       studentId="mock-import-test"
     />)
 
-    expect(screen.getByText(/Question 50 missing/)).toBeInTheDocument()
+    expect(await screen.findByText(/Question 50 missing/)).toBeInTheDocument()
     await user.click(screen.getByRole('button', { name: 'Start 50-minute mock' }))
     expect(screen.getByText('A mock-only prompt')).toBeVisible()
     expect(screen.queryByText('A mock-only hint')).not.toBeInTheDocument()
@@ -266,7 +297,7 @@ it('keeps an explicit all-false answer distinct from a blank through submission 
   bank[0] = question('2019-Q01', { choices, correctChoiceIds: [], promptMarkdown: 'Each correct response is valued at 0.25 points.' })
   render(<StudentStudyWorkspace chapters={[{ ...mockChapters[0], officialQuestions: bank }]}
     studentId="mock-score-regression" initialStudyArea="mock" initialMockId="2019" />)
-  await user.click(screen.getByRole('button', { name: 'Start 50-minute mock' }))
+  await user.click(await screen.findByRole('button', { name: 'Start 50-minute mock' }))
   await user.click(screen.getByRole('button', { name: 'Flag question' }))
   await user.click(screen.getByRole('button', { name: 'Flag question' }))
   expect(screen.getByRole('button', { name: 'Flag question' })).toHaveAttribute('aria-pressed', 'false')
@@ -324,7 +355,7 @@ it('shows a retryable storage error without starting an attempt until it can be 
   const bank = Array.from({ length: 50 }, (_, index) => question('2022-Q' + String(index + 1).padStart(2, '0')))
   render(<StudentStudyWorkspace chapters={[{ ...mockChapters[0], officialQuestions: bank }]}
     studentId="mock-storage-regression" initialStudyArea="mock" initialMockId="2022" />)
-  await user.click(screen.getByRole('button', { name: 'Start 50-minute mock' }))
+  await user.click(await screen.findByRole('button', { name: 'Start 50-minute mock' }))
   expect(setItem).toHaveBeenCalledTimes(1)
   expect(screen.getByRole('alert')).toHaveTextContent('The browser could not save this change.')
   expect(screen.queryByRole('timer')).toBeNull()
@@ -357,15 +388,16 @@ describe('SpringLight mock workspace', () => {
     act(() => fireEvent(window, new Event('focus')))
     expect(screen.getByText('1.05')).toBeVisible()
     expect(screen.getByText('/ 150 points')).toBeVisible()
-    expect(screen.queryByText('Answer key')).toBeNull()
+    expect(screen.getByText('Answer key')).toBeVisible()
     expect(screen.getByText('Concept review · Animal physiology')).toBeVisible()
     await user.click(screen.getByRole('button', { name: 'Question 9, missed' }))
     expect(screen.getByText('1.05 / 1.5 points')).toBeVisible()
     expect(screen.getByRole('list', { name: 'Exam choices' })).toHaveTextContent('Production of autoantibodies')
     await user.click(screen.getByRole('button', { name: 'It falls' }))
     expect(screen.getByText('Incorrect.')).toBeVisible()
-    expect(screen.queryByText('Answer key')).toBeNull()
+    expect(screen.getByText('Answer key')).toBeVisible()
     await user.click(screen.getByRole('button', { name: 'It rises' }))
+    await user.click(screen.getByRole('button', { name: 'Retry without the solution' }))
     const choices = screen.getAllByRole('checkbox')
     await user.click(choices[3]!)
     await user.click(choices[1]!)
@@ -387,7 +419,7 @@ describe('SpringLight mock workspace', () => {
       setItem: (key: string, value: string) => saved.set(key, value),
     })
     render(<StudentStudyWorkspace chapters={mockChapters} studentId="original" initialStudyArea="mock" initialMockId="2017" />)
-    expect(screen.getByRole('heading', { name: 'Mock exam plan' })).toBeVisible()
+    expect(await screen.findByRole('heading', { name: 'Mock exam plan' })).toBeVisible()
     expect(screen.queryByText(/201[4-7] USABO/)).toBeNull()
     await user.click(screen.getByRole('button', { name: 'Open paper for BioBloom original B' }))
     await user.click(screen.getByRole('button', { name: 'Start 50-minute mock' }))
@@ -419,14 +451,15 @@ describe('SpringLight mock workspace', () => {
     const read = () => parseMockAttempts(saved.get('biobloom.openMocks.v1.original-review')!)['original-a']!
     const click = (name: string) => user.click(screen.getByRole('button', { name }))
     const { unmount } = mount()
-    await click('Start 50-minute mock')
+    await user.click(await screen.findByRole('button', { name: 'Start 50-minute mock' }))
     await user.click(screen.getByRole('radio', { name: /A disulfide bridge/ }))
     expect(screen.queryByText('Transfer question')).toBeNull()
     await click('Finish exam')
     await click('Submit exam')
     const timed = read()
     expect(screen.getByText('Concept review · Cell biology')).toBeVisible()
-    expect(screen.queryByText(/Worked solution/)).toBeNull()
+    expect(screen.getByText('Worked solution')).toBeVisible()
+    expect(screen.getByText('You chose A')).toBeVisible()
     await click('Neutral Gln')
     expect(screen.getByText(/Incorrect\./)).toBeVisible()
     expect(screen.getByText(/Glutamine has a neutral side chain/)).toBeVisible()
@@ -436,26 +469,27 @@ describe('SpringLight mock workspace', () => {
     expect(screen.getByRole('button', { name: 'Neutral Gln' })).toBeDisabled()
     await click('Ionized Asp')
     expect(screen.getByText('Correct on the second try.')).toBeVisible()
+    await click('Retry without the solution')
     expect(screen.queryByText(/Worked solution/)).toBeNull()
     await user.click(screen.getByRole('radio', { name: /A new peptide bond/ }))
     await click('Check my answer')
     expect(screen.getByText(/Incorrect on retry/)).toHaveFocus()
     expect(screen.getByText(/50 left to review/)).toBeVisible()
-    expect(screen.getByText(/A disulfide requires two sulfur-bearing thiols/)).toBeVisible()
+    expect(screen.getByText(/Neither aspartate nor lysine supplies a thiol/)).toBeVisible()
     await click('Retry without the solution')
     expect(screen.getByText('Retry the original question')).toHaveFocus()
     expect(screen.queryByText(/Worked solution/)).toBeNull()
     await user.click(screen.getByRole('radio', { name: /An ionic attraction/ }))
     await click('Check my answer')
     expect(screen.getByText(/Correct on retry/)).toBeVisible()
-    expect(screen.getByText(/Worked solution · B/)).toBeVisible()
+    expect(screen.getByText('Worked solution')).toBeVisible()
     expect(screen.getByText(/49 left to review/)).toBeVisible()
     const { review, ...unchanged } = read()
     expect(unchanged).toEqual(timed)
     expect(review).toEqual({ 'original-a-Q01': { transfer: [1, 0], retries: ['c', 'b'] } })
     await click('Next to review')
     expect(screen.getByRole('heading', { name: 'Question 2' })).toBeVisible()
-    expect(screen.queryByText(/Worked solution/)).toBeNull()
+    expect(screen.getByText('Worked solution')).toBeVisible()
     await click('Review')
     await click('Mock review')
     expect(await screen.findByText('49 left to review')).toBeVisible()
@@ -492,8 +526,10 @@ describe('SpringLight mock workspace', () => {
     expect(screen.getByText('0.6')).toBeVisible()
     await user.click(screen.getByRole('button', { name: 'Question 121, missed' }))
     expect(screen.getByText('0.6 / 1 point')).toBeVisible()
-    expect(screen.queryByText('F · T · F · F')).toBeNull()
+    expect(screen.getByText('F · T · F · F')).toBeVisible()
+    expect(screen.getByText('B · You marked false')).toBeVisible()
     await user.click(screen.getByRole('button', { name: 'Calcium' }))
+    await user.click(screen.getByRole('button', { name: 'Retry without the solution' }))
     await user.click(screen.getByRole('button', { name: 'Record all false' }))
     await user.click(screen.getByRole('button', { name: 'Check my answer' }))
     expect(screen.getByText(/Your retry differs from the key/)).toBeVisible()

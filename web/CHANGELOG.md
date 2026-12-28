@@ -1,5 +1,21 @@
 # Changelog
 
+## v1.9.0 - 2026-12-27
+
+### Added
+
+- Open and semifinal reviews explain the selected distractor, omitted choices and individual true/false errors. BioBloom originals start with a question that points to the deciding evidence.
+- Revisit a completed review in order. Use Got it and Ask in class across all three exam types.
+
+### Changed
+
+- Semifinals and originals now show the question, response and solution together. Transfer practice and retries are optional. Long semifinal queues use separate 30-minute rounds.
+- Clarified the reasoning and key caveats on completed Open papers. Review updates preserve timed answers, scores and existing progress.
+
+### Fixed
+
+- Removed stray section headings from several Open answer choices.
+
 ## v1.8.0 - 2026-12-26
 
 ### Added

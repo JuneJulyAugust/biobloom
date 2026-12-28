@@ -60,7 +60,7 @@ export function isMockAttempt(value: unknown): value is MockAttempt {
     (attempt.review === undefined || (attempt.review && typeof attempt.review === 'object' && !Array.isArray(attempt.review) &&
       Object.entries(attempt.review).every(([id, record]) => record && Array.isArray(record.transfer) &&
         (record.selfReviewed === undefined || (id.startsWith('semi-') && record.selfReviewed === true)) &&
-        (record.reflection === undefined || (/^\d{4}-/.test(id) && (record.reflection === 'got-it' || record.reflection === 'ask'))) &&
+        (record.reflection === undefined || record.reflection === 'got-it' || record.reflection === 'ask') &&
         record.transfer.every(index => index === 0 || index === 1) &&
         Array.isArray(record.retries) && record.retries.every(answer =>
           typeof answer === 'string' && (id.startsWith('semi-') ? /^a?b?c?d?e?$/ : /^[a-e]$/).test(answer))))) &&

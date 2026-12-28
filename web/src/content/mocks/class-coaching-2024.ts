@@ -2,6 +2,12 @@ import type { OpenCoaching } from './open-coaching'
 
 export const classCoaching2024: Record<number, OpenCoaching> = {
   1: {
+    distractors: {
+      A: 'At five residues you have reached AAT. TAC and GAG still encode amino acids before TAA.',
+      B: 'GAG immediately before TAA adds glutamate as residue seven.',
+      D: 'TAA corresponds to UAA in the message. A release factor recognizes UAA and ends translation before an eighth residue is added.',
+      E: 'The first ATG begins at base 15. Skip the 14 bases before it and count in threes from ATG up to, but excluding, TAA.',
+    },
     aim: 'Count complete codons in the reading frame set by the first ATG.',
     steps: [
       'Read the coding strand directly from 5′ to 3′. Start at ATG, skipping the preceding bases.',
@@ -13,6 +19,12 @@ export const classCoaching2024: Record<number, OpenCoaching> = {
     focus: true,
   },
   2: {
+    distractors: {
+      A: 'The amino group lacks the same stabilization that the nearby carbonyl gives the ring nitrogen after proton loss.',
+      C: 'An alcohol loses its proton less readily than this ring NH, whose negative charge can spread onto oxygen.',
+      D: 'Removing a carbon-bound hydrogen here would leave an unstable negative charge on the sugar carbon.',
+      E: 'The 3′ C–H would leave charge on carbon. With the ring N–H, the neighboring carbonyl oxygen can share the charge.',
+    },
     aim: 'Find the hydrogen whose removal leaves the most stable negative charge.',
     steps: [
       'Locate the ring N–H immediately beside the carbonyl on guanine.',
@@ -23,6 +35,12 @@ export const classCoaching2024: Record<number, OpenCoaching> = {
     answer: 'The adjacent carbonyl oxygen.',
   },
   3: {
+    distractors: {
+      A: 'Following one mitosis halves the chromatid count once. Five would require two more halvings.',
+      B: 'The 40 chromatids form 20 pairs. Mitosis preserves that chromosome count in each daughter.',
+      D: 'Forty counts individual chromatids. Before the sisters separate, each pair forms one chromosome.',
+      E: 'The DNA has already replicated at metaphase. Going back to G1 reverses that doubling.',
+    },
     aim: 'Count chromosomes by the joined sister pairs in metaphase.',
     steps: [
       'Each replicated chromosome has two sister chromatids. Forty chromatids therefore represent twenty chromosomes.',
@@ -33,6 +51,12 @@ export const classCoaching2024: Record<number, OpenCoaching> = {
     answer: 'Twenty, one per chromosome.',
   },
   4: {
+    distractors: {
+      A: 'A DNA strand is a chain of deoxyribonucleotides linked by phosphodiester bonds.',
+      B: 'Branches still count. Glycogen repeats glucose units along both its main chain and branches.',
+      D: 'Even a single RNA strand has repeating nucleotide units joined by phosphodiester bonds.',
+      E: 'Peptide bonds connect successive amino acids into a polymer even when their side chains differ.',
+    },
     aim: 'Find the exception to the repeated-subunit pattern.',
     steps: [
       'DNA and RNA are nucleotide chains. Polypeptides are amino acid chains and glycogen consists of glucose units.',
@@ -43,6 +67,12 @@ export const classCoaching2024: Record<number, OpenCoaching> = {
     answer: 'Glucose.',
   },
   5: {
+    distractors: {
+      A: 'Aspartate and phosphate both carry negative charge at physiological pH, so they repel each other.',
+      B: 'Alanine’s methyl side chain carries no positive charge to attract phosphate.',
+      C: 'Glycine’s small size permits close packing, but its side chain cannot neutralize phosphate.',
+      E: 'Valine’s branched hydrocarbon side chain makes hydrophobic contacts. The DNA backbone is negatively charged.',
+    },
     aim: 'Use electric charge to predict which side chains bind DNA.',
     steps: [
       'The phosphates along the DNA backbone carry negative charges at physiological pH.',
@@ -53,6 +83,12 @@ export const classCoaching2024: Record<number, OpenCoaching> = {
     answer: 'Arginine.',
   },
   6: {
+    distractors: {
+      A: 'An estrogen receptor in the nucleus can respond because estradiol passes through the membrane. A surface receptor is optional.',
+      B: 'Carrier proteins can transport hydrophobic hormones through blood to distant targets.',
+      D: 'A receptor that binds DNA can regulate transcription without opening an ion channel.',
+      E: 'An intracellular receptor can regulate transcription directly, so a kinase cascade is optional.',
+    },
     aim: 'Decide where a hydrophobic signal can reach its receptor.',
     steps: [
       'Estradiol can cross a lipid bilayer and bind an intracellular receptor.',
@@ -64,6 +100,12 @@ export const classCoaching2024: Record<number, OpenCoaching> = {
     caution: 'C is the best fit for endocrine signaling. Hydrophobicity alone does not establish that every exposure triggers a response.',
   },
   7: {
+    distractors: {
+      A: 'Clustering the tails frees water molecules previously constrained around exposed hydrophobic surfaces.',
+      C: 'Splitting one dissolved sucrose into two sugars generally gives the products more ways to disperse.',
+      D: 'Downhill water movement can favor mixing. It need not order water around a long hydrocarbon tail.',
+      E: 'Chloride movement depends on the gradient. Direction alone gives no evidence of a comparable solvent ordering cost.',
+    },
     aim: 'Include the surrounding water when comparing entropy.',
     steps: [
       'An isolated palmitic acid molecule exposes a long nonpolar tail to water, limiting nearby water arrangements.',
@@ -87,7 +129,13 @@ export const classCoaching2024: Record<number, OpenCoaching> = {
     focus: true,
   },
   9: {
-    aim: 'Look for oxygen-bearing groups in the side chains only.',
+    distractors: {
+      A: 'Glutamine has a side-chain amide whose carbonyl oxygen can face the potassium ion.',
+      B: 'Glutamate supplies negatively charged carboxylate oxygens that can attract a cation.',
+      C: 'Asparagine has the needed carbonyl oxygen in its short amide side chain.',
+      D: 'Aspartate offers two carboxylate oxygens that can coordinate a positive ion.',
+    },
+    aim: 'Which side chain lacks the oxygen needed to mimic a carbonyl group?',
     steps: [
       'Glutamine and asparagine have amide carbonyls. Glutamate and aspartate have carboxylate oxygens.',
       'Histidine has a nitrogen-containing ring with no side-chain oxygen to mimic the filter’s carbonyl oxygen.',
@@ -97,7 +145,13 @@ export const classCoaching2024: Record<number, OpenCoaching> = {
     answer: 'No, both have an amide.',
   },
   10: {
-    aim: 'Match the substitution constraint to a shorter protein.',
+    distractors: {
+      A: 'A missense substitution can impair function but usually leaves the chain length unchanged.',
+      C: 'A silent substitution preserves the encoded amino acid and gives no obvious reason for a smaller protein.',
+      D: 'An insertion could shift the reading frame, but the stated mutations replace individual bases.',
+      E: 'A deletion can shorten a gene, but a substitution leaves its nucleotide count intact.',
+    },
+    aim: 'How could replacing just one base shorten a protein?',
     steps: [
       'In a size-separating protein gel, greater migration suggests a smaller protein.',
       'One base substitution can convert a sense codon to a stop. Translation ends early, producing a shorter chain.',
@@ -107,6 +161,12 @@ export const classCoaching2024: Record<number, OpenCoaching> = {
     answer: 'No, it usually changes one residue.',
   },
   11: {
+    distractors: {
+      A: 'Ethylene coordinates fruit softening and other ripening changes, so this pairing holds.',
+      B: 'Cytokinins stimulate axillary bud growth and can counter apical dominance.',
+      C: 'Auxin produced near the shoot tip helps suppress lateral bud growth. That is apical dominance.',
+      E: 'Brassinosteroids can promote germination by supporting embryo growth and counteracting inhibitory signals.',
+    },
     aim: 'Find the incorrect hormone pairing by testing a counterexample.',
     steps: [
       'Strigolactones suppress axillary bud outgrowth, which reduces shoot branching.',
@@ -129,6 +189,12 @@ export const classCoaching2024: Record<number, OpenCoaching> = {
     focus: true,
   },
   13: {
+    distractors: {
+      A: 'Fewer electrons reach photosystem I, so it supplies fewer electrons to reduce NADP⁺.',
+      B: 'Blocking cytochrome turnover slows proton delivery into the lumen. Less acid means higher pH.',
+      C: 'When downstream carriers stay reduced, sustained water splitting slows and oxygen output falls.',
+      D: 'The Calvin cycle needs ATP and NADPH. Limiting both slows reduction of carbon to G3P.',
+    },
     aim: 'Predict which change contradicts an electron backup after photosystem II.',
     steps: [
       'Blocking electron exit from plastoquinone leaves fewer oxidized carriers to accept more electrons. Photosystem II slows and evolves less oxygen.',
@@ -151,16 +217,28 @@ export const classCoaching2024: Record<number, OpenCoaching> = {
     caution: 'None of the choices names the main diffusion effect. A is plausible if scattering decreases, but the optical and thermal outcomes depend on leaf structure.',
   },
   15: {
+    distractors: {
+      A: 'Glucose derivatives also occur in animal surface carbohydrates, so the category is too broad.',
+      B: 'Transport proteins span membranes in both groups. They do not form the wall’s supporting fibers.',
+      D: 'Phospholipids form the animal membrane bilayer as well as plant membranes.',
+      E: 'Cholesterol is a characteristic animal membrane sterol. It fails the exclusion in the question.',
+    },
     aim: 'Find a structural material specific to the plant wall in this comparison.',
     steps: [
       'Plant cell walls contain cellulose microfibrils made of linked glucose residues.',
       'Animal plasma membranes contain phospholipids, proteins and cholesterol. They lack the cellulose framework.',
     ],
-    trap: 'Glucose derivatives occur on animal cell surfaces too, so the broad sugar category is insufficient.',
+    trap: 'A plant cell has a plasma membrane as well as a wall. The question singles out the rigid layer outside that membrane.',
     check: 'Which structure resists plant cell expansion under turgor?',
     answer: 'The cell wall.',
   },
   16: {
+    distractors: {
+      B: 'NADP⁺ reduction requires electrons raised in energy by light at photosystem I.',
+      C: 'The gradient powers ATP synthase, but the dark thylakoid lacks excited electrons for NADPH production.',
+      D: 'Oxygen release requires photosystem II to take electrons from water. Darkness interrupts that cycle.',
+      E: 'Protons cross ATP synthase without breaking down a carbon compound that could release carbon dioxide.',
+    },
     aim: 'Separate the source of the proton gradient from the use of it.',
     steps: [
       'A high proton concentration in the thylakoid lumen provides stored energy even in the dark.',
@@ -171,6 +249,12 @@ export const classCoaching2024: Record<number, OpenCoaching> = {
     answer: 'ATP synthesis stops.',
   },
   17: {
+    distractors: {
+      B: 'Reduced water loss is the outcome of stomatal closure in this pathway. Starting with III reverses causality.',
+      C: 'Abscisic acid signals guard cells to lose solutes and water, so I precedes II.',
+      D: 'This puts the outcome first and the hormonal signal last. The signal triggers guard-cell water loss.',
+      E: 'The hormone acts through guard cells. The pore must narrow before that change reduces transpiration.',
+    },
     aim: 'Put the drought signal, pore movement and water loss in causal order.',
     steps: [
       'Abscisic acid accumulates in leaves. Guard cells lose solutes and water, so their turgor falls.',
@@ -181,6 +265,12 @@ export const classCoaching2024: Record<number, OpenCoaching> = {
     answer: 'Carbon dioxide.',
   },
   18: {
+    distractors: {
+      A: 'A feathery stigma exposes more surface to intercept passing airborne pollen.',
+      B: 'Most airborne grains miss a receptive stigma. High pollen output compensates for this loss.',
+      C: 'Wind requires no visual attraction, so small inconspicuous flowers fit the pollination mechanism.',
+      D: 'Dry grains separate readily and disperse in air. Smooth surfaces reduce clumping.',
+    },
     aim: 'Choose the feature least useful for moving pollen by wind.',
     steps: [
       'Abundant dry pollen disperses in air. Large feathery stigmas intercept grains passing by.',
@@ -191,6 +281,12 @@ export const classCoaching2024: Record<number, OpenCoaching> = {
     answer: 'The stigma.',
   },
   19: {
+    distractors: {
+      B: 'Passive diffusion favors movement from the saltier fish into dilute water. Uptake requires energy.',
+      C: 'The saltier body fluids draw water inward across the gills by osmosis.',
+      D: 'Water continually enters the fish. A large volume of dilute urine removes the excess.',
+      E: 'Active salt secretion would worsen the passive salt loss. Freshwater gills recover ions instead.',
+    },
     aim: 'Draw separate arrows for salt and water at the gills.',
     steps: [
       'The fish has a higher internal ion concentration than its freshwater surroundings, so ions tend to diffuse outward.',
@@ -201,6 +297,12 @@ export const classCoaching2024: Record<number, OpenCoaching> = {
     answer: 'Active uptake at the gills.',
   },
   20: {
+    distractors: {
+      A: 'Compare the heights of the cost curves at one speed. Their separation shows unequal costs.',
+      B: 'The tallest frequency bars generally lie near the low points of the corresponding cost curves.',
+      D: 'At 5 m/s the galloping curve lies below the trotting curve. Lower oxygen use means lower cost.',
+      E: 'Overlapping speed ranges show that horses can perform different gaits at the same speed.',
+    },
     aim: 'Compare the gaits at a single speed on the correct axis.',
     steps: [
       'Use the upper points and the left axis for oxygen cost per meter. Near 1 m/s the trot points lie above the walk points.',
@@ -212,6 +314,12 @@ export const classCoaching2024: Record<number, OpenCoaching> = {
     focus: true,
   },
   21: {
+    distractors: {
+      A: 'The white ramus and acetylcholine fit. The dorsal horn receives sensory signals, while sympathetic cell bodies lie laterally.',
+      C: 'Gray rami carry postganglionic fibers back to spinal nerves. The incoming fibers here release acetylcholine.',
+      D: 'A cervical ganglion can relay cardiac signals, but the preganglionic cells originate in thoracic segments and release acetylcholine.',
+      E: 'This route starts in the thorax, enters via a white ramus and uses acetylcholine at the ganglion.',
+    },
     aim: 'Trace the sympathetic pathway only as far as its first synapse.',
     steps: [
       'The first neuron starts in the lateral horn of the upper thoracic spinal cord. Myelinated fibers enter the sympathetic chain through white rami.',
@@ -222,6 +330,12 @@ export const classCoaching2024: Record<number, OpenCoaching> = {
     answer: 'The transmitter is usually norepinephrine.',
   },
   22: {
+    distractors: {
+      A: 'The external sucrose concentration is five times the internal value. That draws water outward and opposes swelling.',
+      C: 'Equality is possible under ideal equilibrium assumptions. Water loss follows directly from the initial gradient specified here.',
+      D: 'Urea can cross the membrane, so the initial twofold difference can dissipate.',
+      E: 'Water can cross. Trapping sucrose on each side is precisely what sustains the osmotic effect.',
+    },
     aim: 'Compare solutes that can maintain a lasting osmotic difference.',
     steps: [
       'Urea can cross, so its concentration difference can dissipate. Sucrose remains trapped on each side.',
@@ -233,6 +347,12 @@ export const classCoaching2024: Record<number, OpenCoaching> = {
     caution: 'B describes the immediate response. If sucrose is the only impermeant solute and there is no pressure difference, its concentrations can also equalize as water moves.',
   },
   23: {
+    distractors: {
+      A: 'Glucose uptake fuels ATP production. The given sequence then leads to calcium entry and secretion.',
+      C: 'Faster glycolysis can raise ATP production and favor closure of the potassium channels.',
+      D: 'The rise in cytosolic calcium can trigger vesicle fusion, the final step in insulin secretion.',
+      E: 'Destroying the cells that store and release insulin explains the insulin deficit of type 1 diabetes.',
+    },
     aim: 'Track the sign of the voltage change after potassium channels close.',
     steps: [
       'As glucose metabolism raises ATP, less positive charge escapes through potassium channels. The cell interior becomes less negative.',
@@ -257,8 +377,8 @@ export const classCoaching2024: Record<number, OpenCoaching> = {
   25: {
     aim: 'Trace cortisol feedback across all three endocrine organs.',
     steps: [
-      'External cortisol suppresses hypothalamic releasing hormone and pituitary ACTH. Prolonged loss of ACTH stimulation can weaken adrenal cortisol output.',
-      'The hypothalamus and pituitary both contribute upstream. The adrenal cortex produces the final hormone.',
+      'External cortisol suppresses hypothalamic signaling and the pituitary’s release of adrenocorticotropic hormone (ACTH). The adrenal cortex then gets less stimulation.',
+      'After withdrawal, cortisol output can remain low until the hypothalamus, pituitary and adrenal cortex recover. This history alone cannot isolate one organ.',
     ],
     trap: 'Skin darkening can suggest high ACTH, which conflicts with the expected suppression here.',
     check: 'Which pituitary region releases ACTH?',
@@ -267,6 +387,12 @@ export const classCoaching2024: Record<number, OpenCoaching> = {
     focus: true,
   },
   26: {
+    distractors: {
+      A: 'This gives the same proportion, but the requested unit is per 1,000. Multiply both numbers by ten.',
+      C: 'Fifty per thousand would give 5,000 cases in 100,000 people, ten times the observed count.',
+      D: 'The 500 cases occurred across 100 groups of a thousand. Divide the cases among those groups.',
+      E: 'This would count 50 cases per person. The original fraction is only 0.005.',
+    },
     aim: 'Express the annual fraction of new cases per thousand people.',
     steps: [
       'Divide 500 new cases by 100,000 people to obtain 0.005 for that year.',
@@ -277,7 +403,13 @@ export const classCoaching2024: Record<number, OpenCoaching> = {
     answer: 'Ten.',
   },
   27: {
-    aim: 'Check the direction of each hormone’s effect.',
+    distractors: {
+      A: 'Oxytocin stimulates uterine smooth muscle during labor, making this a valid pairing.',
+      B: 'Insulin favors storage after a meal by promoting fat synthesis and suppressing fat breakdown.',
+      C: 'Adrenocorticotropic hormone targets the adrenal cortex and stimulates cortisol secretion.',
+      D: 'The duration of nightly melatonin secretion carries information about day length and season.',
+    },
+    aim: 'Which pairing reverses a hormone’s usual effect?',
     steps: [
       'Thyroxine generally increases basal metabolic activity and promotes heat production.',
       'The option claiming a decrease reverses that effect. Insulin promoting storage and ACTH stimulating adrenal glucocorticoid release both fit.',
@@ -287,6 +419,12 @@ export const classCoaching2024: Record<number, OpenCoaching> = {
     answer: 'Melatonin.',
   },
   28: {
+    distractors: {
+      A: 'Acetylcholine must first leave the motor neuron to initiate the muscle’s electrical response.',
+      B: 'Released calcium still has to bind troponin before myosin can reach the binding sites.',
+      C: 'Depolarization travels down the T tubules and triggers calcium release, several steps before attachment.',
+      E: 'Troponin changes shape and shifts tropomyosin. Only then can myosin bind exposed actin sites.',
+    },
     aim: 'Follow the signal until a muscle cross-bridge can form.',
     steps: [
       'Acetylcholine release triggers muscle depolarization, which leads to calcium release from the sarcoplasmic reticulum.',
@@ -297,6 +435,12 @@ export const classCoaching2024: Record<number, OpenCoaching> = {
     answer: 'The myosin-binding sites on actin.',
   },
   29: {
+    distractors: {
+      A: 'Retinal pathways branch, combine inputs and compare signals from neighboring cells. These fit A, B and D.',
+      B: 'E includes a direct route to the motor output alongside longer routes through interneurons, consistent with reflex circuitry.',
+      D: 'Feedback in C can renew excitation. Longer paths in E can deliver later inputs to the same output.',
+      E: 'Only C sends output back through X. Delayed inhibition followed by recovery can support rhythmic activity.',
+    },
     aim: 'Test whether timing requires a particular wiring pattern.',
     steps: [
       'Repeated signals at a single synapse can produce postsynaptic potentials close enough in time to overlap.',
@@ -307,18 +451,30 @@ export const classCoaching2024: Record<number, OpenCoaching> = {
     answer: 'That is spatial summation.',
   },
   30: {
-    aim: 'Check the cell marker and the immune response separately.',
+    distractors: {
+      A: 'Loss of class I markers can remove the inhibitory signal that normally restrains natural killer cells.',
+      B: 'T cells can recognize foreign histocompatibility molecules on donor cells and attack a graft.',
+      C: 'A class I molecule can present a viral peptide for recognition by a CD8 T cell.',
+      D: 'Recognition of self peptides on histocompatibility molecules can contribute to the immune damage in multiple sclerosis.',
+    },
+    aim: 'Which proposed cell type is missing a surface marker that its vial requires?',
     steps: [
       'Population 3 displays major histocompatibility complex molecules, even though the observed response does not depend on them.',
       'Mature human red blood cells lack these markers. That alone rules out the proposed pairing in E.',
     ],
     trap: 'B cells can recognize intact antigen directly, but that fact cannot supply a missing marker.',
     check: 'What might recognize a cell missing class I markers?',
-    answer: 'A natural killer cell.',
+    answer: 'A natural killer cell can respond if enough activating signals are present.',
     caution: 'Vial 1 is best read as recognition of a missing inhibitory signal.',
     focus: true,
   },
   31: {
+    distractors: {
+      A: 'The armadillo gains access to its own shelter. The example shows no sacrifice for another individual.',
+      B: 'The scent communicates occupancy. The description gives no evidence that the animal harms a rival.',
+      D: 'Scent marking can prevent contests. The specific function shown here is marking a defended space.',
+      E: 'No history of a reward or punishment changing the marking behavior is described.',
+    },
     aim: 'Identify what the scent communicates about space.',
     steps: [
       'An armadillo marks the burrow it occupies. Other individuals can detect the mark and avoid overlapping nesting areas.',
@@ -329,6 +485,12 @@ export const classCoaching2024: Record<number, OpenCoaching> = {
     answer: 'Yes, if it signals occupancy or defense.',
   },
   32: {
+    distractors: {
+      B: 'A local reduction in burrow overlap cannot establish efficient use of all habitat resources.',
+      C: 'The observation concerns shared shelters. It gives no change in births, deaths or overall population growth.',
+      D: 'A neighbor can avoid an occupied burrow without dispersing from its home area.',
+      E: 'Less overlap tells you where individuals nest. It gives no measure of how slowly they disperse.',
+    },
     aim: 'Connect spacing to the resource the animals share.',
     steps: [
       'Individuals of the same armadillo species use burrows for shelter and raising young.',
@@ -339,6 +501,12 @@ export const classCoaching2024: Record<number, OpenCoaching> = {
     answer: 'That would be interspecific competition.',
   },
   33: {
+    distractors: {
+      A: 'Imprinting forms a preference during a sensitive period. The dog is learning several responses to commands.',
+      C: 'Mimicry involves resemblance to another organism. The dog associates cues with trained actions.',
+      D: 'Habituation would make the dog respond less to a repeated harmless cue.',
+      E: 'Sensitization increases responsiveness. It cannot on its own explain distinct actions for different commands.',
+    },
     aim: 'Distinguish learning a command from ignoring a repeated stimulus.',
     steps: [
       'A dog learns an association between a cue, an action and its outcome.',
@@ -349,6 +517,12 @@ export const classCoaching2024: Record<number, OpenCoaching> = {
     answer: 'Habituation.',
   },
   34: {
+    distractors: {
+      A: 'A fusion between two acrocentric chromosomes usually changes chromosome count and creates a visible large chromosome.',
+      B: 'Monosomy removes an entire chromosome. One member of a pair would be visibly absent.',
+      C: 'An extra whole chromosome is large enough to detect by ordinary chromosome counting.',
+      D: 'A large inversion spanning the centromere can change visible band order and arm proportions.',
+    },
     aim: 'Choose the chromosome change most easily missed at low resolution.',
     steps: [
       'A whole missing or extra chromosome is visible by counting chromosomes in a karyotype.',
@@ -359,6 +533,12 @@ export const classCoaching2024: Record<number, OpenCoaching> = {
     answer: 'No.',
   },
   35: {
+    distractors: {
+      A: 'The P wave tracks atrial depolarization. The shortcut advances the start of ventricular activation.',
+      B: 'Early activation through an accessory pathway can broaden QRS because ventricular regions activate at different times.',
+      C: 'The T wave reflects ventricular repolarization, which occurs after the conduction delay in question.',
+      E: 'The ST portion follows ventricular activation. The bypass changes the delay leading up to that activation.',
+    },
     aim: 'Locate the normal conduction delay on an electrocardiogram.',
     steps: [
       'The PR interval spans the beginning of atrial depolarization to the beginning of ventricular depolarization.',
@@ -370,6 +550,12 @@ export const classCoaching2024: Record<number, OpenCoaching> = {
     caution: 'The bypass is an accessory muscular conduction pathway, despite the wording in the stem.',
   },
   36: {
+    distractors: {
+      A: 'Many single-base variants leave fragment length unchanged, so ordinary separation by size misses them.',
+      B: 'A Western blot detects proteins. The differences sought are individual DNA bases.',
+      C: 'A crystal structure describes molecular shape. It cannot survey inherited sequence differences across these mice.',
+      D: 'Targeted quantitative PCR can test known sites. Discovery across many unknown sites calls for broader sequence data.',
+    },
     aim: 'Match the measurement to single-base variation across the genome.',
     steps: [
       'Body length is already recorded. The missing information is which nucleotide variants each mouse carries.',
@@ -380,6 +566,12 @@ export const classCoaching2024: Record<number, OpenCoaching> = {
     answer: 'No.',
   },
   37: {
+    distractors: {
+      A: 'Only aa survival changes. The unaffected AA and Aa groups must retain their original 1 to 2 ratio.',
+      B: 'This is the ratio at conception. Only three of every ten aa embryos survive to birth.',
+      C: 'Scaling to 14 AA requires 28 Aa because neither group suffers the specified loss.',
+      E: 'Zero aa survivors would require complete lethality. The question says 30% survive.',
+    },
     aim: 'Apply survival after calculating the genotype ratio at conception.',
     steps: [
       'Two Aa parents yield 1 AA to 2 Aa to 1 aa at conception. Picture 40 conceptions, with counts 10, 20 and 10.',
@@ -391,6 +583,12 @@ export const classCoaching2024: Record<number, OpenCoaching> = {
     focus: true,
   },
   38: {
+    distractors: {
+      A: 'An inactive gene can still acquire inherited DNA changes. Inactivity alone cannot explain this local loss of variation.',
+      C: 'Synonymous changes preserve the protein sequence, but a DNA variant survey still detects them.',
+      D: 'A population bottleneck should affect many comparable genes. The unusual feature here is one quiet genomic region.',
+      E: 'The ability to copy into new locations would not explain low variation at this particular locus.',
+    },
     aim: 'Explain why diversity fell near one gene in particular.',
     steps: [
       'A highly beneficial allele can rise rapidly and carry nearby DNA variants with it because recombination rarely separates close neighbors.',
@@ -401,10 +599,16 @@ export const classCoaching2024: Record<number, OpenCoaching> = {
     answer: 'Recombination would weaken the effect.',
   },
   39: {
+    distractors: {
+      A: 'Even if every child inherited aa, half express the trait and half are sons. That caps the joint probability at ¼.',
+      B: 'One third gives the affected probability among sons. The chance of having a son still contributes a factor of ½.',
+      C: 'A quarter assumes both parents always pass a. Unaffected III-3 can also carry A.',
+      E: 'III-4 always contributes a, and even an unaffected III-3 may be aa. Treating both as carriers underestimates risk.',
+    },
     aim: 'Update III-3’s genotype odds before calculating the child’s risk.',
     steps: [
-      'II-2 is Aa from AA × aa. With an aa partner, an unaffected III-3 has odds 2 Aa to 1 aa because half of aa individuals show disease.',
-      'III-3 passes a with probability ⅔. III-4 always passes a. Multiply ⅔ by ½ for expression and ½ for a son to get ⅙.',
+      'II-2 is Aa. With an aa partner, half the children are Aa and half aa. Of four expected children, two Aa and one aa would be unaffected.',
+      'III-3 passes a with probability (⅔ × ½) + (⅓ × 1) = ⅔. III-4 always passes a. Multiply ⅔ × ½ for expression × ½ for a son = ⅙.',
     ],
     trap: 'An unaffected person can still be aa here.',
     check: 'What if the child is already known to be male?',
@@ -412,6 +616,12 @@ export const classCoaching2024: Record<number, OpenCoaching> = {
     focus: true,
   },
   40: {
+    distractors: {
+      A: 'Equal allele frequencies would require 500 copies of A. The AA individuals alone supply 700.',
+      C: 'There are 450 individuals carrying A. The 350 AA individuals supply a second copy each, bringing the total to 800 copies.',
+      D: 'This counts only one copy from each AA and also omits the 100 A copies in heterozygotes.',
+      E: 'Two copies from each aa plus one from each Aa gives 200 copies of lowercase a.',
+    },
     aim: 'Count copies of A directly from the genotypes.',
     steps: [
       'The 350 AA individuals contribute 700 copies. The 100 heterozygotes add another 100.',
@@ -423,7 +633,13 @@ export const classCoaching2024: Record<number, OpenCoaching> = {
     caution: 'The observed genotype counts do not fit exact Hardy–Weinberg proportions. Direct counting still works.',
   },
   41: {
-    aim: 'Read the table as a conditional proportion.',
+    distractors: {
+      A: 'Ten counts only the first row. The second row also has both markers of interest.',
+      B: 'The row with 20 lacks B⁺. C status does not enter the numerator.',
+      C: 'Thirty counts just the C⁻ subset. Include the other ten with both A⁺ and B⁺.',
+      E: 'Two qualifying rows out of four need not mean half the observations. Sum the counts in those rows.',
+    },
+    aim: 'Among the observations with A⁺, what fraction also have B⁺?',
     steps: [
       'Every row contains A⁺, so the denominator is 10 + 30 + 20 + 40 = 100 observations.',
       'Count both rows that also contain B⁺, regardless of C. The fraction is (10 + 30)/100 = 0.40.',
@@ -433,6 +649,12 @@ export const classCoaching2024: Record<number, OpenCoaching> = {
     answer: '60 out of 100.',
   },
   42: {
+    distractors: {
+      B: 'Physical linkage depends on where loci sit on chromosomes. Mating between relatives leaves those positions unchanged.',
+      C: 'Related parents can transmit identical alleles without changing whether those genes contain introns.',
+      D: 'Inbreeding compares two inherited copies at a locus. Daughter-cell protein levels also depend on gene expression.',
+      E: 'RNA differences between daughter cells depend on transcription and RNA turnover. F describes shared ancestry of alleles.',
+    },
     aim: 'Connect shared ancestry to the chance of two matching alleles.',
     steps: [
       'Related parents are more likely to transmit copies of the same ancestral allele.',
@@ -443,6 +665,12 @@ export const classCoaching2024: Record<number, OpenCoaching> = {
     answer: 'No. Alleles can be paired differently.',
   },
   43: {
+    distractors: {
+      A: 'A difference in coat color provides no evidence that mice refuse to mate across color types.',
+      C: 'Motion might matter, but that alone cannot rule out differences in visibility against rocks and soil.',
+      D: 'The example provides no evidence that varying mouse colors prevent hawks from catching any prey.',
+      E: 'A mixed population already contains the variation that habitat-specific predation can act on.',
+    },
     aim: 'Compare survival against the two different backgrounds.',
     steps: [
       'Hawks can more easily detect mice that contrast with the ground. Gray fur blends with rocks, while brown fur blends with soil.',
@@ -453,6 +681,12 @@ export const classCoaching2024: Record<number, OpenCoaching> = {
     answer: 'Frequent migration between them.',
   },
   44: {
+    distractors: {
+      A: 'Mechanical isolation would hinder fertilization. The two plants produced offspring.',
+      B: 'Different flowering times could prevent mating. Here the cross succeeded and the hybrids were sterile.',
+      D: 'The plants share a field, and a chromosome-number change offers a route to isolation there. No geographic barrier is given.',
+      E: 'A mating preference would act before fertilization. The observed barrier is the hybrids’ inability to reproduce.',
+    },
     aim: 'Work out why offspring form but cannot reproduce.',
     steps: [
       'A tetraploid produces diploid gametes and a diploid produces haploid gametes. Combining them yields a triploid.',
@@ -465,6 +699,12 @@ export const classCoaching2024: Record<number, OpenCoaching> = {
     focus: true,
   },
   45: {
+    distractors: {
+      A: 'I and II assign different leading threats to marine ecosystems. The marine harvest threat makes I too broad.',
+      B: 'I wrongly extends habitat loss to first place in the sea and omits the marine harvest threat in II.',
+      D: 'IV requires pollution to rank higher on land than in both aquatic systems. That ranking is unsupported.',
+      E: 'II and III fit. Adding IV assumes land species face greater pollution effects despite heavy aquatic exposure.',
+    },
     aim: 'Test the broad habitat-loss claim against the marine exception.',
     steps: [
       'Heavy harvesting can dominate threats in marine environments. That supports II and undermines the universal claim in I.',
@@ -476,6 +716,12 @@ export const classCoaching2024: Record<number, OpenCoaching> = {
     caution: 'C assumes the unusual phrase “eliminative species” in III refers to harmful introduced species. Check that wording in class.',
   },
   46: {
+    distractors: {
+      B: 'Follow the arrows into grazing animals. Sheep and rabbits would be unlikely to share a carnivore as food.',
+      C: 'A decomposer obtains energy from dead material. The arrows show X supplying living herbivores directly.',
+      D: 'A parasite draws energy from a host. Here energy flows from X into the grazing animals.',
+      E: 'An omnivore needs plant and animal food. X sits at the base of these feeding paths.',
+    },
     aim: 'Follow the direction of energy transfer from X.',
     steps: [
       'Use the arrows leading from food to consumers. X supplies several animals, including sheep and rabbits.',
@@ -486,6 +732,12 @@ export const classCoaching2024: Record<number, OpenCoaching> = {
     answer: 'A predator.',
   },
   47: {
+    distractors: {
+      A: 'The color describes the water. Red algae belong to a different lineage outside the named group.',
+      C: 'Oomycetes are water molds. Their aquatic habitat alone cannot account for the characteristic plankton bloom.',
+      D: 'Radiolarians are largely consumers of other plankton. Their marine habitat is the tempting similarity.',
+      E: 'Cercozoans include many amoeboid grazers. The familiar bloom comes from flagellated plankton in another branch.',
+    },
     aim: 'Use the taxonomic clue to distinguish bloom organisms.',
     steps: [
       'Many harmful coastal red tides involve dinoflagellates. These belong to the alveolates within the SAR group.',
@@ -496,6 +748,12 @@ export const classCoaching2024: Record<number, OpenCoaching> = {
     answer: 'No.',
   },
   48: {
+    distractors: {
+      A: 'Oak uses appearance, but your breeding test measures reproductive compatibility and supplies no niche data.',
+      B: 'Your evidence comes from fertile offspring. Oak compares body forms. Neither test uses ancestry or ecological niches.',
+      C: 'The breeding test is yours. Oak relies on visible differences and makes no reproductive test.',
+      D: 'The first term fits. Oak mentions color and body shape without comparing the organisms’ environmental roles.',
+    },
     aim: 'Match each person to the evidence they used, in the requested order.',
     steps: [
       'Your evidence is that offspring themselves reproduce, supporting a biological species definition.',
@@ -506,6 +764,12 @@ export const classCoaching2024: Record<number, OpenCoaching> = {
     answer: 'The offspring produce another generation.',
   },
   49: {
+    distractors: {
+      A: 'Cnidarians develop from two primary germ layers, so this statement fits the stinging structures.',
+      B: 'A central digestive cavity with one opening is characteristic of cnidarians.',
+      C: 'In many jellyfish, the swimming medusa produces gametes. The statement needs only some examples.',
+      D: 'Reef-building corals host photosynthetic symbionts and can receive organic nutrients from them.',
+    },
     aim: 'Use the stinging structure to identify the phylum, then find the false trait.',
     steps: [
       'A nematocyst is a capsule inside a cnidocyte. Its presence points to cnidarians, which have a gastrovascular cavity.',
@@ -516,6 +780,12 @@ export const classCoaching2024: Record<number, OpenCoaching> = {
     answer: 'Cnidocyte.',
   },
   50: {
+    distractors: {
+      A: 'Archaeal cells are abundant, but the count includes the many individual viral particles associated with microbial hosts.',
+      B: 'Arthropods have extraordinary species richness. Each multicellular animal still counts as only one individual.',
+      C: 'Nematodes can dominate animal counts while remaining much less numerous than microbial virus particles.',
+      D: 'Individual cyanobacterial cells count, but the phage category spans viruses of many bacterial and archaeal lineages.',
+    },
     aim: 'Count individuals using the definition in the question.',
     steps: [
       'Each virus particle counts separately, including viruses that infect bacteria and archaea.',
