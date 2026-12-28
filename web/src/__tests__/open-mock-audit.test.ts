@@ -47,6 +47,7 @@ it('checks every chapter-backed mock against its source key, response format and
       const labels = new Set(q.choices.map(choice => choice.id))
       expect(labels.size, q.id).toBe(q.choices.length)
       expect(q.choices.every(choice => choice.markdown.trim()), q.id).toBe(true)
+      for (const choice of q.choices) expect(choice.markdown, q.id).not.toMatch(/%.*\d+ questions/i)
       expect(q.correctChoiceIds.every(id => labels.has(id)), q.id).toBe(true)
       expect(q.correctChoiceIds.join('').toUpperCase(), q.id).toBe(keys[q.number].replaceAll('+', ''))
       expect(mockQuestionPoints(q, undefined), q.id).toBe(0)

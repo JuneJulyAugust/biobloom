@@ -2,28 +2,33 @@
 import { readFileSync } from 'node:fs'
 import { expect, it } from 'vitest'
 
+import { originalClues } from '@/content/mocks/original-clues'
 import { classOrder2025 } from '@/content/mocks/open-class-order-2025'
 import { inClassOrder2025 } from '@/lib/study/class-order'
 import { isMockAttempt } from '@/lib/study/mock-attempt-storage'
-import { paperForAttempt, timedResult, type PlannedPaper } from '@/lib/study/mock-plan'
-import { mockResult, openMockYears, type MockAttempt, type MockQuestion } from '@/lib/study/open-mock'
-import { openReviewPlan } from '@/lib/study/open-review'
+import { buildMockPlan, paperForAttempt, timedResult, type PlannedPaper } from '@/lib/study/mock-plan'
+import { buildOpenMockPapers, mockResult, openMockYears, type MockAttempt, type MockQuestion } from '@/lib/study/open-mock'
+import { loadStaticStudyAppData } from '@/lib/study/static-study-content'
+import { choiceFeedback, openReviewPlan } from '@/lib/study/open-review'
 import { needsReview, recordMockReview } from '@/lib/study/original-review'
 
 const blank: MockAttempt = { startedAt: 1, submittedAt: 2, currentQuestionId: '2025-Q01', answers: {}, flagged: [] }
 
 // Check the permutation against the original worded options, independently of the display code.
-const source = readFileSync('../raw/usabo-open-exam/markdown/2025/2025_OpenExam.md', 'utf8')
-const bank = source.split(/^## Question \d+$/m).slice(1).map((section, index): MockQuestion => {
-  const key = section.split('### Answer')[1]!.trim().split('\n')[0]!
-  const unscored = key === 'Unscored'
-  const id = `2025-Q${String(index + 1).padStart(2, '0')}`
-  const choices = [...section.matchAll(/^- \[ \] \*\*([A-E])\.\*\* (.+)$/gm)].map(([, label, text]) =>
-    ({ id: label!.toLowerCase(), label: label!, text: text!, markdown: text! }))
-  return { number: index + 1, id, choices, format: 'single', promptMarkdown: section.split('- [ ]')[0]!,
-    correctChoiceIds: unscored ? [] : key.toLowerCase().split(', '), hints: [], explanation: '', unscored: unscored || undefined }
-})
+function readSingleChoiceBank(year: number) {
+  const source = readFileSync(`../raw/usabo-open-exam/markdown/${year}/${year}_OpenExam.md`, 'utf8')
+  return source.split(/^## Question \d+$/m).slice(1).map((section, index): MockQuestion => {
+    const key = section.split('### Answer')[1]!.trim().split('\n')[0]!
+    const unscored = key === 'Unscored'
+    const id = `${year}-Q${String(index + 1).padStart(2, '0')}`
+    const choices = [...section.matchAll(/^- \[ \] \*\*([A-E])\.\*\* (.+)$/gm)].map(([, label, text]) =>
+      ({ id: label!.toLowerCase(), label: label!, text: text!, markdown: text! }))
+    return { number: index + 1, id, choices, format: 'single', promptMarkdown: section.split('- [ ]')[0]!,
+      correctChoiceIds: unscored ? [] : key.toLowerCase().split(', '), hints: [], explanation: '', unscored: unscored || undefined }
+  })
+}
 
+const bank = readSingleChoiceBank(2025)
 const paper: PlannedPaper = {
   id: '2025', date: '2026-12-26', title: '2025 Open', minutes: 50, playable: true,
   questions: inClassOrder2025(bank), previousQuestions: bank,
@@ -106,4 +111,78 @@ it('prioritizes unflagged misses and reversed prompts and keeps the timing fixed
   const active = { ...attempt, submittedAt: undefined }
   expect(recordMockReview(active, first, 'ask', 12)).toBe(active)
   expect(isMockAttempt({ ...ask, review: { [first.id]: { transfer: [], retries: [], reflection: 'bad' } } })).toBe(false)
+})
+
+it('explains every scored choice that could lose credit in classroom order', () => {
+  const papers = buildMockPlan(buildOpenMockPapers(loadStaticStudyAppData().chapters, [
+    { year: 2025, questions: bank }, { year: 2026, questions: readSingleChoiceBank(2026) },
+  ]))
+  expect(papers.flatMap(paper => paper.questions)).toHaveLength(1323)
+  for (const { id, questions } of papers) {
+    const { entries } = openReviewPlan(id, questions, blank)
+    for (const { question, lesson } of entries) {
+      if (question.lesson?.reasons) expect(originalClues[question.id], question.id).toBeTruthy()
+      if (!question.lesson) expect(lesson, question.id).toBeDefined()
+      expect(choiceFeedback(question, undefined, lesson)).toEqual([])
+      if (question.unscored) {
+        expect(choiceFeedback(question, ['a'], lesson)).toEqual([])
+        continue
+      }
+      const key = question.correctChoiceIds
+      for (const choice of question.choices) {
+        const single = question.format === 'single'
+        const selected = single ? [choice.id] : key.includes(choice.id)
+          ? key.filter(id => id !== choice.id) : [...key, choice.id]
+        const feedback = choiceFeedback(question, selected, lesson)
+        const context = question.id + ' ' + choice.label
+        if (single && key.includes(choice.id)) expect(feedback, context).toEqual([])
+        else {
+          expect(feedback.map(item => item.label), context).toEqual([choice.label])
+          expect(feedback[0]!.reason.trim().length, context).toBeGreaterThan(0)
+        }
+      }
+    }
+  }
+})
+
+it('keeps semifinal rounds within 30 minutes and saves reflections after time expires', () => {
+  const paper = buildMockPlan(buildOpenMockPapers([])).find(p => p.id === 'semi-2023')!
+  const attempt = { ...blank, submittedAt: undefined }
+  const plan = openReviewPlan(paper.id, paper.questions, attempt)
+  expect(plan.session).toHaveLength(30)
+  expect(plan.session.reduce((sum, item) => sum + item.seconds, 0)).toBe(1800)
+  const deadline = attempt.startedAt + paper.minutes * 60_000
+  expect(recordMockReview(attempt, plan.session[0]!.question, 'ask', deadline - 1)).toBe(attempt)
+  const reviewed = plan.session.reduce<MockAttempt>((current, { question }) =>
+    recordMockReview(current, question, 'ask', deadline), attempt)
+  expect(isMockAttempt(reviewed)).toBe(true)
+  expect(timedResult(paper, reviewed)).toEqual(timedResult(paper, attempt))
+  expect(reviewed.answers).toBe(attempt.answers)
+  const next = openReviewPlan(paper.id, paper.questions, reviewed)
+  expect(next.forClass).toHaveLength(30)
+  expect(next.session[0]).toEqual(plan.queue[30])
+})
+
+it('separates exceptions from true/false instructions and negatives in the background', () => {
+  const tasks = [
+    'Which of these statements is TRUE regarding the effect of NOT eating?',
+    'A parent does not show the trait. What is the chance of transmission?',
+    'Which option is incorrectly paired?',
+    'Which is not a feature of the group?',
+    'Which statement is FALSE?',
+    'Choose all of the following except:',
+    'Which group will have the greatest volume and which the least?',
+    'Indicate if the statement is TRUE or FALSE.',
+    'Which is present in plants but NOT in animals?',
+  ]
+  const questions = tasks.map((promptMarkdown, i) => ({ ...bank[i]!, promptMarkdown }))
+  questions[7]!.choices = questions[7]!.choices.slice(0, 2).map((c, i) => ({ ...c, text: i ? 'False' : 'True' }))
+  questions[3]!.originalCredit = 1
+  questions[4]!.newForClass = true
+  const answers = Object.fromEntries(questions.slice(0, 5).map(q => [q.id, ['a']]))
+  const plan = openReviewPlan('2025', questions, { ...blank, answers })
+  expect(plan.entries.map(item => item.instruction)).toEqual([
+    'TRUE', undefined, 'INCORRECTLY', 'NOT', 'FALSE', 'EXCEPT', 'Both extremes', 'True or false', 'Contrast',
+  ])
+  expect(plan.exceptions.map(item => item.question.number)).toEqual([3])
 })

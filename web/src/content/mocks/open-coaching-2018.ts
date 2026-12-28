@@ -2,6 +2,12 @@ import type { OpenCoaching } from './open-coaching'
 
 export const coaching2018: Record<number, OpenCoaching> = {
   1: {
+    distractors: {
+      B: 'Myosin generates tension by pulling on actin. The filament attached to the adhesion through linker proteins is actin.',
+      C: 'Dynein walks along microtubules. Focal adhesions connect to actin stress fibers.',
+      D: 'Kinesin moves cargo along microtubules. At a focal adhesion, integrins anchor the cell to tension-bearing actin filaments through linker proteins.',
+      E: 'Cyclin controls cell-cycle kinases. It provides no structural link across the membrane.',
+    },
     aim: 'Follow the mechanical connection from the matrix into the cell.',
     steps: [
       'Integrins span the membrane and bind matrix proteins outside.',
@@ -13,20 +19,32 @@ export const coaching2018: Record<number, OpenCoaching> = {
     caution: 'The choices concern the intracellular connection. Actin is not an extracellular ligand.',
   },
   2: {
+    distractors: {
+      A: 'Actin belongs in the ring, but the question asks for the motor. Myosin uses ATP to pull on those actin filaments.',
+      C: 'Dynein generates force on microtubules. The ring’s tracks are actin.',
+      D: 'Kinesins help organize spindle microtubules. The furrow contracts using actin filaments.',
+      E: 'Cyclin helps set the timing of division. Timing and mechanical force are separate functions.',
+    },
     aim: 'Find the motor that tightens the ring during animal cell division.',
     steps: [
       'Actin filaments form a belt beneath the membrane.',
       'Myosin uses ATP to slide those filaments past one another, narrowing the cleavage furrow.',
     ],
     trap: 'Both proteins occur in the ring. Only one supplies the motor activity.',
-    check: 'What tracks do kinesin and dynein usually use?',
-    answer: 'Microtubules.',
+    check: 'What would the ring lose if its myosin could no longer use ATP?',
+    answer: 'It would lose the motor activity that slides the filaments together.',
   },
   3: {
+    distractors: {
+      A: 'At pH 6.8 the deprotonated form dominates. Putting 100 first would make the protonated form more abundant.',
+      B: 'Tenfold excess of protonated acid would put pH one unit below pKa.',
+      C: 'Equal concentrations require pH = pKa. Here they differ by about two units.',
+      D: 'The direction fits. Each unit contributes a factor of ten, and there are two units.',
+    },
     aim: 'Write the requested ratio with the protonated form first.',
     steps: [
       'The pH exceeds the pKa by 6.8 − 4.76 = 2.04 units.',
-      'The deprotonated form is about 10² times more abundant. In the requested order that gives roughly one to a hundred.',
+      'Each unit above pKa multiplies the deprotonated-to-protonated ratio by ten. Two units give about 100 to 1. Putting protonated first gives 1 to 100.',
     ],
     trap: 'The usual logarithm formula puts the deprotonated form on top.',
     check: 'What if pH equals pKa?',
@@ -34,6 +52,12 @@ export const coaching2018: Record<number, OpenCoaching> = {
     focus: true,
   },
   4: {
+    distractors: {
+      A: 'Water forms at the oxygen end of this chain. Reading the chain backward turns it into a donor.',
+      C: 'Check the last two columns. Oxygen accepts electrons and ADP receives a phosphate.',
+      D: 'Water oxidation belongs to oxygenic photosynthesis. In this chain NADH gives up electrons.',
+      E: 'NADPH commonly supplies reducing power for synthesis. Here the phosphate acceptor alone rules this out.',
+    },
     aim: 'Track the electrons first and then follow the phosphate.',
     steps: [
       'NADH and FADH₂ lose electrons, so they undergo oxidation. Oxygen gains electrons and forms water.',
@@ -44,6 +68,12 @@ export const coaching2018: Record<number, OpenCoaching> = {
     answer: 'Oxygen.',
   },
   5: {
+    distractors: {
+      B: 'The phage study supports DNA as genetic material. Look for a discovery assigned to the wrong experimental system.',
+      C: 'Chargaff found that base composition varies among species even when A matches T within a DNA sample.',
+      D: 'Watson and Crick proposed the double-helix model. That pair is correctly matched.',
+      E: 'The intermediate-density DNA band after one generation supported semiconservative replication. This pairing fits.',
+    },
     aim: 'Find the historical pairing with the wrong mechanism.',
     steps: [
       'Griffith showed that bacteria could acquire an inherited trait through transformation.',
@@ -54,10 +84,16 @@ export const coaching2018: Record<number, OpenCoaching> = {
     answer: 'Meselson and Stahl.',
   },
   6: {
+    distractors: {
+      B: 'The many leucines and isoleucines fit the lipid. Look for a repeating row of polar residues that could face water inside the pore.',
+      C: 'Two consecutive prolines interrupt backbone hydrogen bonding, making a continuous helix less likely.',
+      D: 'Polar residues recur, but the two prolines can kink the proposed helix.',
+      E: 'K2, E4 and K7 fall on different faces. A clusters polar residues more consistently toward one side.',
+    },
     aim: 'Find a helix that can face both lipid and water.',
     steps: [
       'An α-helix turns roughly every 3.6 residues. Look for similar side chains three or four positions apart.',
-      'In A, polar residues recur along one face while nonpolar residues can contact the membrane.',
+      'In A, glutamine at position 3 and aspartate at 7 and 11 fall roughly one turn apart. They can face the water-filled pore.',
     ],
     trap: 'An entirely hydrophobic helix fits lipid well but offers little polarity to a water-filled pore.',
     check: 'What can repeated prolines do?',
@@ -65,6 +101,9 @@ export const coaching2018: Record<number, OpenCoaching> = {
     focus: true,
   },
   7: {
+    distractors: {
+      A: 'The word “proteins” is already a problem. Ubiquinone is a small molecule that changes oxidation state without a heme group.',
+    },
     aim: 'Check both the identity and chemistry of ubiquinone.',
     steps: [
       'Ubiquinone is a small lipid-soluble carrier that moves within the membrane.',
@@ -75,6 +114,9 @@ export const coaching2018: Record<number, OpenCoaching> = {
     answer: 'Cytochrome c.',
   },
   8: {
+    distractors: {
+      A: 'The NADH half is true. The other half skips the carrier that delivers electrons from complex II to complex III.',
+    },
     aim: 'Check each entry point separately before marking the statement true.',
     steps: [
       'NADH supplies electrons to complex I. That half is correct.',
@@ -85,10 +127,13 @@ export const coaching2018: Record<number, OpenCoaching> = {
     answer: 'Ubiquinone.',
   },
   9: {
-    aim: 'Compare electron affinity along the respiratory chain.',
+    distractors: {
+      B: 'Position matters more than the letter. Cytochrome a lies downstream in IV and generally accepts electrons more readily than b.',
+    },
+    aim: 'Which cytochrome has the greater tendency to accept electrons?',
     steps: [
       'Cytochrome b belongs to complex III. Cytochrome a is in complex IV, nearer the terminal acceptor.',
-      'The textbook trend toward stronger electron acceptance supports the stated ordering of a above b.',
+      'Cytochrome a has a more positive reduction potential than the b hemes, so it accepts electrons more readily.',
     ],
     trap: 'The letters are names, not a sequence of electron transfer.',
     check: 'Which molecule ultimately receives the electrons?',
@@ -96,6 +141,9 @@ export const coaching2018: Record<number, OpenCoaching> = {
     caution: 'For redox carriers, reduction potential is the more precise term.',
   },
   10: {
+    distractors: {
+      B: 'Compare reduction potentials. Cytochrome c accepts electrons more readily than the b hemes in complex III.',
+    },
     aim: 'Locate cytochrome c relative to cytochrome b.',
     steps: [
       'Complex III contains cytochrome b and passes electrons to cytochrome c through cytochrome c₁.',
@@ -106,6 +154,12 @@ export const coaching2018: Record<number, OpenCoaching> = {
     answer: 'Complex IV.',
   },
   11: {
+    distractors: {
+      A: 'I only describes the lack of further change. The receptor normally activates CTR1, so losing its signal also predicts less kinase activity (III).',
+      B: 'II reverses the sign of the brake. Loss of receptor activity reduces CTR1 activity.',
+      C: 'This omits I, the key’s prediction of no further response to added hormone. V itself is problematic.',
+      D: 'I fits the key’s assumption. II would keep CTR1 active when its activating signal is lost.',
+    },
     aim: 'Separate a blocked response from a response that stays switched on.',
     steps: [
       'An active ethylene receptor normally keeps the inhibitory kinase CTR1 active.',
@@ -114,10 +168,16 @@ export const coaching2018: Record<number, OpenCoaching> = {
     trap: 'Failure to change after treatment can mean that the response is already present.',
     check: 'If CTR1 stays active, what happens to the response?',
     answer: 'It remains suppressed.',
-    caution: 'The key selects I, III and V. III predicts release of inhibition, which conflicts with V’s claim of no triple response. Ask about this in class.',
+    caution: 'The key gives E (I, III and V). With the brake released in III, the triple response can persist even without ethylene. That contradicts V.',
     focus: true,
   },
   12: {
+    distractors: {
+      B: 'The constitutive mutant already shortens its stem without needing the ethylene pulse.',
+      C: 'Excess abscisic acid can also slow elongation. Group A escapes the shortening effect because its seedlings are insensitive to ethylene.',
+      D: 'Wild type senses the pulse. A normal triple response limits upward elongation.',
+      E: 'Equal height would require similar elongation. The mutants differ precisely in sensitivity to that growth signal.',
+    },
     aim: 'Find the group that escapes ethylene’s inhibition of elongation.',
     steps: [
       'Ethylene normally makes seedlings shorter and thicker. The insensitive seedlings in A escape that signal.',
@@ -128,10 +188,16 @@ export const coaching2018: Record<number, OpenCoaching> = {
     answer: 'The constitutive mutants in B.',
   },
   13: {
+    distractors: {
+      A: 'Both plants form ears. The stated change affects expression, so the teosinte protein should still support ear development.',
+      B: 'A synonymous change retains the encoded amino acid. The stem gives no reason to expect loss of ear formation.',
+      D: 'An early stop would remove the brake on branching. The statement only predicts branching, which fits.',
+      E: 'A missense change can destroy protein function. This option explicitly specifies that outcome.',
+    },
     aim: 'Test both branching and ear production before accepting a claim.',
     steps: [
       'Low tb1 expression allows teosinte to branch while retaining enough function to produce ears.',
-      'Deleting tb1 could restore branching but also removes a function required for ears. C fails on production.',
+      'Deleting tb1 could restore branching but prevent ear production. C is false because the plant would resemble teosinte in only one of the two traits.',
     ],
     trap: 'Reduced expression and complete loss can give different outcomes.',
     check: 'What changed during domestication in this account?',
@@ -139,7 +205,13 @@ export const coaching2018: Record<number, OpenCoaching> = {
     focus: true,
   },
   14: {
-    aim: 'Identify which proposed mechanism misses the measured quantity.',
+    distractors: {
+      A: 'Removing a promoter-bound activator could directly reduce transcription and thus the measured RNA.',
+      B: 'A distant enhancer can contact its promoter through DNA looping. Distance alone does not rule out activation.',
+      D: 'A protein bound to the 3′ untranslated region could stabilize transcripts. Losing it could lower RNA levels.',
+      E: 'Removing X frees the repressor to decrease transcription of A, B and C. That explains the lower RNA signal, so E fits.',
+    },
+    aim: 'Which change affects proteins directly when the microarray measures RNA?',
     steps: [
       'The microarray measures RNA abundance. Lower transcription or faster RNA decay could lower its signal.',
       'The ubiquitin ligase in C acts on protein products, so its direct effect is on protein lifetime.',
@@ -150,6 +222,12 @@ export const coaching2018: Record<number, OpenCoaching> = {
     focus: true,
   },
   15: {
+    distractors: {
+      A: 'Typical endosperm receives two maternal chromosome sets and one paternal set, giving 3n.',
+      B: 'A rose meristem grows by mitosis. Its cells normally retain the plant’s two chromosome sets.',
+      C: 'The sporophyte is the diploid generation. Look for cells descended from a meiotic product.',
+      E: 'The bud includes diploid floral tissue and may contain haploid cells. Pollen identifies the haploid generation specifically.',
+    },
     aim: 'Find the tissue containing one chromosome set.',
     steps: [
       'The diploid plant produces haploid spores through meiosis. A pollen grain represents the male gametophyte.',
@@ -160,6 +238,12 @@ export const coaching2018: Record<number, OpenCoaching> = {
     answer: 'Two matching chromosome sets.',
   },
   16: {
+    distractors: {
+      A: 'Histone acetyltransferases and DNA methyltransferases are protein enzymes. This statement fits both marks.',
+      C: 'After replication the parental strand can guide maintenance methylation on the new strand.',
+      D: 'A covalent mark can still be removed enzymatically. Plants have active DNA demethylation pathways.',
+      E: 'Only B reverses the electrostatic effect. Enzyme action, copying of methylation patterns and reversibility are compatible.',
+    },
     aim: 'Find the claim that reverses the electrical effect of acetylation.',
     steps: [
       'DNA carries negative charges. Lysine side chains on histones normally carry positive charges.',
@@ -170,6 +254,12 @@ export const coaching2018: Record<number, OpenCoaching> = {
     answer: 'Yes, by making binding sites easier to reach.',
   },
   17: {
+    distractors: {
+      A: 'That yield counts one NH₃ per N₂. Follow both nitrogen atoms into the products.',
+      B: 'The mass of ammonia includes new hydrogen. Even the nitrogen alone contributes 3 g at full conversion.',
+      D: 'ATP could support 4.2 g, but that would require more than the available 3 g of nitrogen.',
+      E: 'This exceeds even the ATP limit. Each mole of ammonia requires eight moles of ATP.',
+    },
     aim: 'Compare both inputs in units of complete reactions.',
     steps: [
       'ATP supports (1,000/507.2)/16 ≈ 0.123 mol of reactions. Nitrogen supports 3/28 ≈ 0.107 mol.',
@@ -181,6 +271,12 @@ export const coaching2018: Record<number, OpenCoaching> = {
     focus: true,
   },
   18: {
+    distractors: {
+      A: 'Start at the center. The oldest xylem is heartwood, and phloem lies outside the cambium.',
+      C: 'This is a good outside-to-inside sequence. Check which direction the question specifies.',
+      D: 'The vascular cambium separates xylem from phloem. Older wood lies inside it.',
+      E: 'The two woods are correctly ordered. Periderm protects the outside, beyond the phloem.',
+    },
     aim: 'Use the vascular cambium as the boundary between wood and phloem.',
     steps: [
       'The oldest xylem forms central heartwood. Younger conducting sapwood surrounds it.',
@@ -191,6 +287,12 @@ export const coaching2018: Record<number, OpenCoaching> = {
     answer: 'Just inside the cambium.',
   },
   19: {
+    distractors: {
+      A: 'Carrot supplies a precursor of vitamin A. The bone clue points to vitamin D, which promotes calcium absorption.',
+      C: 'Whole grains can supply B vitamins. The mineralization clue points to vitamin D.',
+      D: 'Vitamin C supports collagen synthesis. Here the defect concerns mineral deposition in the matrix.',
+      E: 'Tomato pigments and vitamin C do not supply the vitamin D implicated here.',
+    },
     aim: 'Connect a vitamin deficiency to poor bone mineralization.',
     steps: [
       'Vitamin D helps the intestine absorb calcium and phosphate. Deficiency can impair mineral deposition in growing bones.',
@@ -202,6 +304,11 @@ export const coaching2018: Record<number, OpenCoaching> = {
     caution: 'Butter’s vitamin D content varies. This is a comparison among the listed choices.',
   },
   20: {
+    distractors: {
+      A: 'The two tips have already bound antigen. The macrophage recognizes a separate exposed site.',
+      B: 'B lies on a short light chain in an antigen-binding arm. The Fc stem contains only heavy chains.',
+      C: 'C marks the flexible fork. Follow the paired heavy chains down to find their exposed constant region.',
+    },
     aim: 'Find the part of a bound antibody still available to a macrophage.',
     steps: [
       'The variable tips of the Y bind the target, leaving the stem exposed.',
@@ -212,6 +319,12 @@ export const coaching2018: Record<number, OpenCoaching> = {
     answer: 'The variable regions at the tips.',
   },
   21: {
+    distractors: {
+      A: 'Both partners lack the jelly cue here. The sperm’s normal acrosomal response is missing.',
+      B: 'The positive membrane potential mimics the egg’s rapid electrical block to further entry.',
+      D: 'An early cortical reaction erects the egg’s barrier before sperm arrive. The exception needs an egg that still permits entry.',
+      E: 'Purified bindin competes for the egg’s recognition sites, leaving fewer available for sperm adhesion.',
+    },
     aim: 'Find the exception where fertilization can still occur.',
     steps: [
       'Distinguish the sperm’s acrosomal response from the egg’s cortical response. The first helps recognition and the second blocks additional entry.',
@@ -223,6 +336,12 @@ export const coaching2018: Record<number, OpenCoaching> = {
     focus: true,
   },
   22: {
+    distractors: {
+      A: 'Two cells represent the first cleavage. The keyed stage is two more doublings along.',
+      B: 'Four cells precede the roughly eight-cell compaction stage by one division.',
+      D: 'A blastocyst does normally develop in the uterus. The key chooses an earlier cleavage stage and the stem lacks a timing criterion.',
+      E: 'A zygote is the single cell before cleavage. The keyed stage follows three rounds of division.',
+    },
     aim: 'Locate the named stages on the early developmental timeline.',
     steps: [
       'Cleavage doubles the cell count through two, four and eight cells while the embryo remains roughly the same size.',
@@ -234,6 +353,12 @@ export const coaching2018: Record<number, OpenCoaching> = {
     caution: 'The key gives C. Cleavage order alone does not establish a universal timing for the procedure described.',
   },
   23: {
+    distractors: {
+      A: 'The fovea specializes in vision. The fish continued schooling with visual information blocked.',
+      C: 'Ruffini endings respond to tissue stretch. Look for a detector of water deflection in the lateral line.',
+      D: 'Zonular fibers support the lens. Blindfolding already removes the visual cue.',
+      E: 'The Eustachian tube helps equilibrate middle-ear pressure. The lateral line measures local water motion.',
+    },
     aim: 'Identify how fish sense a neighbor’s movement in water.',
     steps: [
       'The lateral line detects local water motion. Flow displaces a gelatinous cupula that bends sensory hair bundles.',
@@ -244,6 +369,12 @@ export const coaching2018: Record<number, OpenCoaching> = {
     answer: 'No. A moving neighbor still displaces water.',
   },
   24: {
+    distractors: {
+      A: 'CD8 cells recognize class I complexes, but losing helper signals can impair their activation and memory.',
+      B: 'Many memory B-cell responses depend on signals from helper T cells after antigen presentation.',
+      C: 'Macrophages can still engulf targets, yet their presentation to CD4 cells and reciprocal activation are affected.',
+      E: 'Activating naïve CD4 cells through antigen presentation is a central dendritic-cell function.',
+    },
     aim: 'Find the cell least dependent on CD4 helper-cell signaling.',
     steps: [
       'Dendritic cells and macrophages present antigen to helper cells. B cells also rely on helper signals in many responses.',
@@ -254,6 +385,12 @@ export const coaching2018: Record<number, OpenCoaching> = {
     answer: 'MHC class II.',
   },
   25: {
+    distractors: {
+      A: 'Veins face lower pressure. Large vessel walls also receive oxygen through their own small vessels.',
+      B: 'Many limb veins have valves. Arteries generally rely on a forward pressure gradient between beats.',
+      D: 'Smooth muscle regulates diameter and resistance. Heart contraction and elastic recoil provide the main forward drive.',
+      E: 'The first clause fits. Many solid tumors increase growth signals such as VEGF to recruit a blood supply.',
+    },
     aim: 'Identify the vessel property that buffers heartbeat pressure pulses.',
     steps: [
       'Large arteries stretch when blood enters during systole. Elastic fibers in their middle layer recoil between beats.',
@@ -264,6 +401,12 @@ export const coaching2018: Record<number, OpenCoaching> = {
     answer: 'Recoil helps sustain forward flow.',
   },
   26: {
+    distractors: {
+      A: 'The medulla contains brainstem relays and autonomic centers. Its hindbrain origin rules it out.',
+      C: 'The amygdala helps assign emotional significance to stimuli. It is no general sensory relay.',
+      D: 'The occipital lobe processes vision. It cannot account for auditory and touch signals.',
+      E: 'This cortex receives body sensations after a thalamic relay. Other senses have separate cortical targets.',
+    },
     aim: 'Identify the relay shared by most sensory pathways before the cortex.',
     steps: [
       'Visual, auditory and somatic signals pass through specific thalamic nuclei. The thalamus develops from the diencephalon.',
@@ -274,6 +417,12 @@ export const coaching2018: Record<number, OpenCoaching> = {
     answer: 'No. Later olfactory processing can involve it.',
   },
   27: {
+    distractors: {
+      A: 'IDL is a remnant and LDL is cholesterol-rich. Neither supplies the main route for dietary fat.',
+      B: 'Chylomicrons cover dietary fat. The liver’s triglyceride-rich export particle is VLDL.',
+      D: 'Both feature in cholesterol transport. Which two particles leave the intestine and liver loaded with triglyceride?',
+      E: 'VLDL fits. IDL forms after VLDL has already lost triglyceride, so this pair misses the intestinal route.',
+    },
     aim: 'Distinguish the two main sources of circulating triglycerides.',
     steps: [
       'The intestine packages dietary triglycerides into chylomicrons after a meal.',
@@ -284,6 +433,12 @@ export const coaching2018: Record<number, OpenCoaching> = {
     answer: 'A chylomicron.',
   },
   28: {
+    distractors: {
+      A: 'Renin initiates an angiotensin pathway in blood pressure control. The clue calls for direct inhibition of lactotrophs.',
+      C: 'Angiotensin II stimulates aldosterone secretion and vasoconstriction. Follow the hypothalamus to the pituitary instead.',
+      D: 'Endogenous opioids can reduce dopamine release, potentially lifting the brake on prolactin.',
+      E: 'Caffeine antagonizes adenosine receptors. The normal inhibitory input to lactotrophs acts through D₂ receptors.',
+    },
     aim: 'Identify the normal inhibitory signal for prolactin release.',
     steps: [
       'Hypothalamic dopamine reaches the anterior pituitary through portal blood.',
@@ -295,10 +450,16 @@ export const coaching2018: Record<number, OpenCoaching> = {
     caution: 'The answer identifies the physiological signal. The wording conflates that signal with prescribing a medication.',
   },
   29: {
+    distractors: {
+      A: 'Arginine is a defensible pathway-based inference via glutamate. The key’s choice is disputed, especially in a fly with dietary requirements.',
+      B: 'Glycine commonly comes from serine. The missing intermediate points more directly to the glutamate family.',
+      C: 'Flies need dietary phenylalanine even without this change. Its absence would hardly isolate the effect of low α-ketoglutarate.',
+      E: 'Tyrosine can derive from phenylalanine. The stem gives no specific block in that conversion.',
+    },
     aim: 'Trace the carbon skeleton before trusting the keyed amino acid.',
     steps: [
-      'α-Ketoglutarate is closely linked to glutamate, a precursor in the arginine biosynthetic family.',
-      'The standard histidine pathway uses a different starting skeleton. Low α-ketoglutarate alone does not specifically identify histidine.',
+      'Adding an amino group to α-ketoglutarate gives glutamate. This connection can explain why arginine, a member of the glutamate family, looks tempting.',
+      'Histidine has a different carbon source. The question gives no additional evidence that would single out its synthesis in this fly.',
     ],
     trap: 'An organism’s dietary requirements also limit which synthetic pathways it possesses.',
     check: 'Which amino acid directly corresponds to α-ketoglutarate?',
@@ -306,6 +467,12 @@ export const coaching2018: Record<number, OpenCoaching> = {
     caution: 'The key selects D. Ask in class why histidine was selected. Avoid memorizing that link.',
   },
   30: {
+    distractors: {
+      A: 'Glycine fits. A lysine side chain can project outward without interrupting backbone hydrogen bonds.',
+      C: 'Proline fits. Compare lysine with glycine, whose flexible backbone makes a fixed helix less favorable.',
+      D: 'Both residues can fit a helix. Check for unusual backbone flexibility or a missing hydrogen donor.',
+      E: 'Proline can kink a helix. Methionine has a flexible side chain but lacks glycine’s unusual backbone freedom.',
+    },
     aim: 'Find two residues that interfere with a regular helical backbone.',
     steps: [
       'Glycine is especially flexible, making a fixed helical shape less favorable.',
@@ -316,7 +483,13 @@ export const coaching2018: Record<number, OpenCoaching> = {
     answer: 'Proline.',
   },
   31: {
-    aim: 'Find the explanation that answers an evolutionary question.',
+    distractors: {
+      A: 'Recognizing rivals explains how an older animal makes an immediate decision for the herd. That is proximate.',
+      C: 'Social ties develop during a lifetime. They can explain how a particular female gains followers.',
+      D: 'Remembered locations can guide a herd today. That is a mechanism even if it also improves survival.',
+      E: 'A current capacity for reading social cues can explain leadership directly. Look for a claim about reproductive payoff.',
+    },
+    aim: 'Which claim explains why selection might favor this behavior over generations?',
     steps: [
       'Knowledge of water sources or recognition of rivals explains how an older female can guide the herd now.',
       'Greater reproductive success describes why selection might favor such leadership over generations. That is an ultimate explanation.',
@@ -326,6 +499,12 @@ export const coaching2018: Record<number, OpenCoaching> = {
     answer: 'Proximate.',
   },
   32: {
+    distractors: {
+      A: 'Reduced visibility could aid survival. It does not explain what the female learns by observing another courtship.',
+      B: 'Bright color is a plausible cue. The key assumes that observing another female’s choice can outweigh this cue.',
+      C: 'One male’s brightness alone cannot establish his genetic diversity or explain the paired male’s appeal.',
+      D: 'Male 3 fits. Polygyny describes the mating pattern, while copying identifies the cue guiding this decision.',
+    },
     aim: 'Identify the social cue that distinguishes the two dull males.',
     steps: [
       'Male 3 already attracts another female. An observer could use that choice as information and copy it.',
@@ -337,6 +516,12 @@ export const coaching2018: Record<number, OpenCoaching> = {
     caution: 'The key assumes copying outweighs color preference here. It is not a universal prediction.',
   },
   33: {
+    distractors: {
+      A: 'I describes mate preference. III is a contest even without a physical fight.',
+      B: 'The list ends at IV, and evaluating a mate in I differs from confronting a rival.',
+      C: 'II and III fit. Add IV because a threat display defending territory also counts.',
+      E: 'Include direct fighting too. The boxing in II is the clearest contest.',
+    },
     aim: 'Separate competition between rivals from choosing a partner.',
     steps: [
       'Kangaroo boxing is direct competition. Comparing eye stalks and fluffing feathers are displays that can settle contests without fighting.',
@@ -347,6 +532,12 @@ export const coaching2018: Record<number, OpenCoaching> = {
     answer: 'Yes, it addresses a competitor.',
   },
   34: {
+    distractors: {
+      A: 'Replacing lysine removes a positive charge and adds unusual backbone flexibility.',
+      B: 'Leucine lacks the thiol that lets cysteine form a disulfide bond.',
+      C: 'Both side chains are nonpolar, but proline constrains the backbone and can kink a helix.',
+      D: 'Aspartate carries a negative charge. Replacing it with a nonpolar side chain could disrupt a salt bridge.',
+    },
     aim: 'Find the replacement that best preserves side-chain chemistry.',
     steps: [
       'Alanine and valine both carry nonpolar hydrocarbon side chains. Valine is bulkier, but neither introduces a charge.',
@@ -357,6 +548,12 @@ export const coaching2018: Record<number, OpenCoaching> = {
     answer: 'Cysteine to leucine.',
   },
   35: {
+    distractors: {
+      A: 'Classic pea flower color shows dominance. The source parent does not determine which allele is expressed.',
+      B: 'Snapdragon heterozygotes show an intermediate color in either direction of the cross.',
+      D: 'X linkage changes which sex inherits a chromosome. Here the same autosomal region has different effects depending on the parent.',
+      E: 'Many loci and environmental inputs contribute to height. This alone predicts no parent-specific silencing.',
+    },
     aim: 'Explain why the same chromosomal deletion can produce two different outcomes.',
     steps: [
       'Genomic imprinting can silence one parental copy. Deleting the expressed copy then removes a function the silent copy cannot replace.',
@@ -367,7 +564,13 @@ export const coaching2018: Record<number, OpenCoaching> = {
     answer: 'The active one.',
   },
   36: {
-    aim: 'Condition the carrier probability on the woman being unaffected.',
+    distractors: {
+      A: 'One quarter is the affected fraction before learning the child is unaffected. Remove that outcome.',
+      B: 'Two of four possible offspring are carriers. Excluding the affected outcome leaves two carriers among three unaffected outcomes.',
+      C: 'Multiplying two unaffected probabilities would describe two children. The brother’s diagnosis already identifies the parents as carriers.',
+      E: 'Three quarters are unaffected. Among these, one genotype lacks the disease allele entirely.',
+    },
+    aim: 'Count carriers among the siblings who would be unaffected.',
     steps: [
       'An affected brother implies two carrier parents under the usual recessive model. Their offspring possibilities are AA, Aa, aA and aa.',
       'Exclude aa because she is unaffected. Two of the three remaining possibilities are carriers, giving 2/3.',
@@ -378,7 +581,13 @@ export const coaching2018: Record<number, OpenCoaching> = {
     focus: true,
   },
   37: {
-    aim: 'Separate the lac repressor from the activator CAP.',
+    distractors: {
+      A: 'A bound repressor can block transcription. This is a valid mechanism.',
+      B: 'A lactose derivative can relieve lac repression. This is an example of induction.',
+      C: 'Glucose depresses activation even when the lactose-derived inducer releases the repressor. D directly reverses CAP binding.',
+      E: 'If the operator loses repressor binding, transcription can continue even when tryptophan is abundant.',
+    },
+    aim: 'Which claim about the lac operon reverses the role of cyclic AMP?',
     steps: [
       'Lactose can relieve repressor binding. Strong activation also requires CAP bound to cyclic AMP.',
       'D reverses that binding condition, making it the intended incorrect statement.',
@@ -389,7 +598,13 @@ export const coaching2018: Record<number, OpenCoaching> = {
     caution: 'C uses “repressed” narrowly. Glucose can still cause catabolite repression.',
   },
   38: {
-    aim: 'Use the displayed formula to interpret the ratio.',
+    distractors: {
+      A: 'Selection favoring amino acid changes can raise the normalized ratio above one. The question seeks the incorrect generalization.',
+      B: 'More possible substitutions change a typical amino acid than preserve it. The formula corrects for those unequal opportunities.',
+      C: 'A nonfunctional duplicate can lose selective constraints. Its ratio can approach the neutral expectation of one.',
+      E: 'A conserved protein tends to lose amino acid replacements through purifying selection. A ratio below one fits.',
+    },
+    aim: 'Which claim fails when you use the printed formula for dN/dS?',
     steps: [
       'The numerator counts amino-acid-changing substitutions per relevant site. Purifying selection removes many harmful changes.',
       'Most functional genes therefore have dN/dS below one. D wrongly treats neutrality as typical.',
@@ -400,6 +615,12 @@ export const coaching2018: Record<number, OpenCoaching> = {
     caution: 'The opening sentence reverses the order. Follow the explicit dN/dS formula.',
   },
   39: {
+    distractors: {
+      B: 'Follow F back to its first shared node. G joins there, as in C through E.',
+      C: 'Even if the tips look rearranged, F and G form a pair before H joins. B shows the same grouping.',
+      D: 'Compare the smallest group containing F and H. Here it also contains G, as in B.',
+      E: 'Rotating branches cannot separate F from its sister G. Check which tree pairs F directly with H.',
+    },
     aim: 'Compare the immediate relatives of F in each drawing.',
     steps: [
       'In B through E, F joins G first. Their shared branch then joins H.',
@@ -411,6 +632,12 @@ export const coaching2018: Record<number, OpenCoaching> = {
     focus: true,
   },
   40: {
+    distractors: {
+      A: 'The mother can give sons either allele, so only half the sons are expected to be white. Another pairing separates the sexes completely.',
+      B: 'All offspring receive a red allele from the mother. Autosomal dominance could give the same result.',
+      D: 'All offspring would be white under either autosomal or X-linked recessive inheritance.',
+      E: 'Each sex would split equally between red and white. That also fits an autosomal testcross.',
+    },
     aim: 'Predict sons and daughters separately for an X-linked recessive trait.',
     steps: [
       'A white-eyed mother has only white alleles to pass on. Sons receive their single X from her and have white eyes.',
@@ -421,6 +648,12 @@ export const coaching2018: Record<number, OpenCoaching> = {
     answer: 'Her father.',
   },
   41: {
+    distractors: {
+      A: 'The stem gives no binding measurement. Treat the printed answer as a prediction with limited evidence.',
+      B: 'Retention of biological function alone does not establish what antibodies will recognize.',
+      C: 'The sequence list gives no direct test of antibody recognition or protective immunity.',
+      E: 'An antibody-binding result and a protection outcome are distinct claims. Neither is measured here.',
+    },
     aim: 'Distinguish a proposed explanation from observed antibody binding.',
     steps: [
       'An antibody recognizes a three-dimensional surface. A list of sequences does not show the measured strength of that interaction.',
@@ -431,6 +664,12 @@ export const coaching2018: Record<number, OpenCoaching> = {
     answer: 'No. Many immune components contribute.',
   },
   42: {
+    distractors: {
+      B: 'Clonal selection increases the abundance of certain cells. It cannot explain recurring exon-sized modules in unrelated proteins.',
+      C: 'Translocation can move a chromosome segment. The clue specifically concerns reuse of exon-sized coding blocks.',
+      D: 'Heterochrony changes developmental timing. The observation concerns shared DNA segments.',
+      E: 'Mobile DNA can facilitate rearrangements. The pattern to name is reuse of exons in new combinations.',
+    },
     aim: 'Identify the process that accounts for shared parts in distinct proteins.',
     steps: [
       'Some exons encode independently functioning domains. Evolution can combine these domains in new arrangements.',
@@ -441,6 +680,12 @@ export const coaching2018: Record<number, OpenCoaching> = {
     answer: 'No. Their other domains can differ.',
   },
   43: {
+    distractors: {
+      B: 'The middle gene fits, but the 191 recombinant offspring belong to v–ct, the longer interval.',
+      C: 'In the rarest classes ct changes relative to the parental combination. That puts ct in the middle.',
+      D: 'This puts v between the others. Compare the 3-count class with the 580-count class to see only ct change.',
+      E: 'The two rarest classes retain the parental v–cv combinations. Their changed ct allele marks the middle gene.',
+    },
     aim: 'Find the middle marker using the two rarest classes.',
     steps: [
       'Compare 3 and 5 with the parentals 580 and 592. Only ct switches, so it sits between v and cv.',
@@ -452,9 +697,15 @@ export const coaching2018: Record<number, OpenCoaching> = {
     focus: true,
   },
   44: {
-    aim: 'Check the graph scale before describing its slope.',
+    distractors: {
+      A: 'Ethanol could accumulate in a closed flask and slow growth. The claim only says “possible,” so the data do not rule it out.',
+      B: 'Repeated doubling gives the same proportional increase each hour, which defines exponential growth.',
+      C: 'A stable total indicates zero net growth even if some cells still divide.',
+      D: 'A crowded population can deplete shared resources. Slowing near a plateau fits density dependence.',
+    },
+    aim: 'Which claim about the graph fails on a linear population scale?',
     steps: [
-      'Equal doubling times mean progressively larger absolute increases. On a linear population axis the initial curve therefore steepens.',
+      'Picture hourly counts of 10, 20, 40 and 80. The increases grow from 10 to 20 to 40, so a linear plot steepens.',
       'E claims a constant early slope. The later plateau does indicate approximately zero net growth.',
     ],
     trap: 'Constant proportional growth differs from adding a fixed number each hour.',
@@ -462,6 +713,12 @@ export const coaching2018: Record<number, OpenCoaching> = {
     answer: 'A logarithmic population axis.',
   },
   45: {
+    distractors: {
+      A: 'Commensalism requires one neutral partner. Camouflage benefits the squid too.',
+      B: 'Parasitism requires a cost to one partner. Both receive a stated benefit.',
+      C: 'Imprinting is learned behavior during a sensitive period. The clue concerns an exchange between species.',
+      D: 'Epigenetic modification concerns gene regulation. The observations describe benefits to two organisms.',
+    },
     aim: 'Assign a benefit or cost to each partner.',
     steps: [
       'The bacteria receive nutrients and a habitat in the squid’s light organ.',
@@ -472,6 +729,12 @@ export const coaching2018: Record<number, OpenCoaching> = {
     answer: 'That would be commensalism.',
   },
   46: {
+    distractors: {
+      A: 'Fixation makes atmospheric nitrogen available in reduced form. That is an entry route for usable nitrogen.',
+      B: 'Solar heating drives evaporation. Gravity also helps return water, but this does not invalidate the solar input.',
+      C: 'Photosynthesis takes up carbon dioxide and respiration returns it. Those opposing flows are real.',
+      E: 'Plants move nutrients from soil to biomass and back in fallen tissues. That changes cycling directly.',
+    },
     aim: 'Find the claim that treats nutrient cycling as fixed.',
     steps: [
       'Vegetation takes up nutrients and returns them in litter. Decomposers change the forms available again.',
@@ -482,7 +745,13 @@ export const coaching2018: Record<number, OpenCoaching> = {
     answer: 'Yes. Nitrogen can move among forms.',
   },
   47: {
-    aim: 'Put effective population size and genetic drift in causal order.',
+    distractors: {
+      A: 'If one breeding sex is scarce, few individuals supply half the genes, increasing sampling variation.',
+      B: 'Constant breeding size is an assumption of the standard ideal population used for comparison.',
+      C: 'A model with separate generations can assume simultaneous births. Other models allow overlapping generations, so C is too broad if read as a universal rule.',
+      D: 'The key assumes unusually high variation in offspring number. A few prolific parents can reduce effective size, though other deviations need not.',
+    },
+    aim: 'Which claim reverses the usual link between effective size and genetic drift?',
     steps: [
       'If few individuals contribute most offspring, the next generation samples alleles from fewer parents. Effective size falls.',
       'Random allele-frequency changes then become stronger. E reverses this usual causal explanation.',
@@ -493,6 +762,12 @@ export const coaching2018: Record<number, OpenCoaching> = {
     caution: 'The other statements simplify the ideal population model. More general models allow overlapping generations.',
   },
   48: {
+    distractors: {
+      A: 'This is near the result of applying production losses twice. The gross efficiency already includes both component fractions.',
+      B: 'Only half the leaves are eaten. Applying 10.92% to the 450 calories eaten gives 49.14 calories, well below 90.',
+      D: 'Check the scale. Roughly one tenth of 450 calories is stored, so about 11 calories is too low.',
+      E: 'This is near the result of applying assimilation twice. Use either 10.92% or the product 39% × 28% once.',
+    },
     aim: 'Track how much energy enters the caterpillar before calculating production.',
     steps: [
       'It eats half of 900 calories, so intake is 450 calories.',
@@ -504,6 +779,12 @@ export const coaching2018: Record<number, OpenCoaching> = {
     focus: true,
   },
   49: {
+    distractors: {
+      A: 'The key treats introns as a typical difference. Both domains have exceptions, so this is a tendency.',
+      B: 'Many archaea package DNA with histones. The standard comparison contrasts these with bacterial DNA-binding proteins.',
+      C: 'Some bacteria are extremophiles too. This objection is valid if read literally, though the key uses a textbook generalization.',
+      D: 'Bacterial peptidoglycan differs from archaeal wall polymers. That distinction directly fits the category the question excludes.',
+    },
     aim: 'Distinguish typical domain features from absolute rules.',
     steps: [
       'Bacterial cell walls often contain peptidoglycan. Archaeal walls lack true peptidoglycan, and many archaea have histones.',
@@ -515,6 +796,12 @@ export const coaching2018: Record<number, OpenCoaching> = {
     caution: 'The wording admits exceptions, especially for introns and extreme growth. Treat E as the intended convention.',
   },
   50: {
+    distractors: {
+      A: 'Close algal relatives of land plants also use rosette-shaped cellulose synthase complexes.',
+      C: 'Some green algal relatives and land plants share peroxisomal enzymes involved in photorespiration.',
+      D: 'Compare plants that retain swimming sperm with their close algal relatives. Similar flagellar structures occur in both.',
+      E: 'Some close green algal relatives also organize a cell plate with a phragmoplast during division.',
+    },
     aim: 'Find the feature associated with reinforcement of vascular tissue.',
     steps: [
       'Land plants share several cellular features with their closest green algal relatives, including aspects of cell division.',

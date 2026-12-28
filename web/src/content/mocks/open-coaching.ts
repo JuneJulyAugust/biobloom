@@ -4,6 +4,7 @@ export type OpenCoaching = {
   trap: string
   check: string
   answer: string
+  distractors?: Record<string, string>
   caution?: string
   focus?: boolean
 }

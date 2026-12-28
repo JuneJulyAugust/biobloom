@@ -42,7 +42,7 @@ export function MockReviewShelf({ studentId }: { studentId: string }) {
         ))}
       </>}
       <h3>Semifinals and BioBloom originals</h3>
-      <p>Review missed, partially correct, unanswered and flagged questions. A correct retry clears each one. Check written and disputed answers yourself. Review leaves the timed score unchanged.</p>
+      <p>Start with missed, partial and flagged answers. Compare written responses with the guide. Choose Got it or Ask in class to save your place. Practice is optional and leaves the timed score unchanged.</p>
       {guidedPapers.map(({ id, title, date, minutes, questions }) => {
         const attempt = attempts[id]
         const finished = attempt && isMockFinished(attempt, now, minutes)
@@ -73,22 +73,19 @@ export function MockLessonReview({ question, attempt, onRecord, children }: {
   attempt: MockAttempt
   onRecord: (choice: string | number) => void
 }) {
-  const { area, concept, transfer: [prompt, options, correct, explanation], reasons } = question.lesson!
+  const { transfer: [prompt, options, correct, explanation], reasons } = question.lesson!
   const history = attempt.review?.[question.id]
   const check = history?.transfer.at(-1)
   const retry = history?.retries.at(-1)
-  const examAnswer = attempt.answers[question.id]?.[0]
-  const key = question.correctChoiceIds[0]!
   const [retrying, setRetrying] = useState(false)
   const [selection, setSelection] = useState<string[]>()
   const single = question.format === 'single'
   const statements = question.format === 'true-false'
   const retryCorrect = retry !== undefined && fullCredit(question, [...retry])
   const passed = check === correct
-  const solution = !retrying && (question.unscored || retry !== undefined || !needsReview(question, attempt))
   const retryHeading = useRef<HTMLLegendElement>(null)
   const result = useRef<HTMLParagraphElement>(null)
-  const showRetry = passed && !solution
+  const showRetry = passed && retrying
   const previousRetry = useRef(showRetry)
   useEffect(() => {
     if (previousRetry.current === showRetry) return
@@ -96,114 +93,73 @@ export function MockLessonReview({ question, attempt, onRecord, children }: {
     if (showRetry) retryHeading.current?.focus()
     else result.current?.focus()
   }, [showRetry])
-  const picked = (id: string | undefined) => id?.toUpperCase() ?? 'Blank'
   return (
-    <div className="originalLesson">
-      {!solution && !passed && !reasons && (
-        <ol className="prepChoicesReadOnly" aria-label="Exam choices">
-          {question.choices.map(choice => (
-            <li className="prepChoice" key={choice.id}>
-              <span className="prepChoiceLetter">{choice.label}</span>
-              <MarkdownContent className="prepChoiceText" markdown={choice.markdown} />
-            </li>
-          ))}
-        </ol>
-      )}
-      <section className="originalConcept">
-        <h4>Concept review · {area}</h4>
-        <p>{concept}</p>
-      </section>
-      <section className="originalTransfer">
-        <h4>Transfer question</h4>
-        <p>{prompt}</p>
-        <div className="originalPair">
-          {options.map((option, index) => (
-            <button type="button" className="secondaryAction" key={option} disabled={passed || check === index}
-              aria-pressed={check === index}
-              data-outcome={history?.transfer.includes(index) ? index === correct ? 'right' : 'wrong' : undefined}
-              onClick={() => onRecord(index)}>{option}</button>
-          ))}
-        </div>
-        {check !== undefined && <p role="status" data-outcome={passed ? 'right' : 'wrong'}>
-          <strong>{!passed ? 'Incorrect.' : history!.transfer.length > 1 ? 'Correct on the second try.' : 'Correct.'}</strong> {explanation}{!passed && ' Try again.'}
-        </p>}
-      </section>
-      {!solution && check === undefined && <p className="prepMuted">Solve the transfer question to retry the exam question and see the full explanation.</p>}
-      {showRetry && (
-        <form className="originalRetry" onSubmit={event => {
-          event.preventDefault()
-          if (selection) {
-            onRecord(selection.join(''))
-            setRetrying(false)
-            setSelection(undefined)
-          }
-        }}>
-          <fieldset className="prepChoices">
-            <legend ref={retryHeading} tabIndex={-1}>Retry the original question</legend>
-            {!single && <p>{statements ? 'Select each true statement or record all false.' : 'Select all that apply.'}</p>}
-            {question.choices.map(choice => (
-              <label key={choice.id} className="prepChoice" data-selected={selection?.includes(choice.id) ?? false}>
-                <input name="retry" type={single ? 'radio' : 'checkbox'} checked={selection?.includes(choice.id) ?? false}
-                  onChange={event => {
-                    const next = single ? [choice.id] : event.target.checked
-                      ? [...(selection ?? []), choice.id].sort()
-                      : selection!.filter(id => id !== choice.id)
-                    setSelection(next.length ? next : undefined)
-                  }} />
-                <span className="prepChoiceLetter">{choice.label}</span>
-                <MarkdownContent className="prepChoiceText" markdown={choice.markdown} />
-              </label>
+    <>
+      {!showRetry && children}
+      <div className="originalLesson">
+        {!showRetry && <section className="originalTransfer">
+          <h4>Optional practice · Test the same idea</h4>
+          <p>{prompt}</p>
+          <div className="originalPair">
+            {options.map((option, index) => (
+              <button type="button" className="secondaryAction" key={option} disabled={passed || check === index}
+                aria-pressed={check === index}
+                data-outcome={history?.transfer.includes(index) ? index === correct ? 'right' : 'wrong' : undefined}
+                onClick={() => onRecord(index)}>{option}</button>
             ))}
-            {statements && <button type="button" className="secondaryAction compact" aria-pressed={selection?.length === 0}
-              onClick={() => setSelection([])}>Record all false</button>}
-            {selection?.length === 0 && <p role="status">All statements recorded as false</p>}
-          </fieldset>
-          <button className="primaryAction" type="submit" disabled={!selection}>Check my answer</button>
-        </form>
-      )}
-      {solution && (
-        <section aria-label="Answer explanation" className="originalSolution">
-          {retry !== undefined && <p ref={result} tabIndex={-1} role="status" data-outcome={retryCorrect ? 'right' : 'wrong'}>
-            {reasons
-              ? retryCorrect ? 'Correct on retry.' : 'Incorrect on retry.'
-              : retryCorrect ? 'Your retry matches the key.' : 'Your retry differs from the key.'}
-            {retryCorrect ? ' This question is complete.' : ' This question stays on your review list.'}
+          </div>
+          {check !== undefined && <p role="status" data-outcome={passed ? 'right' : 'wrong'}>
+            <strong>{!passed ? 'Incorrect.' : history!.transfer.length > 1 ? 'Correct on the second try.' : 'Correct.'}</strong> {explanation}{!passed && ' Try again.'}
           </p>}
-          {reasons ? <>
-            <h4>Worked solution · {picked(key)}</h4>
-            <p className="prepMuted">Exam answer {picked(examAnswer)}{retry && ' · Latest retry ' + picked(retry)}</p>
-            <MarkdownContent markdown={question.explanation} />
-            <h4>Compare the choices</h4>
-            <ol className="prepChoicesReadOnly">
-              {question.choices.map((choice, index) => {
-                const selected = choice.id === examAnswer
-                const recent = choice.id === retry
-                const right = choice.id === key
-                return (
-                  <li className="prepChoice" key={choice.id} data-correct={right} data-incorrect={!right && (selected || recent)}>
-                    <span className="prepChoiceLetter">{choice.label}</span>
-                    <div className="prepChoiceText">
-                      <strong>{choice.markdown}</strong>
-                      <small>{[right && 'Correct', selected && 'Exam choice', recent && 'Retry choice'].filter(Boolean).join(' · ')}</small>
-                      {reasons[index] && <p>{reasons[index]}</p>}
-                    </div>
-                  </li>
-                )
-              })}
-            </ol>
-          </> : <>
-            <h4>{question.unscored ? 'Compare your reasoning' : 'Worked solution'}</h4>
-            {retry !== undefined && <p>Latest retry · {retry ? [...retry].join(', ').toUpperCase() : 'All false'}</p>}
-            {children}
-          </>}
-          {question.unscored && (history?.selfReviewed
-            ? <p role="status">Reviewed · Unscored</p>
-            : passed
-              ? <button className="primaryAction compact" type="button" onClick={() => onRecord('reviewed')}>Mark reviewed</button>
-              : <p>Compare your answer with the guide and solve the transfer question to mark this item reviewed.</p>)}
-          {passed && !question.unscored && <button className="secondaryAction compact" type="button" onClick={() => setRetrying(true)}>Retry without the solution</button>}
-        </section>
-      )}
-    </div>
+        </section>}
+        {showRetry && (
+          <form className="originalRetry" onSubmit={event => {
+            event.preventDefault()
+            if (selection) {
+              onRecord(selection.join(''))
+              setRetrying(false)
+              setSelection(undefined)
+            }
+          }}>
+            <fieldset className="prepChoices">
+              <legend ref={retryHeading} tabIndex={-1}>Retry the original question</legend>
+              {!single && <p>{statements ? 'Select each true statement or record all false.' : 'Select all that apply.'}</p>}
+              {question.choices.map(choice => (
+                <label key={choice.id} className="prepChoice" data-selected={selection?.includes(choice.id) ?? false}>
+                  <input name="retry" type={single ? 'radio' : 'checkbox'} checked={selection?.includes(choice.id) ?? false}
+                    onChange={event => {
+                      const next = single ? [choice.id] : event.target.checked
+                        ? [...(selection ?? []), choice.id].sort()
+                        : selection!.filter(id => id !== choice.id)
+                      setSelection(next.length ? next : undefined)
+                    }} />
+                  <span className="prepChoiceLetter">{choice.label}</span>
+                  <MarkdownContent className="prepChoiceText" markdown={choice.markdown} />
+                </label>
+              ))}
+              {statements && <button type="button" className="secondaryAction compact" aria-pressed={selection?.length === 0}
+                onClick={() => setSelection([])}>Record all false</button>}
+              {selection?.length === 0 && <p role="status">All statements recorded as false</p>}
+            </fieldset>
+            <button type="button" className="prepTextButton" onClick={() => { setSelection(undefined); setRetrying(false) }}>Return to explanation</button>
+            <button className="primaryAction" type="submit" disabled={!selection}>Check my answer</button>
+          </form>
+        )}
+        {!showRetry && (passed || retry !== undefined) && (
+          <div className="originalSolution">
+            {retry !== undefined && <p ref={result} tabIndex={-1} role="status" data-outcome={retryCorrect ? 'right' : 'wrong'}>
+              {reasons
+                ? retryCorrect ? 'Correct on retry.' : 'Incorrect on retry.'
+                : retryCorrect ? 'Your retry matches the key.' : 'Your retry differs from the key.'}
+              {' '}Latest retry · {retry ? [...retry].join(', ').toUpperCase() : 'All false'}
+            </p>}
+            {question.unscored && (history?.selfReviewed
+              ? <p role="status">Reviewed · Unscored</p>
+              : passed && <button className="secondaryAction compact" type="button" onClick={() => onRecord('reviewed')}>Mark reviewed</button>)}
+            {passed && !question.unscored && <button className="secondaryAction compact" type="button" onClick={() => setRetrying(true)}>Retry without the solution</button>}
+          </div>
+        )}
+      </div>
+    </>
   )
 }
