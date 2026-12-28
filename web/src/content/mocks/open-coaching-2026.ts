@@ -173,7 +173,7 @@ export const coaching2026: Record<number, OpenCoaching> = {
       D: 'Both site counts and substitution counts are provided, enough for the requested per-site estimate.',
       E: 'That gives dS/dN. Put the nonsynonymous rate, 18/600, on top.',
     },
-    aim: 'Compare substitutions per available site for the two classes.',
+    aim: 'How many changes occurred per site for each kind of substitution?',
     steps: [
       'Divide the 18 amino-acid-changing substitutions by 600 nonsynonymous sites to get 0.03 per site.',
       'The synonymous rate is 3/300 = 0.01. Divide in the requested order to get dN/dS = 0.03/0.01 = 3.',
@@ -205,7 +205,7 @@ export const coaching2026: Record<number, OpenCoaching> = {
       D: 'Early distal tubule permeability is also low. The key uses the entire distal segment, whose later portion can respond to antidiuretic hormone.',
       E: 'Equal permeability would let water follow salt out of the ascending limb and prevent that limb from diluting the filtrate.',
     },
-    aim: 'Follow the loop of Henle back upward to find the water barrier.',
+    aim: 'Which part of the loop of Henle lets salt leave while retaining water?',
     steps: [
       'Water can leave the descending limb at B as the surrounding medulla becomes more concentrated.',
       'At C, the ascending limb loses salt while retaining water. This dilutes the fluid inside the tubule.',
@@ -221,7 +221,7 @@ export const coaching2026: Record<number, OpenCoaching> = {
       D: 'The right ring has an OH on the carbon beside the ring oxygen. That end can open.',
       E: 'Follow the upper ring’s bond to the left edge of the lower sugar. The lower-right anomeric OH is still available.',
     },
-    aim: 'Find the sugar with no free anomeric carbon.',
+    aim: 'Find the sugar whose rings are both locked shut by the bond between them.',
     steps: [
       'On each ring, locate the carbon bonded to the ring oxygen and a second oxygen.',
       'In A the bridge joins both of those carbons. Neither end can open to a reducing form, so Fehling’s test is negative.',
@@ -290,9 +290,9 @@ export const coaching2026: Record<number, OpenCoaching> = {
     aim: 'Use the rarest classes to place the middle gene before calculating distances.',
     steps: [
       'Compare the double crossovers (14 and 16) with the parentals (321 and 349). Only vg switches, placing it in the middle.',
-      'For b–vg, count 90 + 100 + 30 = 220 of 1,000. For vg–cn, count 59 + 51 + 30 = 140. That gives 22 and 14 cM.',
+      'For b–vg, (90 + 100 + 30)/1,000 = 22%. For vg–cn, (59 + 51 + 30)/1,000 = 14%. The map intervals are 22 and 14 cM.',
     ],
-    trap: 'Each double crossover contributes once to each interval.',
+    trap: 'Each of the 14 + 16 double crossovers counts once in each interval.',
     check: 'Do double crossovers separate the two outer markers?',
     answer: 'No. They restore the parental outer pairing.',
     focus: true,
@@ -355,8 +355,8 @@ export const coaching2026: Record<number, OpenCoaching> = {
     aim: 'Update Bob’s carrier probability using the first child.',
     steps: [
       'Alice is a carrier because her father is affected. Bob’s parents are both carriers. For their unaffected son, carrier odds start at 2 to 1.',
-      'An unaffected child weights those possibilities by 3/4 and 1. The odds become 3 to 2, so Bob’s carrier probability is 3/5.',
-      'Multiply by 1/4 for the next child to get 3/20.',
+      'An unaffected child has probability ¾ with a carrier father and 1 otherwise. Updated odds are (2 × ¾) to 1, or 3 to 2.',
+      'Bob’s carrier probability is now 3/5. Multiply by 1/4 for two carriers to have an affected child, giving 3/20.',
     ],
     trap: 'Births are independent given parental genotypes. Bob’s genotype is uncertain.',
     check: 'What if Bob were confirmed as a carrier?',
@@ -646,7 +646,7 @@ export const coaching2026: Record<number, OpenCoaching> = {
       A: 'Basophils and B cells follow different developmental paths. Monocytes can give rise to macrophages.',
       B: 'Include II as well. A circulating monocyte can differentiate into a tissue macrophage.',
       C: 'Platelets count even though they are fragments. They bud from megakaryocyte cytoplasm.',
-      D: 'Remove III. A shared blood stem cell ancestor does not make a basophil a B-cell precursor.',
+      D: 'III would require basophils to produce B cells. B cells develop along a lymphoid branch, while basophils follow a myeloid branch.',
     },
     aim: 'Test each pair for a direct developmental relationship.',
     steps: [
@@ -730,7 +730,7 @@ export const coaching2026: Record<number, OpenCoaching> = {
     },
     aim: 'Find the opponent mix that makes Hawk and Dove equally rewarding.',
     steps: [
-      'Against another Hawk, Hawk earns (6 − 10)/2 = −2. Against Dove it earns 6. Its average is −2p + 6(1 − p).',
+      'A Hawk earns (6 − 10)/2 = −2 against another Hawk and 6 against a Dove. Its average is −2p + 6(1 − p).',
       'Dove earns zero against Hawk and 3 against Dove, averaging 3(1 − p).',
       'Set 6 − 8p = 3 − 3p. Then 5p = 3 and p = 0.6.',
     ],
@@ -754,7 +754,7 @@ export const coaching2026: Record<number, OpenCoaching> = {
     trap: 'The name suggests leaf shedding, but ethylene is central to that process.',
     check: 'What often happens after removal of the shoot tip?',
     answer: 'Lateral buds begin growing more freely.',
-    caution: 'Effects on ripening and immunity vary by species and tissue. Avoid treating the other options as universal rules.',
+    caution: 'The key gives B. Ripening and immunity vary by species and tissue, so the wording of D and E makes the exception less clear.',
   },
   47: {
     distractors: {

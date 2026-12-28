@@ -74,8 +74,8 @@ export const coaching2022: Record<number, OpenCoaching> = {
     },
     aim: 'Match each contact in the given order.',
     steps: [
-      'The binding partners are positive lysine, nonpolar valine and negative aspartate.',
-      'Negative glutamate complements lysine, hydrophobic isoleucine packs against valine, and positive arginine attracts aspartate.',
+      'Read the targets in order. Lys is positively charged, Val is nonpolar and Asp is negatively charged near neutral pH.',
+      'Glu attracts Lys, nonpolar Ile packs against Val, and Arg attracts Asp. That gives Glu–Ile–Arg.',
     ],
     trap: 'A favorable first contact cannot rescue a repulsive last pair.',
     check: 'Why would glutamate fit poorly opposite aspartate?',
@@ -91,7 +91,7 @@ export const coaching2022: Record<number, OpenCoaching> = {
     aim: 'Decide independently when the backup pathway should stop.',
     steps: [
       'When nutrient X is available, the preferred product can be made. X should suppress production of the alternative.',
-      'Accumulated alternative product must also limit its own synthesis. Both regulators therefore act as brakes.',
+      'Once enough AL-2 accumulates, it also suppresses production. Only D calls both signals corepressors. The question gives no measure of their relative strength.',
     ],
     trap: 'An inducer would increase production.',
     check: 'Can you infer exact strengths?',
@@ -182,9 +182,9 @@ export const coaching2022: Record<number, OpenCoaching> = {
       A: 'Cold can promote stomatal closure in many plants, although the response varies.',
       B: 'Prolonged drought can accelerate leaf loss and reduce the area available for transpiration.',
       C: 'More humid air reduces the vapor gradient driving water out of the leaf.',
-      E: 'This objection is valid too. Wind generally sweeps humid air away, so the item has two questionable statements.',
+      E: 'Wind generally sweeps humid air away from the leaf, so E is also a defensible answer to a question asking for a false statement.',
     },
-    aim: 'Hold stomatal opening and humidity constant.',
+    aim: 'Which prediction fails if humidity and stomatal opening stay constant?',
     steps: [
       'Warmer leaves generally have a larger water vapor gradient to surrounding air. That favors faster transpiration.',
       'Water stress can close stomata and reverse the pattern, so temperature alone does not explain a decline.',
@@ -192,7 +192,7 @@ export const coaching2022: Record<number, OpenCoaching> = {
     trap: 'Wind usually removes humid boundary air.',
     check: 'What effect does higher humidity have?',
     answer: 'It reduces the gradient.',
-    caution: 'The wind option is also problematic.',
+    caution: 'The class key chooses D. E also reverses the usual effect of wind on the humid air next to a leaf.',
   },
   13: {
     distractors: {
@@ -201,10 +201,10 @@ export const coaching2022: Record<number, OpenCoaching> = {
       D: 'The female gametophyte develops inside an ovule supported by the parent plant.',
       E: 'Ginkgo produces exposed ovules without a surrounding ovary, placing it among gymnosperms.',
     },
-    aim: 'Identify the spore types of a seed plant.',
+    aim: 'Which statement conflicts with the two kinds of spores produced by gymnosperms?',
     steps: [
       'Microspores develop into male gametophytes, represented by pollen. Megaspores give rise to female gametophytes inside ovules.',
-      'Producing two kinds of spores makes gymnosperms heterosporous.',
+      'Producing two kinds of spores makes gymnosperms heterosporous. C calls them homosporous, which would mean just one kind.',
     ],
     trap: 'The dominance of a large sporophyte says nothing about how many types of spores form.',
     check: 'What would homospory mean?',
@@ -265,7 +265,7 @@ export const coaching2022: Record<number, OpenCoaching> = {
       D: 'Starting in cortex skips the central tissues, and the epidermis belongs at the very end.',
       E: 'This starts at the surface and jumps past the cortex directly to the pericycle.',
     },
-    aim: 'Start with the direction specified in the question.',
+    aim: 'Trace a path from the center of the root to its surface.',
     steps: [
       'Moving outward from central xylem, cross the pericycle before the endodermis.',
       'Then cross the cortex and reach the epidermis. In Roman numerals that is V, IV, II, I, III.',
@@ -273,7 +273,7 @@ export const coaching2022: Record<number, OpenCoaching> = {
     trap: 'No choice starts at the xylem.',
     check: 'Which layer borders the pericycle externally?',
     answer: 'The endodermis.',
-    caution: 'The key gives the reverse journey, from surface to center.',
+    caution: 'No option gives the requested order. A, the class key, lists the layers from surface to center.',
   },
   18: {
     distractors: {
@@ -285,12 +285,12 @@ export const coaching2022: Record<number, OpenCoaching> = {
     aim: 'Mark when the phytochrome switch is flipped.',
     steps: [
       'In this model daylight favors Pfr, which inhibits short-day flowering. A switch at dusk favors Pr in I and IV.',
-      'A late switch depends on how much Pfr remains after darkness.',
+      'After 6 or 12 hours of darkness, some Pfr may already have changed to Pr. The result of reversing those forms depends on their proportions.',
     ],
     trap: 'The critical night length does not specify that fraction.',
-    check: 'Can we calculate it?',
-    answer: 'No. Conversion kinetics are missing.',
-    caution: 'The key assumes III also works but II fails.',
+    check: 'Does a 15-hour critical night tell us how much Pfr remains after 6 hours?',
+    answer: 'No. That requires the rate of conversion in darkness.',
+    caution: 'The class key includes III but excludes II. The 15-hour threshold alone cannot distinguish the two late switches.',
   },
   19: {
     distractors: {
@@ -315,7 +315,7 @@ export const coaching2022: Record<number, OpenCoaching> = {
       D: 'The lungs are correctly placed, but both sides reverse the atrium-to-ventricle order.',
       E: 'The right ventricle sends blood to the lungs. The left ventricle then supplies the body.',
     },
-    aim: 'Trace one parcel through the two pumps.',
+    aim: 'Follow one drop of blood from the body to the lungs and back to the heart.',
     steps: [
       'Systemic veins return blood to the right atrium. It enters the right ventricle, which pumps it to the lungs.',
       'Pulmonary veins return blood to the left atrium. The left ventricle then pumps it into the aorta.',
@@ -556,7 +556,7 @@ export const coaching2022: Record<number, OpenCoaching> = {
     aim: 'Trace the origins of both color alleles.',
     steps: [
       'The male kitten needs a Y and two different color-bearing X chromosomes. The father’s X carries neither color.',
-      'The mother can pass both X homologs in one egg if they fail to separate at meiosis I.',
+      'With no crossover between this gene and the centromere, failure to separate maternal X chromosomes in meiosis I can put both colors in one egg.',
     ],
     trap: 'Meiosis II normally separates sisters, which carry the same allele without crossing over.',
     check: 'Which parent contributed the Y?',
@@ -590,7 +590,7 @@ export const coaching2022: Record<number, OpenCoaching> = {
       'Green, angry offspring need the same parental gamete from both parents. Its frequency squared is 19/100.',
       'Taking the square root gives 0.436. Both parental gametes together account for 0.872, leaving 0.128 for recombinants, closest to 0.12.',
     ],
-    trap: 'This is a self-cross.',
+    trap: 'In a self-cross, a recessive phenotype depends on what both gametes carry. Its frequency is not a direct count of recombinant gametes.',
     check: 'Why take a square root?',
     answer: 'Two independent gametes must match.',
   },
@@ -683,12 +683,12 @@ export const coaching2022: Record<number, OpenCoaching> = {
     },
     aim: 'Recover the recessive allele frequency before scaling up.',
     steps: [
-      'Blue eyes require two recessive alleles. Their frequency is 20/500 = 0.04, so the recessive allele frequency is 0.2.',
+      'Blue-eyed llamas carry two recessive copies. At equilibrium their fraction is q² = 20/500 = 0.04, so q = 0.20.',
       'With the other allele at 0.8, heterozygotes make up 2 × 0.8 × 0.2 = 0.32. Multiply by 2,000 to get 640.',
     ],
     trap: 'Brown eyes include two genotypes.',
-    check: 'Why take a square root?',
-    answer: 'The recessive phenotype has frequency q².',
+    check: 'Why does 2 × 0.8 × 0.2 include a factor of two?',
+    answer: 'Either parent can supply the recessive allele while the other supplies the dominant one.',
   },
   44: {
     distractors: {

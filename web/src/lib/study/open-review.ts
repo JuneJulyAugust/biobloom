@@ -26,11 +26,24 @@ const lessons: Record<string, Record<number, OpenCoaching>> = {
 
 // Only explicit instructions count. For example “at least one” does not reverse the task.
 function direction(question: MockQuestion) {
+  if (question.format === 'written') return
   if (question.format === 'true-false') return 'True / false'
+  if (question.choices.length === 2 && question.choices.every(c => /^(true|false)\.?$/i.test(c.text.trim()))) {
+    return 'True or false'
+  }
   const stem = question.promptMarkdown.replace(/!\[.*?\]\(.*?\)/g, '')
   const task = stem.match(/[^.?!]+\?/g)?.at(-1) ?? stem
-  return task.match(/\b(?:NOT|FALSE|EXCEPT|INCORRECT(?:LY)?|TRUE)\b/)?.[0] ??
-    (/\bLEAST\b/.test(task) || /\b(?:the|is|would be) least\b/i.test(task) ? 'Least' : undefined)
+  // A negation inside a premise ("a parent who does not have the trait") is not an instruction.
+  if (/\bbut NOT\b/.test(task)) return 'Contrast'
+  if (/\bEXCEPT\b|\bexcept\s*[:?]/.test(task)) return 'EXCEPT'
+  const mismatch = task.match(/\bincorrect(?:ly)?\b/i)
+  if (mismatch) return mismatch[0].toUpperCase()
+  const explicit = task.match(/\b(?:NOT|TRUE|FALSE)\b/)?.[0]
+  if (explicit) return explicit
+  if (/\bwhich\b[^.?!]*?\b(?:is|would|does) not\b[^.?!]*\?$/i.test(task)) return 'NOT'
+  if (/\bgreatest\b.+\bthe least\b/i.test(task)) return 'Both extremes'
+  if (/\bLEAST\b|\b(?:the|is|would be) least\b/.test(task)) return 'Least'
+  if (/\b(?:is|are) true\b/.test(task)) return 'TRUE'
 }
 
 // An answer ID follows the original option even if its printed letter has changed.
@@ -63,6 +76,12 @@ export function openReviewPlan(year: string, questions: MockQuestion[], attempt:
     const included = Boolean(missed || question.newForClass || practice)
     return { question, lesson, missed, unflagged, instruction, reflection, priority, included, seconds: 0 }
   })
+  // Compare only saved answers with the same grading basis. A blank or a changed key
+  // cannot tell us how a student handled a negative instruction.
+  const exceptions = entries.filter(({ instruction, question }) =>
+    instruction && ['FALSE', 'NOT', 'EXCEPT', 'INCORRECT', 'INCORRECTLY'].includes(instruction) &&
+    !question.newForClass && !question.unscored && question.originalCredit === undefined &&
+    attempt.answers[question.id] !== undefined)
   // Budget once. Saving progress must not inflate the time for later questions.
   const queue = entries.filter(item => item.included).sort((a, b) => b.priority - a.priority)
   const weight = (item: typeof entries[number]) => item.priority > 0 ? 3 : 2
@@ -87,6 +106,7 @@ export function openReviewPlan(year: string, questions: MockQuestion[], attempt:
   const session = queue.slice(first, blockEnd).filter(item => needsReview(item.question, attempt))
   return {
     entries,
+    exceptions,
     queue,
     pending,
     session,

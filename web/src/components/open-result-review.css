@@ -28,7 +28,7 @@
 .openSummary p { font-size: 14px; color: #d9e7df; margin-top: 4px; }
 .openSummary .mockScore strong { font-size: 30px; }
 .openProgress { justify-content: space-between; padding: 1px 4px; }
-.openProgress :is(span, a) { font-size: 14px; }
+.openProgress :is(span, a, .prepTextButton) { font-size: 14px; }
 .openProgress span { color: var(--muted); }
 .openProgress strong + span { margin-left: 12px; }
 .openProgress progress { display: block; width: 100%; height: 7px; accent-color: var(--accent); margin-top: 4px; }

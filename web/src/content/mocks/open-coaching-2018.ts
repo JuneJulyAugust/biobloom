@@ -3,9 +3,9 @@ import type { OpenCoaching } from './open-coaching'
 export const coaching2018: Record<number, OpenCoaching> = {
   1: {
     distractors: {
-      B: 'Myosin pulls on the filament anchored at the adhesion. What carries its force to the membrane?',
+      B: 'Myosin generates tension by pulling on actin. The filament attached to the adhesion through linker proteins is actin.',
       C: 'Dynein walks along microtubules. Focal adhesions connect to actin stress fibers.',
-      D: 'Kinesin transports cargo along microtubules. The adhesion needs a filament that bears tension.',
+      D: 'Kinesin moves cargo along microtubules. At a focal adhesion, integrins anchor the cell to tension-bearing actin filaments through linker proteins.',
       E: 'Cyclin controls cell-cycle kinases. It provides no structural link across the membrane.',
     },
     aim: 'Follow the mechanical connection from the matrix into the cell.',
@@ -20,7 +20,7 @@ export const coaching2018: Record<number, OpenCoaching> = {
   },
   2: {
     distractors: {
-      A: 'Actin supplies the track in the ring. Which protein uses ATP to slide that track?',
+      A: 'Actin belongs in the ring, but the question asks for the motor. Myosin uses ATP to pull on those actin filaments.',
       C: 'Dynein generates force on microtubules. The ring’s tracks are actin.',
       D: 'Kinesins help organize spindle microtubules. The furrow contracts using actin filaments.',
       E: 'Cyclin helps set the timing of division. Timing and mechanical force are separate functions.',
@@ -31,12 +31,12 @@ export const coaching2018: Record<number, OpenCoaching> = {
       'Myosin uses ATP to slide those filaments past one another, narrowing the cleavage furrow.',
     ],
     trap: 'Both proteins occur in the ring. Only one supplies the motor activity.',
-    check: 'What tracks do kinesin and dynein usually use?',
-    answer: 'Microtubules.',
+    check: 'What would the ring lose if its myosin could no longer use ATP?',
+    answer: 'It would lose the motor activity that slides the filaments together.',
   },
   3: {
     distractors: {
-      A: 'The size of the difference fits, but the ratio is inverted. At higher pH, the acid loses protons.',
+      A: 'At pH 6.8 the deprotonated form dominates. Putting 100 first would make the protonated form more abundant.',
       B: 'Tenfold excess of protonated acid would put pH one unit below pKa.',
       C: 'Equal concentrations require pH = pKa. Here they differ by about two units.',
       D: 'The direction fits. Each unit contributes a factor of ten, and there are two units.',
@@ -44,7 +44,7 @@ export const coaching2018: Record<number, OpenCoaching> = {
     aim: 'Write the requested ratio with the protonated form first.',
     steps: [
       'The pH exceeds the pKa by 6.8 − 4.76 = 2.04 units.',
-      'The deprotonated form is about 10² times more abundant. In the requested order that gives roughly one to a hundred.',
+      'Each unit above pKa multiplies the deprotonated-to-protonated ratio by ten. Two units give about 100 to 1. Putting protonated first gives 1 to 100.',
     ],
     trap: 'The usual logarithm formula puts the deprotonated form on top.',
     check: 'What if pH equals pKa?',
@@ -85,7 +85,7 @@ export const coaching2018: Record<number, OpenCoaching> = {
   },
   6: {
     distractors: {
-      B: 'This would suit a lipid-facing helix. A water-filled channel also favors a polar face.',
+      B: 'The many leucines and isoleucines fit the lipid. Look for a repeating row of polar residues that could face water inside the pore.',
       C: 'Two consecutive prolines interrupt backbone hydrogen bonding, making a continuous helix less likely.',
       D: 'Polar residues recur, but the two prolines can kink the proposed helix.',
       E: 'K2, E4 and K7 fall on different faces. A clusters polar residues more consistently toward one side.',
@@ -93,7 +93,7 @@ export const coaching2018: Record<number, OpenCoaching> = {
     aim: 'Find a helix that can face both lipid and water.',
     steps: [
       'An α-helix turns roughly every 3.6 residues. Look for similar side chains three or four positions apart.',
-      'In A, polar residues recur along one face while nonpolar residues can contact the membrane.',
+      'In A, glutamine at position 3 and aspartate at 7 and 11 fall roughly one turn apart. They can face the water-filled pore.',
     ],
     trap: 'An entirely hydrophobic helix fits lipid well but offers little polarity to a water-filled pore.',
     check: 'What can repeated prolines do?',
@@ -102,7 +102,7 @@ export const coaching2018: Record<number, OpenCoaching> = {
   },
   7: {
     distractors: {
-      A: 'A quinone carries electrons without heme. The heme-containing proteins here are cytochromes.',
+      A: 'The word “proteins” is already a problem. Ubiquinone is a small molecule that changes oxidation state without a heme group.',
     },
     aim: 'Check both the identity and chemistry of ubiquinone.',
     steps: [
@@ -115,7 +115,7 @@ export const coaching2018: Record<number, OpenCoaching> = {
   },
   8: {
     distractors: {
-      A: 'NADH does enter at I. Succinate electrons go through II and ubiquinone before reaching III.',
+      A: 'The NADH half is true. The other half skips the carrier that delivers electrons from complex II to complex III.',
     },
     aim: 'Check each entry point separately before marking the statement true.',
     steps: [
@@ -130,10 +130,10 @@ export const coaching2018: Record<number, OpenCoaching> = {
     distractors: {
       B: 'Position matters more than the letter. Cytochrome a lies downstream in IV and generally accepts electrons more readily than b.',
     },
-    aim: 'Compare electron affinity along the respiratory chain.',
+    aim: 'Which cytochrome has the greater tendency to accept electrons?',
     steps: [
       'Cytochrome b belongs to complex III. Cytochrome a is in complex IV, nearer the terminal acceptor.',
-      'The textbook trend toward stronger electron acceptance supports the stated ordering of a above b.',
+      'Cytochrome a has a more positive reduction potential than the b hemes, so it accepts electrons more readily.',
     ],
     trap: 'The letters are names, not a sequence of electron transfer.',
     check: 'Which molecule ultimately receives the electrons?',
@@ -155,7 +155,7 @@ export const coaching2018: Record<number, OpenCoaching> = {
   },
   11: {
     distractors: {
-      A: 'I alone misses the kinase prediction. Loss of receptor signaling releases the CTR1 brake in the simplified model.',
+      A: 'I only describes the lack of further change. The receptor normally activates CTR1, so losing its signal also predicts less kinase activity (III).',
       B: 'II reverses the sign of the brake. Loss of receptor activity reduces CTR1 activity.',
       C: 'This omits I, the key’s prediction of no further response to added hormone. V itself is problematic.',
       D: 'I fits the key’s assumption. II would keep CTR1 active when its activating signal is lost.',
@@ -168,13 +168,13 @@ export const coaching2018: Record<number, OpenCoaching> = {
     trap: 'Failure to change after treatment can mean that the response is already present.',
     check: 'If CTR1 stays active, what happens to the response?',
     answer: 'It remains suppressed.',
-    caution: 'The key selects I, III and V. III predicts release of inhibition, which conflicts with V’s claim of no triple response. Ask about this in class.',
+    caution: 'The key gives E (I, III and V). With the brake released in III, the triple response can persist even without ethylene. That contradicts V.',
     focus: true,
   },
   12: {
     distractors: {
       B: 'The constitutive mutant already shortens its stem without needing the ethylene pulse.',
-      C: 'High abscisic acid can restrict elongation too. It gives no reason for C to outgrow an insensitive plant.',
+      C: 'Excess abscisic acid can also slow elongation. Group A escapes the shortening effect because its seedlings are insensitive to ethylene.',
       D: 'Wild type senses the pulse. A normal triple response limits upward elongation.',
       E: 'Equal height would require similar elongation. The mutants differ precisely in sensitivity to that growth signal.',
     },
@@ -197,7 +197,7 @@ export const coaching2018: Record<number, OpenCoaching> = {
     aim: 'Test both branching and ear production before accepting a claim.',
     steps: [
       'Low tb1 expression allows teosinte to branch while retaining enough function to produce ears.',
-      'Deleting tb1 could restore branching but also removes a function required for ears. C fails on production.',
+      'Deleting tb1 could restore branching but prevent ear production. C is false because the plant would resemble teosinte in only one of the two traits.',
     ],
     trap: 'Reduced expression and complete loss can give different outcomes.',
     check: 'What changed during domestication in this account?',
@@ -209,9 +209,9 @@ export const coaching2018: Record<number, OpenCoaching> = {
       A: 'Removing a promoter-bound activator could directly reduce transcription and thus the measured RNA.',
       B: 'A distant enhancer can contact its promoter through DNA looping. Distance alone does not rule out activation.',
       D: 'A protein bound to the 3′ untranslated region could stabilize transcripts. Losing it could lower RNA levels.',
-      E: 'Trace the two inhibitions. Removing X frees the repressor to decrease transcription.',
+      E: 'Removing X frees the repressor to decrease transcription of A, B and C. That explains the lower RNA signal, so E fits.',
     },
-    aim: 'Identify which proposed mechanism misses the measured quantity.',
+    aim: 'Which change affects proteins directly when the microarray measures RNA?',
     steps: [
       'The microarray measures RNA abundance. Lower transcription or faster RNA decay could lower its signal.',
       'The ubiquitin ligase in C acts on protein products, so its direct effect is on protein lifetime.',
@@ -288,7 +288,7 @@ export const coaching2018: Record<number, OpenCoaching> = {
   },
   19: {
     distractors: {
-      A: 'Carrot supplies a precursor of vitamin A. The clue concerns calcium absorption and bone mineralization.',
+      A: 'Carrot supplies a precursor of vitamin A. The bone clue points to vitamin D, which promotes calcium absorption.',
       C: 'Whole grains can supply B vitamins. The mineralization clue points to vitamin D.',
       D: 'Vitamin C supports collagen synthesis. Here the defect concerns mineral deposition in the matrix.',
       E: 'Tomato pigments and vitamin C do not supply the vitamin D implicated here.',
@@ -322,7 +322,7 @@ export const coaching2018: Record<number, OpenCoaching> = {
     distractors: {
       A: 'Both partners lack the jelly cue here. The sperm’s normal acrosomal response is missing.',
       B: 'The positive membrane potential mimics the egg’s rapid electrical block to further entry.',
-      D: 'The cortical reaction changes the egg surface. Triggering it early removes receptivity before sperm entry.',
+      D: 'An early cortical reaction erects the egg’s barrier before sperm arrive. The exception needs an egg that still permits entry.',
       E: 'Purified bindin competes for the egg’s recognition sites, leaving fewer available for sperm adhesion.',
     },
     aim: 'Find the exception where fertilization can still occur.',
@@ -458,8 +458,8 @@ export const coaching2018: Record<number, OpenCoaching> = {
     },
     aim: 'Trace the carbon skeleton before trusting the keyed amino acid.',
     steps: [
-      'α-Ketoglutarate is closely linked to glutamate, a precursor in the arginine biosynthetic family.',
-      'The standard histidine pathway uses a different starting skeleton. Low α-ketoglutarate alone does not specifically identify histidine.',
+      'Adding an amino group to α-ketoglutarate gives glutamate. This connection can explain why arginine, a member of the glutamate family, looks tempting.',
+      'Histidine has a different carbon source. The question gives no additional evidence that would single out its synthesis in this fly.',
     ],
     trap: 'An organism’s dietary requirements also limit which synthetic pathways it possesses.',
     check: 'Which amino acid directly corresponds to α-ketoglutarate?',
@@ -489,7 +489,7 @@ export const coaching2018: Record<number, OpenCoaching> = {
       D: 'Remembered locations can guide a herd today. That is a mechanism even if it also improves survival.',
       E: 'A current capacity for reading social cues can explain leadership directly. Look for a claim about reproductive payoff.',
     },
-    aim: 'Find the explanation that answers an evolutionary question.',
+    aim: 'Which claim explains why selection might favor this behavior over generations?',
     steps: [
       'Knowledge of water sources or recognition of rivals explains how an older female can guide the herd now.',
       'Greater reproductive success describes why selection might favor such leadership over generations. That is an ultimate explanation.',
@@ -566,11 +566,11 @@ export const coaching2018: Record<number, OpenCoaching> = {
   36: {
     distractors: {
       A: 'One quarter is the affected fraction before learning the child is unaffected. Remove that outcome.',
-      B: 'One half counts carriers among all offspring. Restrict the denominator to unaffected offspring.',
+      B: 'Two of four possible offspring are carriers. Excluding the affected outcome leaves two carriers among three unaffected outcomes.',
       C: 'Multiplying two unaffected probabilities would describe two children. The brother’s diagnosis already identifies the parents as carriers.',
       E: 'Three quarters are unaffected. Among these, one genotype lacks the disease allele entirely.',
     },
-    aim: 'Condition the carrier probability on the woman being unaffected.',
+    aim: 'Count carriers among the siblings who would be unaffected.',
     steps: [
       'An affected brother implies two carrier parents under the usual recessive model. Their offspring possibilities are AA, Aa, aA and aa.',
       'Exclude aa because she is unaffected. Two of the three remaining possibilities are carriers, giving 2/3.',
@@ -587,7 +587,7 @@ export const coaching2018: Record<number, OpenCoaching> = {
       C: 'Glucose depresses activation even when the lactose-derived inducer releases the repressor. D directly reverses CAP binding.',
       E: 'If the operator loses repressor binding, transcription can continue even when tryptophan is abundant.',
     },
-    aim: 'Separate the lac repressor from the activator CAP.',
+    aim: 'Which claim about the lac operon reverses the role of cyclic AMP?',
     steps: [
       'Lactose can relieve repressor binding. Strong activation also requires CAP bound to cyclic AMP.',
       'D reverses that binding condition, making it the intended incorrect statement.',
@@ -604,7 +604,7 @@ export const coaching2018: Record<number, OpenCoaching> = {
       C: 'A nonfunctional duplicate can lose selective constraints. Its ratio can approach the neutral expectation of one.',
       E: 'A conserved protein tends to lose amino acid replacements through purifying selection. A ratio below one fits.',
     },
-    aim: 'Use the displayed formula to interpret the ratio.',
+    aim: 'Which claim fails when you use the printed formula for dN/dS?',
     steps: [
       'The numerator counts amino-acid-changing substitutions per relevant site. Purifying selection removes many harmful changes.',
       'Most functional genes therefore have dN/dS below one. D wrongly treats neutrality as typical.',
@@ -698,14 +698,14 @@ export const coaching2018: Record<number, OpenCoaching> = {
   },
   44: {
     distractors: {
-      A: 'Waste accumulation could slow growth. The statement only needs to be possible.',
+      A: 'Ethanol could accumulate in a closed flask and slow growth. The claim only says “possible,” so the data do not rule it out.',
       B: 'Repeated doubling gives the same proportional increase each hour, which defines exponential growth.',
       C: 'A stable total indicates zero net growth even if some cells still divide.',
       D: 'A crowded population can deplete shared resources. Slowing near a plateau fits density dependence.',
     },
-    aim: 'Check the graph scale before describing its slope.',
+    aim: 'Which claim about the graph fails on a linear population scale?',
     steps: [
-      'Equal doubling times mean progressively larger absolute increases. On a linear population axis the initial curve therefore steepens.',
+      'Picture hourly counts of 10, 20, 40 and 80. The increases grow from 10 to 20 to 40, so a linear plot steepens.',
       'E claims a constant early slope. The later plateau does indicate approximately zero net growth.',
     ],
     trap: 'Constant proportional growth differs from adding a fixed number each hour.',
@@ -748,10 +748,10 @@ export const coaching2018: Record<number, OpenCoaching> = {
     distractors: {
       A: 'If one breeding sex is scarce, few individuals supply half the genes, increasing sampling variation.',
       B: 'Constant breeding size is an assumption of the standard ideal population used for comparison.',
-      C: 'Discrete generations are a simplifying assumption of the elementary model. More general models relax it.',
+      C: 'A model with separate generations can assume simultaneous births. Other models allow overlapping generations, so C is too broad if read as a universal rule.',
       D: 'The key assumes unusually high variation in offspring number. A few prolific parents can reduce effective size, though other deviations need not.',
     },
-    aim: 'Put effective population size and genetic drift in causal order.',
+    aim: 'Which claim reverses the usual link between effective size and genetic drift?',
     steps: [
       'If few individuals contribute most offspring, the next generation samples alleles from fewer parents. Effective size falls.',
       'Random allele-frequency changes then become stronger. E reverses this usual causal explanation.',
@@ -764,7 +764,7 @@ export const coaching2018: Record<number, OpenCoaching> = {
   48: {
     distractors: {
       A: 'This is near the result of applying production losses twice. The gross efficiency already includes both component fractions.',
-      B: 'Only 450 calories are eaten. Applying even 11% to that intake yields about 50 calories.',
+      B: 'Only half the leaves are eaten. Applying 10.92% to the 450 calories eaten gives 49.14 calories, well below 90.',
       D: 'Check the scale. Roughly one tenth of 450 calories is stored, so about 11 calories is too low.',
       E: 'This is near the result of applying assimilation twice. Use either 10.92% or the product 39% × 28% once.',
     },

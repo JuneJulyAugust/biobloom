@@ -55,7 +55,7 @@ export const reasons2022: Record<string, Record<string, string>> = {
   },
   'semi-2022-Q10': {
     A: 'Arginine’s basic side chain belongs at the high end. The carboxyl group belongs at the low end.',
-    C: 'Pumped protons accumulate outside the matrix. The intermembrane space must come first.',
+    C: 'This puts the matrix first. Pumping protons out of the matrix makes it less acidic, so it belongs after the intermembrane space.',
     D: 'The matrix is more alkaline and arginine’s side chain has a higher pKa than lysine’s.',
     E: 'Start with the readily ionized carboxyl group, which has a pKa near 2.',
   },
@@ -91,7 +91,7 @@ export const reasons2022: Record<string, Record<string, string>> = {
   },
   'semi-2022-Q16': {
     A: 'The seal runs between adjacent cells. The periclinal faces lie parallel to the root surface.',
-    B: 'This selects the wrong wall orientation and a later stage of wall development.',
+    B: 'Walls parallel to the surface are periclinal. The seal forms in primary walls between cells, before later secondary thickening.',
     D: 'The direction fits, but the strip forms in the primary wall.',
     E: 'The anticlinal primary walls provide the required seal between adjacent cells.',
   },
@@ -204,7 +204,7 @@ export const reasons2022: Record<string, Record<string, string>> = {
     E: 'Lipoteichoic acid is exposed in the bacterial envelope and can engage surface receptors.',
   },
   'semi-2022-Q35': {
-    A: 'This alternative is defensible. Low alveolar oxygen generally constricts pulmonary vessels, raising resistance.',
+    A: 'A is also defensible. Low oxygen in the lungs usually narrows pulmonary vessels, so a fall in resistance is unexpected. The key accepts only the reversed 2,3-BPG response.',
     B: 'Low oxygen stimulates erythropoietin production to increase red cell output.',
     C: 'Low arterial oxygen stimulates peripheral chemoreceptors and increases ventilation.',
     E: 'Blowing off CO₂ raises arterial pH initially. Renal compensation follows.',
@@ -298,7 +298,7 @@ export const reasons2022: Record<string, Record<string, string>> = {
     A: 'Self-fertilization increases homozygosity relative to random mating.',
     B: 'These bacteria are haploid. The standard diploid genotype proportions do not apply.',
     C: 'Plumage can influence mate choice, making random mating questionable.',
-    D: 'A blood group can be tested against a random-mating null. The key assumes population structure without establishing it.',
+    D: 'This is a defensible alternative. One could compare observed blood group frequencies with those predicted under random mating. A deviation is a possible result of the test.',
   },
   'semi-2022-Q51': {
     A: 'An XXY male may retain a functional copy on a second X.',
@@ -322,7 +322,7 @@ export const reasons2022: Record<string, Record<string, string>> = {
   'semi-2022-Q54': {
     A: 'Only 6 of 50 recaptures carry marks. A reduced marked fraction inflates the estimate.',
     B: 'The direction fits. Divide 5,000 by the six observed marked ants.',
-    C: 'The arithmetic fits. Preferential loss of marked ants makes the population appear larger.',
+    C: 'You have the right number. If only 80 marked ants survived, the same 6/50 fraction would imply about 667 ants. Counting the original 100 inflates the estimate.',
     E: 'Five thousand is the numerator. Divide by the marked recaptures.',
   },
   'semi-2022-Q55': {
@@ -356,7 +356,7 @@ export const reasons2022: Record<string, Record<string, string>> = {
     E: 'Human cells depend on ribosomes for protein synthesis.',
   },
   'semi-2022-Q60': {
-    A: 'A recurrence fraction across resampled alignments is distinct from a Bayesian posterior.',
+    A: 'An 85% bootstrap value means the branch appeared in 85% of the resampled trees. It does not assign an 85% probability that the branch is true.',
     C: 'Resampling must allow repeated columns. A posterior also requires a probability model and prior.',
     D: 'Drawing all columns without replacement would only reorder the same evidence.',
     E: 'The statistic concerns recurrence of a branch. Dating divergence is a separate inference.',
@@ -465,7 +465,7 @@ export const reasons2022: Record<string, Record<string, string>> = {
     E: 'Cohesion maintains the water column and adhesion helps water wet conduit walls.',
   },
   'semi-2022-Q77': {
-    A: 'The key overstates this. Lateral roots arise from the pericycle, whereas hairs are epidermal outgrowths.',
+    A: 'The key accepts A, but a root with no hairs and even one lateral branch would contradict it. Hairs grow from epidermal cells and branches start in the pericycle.',
     B: 'Hairs can improve soil contact, but loss of hairs alone does not establish that the plant falls over.',
     C: 'Wilting depends on water supply relative to loss. Adequate moisture can prevent it.',
     D: 'Less surface for absorption can limit water and mineral supply, reducing growth.',
@@ -505,7 +505,7 @@ export const reasons2022: Record<string, Record<string, string>> = {
     E: 'Glandular hairs can secrete compounds. The white color alone cannot establish that these hairs do.',
   },
   'semi-2022-Q83': {
-    A: 'High auxin can increase ethylene synthesis. The question concerns which statement is false.',
+    A: 'High auxin can promote ethylene synthesis. The question separates making the hormone from how strongly a leaf responds to it.',
     C: 'Ethylene promotes cell separation at the base of a leaf.',
     D: 'Ethylene can participate in programmed cell death during development.',
     E: 'Ethylene coordinates ripening in climacteric fruits such as bananas.',
@@ -636,14 +636,14 @@ export const reasons2022: Record<string, Record<string, string>> = {
   },
   'semi-2022-Q103': {
     A: 'This is one allele frequency. Squaring 0.2 gives 0.04 for the corresponding homozygote, so the wording is flawed.',
-    B: 'An allele frequency of 0.4 predicts 48% pink. The actual red fractions are absent.',
-    C: 'An even split of alleles predicts 50% pink. The question also confuses allele and flower frequencies.',
-    D: 'With p = 0.6 the pink fraction would be 0.48. The red fractions are absent.',
+    B: 'If 40% were red, the red allele frequency would be √0.4 ≈ 0.632. That predicts about 46% pink, above 32%.',
+    C: 'For 50% red, the red allele frequency would be √0.5 ≈ 0.707. That predicts about 41% pink, above 32%.',
+    D: 'If 60% were red, the red allele frequency would be √0.6 ≈ 0.775. That predicts about 35% pink, above 32%.',
     E: 'The key accepts this allele frequency. Squaring 0.8 gives 64% red if this is the red allele.',
   },
   'semi-2022-Q104': {
     A: 'Even 1.91 is below the rejection threshold. Recalculate with the full expected counts.',
-    B: 'The decision fits. Keep 56.25 and 6.25 unrounded when computing the squared residuals.',
+    B: 'The decision fits the cutoff. The four squared differences are all 2.75². Dividing each by its own unrounded expected count gives 2.15 in total.',
     C: 'The statistic fits, but it would need to exceed 7.81 to reject.',
     E: 'The table supplies a cutoff of 7.81. The observations supply the smaller statistic.',
   },
@@ -661,7 +661,7 @@ export const reasons2022: Record<string, Record<string, string>> = {
     E: 'Two affected daughters immediately rule out a Y-only allele.',
   },
   'semi-2022-Q107': {
-    A: 'This halves penetrance again. The stated homozygote passes the allele to every child.',
+    A: 'A transmission chance of 1/2 times 80% gives 2/5. A homozygous dominant parent transmits the allele every time, so the stated cross gives 80%.',
     B: 'The key assumes two heterozygotes and 80% penetrance. The actual stem specifies a homozygote, giving 80%.',
     C: 'One-half transmission applies to a heterozygous parent. The stated parent always transmits.',
     E: 'This is the inheritance chance for two heterozygotes before penetrance. The stem’s homozygote instead gives 80% expression.',
@@ -699,7 +699,7 @@ export const reasons2022: Record<string, Record<string, string>> = {
   'semi-2022-Q113': {
     A: 'The key appears reversed. Moist vascular skin provides a short route for oxygen into blood.',
     B: 'Tolerance of accumulating nitrogen waste could help when water for excretion is scarce.',
-    C: 'This is a plausible answer to the negative stem. Unsupported filaments can collapse together in air.',
+    C: 'This fits the negative wording. Extra length adds useful area in water, but exposed filaments can stick together in air. The published key instead accepts three helpful traits.',
     D: 'The key appears reversed. Tolerating low oxygen may help during periods of limited gas exchange.',
     E: 'A lung supplies an air-breathing surface. Its inclusion suggests a reversal of the negative stem.',
   },
@@ -745,7 +745,7 @@ export const reasons2022: Record<string, Record<string, string>> = {
     A: 'E and B share a more recent node with one another than with C. The parentheses lose this pairing.',
     B: 'The key treats branch lengths as distances. The root is ancestral to both tips and no distance scale is given.',
     C: 'Their common ancestor also has E and D as descendants. The three alone cannot form a clade.',
-    D: 'A split deeper in the tree dates a divergence only under additional assumptions. It cannot date either living species.',
+    D: 'A joins F below the point where B joins E on the page. Without a time scale the heights cannot establish which species arose earlier.',
     E: 'The drawing gives no scale. The key appears to ascribe meaning to length, but only branching order is explicit.',
   },
   'semi-2022-Q121': {
@@ -780,7 +780,7 @@ export const reasons2022: Record<string, Record<string, string>> = {
   },
   'semi-2022-Q126': {
     A: 'Read richness horizontally. The rightmost intersection corresponds to the greatest equilibrium number.',
-    B: 'The caption makes this defensible. The expected number can stay stable while actual counts fluctuate and species turn over.',
+    B: 'Imagine three species arrive and three disappear. Richness stays constant even though the list changes. The caption supports this interpretation. Exact counts can still fluctuate around the expected value.',
     C: 'Short distance favors immigration while large area lowers extinction, shifting the intersection rightward.',
     D: 'At equilibrium the arrival curve intersects the extinction curve. Both rates determine richness.',
   },
@@ -792,7 +792,7 @@ export const reasons2022: Record<string, Record<string, string>> = {
   },
   'semi-2022-Q128': {
     A: 'The horizontal intercept equals −1/Km. Taking the negative reciprocal of −0.055 gives about 18 μM.',
-    B: 'Reciprocal initial rates cannot predict the rate after an arbitrarily long time.',
+    B: 'At 20 μM substrate, read 0.05 on the horizontal axis. Even a correct reciprocal conversion gives the initial rate. The phrase “after an arbitrarily long period” goes beyond this graph.',
     C: 'Half the rate corresponds to twice the reciprocal rate at a fixed substrate level. Look between the two bounding curves.',
     D: 'The key rejects a blanket judgment about fit. Low concentrations can magnify errors under reciprocation, but their number alone cannot establish accuracy.',
   },

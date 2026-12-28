@@ -104,7 +104,7 @@ export const coaching2020: Record<number, OpenCoaching> = {
       C: 'Astrocyte extensions contact many vessels and neurons, expanding the exchange surface.',
       D: 'Removing solutes through membrane proteins benefits from a large exchange surface.',
     },
-    aim: 'Locate where the protein is made.',
+    aim: 'Which process takes place mainly on an internal membrane?',
     steps: [
       'Nutrient absorption and waste removal involve exchange across the cell surface. Long axons also need extensive plasma membrane.',
       'Secreted proteins are synthesized by ribosomes associated with rough endoplasmic reticulum.',
@@ -152,10 +152,10 @@ export const coaching2020: Record<number, OpenCoaching> = {
       D: 'More weakly bound molecules generally leave first as ionic competition increases. That trend is plausible.',
       E: 'The usual simplified model needs opposite charges on protein and resin. The word “must” assumes that model.',
     },
-    aim: 'Name the charge held by the resin.',
+    aim: 'Which prediction conflicts with the attraction between opposite charges?',
     steps: [
       'A cation exchanger has negative groups that attract positively charged proteins.',
-      'Lowering pH generally adds positive charge to the protein, strengthening attraction if the resin remains ionized.',
+      'Lowering pH generally increases positive charge on the protein, strengthening attraction if the resin stays ionized. B predicts release instead.',
     ],
     trap: 'The word cation names the captured ion, not the resin’s charge.',
     check: 'What happens as the pH rises toward the protein’s isoelectric point?',
@@ -203,7 +203,7 @@ export const coaching2020: Record<number, OpenCoaching> = {
     aim: 'Locate synergids in the reproductive sequence.',
     steps: [
       'Synergids in the embryo sac help attract and receive the pollen tube.',
-      'Losing them early can disrupt sperm delivery and double fertilization. A missing seed cannot later germinate.',
+      'Without fertilization, the plant cannot form a normal seed. Failure to germinate would then be an indirect consequence.',
     ],
     trap: 'Pollen formation happens elsewhere, in the anther.',
     check: 'Which event fails first?',
@@ -266,7 +266,7 @@ export const coaching2020: Record<number, OpenCoaching> = {
       C: 'Selenium is important for mammalian selenoproteins. Magnesium is required in both groups.',
       D: 'Mn, Mo and Mg have mammalian roles. The printed key also overlooks the requirement for Mo.',
     },
-    aim: 'Check both sides of each nutrient comparison.',
+    aim: 'Which element is a plant micronutrient with no established requirement in mammals?',
     steps: [
       'Boron contributes to plant cell wall structure. Mammals have no established equivalent requirement.',
       'Molybdenum supports enzymes in both plants and mammals, including mammalian sulfite oxidase.',
@@ -316,7 +316,7 @@ export const coaching2020: Record<number, OpenCoaching> = {
       C: 'Titin reaches from a Z disc toward the M line, crossing into the A band.',
       E: 'Nebulin extends along thin filaments, including the part overlapping thick filaments.',
     },
-    aim: 'Mark the full length of a thick filament.',
+    aim: 'Which protein sits outside the region spanned by the thick filament?',
     steps: [
       'The A band includes the thick filament and regions where thin filaments overlap it.',
       'Alpha-actinin anchors thin filaments at the Z disc, outside the A band.',
@@ -328,7 +328,7 @@ export const coaching2020: Record<number, OpenCoaching> = {
   21: {
     distractors: {
       A: 'Epinephrine mediates stress responses. The clue is loss of water without much accompanying solute.',
-      B: 'Renin helps regulate pressure via angiotensin. Which hormone directly changes collecting duct permeability?',
+      B: 'Renin initiates a blood pressure response. Vasopressin acts directly on collecting ducts, increasing the number of water channels in their membranes.',
       C: 'Prolactin regulates milk production. The urine finding points to water conservation.',
       E: 'Oxytocin shares a release site with vasopressin. Its usual targets include uterine and mammary muscle.',
     },
@@ -356,7 +356,7 @@ export const coaching2020: Record<number, OpenCoaching> = {
     trap: 'Insulation does not enlarge the action potential.',
     check: 'Why does demyelination slow conduction?',
     answer: 'More current escapes before reaching the next node.',
-    caution: 'The key’s sodium-gradient wording simplifies electrical current loss.',
+    caution: 'B is the closest option. Myelin limits current loss between nodes. The sodium concentration gradient and the traveling voltage change are different quantities.',
   },
   23: {
     distractors: {
@@ -386,7 +386,7 @@ export const coaching2020: Record<number, OpenCoaching> = {
       'Repetitive capsular sugars can cross-link many B cell receptors.',
       'Splenic marginal zone B cells respond rapidly to these bloodborne antigens. Losing that response particularly affects defense against encapsulated bacteria.',
     ],
-    trap: 'An RNA genome says little about surface sugars.',
+    trap: 'Conventional helper T cells recognize displayed peptides. Repeated sugars on a capsule can trigger a B-cell response by a different route.',
     check: 'What do conventional helper T cells recognize?',
     answer: 'Peptides displayed by MHC class II.',
   },
@@ -477,7 +477,7 @@ export const coaching2020: Record<number, OpenCoaching> = {
       D: 'Oral exposure can irritate the digestive tract. This route-dependent effect is plausible for some drugs.',
       E: 'That absolute claim has exceptions. The key treats poor absorption of many large molecules as the intended limitation.',
     },
-    aim: 'Separate the route of entry from patient behavior.',
+    aim: 'Which claimed benefit does the route of delivery alone fail to establish?',
     steps: [
       'Intravenous delivery reaches blood directly and bypasses initial absorption through the intestine.',
       'That changes bioavailability. Nothing about this route guarantees better adherence.',
@@ -510,10 +510,10 @@ export const coaching2020: Record<number, OpenCoaching> = {
       D: 'Illness adds an aversive consequence. Nothing valued is withdrawn following the act.',
       E: 'Food is added and pressing increases. Both signs fit positive reinforcement.',
     },
-    aim: 'Classify the consequence along two axes.',
+    aim: 'What is taken away, and which behavior should become less frequent?',
     steps: [
-      'Punishment aims to reduce a behavior. Negative means removing a stimulus.',
-      'Taking away access to a valued game removes something desirable after the unwanted outcome.',
+      'A consequence counts as punishment if it reduces the behavior that led to it. Negative means a stimulus is removed.',
+      'Taking away the console removes a reward. The key assumes this reduces the behavior that led to the failing grade.',
     ],
     trap: 'An electric shock adds a stimulus, even though it feels unpleasant.',
     check: 'What if removing an unpleasant sound increases lever pressing?',
@@ -541,7 +541,7 @@ export const coaching2020: Record<number, OpenCoaching> = {
       A: 'A second X can supply an intact copy in some cells. That tends to buffer the effect in heterozygotes.',
       B: 'Dominant inheritance describes expression in heterozygotes. It does not guarantee equal severity between sexes.',
       D: 'Exact risks are unknown, but comparing one X with two gives a direction under the usual silencing model.',
-      E: 'Silencing a gene by methylation tends to reduce production of its protein.',
+      E: 'The silenced FMR1 copy provides less messenger RNA for translation, so it cannot explain the proposed rise in protein.',
     },
     aim: 'Consider the number of active copies of FMR1.',
     steps: [
@@ -610,7 +610,7 @@ export const coaching2020: Record<number, OpenCoaching> = {
     aim: 'Convert two generations of growth into one generation of fitness.',
     steps: [
       'Divide each final count by its starting count. The two-generation ratio for C relative to A is (115/50) ÷ (105/33) ≈ 0.723.',
-      'With constant relative fitness, take the square root to get 0.85.',
+      'If the same relative fitness applies twice, its square is 0.723. The square root gives 0.85 per generation.',
     ],
     trap: 'Stopping at 0.72 combines two generations.',
     check: 'How would three generations change the calculation?',
@@ -672,10 +672,10 @@ export const coaching2020: Record<number, OpenCoaching> = {
       D: 'The father supplies alleles the offspring may pass on, but the egg already sets coiling direction.',
       E: 'Selfing Dd gives one quarter dd. Each dd mother produces only sinistral young.',
     },
-    aim: 'Read the mother’s genotype one generation back.',
+    aim: 'Which prediction fails if the mother’s genotype determines offspring coiling?',
     steps: [
       'Egg contents reflect the mother’s genotype and direct early shell coiling.',
-      'The first generation has genotype Dd but coils left because its mother was dd. A Dd mother produces right-coiling offspring regardless of their genotype.',
+      'An F1 mother is Dd, so her offspring all coil right. The mixture of directions predicted by C does not follow.',
     ],
     trap: 'A 1:1 genotype ratio can accompany one phenotype.',
     check: 'Which mothers produce only left-coiling offspring?',
@@ -688,12 +688,12 @@ export const coaching2020: Record<number, OpenCoaching> = {
       D: 'Changing the flower’s structure can redirect the visitor’s behavior toward cooperation.',
       E: 'With fully protective sepals, a = 1 removes robbery losses but leaves the defense cost.',
     },
-    aim: 'Write down the outcome for each partner.',
+    aim: 'Which name for the interaction conflicts with the costs and benefits?',
     steps: [
       'A legitimate visitor receives nectar while delivering pollen. Both benefit.',
-      'A robber obtains nectar while damaging the flower and withholding pollination. That gives one benefit and one cost.',
+      'A robber gains nectar while the plant suffers damage. B calls this amensalism, which would require an unaffected partner.',
     ],
-    trap: 'Amensalism requires an unaffected partner alongside the harmed one.',
+    trap: 'Receiving nectar without transferring pollen still counts as a benefit to the bird.',
     check: 'How could tougher sepals change the decision?',
     answer: 'Piercing them could cost more than a legitimate visit.',
   },

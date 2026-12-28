@@ -85,15 +85,15 @@ export const coaching2019: Record<number, OpenCoaching> = {
   },
   6: {
     distractors: {
-      A: 'Neither alternative addresses the central error. Lower fluorescence can coexist with residual expression, as III explains.',
-      B: 'III identifies the overclaim. Nothing in the result requires either replacement in I or II.',
+      A: 'I and II both propose replacements. Neither addresses the word “lower.” A weaker signal still permits residual expression, the point of III.',
+      B: 'III correctly allows some messenger RNA to remain. The lower signal gives no evidence that RNA interference failed altogether.',
       C: 'Accepting III and the usual duplex model still gives no basis to require both alternative techniques.',
-      D: 'This is the closest pair of choices. II adds a mandatory peptide replacement without evidence that another method is needed.',
+      D: 'Compare D with E. Only D includes II, which claims a replacement is necessary without evidence for that claim.',
     },
     aim: 'Reduce the long claim to one test. Does a smaller signal mean a knockout?',
     steps: [
       'A knockout disables a gene. A knockdown reduces its expression. Some messenger RNA may survive (III), so lower fluorescence cannot establish zero production.',
-      'Drop I and only D and E remain. Both include IV, so decide on II. The result gives no reason to require a replacement technique. That leaves E.',
+      'Nothing in the result requires either replacement in I or II. The only option containing III and neither replacement is E.',
     ],
     trap: 'IV assumes the usual small interfering RNA duplex. A single RNA strand can also fold back on itself to form a paired hairpin.',
     check: 'If the signal fell by 90%, what could you still detect?',
@@ -102,7 +102,7 @@ export const coaching2019: Record<number, OpenCoaching> = {
   },
   7: {
     distractors: {
-      A: 'I fits. II puts the bridge at the usual recognition site, which misses how many unrelated clones respond.',
+      A: 'I fits. II puts the contact in the peptide-binding groove. IV places it outside the groove, explaining why many different T-cell clones respond.',
       B: 'Compare II with IV. They describe different contact sites. Broad activation favors the external bridge in IV.',
       C: 'III proposes ordinary peptide display, and II conflicts with the outside contact in IV. All three cannot explain one bridge.',
       E: 'Both claims place the stimulus in the ordinary peptide-recognition pathway. That misses the bypass responsible for broad activation.',
@@ -110,7 +110,7 @@ export const coaching2019: Record<number, OpenCoaching> = {
     aim: 'Compare II and IV first. What changes when one stimulus activates many different T-cell clones?',
     steps: [
       'A T-cell receptor normally recognizes a particular peptide held in a groove of a major histocompatibility complex (MHC) molecule. That limits which clones respond.',
-      'A superantigen can act as a secreted toxin (I). It bridges MHC class II outside the groove to a region shared by many receptors (IV), bypassing the usual peptide requirement.',
+      'A superantigen can be a secreted toxin (I). It links MHC class II outside the groove to a region shared by many T-cell receptors (IV).',
     ],
     trap: 'II names the right partners but puts the contact in the usual peptide-binding site. That would miss the reason so many clones respond.',
     check: 'Would all activated cells have to recognize the same ordinary peptide?',
@@ -136,12 +136,12 @@ export const coaching2019: Record<number, OpenCoaching> = {
     distractors: {
       A: 'A lipid tail can sit in the bilayer. Moving the charged head through the hydrophobic center is a different requirement.',
       B: 'The two hydrocarbon rings favor membrane entry but have no readily reversible proton-binding group at cellular pH.',
-      C: 'This is a plausible weak acid. Its OH sits on a carboxyl group and the ring lacks the two nitro groups of DNP.',
+      C: 'In C the OH belongs to a carboxyl group (–COOH). In dinitrophenol the OH attaches directly to the ring, which also carries two nitro groups.',
       E: 'The amines can bind protons, but the resulting charges strongly favor water over the membrane interior.',
     },
     aim: 'Test each drawing twice. Can it carry a proton? Can it cross the oily membrane interior?',
     steps: [
-      'B has hydrophobic rings but lacks a suitable proton-binding group. E has basic amines but becomes highly charged. In D, the neutral phenol can enter the membrane.',
+      'B has rings but lacks a suitable proton-binding group. E becomes highly charged. In D, the neutral phenol can cross the membrane.',
       'When the phenol releases H⁺, its ring and two nitro groups spread the remaining negative charge. Those two nitro groups also explain the name dinitrophenol.',
     ],
     trap: 'C also has an acidic hydrogen, but it belongs to a carboxyl group. C is benzoic acid.',
@@ -222,7 +222,7 @@ export const coaching2019: Record<number, OpenCoaching> = {
       D: 'This is the value for one particle per formula unit. Sodium chloride produces two ions here.',
       E: 'This value uses 20 as absolute temperature. The gas constant requires 20 + 273 = 293 K.',
     },
-    aim: 'Convert both units before multiplying by the particle count.',
+    aim: 'Convert millimoles to moles and Celsius to kelvin before counting dissolved ions.',
     steps: [
       'The extra 50 mM NaCl is 0.050 mol/L. At 20 °C, the absolute temperature is 293 K.',
       'Each NaCl gives two ions. The change in solute potential is −2 × 0.050 × 0.00831 × 293 ≈ −0.243 MPa.',
@@ -254,7 +254,7 @@ export const coaching2019: Record<number, OpenCoaching> = {
       D: 'Shoot and root tips typically maintain active meristems while individual leaves reach a finite size.',
       E: 'Xylem carries root-derived water to leaves and phloem exports leaf sugars, coupling growth of the two organs.',
     },
-    aim: 'Test the claim about simultaneous growth on a single tree.',
+    aim: 'Which claim fails if a tree can grow taller and wider at the same time?',
     steps: [
       'A shoot tip can lengthen as its apical meristem adds cells. This is primary growth.',
       'At the same time, vascular cambium lower down the trunk can add wood and increase girth. Those two locations disprove C.',
@@ -286,7 +286,7 @@ export const coaching2019: Record<number, OpenCoaching> = {
       D: 'Living parenchyma can reenter division and help replace injured tissue or regenerate a plant.',
       E: 'Many mature parenchyma cells retain the capacity to resume division, even while temporarily inactive.',
     },
-    aim: 'Distinguish a plant cell category from the tissues that contain it.',
+    aim: 'Which statements describe individual parenchyma cells, and which describe a tissue?',
     steps: [
       'Living, thin-walled parenchyma cells can store food, photosynthesize or resume division during repair. Some also occur in xylem and phloem.',
       'These examples account for A, B, D and E. The key rejects C if it means all parenchyma cells are identical.',
@@ -331,14 +331,14 @@ export const coaching2019: Record<number, OpenCoaching> = {
   },
   21: {
     distractors: {
-      B: 'This is the standard physiological pairing. The key identifies a later calcium response instead of the immediate cyclic AMP signal.',
+      B: 'B is physiologically sound. In heart pacemaker cells, β₁ signaling stimulates adenylyl cyclase to make cAMP. The keyed calcium response comes later.',
       C: 'Beta-2 is a less prominent cardiac target, and the earliest messenger from adenylyl cyclase is cyclic AMP.',
       D: 'Cyclic AMP fits both beta receptors. The word “primarily” favors beta-1 in cardiac pacemaker cells.',
       E: 'Epinephrine’s usual beta pathway activates adenylyl cyclase, which makes cyclic AMP. The main cardiac subtype is beta-1.',
     },
     aim: 'Separate two decisions. Which messenger is made first, and which receptor dominates in the heart?',
     steps: [
-      'Both β₁ and β₂ can signal through the G protein Gs. It activates adenylyl cyclase, which produces cyclic AMP (cAMP). That narrows the physiological choices to B and D.',
+      'Both β₁ and β₂ can activate the G protein Gs, which stimulates adenylyl cyclase to make cyclic AMP (cAMP). That leaves B and D.',
       'Cardiac pacemaker cells respond primarily through β₁. Cyclic AMP changes pacemaker currents directly and through protein kinase A, speeding up firing.',
     ],
     trap: 'Epinephrine also activates receptors in other organs. Use the target tissue to separate the two cyclic AMP choices.',
@@ -358,7 +358,7 @@ export const coaching2019: Record<number, OpenCoaching> = {
     steps: [
       'At the outlet, urine carries 1.2 L × 125 mmol/L = 150 mmol of sodium per day. That is the numerator.',
       'At the inlet, the glomeruli filter 180 L × 140 mmol/L = 25,200 mmol per day. That is the denominator.',
-      'One percent of 25,200 is 252. Since 150 is smaller, choose A without long division. The exact fraction is about 0.60%.',
+      'One percent of 25,200 is 252. The 150 mmol excreted is less than that. Dividing 150 by 25,200 gives about 0.60%.',
     ],
     trap: 'Intake also equals 150 mmol. Using intake as the denominator would answer a different question about sodium balance.',
     check: 'Approximately what percentage was reabsorbed?',
@@ -367,14 +367,14 @@ export const coaching2019: Record<number, OpenCoaching> = {
   23: {
     distractors: {
       A: 'Ultraviolet disruption of the rotation machinery can interfere with dorsal specification, so axis defects are plausible.',
-      B: 'This is the competing prediction for experiment 1. A second dorsal region can form while the first persists.',
+      B: 'B describes a possible result. A second dorsal region can form while the first persists. The false claim in D says the first is erased.',
       C: 'Losing microtubule-dependent rotation impairs dorsal specification. The resulting ventralized pattern fits the prediction.',
       E: 'Pigment is a visible marker of the movement. Tracking surface spots can reveal that movement without a visible crescent.',
     },
     aim: 'Find the false prediction by separating a second rotation from a blocked first rotation.',
     steps: [
-      'In frogs, the egg’s outer layer shifts after fertilization. The gray crescent opposite sperm entry marks the future dorsal side. Blocking that first shift can disrupt the body axis.',
-      'B and D predict different outcomes for the same embryo. After the first dorsal signals localize, a second rotation can establish another dorsal region. The first one can persist.',
+      'After fertilization, the frog egg’s outer layer shifts. The gray crescent opposite sperm entry marks the future dorsal side.',
+      'Blocking the first rotation can disrupt that axis. A later opposite rotation can establish a second dorsal region while the first persists, contradicting D.',
     ],
     trap: 'Two heads in B sound unlikely, yet a duplicated body axis can give that outcome. The timing matters.',
     check: 'If the first rotation never happens, which structures should be reduced?',
@@ -384,7 +384,7 @@ export const coaching2019: Record<number, OpenCoaching> = {
   24: {
     distractors: {
       A: 'Relatedness between viruses alone cannot establish which antigen a T-cell receptor recognizes.',
-      B: 'The statement confuses antibody recognition of intact antigen with T-cell recognition of a displayed peptide.',
+      B: 'Antibodies can bind intact antigen. A conventional CD8 T cell recognizes a peptide bound to class I MHC. B confuses these two recognition systems.',
       C: 'Class II is the wrong restriction for a conventional CD8 response. The claimed CD4 target is also absent from the description.',
       D: 'Naming an antigen-presenting cell does not fix the class II mismatch or explain the unexplained switch to a CD4 target.',
     },
@@ -488,7 +488,7 @@ export const coaching2019: Record<number, OpenCoaching> = {
     },
     aim: 'Separate the hormone that triggers a molt from the one that preserves larval identity.',
     steps: [
-      'The brain signals the prothoracic gland to release ecdysone. Its active form initiates a molt. That puts the brain signal and ecdysone on the same side of the pathway.',
+      'The brain signals the prothoracic gland to release ecdysone. Its active form initiates a molt. These two signals work together.',
       'High juvenile hormone favors another larval stage. As juvenile hormone falls, a molt can advance the insect toward the pupal and adult stages.',
     ],
     trap: 'The hormones can act during the same molt. Juvenile hormone opposes the developmental transition while the molt still proceeds.',
@@ -618,7 +618,7 @@ export const coaching2019: Record<number, OpenCoaching> = {
     aim: 'Count distinct sequences among possible gametes.',
     steps: [
       'Call the two starting alleles A and B. Replication before meiosis normally gives four chromatids carrying A, A, B and B.',
-      'If one A copy acquires a new mutation, the list becomes A, A′, B and B. Three distinct versions could enter an egg.',
+      'If just one copy changes, the list becomes A, A′, B and B. An egg could carry A, A′ or B, giving three possible versions.',
     ],
     trap: 'Two counts the original alleles. Four counts chromatids, including the identical copies of B.',
     check: 'How many of the three versions would a single normal egg carry at this locus?',
@@ -627,16 +627,16 @@ export const coaching2019: Record<number, OpenCoaching> = {
   39: {
     distractors: {
       A: 'Compare time points. The signal begins widespread and becomes confined toward the posterior, so an anterior shift fails.',
-      C: 'Both the starting point and direction are reversed. Localization becomes stronger as development proceeds.',
+      C: 'C starts with a bright anterior end and predicts spreading. The signal starts throughout the egg and concentrates in the posterior daughter after division.',
       D: 'The posterior concentration is the later pattern. Subsequent divisions restrict the signal instead of dispersing it.',
       E: 'The broad start fits. The posterior daughter inherits the germline granules, fixing the direction of enrichment.',
     },
     aim: 'Follow the labeled granules as the embryo develops a front and a back.',
     steps: [
-      'The goat antibody binds P-granule protein. The green secondary antibody binds that first antibody, so green marks the granules. Expect it throughout the newly fertilized egg.',
+      'The first antibody binds P-granule protein. The second makes that location glow green. Expect signal throughout the newly fertilized egg.',
       'As polarity develops, granules become enriched toward the posterior. Successive divisions concentrate them in the germline lineage, including P₂ at the four-cell stage.',
     ],
-    trap: 'C reverses the pattern. An initially broad distribution becomes more localized as cell fates diverge.',
+    trap: 'The granules become concentrated before the first division. The posterior daughter inherits more of them because that distribution is already uneven.',
     check: 'Which daughter should inherit more granules at the first cleavage?',
     answer: 'The posterior daughter, P₁.',
   },

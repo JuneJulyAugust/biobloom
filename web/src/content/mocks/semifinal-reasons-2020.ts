@@ -3,7 +3,7 @@ export const reasons2020: Record<string, Record<string, string>> = {
     A: 'I rises as follicles disappear. An ovarian estrogen should instead fall at menopause.',
     C: 'III falls with ovarian function. Luteinizing hormone should rise as negative feedback weakens.',
     D: 'IV declines as follicles disappear. Follicle-stimulating hormone should move in the opposite direction.',
-    E: 'The two declining curves must include the follicle marker and estradiol. This puts both on rising curves.',
+    E: 'This places both ovarian signals on rising curves. Losing follicles should lower their marker and eventually estradiol too.',
   },
   'semi-2020-Q02': {
     A: 'Channel 2 carries current at zero voltage. Look where the curve actually crosses the horizontal axis.',
@@ -65,7 +65,7 @@ export const reasons2020: Record<string, Record<string, string>> = {
   'semi-2020-Q11': {
     A: 'The spikes are frequent. Look instead for extra small atrial waves between widely spaced ventricular spikes.',
     B: 'The slower rhythm still shows one P wave per ventricular response.',
-    D: 'The interval before each ventricular spike is long, but each P wave still gets a response.',
+    D: 'A delay would shift each QRS later while preserving one response per P wave. Half of the atrial signals here should have no response at all.',
     E: 'Strip C shows an intervening P wave without a following QRS, matching the missing responses.',
   },
   'semi-2020-Q12': {
@@ -108,7 +108,7 @@ export const reasons2020: Record<string, Record<string, string>> = {
     E: 'Displaying a peptide to an effector cell differs from priming a naive T cell.',
   },
   'semi-2020-Q18': {
-    A: 'Reduced exchange at the lungs lowers the oxygen content of arterial blood.',
+    A: 'Impaired gas exchange lowers arterial oxygen pressure. That is the meaning of hypoxemia.',
     B: 'Retained carbon dioxide forms acid. Rising lactate can lower pH further.',
     C: 'Initial buffering of accumulated CO₂ yields bicarbonate. Later metabolic acid can consume some of it.',
     D: 'During CO₂ uptake by red cells, chloride tends to move into them as bicarbonate leaves.',
@@ -162,7 +162,7 @@ export const reasons2020: Record<string, Record<string, string>> = {
   'semi-2020-Q26': {
     A: 'A nuclear regulator could act indirectly. The urine bands alone do not establish nuclear residence.',
     C: 'A processing defect is possible, but no organelle marker links the protein to the endoplasmic reticulum.',
-    D: 'The graph measures urinary protein loss. It gives no direct evidence of mitochondrial localization.',
+    D: 'The urine gel shows protein loss. It includes no mitochondrial marker that would locate Aki10 there.',
     E: 'A trafficking defect could act indirectly. The key favors a direct surface role without actually locating the protein.',
   },
   'semi-2020-Q27': {
@@ -174,7 +174,7 @@ export const reasons2020: Record<string, Record<string, string>> = {
   },
   'semi-2020-Q28': {
     A: 'A substantial signal returns, requiring exchange over the observation period.',
-    B: 'The plateau below full recovery leaves a fraction that exchanges slowly or remains bound.',
+    B: 'If every molecule exchanged rapidly, both signals should approach 100% within the observation window. They level off well below that.',
     C: 'A plateau near 0.60 leaves roughly 0.40 unrecovered. Stable adaptor binding is one possible explanation.',
     D: 'Late pits recover at least as much signal as early ones, around 65% versus 60%.',
     E: 'Tracking molecular exchange alone cannot rule out a change in coat geometry.',
@@ -221,7 +221,7 @@ export const reasons2020: Record<string, Record<string, string>> = {
     E: 'An ordinary serine hydroxyl holds its proton tightly. The stem supplies no clear activation mechanism.',
   },
   'semi-2020-Q35': {
-    A: 'The key intends envelope breakdown. The crucial reaction is active Cdk1 phosphorylating the lamins.',
+    A: 'The key counts the intended outcome. Cdk1 acts on the lamins. Phosphorylation of Cdk1 itself does not describe that step.',
     B: 'Lamins belong to the intermediate filament family.',
     C: 'Pores export processed RNA and ribosomal subunits containing associated proteins.',
     D: 'The outer membrane joins ribosome-bearing rough ER. The key overlooks continuity with the wider ER network.',
@@ -290,7 +290,7 @@ export const reasons2020: Record<string, Record<string, string>> = {
     E: 'Fluorescein emission and Cy7 excitation overlap poorly, limiting transfer even if the proteins touch.',
   },
   'semi-2020-Q46': {
-    A: 'This remains possible if the unrelated men are carriers. The key assumes a rare allele absent from those families.',
+    A: 'An autosomal recessive model can fit if the unaffected father in generation one and F are both carriers. The key favors X linkage because it requires fewer unrelated carriers.',
     B: 'The affected mother gives each son a mutant X. Unaffected daughters can pass it to their sons.',
     C: 'Every son receives the altered maternal X. Only the one-half probability of being male remains.',
     D: 'E received the altered X from A. Daughter I has a one-half chance of receiving that same X.',
@@ -299,7 +299,7 @@ export const reasons2020: Record<string, Record<string, string>> = {
   'semi-2020-Q47': {
     A: 'Three unaffected sons reduce carrier odds eightfold. Convert the resulting 1-to-8 odds into probability before multiplying by one quarter.',
     C: 'The mother’s updated carrier chance alone is 1/9. The next child must also be male and inherit the allele.',
-    D: 'Normalize the two likelihoods, 1/8 and 1. The posterior is 1/9, so the denominator after transmission is 36.',
+    D: 'Of nine equally weighted possibilities after the update, one represents a carrier. The unaffected daughter gives no further reduction because her father supplies a normal X.',
     E: 'The unaffected daughter supplies no extra evidence against carrier status in this cross. Count the three sons.',
   },
   'semi-2020-Q48': {
@@ -338,7 +338,7 @@ export const reasons2020: Record<string, Record<string, string>> = {
   },
   'semi-2020-Q53': {
     A: 'The colored parents can both transmit functional precursor alleles, so their offspring need not all be white.',
-    B: 'A block in the final conversion leaves orange precursor. White requires an earlier block.',
+    B: 'If only the last enzyme failed, orange would accumulate. The white group includes individuals that can make the last enzyme but lack the orange precursor.',
     D: 'White individuals share the upstream recessive block. Crossing them cannot restore that missing step in this model.',
     E: 'White represents absence of pigment. The yellow offspring have completed both synthesis steps.',
   },
@@ -384,7 +384,7 @@ export const reasons2020: Record<string, Record<string, string>> = {
     A: 'A ZW female has one copy of the Z-linked locus, so homozygosity does not apply.',
     B: 'Male moths carry two Z chromosomes and thus two copies.',
     C: 'The V/W mother transmits her V chromosome to every son. One V is sufficient.',
-    D: 'Both V/V and V/L sons can look victorious, concealing the genotype difference.',
+    D: 'Cross 1 F₁ fathers are V/L and mothers are V/W. The sons always inherit maternal V, but the father can supply either V or L.',
     E: 'The sons receive one Z from each parent, bringing V and L together.',
   },
   'semi-2020-Q61': {
@@ -397,12 +397,12 @@ export const reasons2020: Record<string, Record<string, string>> = {
     A: 'With one degree of freedom even the proposed value would imply a small p-value. Recheck the expected counts.',
     B: 'The decision fits the data, but each squared difference must be divided by its own expected count.',
     C: 'Both residuals have magnitude 68. The denominators are 273 and 91, giving about 67.8.',
-    D: 'The statistic fits but lies well above 3.84, placing p below 0.05.',
+    D: 'This gets 67.8 right but reverses the decision. With one degree of freedom, 67.8 exceeds 3.84, so the p-value falls below 0.05.',
   },
   'semi-2020-Q63': {
     B: 'The rare double crossovers change a alone. This makes a the central gene.',
     C: 'The b–a interval contains 214 recombinants, or 6.39%. Eight percent is closer to the total map length.',
-    D: 'Double crossovers contribute to both distances. Include the two rare classes in each numerator.',
+    D: 'Each double crossover includes one exchange in each interval. Add 2 + 1 to both single-crossover counts, keeping 3,349 as the denominator for each.',
     E: 'The two intervals have very different counts, 55 versus 214, so nearly equal lengths fail.',
   },
   'semi-2020-Q64': {
@@ -421,7 +421,7 @@ export const reasons2020: Record<string, Record<string, string>> = {
   'semi-2020-Q66': {
     A: 'Treatment effects within each ecotype do not establish a difference between ecotypes.',
     B: 'Check the combined treatment in Ler-0 too. It also exceeds auxin alone.',
-    C: 'Melatonin alone shares the control’s significance letter. There is no clear separate increase to add.',
+    C: 'An additive model predicts the control count plus both separate gains. Melatonin alone adds little, yet the combination rises well above auxin alone.',
     E: 'The combined treatment exceeds auxin alone. An effect can depend on a second hormone.',
   },
   'semi-2020-Q67': {
@@ -459,7 +459,7 @@ export const reasons2020: Record<string, Record<string, string>> = {
     E: 'C lies in vascular tissue. The classic abscisic acid response in the other image occurs in guard cells.',
   },
   'semi-2020-Q72': {
-    A: 'Increased NCED expression cannot guarantee more product when earlier steps may limit substrate.',
+    A: 'NCED rises, but the earlier enzyme NSY falls. If that limits the supply of substrate, more NCED need not produce more ABA.',
     B: 'NCED contributes to abscisic acid formation. A shortage weakens drought-induced stomatal closure.',
     C: 'The strigolactone branch declines, weakening a signal that recruits fungal partners.',
     D: 'Count carbons. Two groups of three minus the carbon lost in CO₂ leave five.',
@@ -544,7 +544,7 @@ export const reasons2020: Record<string, Record<string, string>> = {
   'semi-2020-Q85': {
     A: 'Near carrying capacity the blue mean changes slightly. This is consistent with weak selection, though the axis shows space.',
     B: 'The blue competitor may restrict the resources red birds actually use in the overlap zone.',
-    C: 'Smaller red beaks where the two overlap fit past competition. The spatial pattern cannot prove that history.',
+    C: 'The key favors competition because red beaks are smaller in the overlap. To establish past displacement, we would need to know how the populations changed as they came into contact.',
     D: 'The horizontal axis shows locations. Reading it as time cannot predict local extinction.',
     E: 'A constant spatial mean alone cannot exclude selection over generations or opposing forces.',
   },
@@ -588,15 +588,15 @@ export const reasons2020: Record<string, Record<string, string>> = {
   },
   'semi-2020-Q92': {
     A: 'Escape is not always favored. The combined survival gains of several chicks can outweigh the mother’s risk.',
-    B: 'Two guaranteed survivors contribute 2 × 1/2 = 1, exactly equal to the cost. Hamilton’s inequality is strict.',
-    C: 'One guaranteed survivor contributes 1/2. This ties the stated cost and gives no strict advantage.',
+    B: 'The benefit equals the cost even if neither chick would otherwise survive. Hamilton’s rule favors helping only when the weighted benefit exceeds the cost.',
+    C: 'One chick saved gives at most 1/2 after weighting by relatedness. That can tie the cost of 0.5 but cannot exceed it.',
   },
   'semi-2020-Q93': {
     A: 'The always-defect player exploits the other’s opening cooperation. The matrix gives 5 against 0.',
     B: 'Both defect in round two, adding the same amount to each earlier total.',
     C: 'Once both defect, equal future payoffs preserve the original lead in their cumulative scores.',
-    D: 'Three newcomers rarely meet one another under random matching. Their early losses usually outweigh rare mutual cooperation.',
-    E: 'When both strategies are common, repeated cooperation between copiers can offset early losses if encounters repeat enough.',
+    D: 'Three newcomers rarely meet one another under random pairing. They lose in short encounters, but the claim depends on how many rounds a pair plays.',
+    E: 'With equal frequencies, one round still favors POP1. Over three rounds against the same partner, repeated mutual cooperation can give POP2 the higher average.',
   },
   'semi-2020-Q94': {
     A: 'The control bar exceeds the 25% area reference. A snapshot also cannot establish time spent by each tadpole.',
@@ -613,7 +613,7 @@ export const reasons2020: Record<string, Record<string, string>> = {
   'semi-2020-Q96': {
     A: 'Map the change from ancestral protein 1 to protein 2 onto the branch shared by both sampled groups.',
     B: 'Branch lengths need a time scale or an explicit clock assumption to measure elapsed time.',
-    C: 'The protein sequences do group together here. The key considers the animal groups alone, which omit other descendants.',
+    C: 'The two purple branches share a node here. The key reads C as a claim about animals. A species group containing only teleosts and tetrapods omits other descendants, including lungfish.',
     D: 'Teleosts and tetrapods share a branching point after the elasmobranch lineage separates.',
     E: 'Their common ancestor also includes the lineages leading to teleosts and tetrapods.',
   },

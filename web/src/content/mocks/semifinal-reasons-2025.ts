@@ -134,7 +134,7 @@ export const reasons2025: Record<string, Record<string, string>> = {
   "semi-2025-Q24": {
     "A": "This omits both the input contact and spike initiation zone. Follow the signal from the soma.",
     "B": "Myelin affects propagation after initiation. I adds a site outside the failure being localized.",
-    "C": "The distal tip is downstream of the recording site. II cannot explain failure to initiate the spike.",
+    "C": "II concerns the far end of the axon. A damaged tip could fail to transmit a spike even if the spike started normally.",
     "D": "The input reaches the cell body directly, bypassing dendrites. Include the site of spike initiation."
   },
   "semi-2025-Q26": {
@@ -320,7 +320,7 @@ export const reasons2025: Record<string, Record<string, string>> = {
   "semi-2025-Q62": {
     "A": "At the initial resting voltage, the voltage-gated channels in this model are closed. Leak currents can still flow.",
     "B": "The upstroke reflects entry of positive sodium ions. The proposed potassium flow has the wrong direction.",
-    "C": "During the fall most sodium channels are inactivated and positive potassium ions leave the cell.",
+    "C": "At point 3, most sodium channels are inactivated, so they cannot reopen immediately. The word “closed” misses that distinction. Potassium flows out, lowering the voltage.",
     "D": "The dip persists because potassium channels close slowly, allowing continued outward current after the resting voltage is reached."
   },
   "semi-2025-Q63": {
@@ -357,7 +357,7 @@ export const reasons2025: Record<string, Record<string, string>> = {
     "A": "Spreading excess light through deeper layers describes a different problem. A shaded leaf benefits from capturing scarce light.",
     "B": "Elongation can lift growing shoots above surrounding leaves and restore access to light.",
     "C": "The response favors extension toward light, diverting resources from underground storage.",
-    "D": "A mature plant facing prolonged competition can flower sooner, increasing its chance to reproduce before light becomes scarcer."
+    "D": "Early flowering can allow reproduction before competition intensifies. Whether it spreads reproductive risk across uncertain conditions is a separate claim."
   },
   "semi-2025-Q69": {
     "A": "Connected cytoplasm defines the symplast. An apoplastic path runs along walls and extracellular spaces.",
@@ -392,7 +392,7 @@ export const reasons2025: Record<string, Record<string, string>> = {
   "semi-2025-Q74": {
     "A": "Fish red cells are abundant and retain the structure required for the comparison.",
     "B": "The nuclear envelope remains in mature fish and frog red cells. Mature mouse red cells lose it.",
-    "C": "Large frog red cells are easier to distinguish. Their retained nuclei make the comparison relevant in the first place.",
+    "C": "The provisional answer assumes large size helps purification. A retained nucleus is necessary, while ease of purification is an extra assumption.",
     "D": "A mature human red cell has no nucleus. Lack of division cannot compensate for the missing structure."
   },
   "semi-2025-Q76": {

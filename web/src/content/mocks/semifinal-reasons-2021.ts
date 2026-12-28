@@ -67,7 +67,7 @@ export const reasons2021: Record<string, Record<string, string>> = {
   },
   'semi-2021-Q14': {
     A: 'Sclerenchyma is commonly lignified, whereas functional sieve tubes generally lack comparable lignified walls.',
-    B: 'Some mature walls do lignify there. As a general claim this overlooks abundant primary walls lacking lignin.',
+    B: 'Some mature cells deposit lignin in both layers, so this statement can fit particular tissues. Many cells also retain primary walls without lignin.',
     D: 'Both tracheids and vessel elements lose their living contents as they become functional water conduits.',
     E: 'Collenchyma typically has uneven primary thickening, often concentrated at cell corners.',
   },
@@ -126,7 +126,7 @@ export const reasons2021: Record<string, Record<string, string>> = {
     D: 'Both arms have safeguards that limit damage to healthy self tissues.',
   },
   'semi-2021-Q24': {
-    A: 'Potassium fits. Chloride can also hyperpolarize when its equilibrium potential lies below rest.',
+    A: 'Potassium alone would fit if chloride were already at equilibrium. The key assumes a chloride equilibrium voltage below rest, so chloride can also make the cell more negative.',
     B: 'Both ions usually enter and carry positive charge inward, raising membrane voltage.',
     D: 'Potassium fits, but sodium and calcium drive voltage toward more positive values.',
     E: 'Calcium entry adds positive charge to the cell, reversing the predicted voltage change.',
@@ -179,7 +179,7 @@ export const reasons2021: Record<string, Record<string, string>> = {
     D: 'An octopus has a camera-like eye with one common lens, unlike this faceted surface.',
   },
   'semi-2021-Q33': {
-    B: 'The volume is correct for the dye’s compartment. Interstitial fluid remains outside the capillaries.',
+    B: 'The division gives 12.6 L, but the dye cannot cross the capillary wall. Measuring all extracellular fluid would require a marker that also enters interstitial fluid.',
     C: 'At 15 mg/L, 10.4 L accounts for only 156 mg of the 189 mg remaining.',
     D: 'The dye stays inside blood vessels and the arithmetic gives 189/15 = 12.6 L.',
     E: 'Albumin-bound dye cannot sample even interstitial fluid, much less water inside cells.',
@@ -209,7 +209,7 @@ export const reasons2021: Record<string, Record<string, string>> = {
     E: 'An inherited predisposition cannot by itself explain matching the particular song heard from adults.',
   },
   'semi-2021-Q38': {
-    B: 'A harmless mimic can escape when predators mistake it for a defended species.',
+    B: 'A harmless fly that resembles a stinging wasp may be left alone by a predator. That is exactly the protective role the question asks you to exclude.',
     C: 'Defended species sharing a warning signal reinforce avoidance by predators.',
     D: 'Warning coloration can discourage an attack by advertising a defense.',
     E: 'Resembling an inedible object can prevent a predator from recognizing prey.',
@@ -257,7 +257,7 @@ export const reasons2021: Record<string, Record<string, string>> = {
     E: 'This nearly equates allele frequency with mortality, overlooking heterozygotes and incomplete lethality.',
   },
   'semi-2021-Q46': {
-    B: 'About 0.17 fits the original test. Additional false positives enlarge the denominator.',
+    B: 'This uses only the original 5% false-positive rate. A. pine adds positive tests among people without A. oak, enlarging the denominator while leaving the numerator unchanged.',
     C: 'This is near the result of counting only the new false positives. The original 5% error remains.',
     D: 'Most positives come from the much larger uninfected population. Even the original false positives outnumber true positives.',
     E: 'Specificity concerns people without the infection. This question conditions on a positive result instead.',
@@ -384,7 +384,7 @@ export const reasons2021: Record<string, Record<string, string>> = {
     A: 'Low iron normally favors uptake and limits storage, reversing both proposed expression levels.',
     C: 'Low iron stabilizes the receptor message. A ferritin coding mutation alone does not remove that response.',
     D: 'The receptor defect prevents abundant external iron from guaranteeing abundant intracellular iron.',
-    E: 'A coding defect can disable receptor function while its message remains abundant under iron scarcity.',
+    E: 'Iron shortage stabilizes the receptor message. A coding mutation can make the protein ineffective even while the cell translates more of it.',
   },
   'semi-2021-Q70': {
     A: 'The residual rates would need comparison across groups. Lipid peroxidation was also not measured.',
@@ -516,7 +516,7 @@ export const reasons2021: Record<string, Record<string, string>> = {
     E: 'The fat substrate fits, but the major digestive lipase comes from the pancreas.',
   },
   'semi-2021-Q89': {
-    A: 'Stabilizing T is correct. The binding pocket lies between the beta chains of the tetramer.',
+    A: 'The regulator is 2,3-BPG. It favors the T state by binding in the central cavity between the two beta chains. The proposed separate sites on individual chains are incorrect.',
     B: 'Four counts binding sites. Incomplete cooperativity gives a smaller measured Hill coefficient, often near 2.8.',
     C: 'Proton binding favors ionic interactions that stabilize the low-affinity T state, promoting oxygen release.',
     D: 'Oxygen binding promotes the high-affinity conformation, making subsequent oxygen binding easier.',

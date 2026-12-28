@@ -60,7 +60,7 @@ export const coaching2025: Record<number, OpenCoaching> = {
     aim: 'Which molecular feature can absorb the excitation light?',
     steps: [
       'Follow alternating bonds, ignoring the unspecified R group. B and D both have large conjugated systems. Can you separate them using the light source?',
-      'B has a continuous path from the phenolic ring to the five-membered ring, typical of a green fluorescent protein chromophore excited near 395 nm. The indole in D favors shorter UV near 280 nm.',
+      'B resembles a green fluorescent protein chromophore with connected rings that absorb near 395 nm. The indole in D favors shorter wavelengths near 280 nm.',
     ],
     trap: 'Phenylalanine also has an aromatic ring but fluoresces much more weakly than tryptophan.',
     caution: 'Brightness depends on wavelength and environment. The class key assumes the conditions favor structure B.',
@@ -70,7 +70,7 @@ export const coaching2025: Record<number, OpenCoaching> = {
   5: {
     distractors: {
       A: 'Two counts the configurations at one center. How many centers can change independently?',
-      B: 'Four is the number of centers you found. Each can face either way, so the four choices multiply.',
+      B: 'Four counts the variable carbons C2 through C5. Each doubles the possibilities, so the number of arrangements is 2 × 2 × 2 × 2.',
       C: 'Eight would require three variable centers. C5 also has four distinct substituents.',
       E: 'C1 becomes an extra stereocenter when the ring closes. The drawing specifies the open chain.',
     },
@@ -133,7 +133,7 @@ export const coaching2025: Record<number, OpenCoaching> = {
   },
   9: {
     distractors: {
-      A: 'Losing serine removes a phosphate attachment site. Now check what replaced it. Aspartate already supplies negative charge, which can favor nuclear entry.',
+      A: 'The word “phosphomimetic” matters. Aspartate supplies negative charge even without a phosphate, so the model predicts nuclear entry before any ligand arrives.',
       B: 'This is the normal ligand switch. The substitution imitates the state downstream of that switch even before ligand arrives.',
       C: 'Ligand would have to undo the negative charge for this reversal. The substituted side chain remains acidic.',
       E: 'A uniform distribution would fit a loss of targeting. The model predicts a persistent signal favoring nuclear import.',
@@ -188,20 +188,20 @@ export const coaching2025: Record<number, OpenCoaching> = {
     distractors: {
       A: 'Without B the four positions become sepal, sepal, carpel, carpel. Compare the two ends.',
       B: 'Loss of C alone actually gives a palindrome in the simple four-whorl model. The class key is disputed.',
-      D: 'Losing B makes the middle identities differ, and deleting D removes ovule identity without fixing the two ends.',
-      E: 'This is a defensible classroom alternative. C loss allows A to extend inward, and D loss removes ovule identity. The printed key treats D loss alone as sufficient.',
+      D: 'Loss of B makes the four whorls sepal, sepal, carpel, carpel. Removing D changes ovules, leaving those mismatched ends in place.',
+      E: 'Removing C allows A to extend inward, and removing D affects ovules. This also makes the first four positions symmetrical.',
     },
     focus: true,
     aim: 'Make the two ends match, then check the two middle whorls.',
     steps: [
-      'Write the normal pattern from outside in. Sepal, petal, stamen, carpel. A and C normally keep each other out of opposite ends.',
+      'In a simplified four-whorl model the normal sequence from outside in is sepal, petal, stamen, carpel. A and C restrict one another.',
       'Loss of C lets A function extend inward. B still acts in the middle pair, giving sepal, petal, petal, sepal.',
-      'D specifies ovules. Removing it along with C preserves that four-whorl answer.',
+      'D controls ovule identity. Losing D alone leaves the four whorls asymmetric. Losing C can also allow additional whorls in real flowers.',
     ],
     trap: 'Deleting B and D leaves C active inside. The outer and inner identities still differ.',
-    caution: 'The class key gives C (loss of D only). That affects ovules but leaves the four whorls asymmetric. Ask about the intended model.',
-    check: 'Which single deletion suffices?',
-    answer: 'Loss of C function alone.',
+    caution: 'The key gives choice C (D function only). In the four-whorl model, choices B and E both remove C function and make the pattern symmetrical.',
+    check: 'Which single loss makes the first four positions symmetrical in this model?',
+    answer: 'Loss of C function, listed as choice B.',
   },
   13: {
     distractors: {
@@ -223,7 +223,7 @@ export const coaching2025: Record<number, OpenCoaching> = {
     distractors: {
       A: 'An average gives no reason to expect identical growth in different years. Look for a structural explanation of the bands.',
       C: 'Xylem is deposited inside the vascular cambium. Bark includes tissues outside it.',
-      D: 'Dividing circumference by 2π gives a 45 cm radius. Subtract bark before dividing by ring width. About 86 is close to 90, so the wording is loose.',
+      D: 'The 45 cm radius includes 2 cm of bark. Estimating 86 rings makes “approximately 90” defensible, depending on the precision expected.',
       E: 'Earlywood and latewood form during different parts of the same growing season. The band widens as xylem accumulates.',
     },
     aim: 'Which wood would look lighter in a growth ring?',
@@ -240,7 +240,7 @@ export const coaching2025: Record<number, OpenCoaching> = {
     distractors: {
       A: 'Young shoots are major auxin sources. The prompt emphasizes a signal traveling from roots to shoots.',
       C: 'Gibberellins promote stem elongation and germination. The root signal here promotes cell division.',
-      D: 'Abscisic acid fits drought and dormancy. Ask which root signal encourages cells to divide in growing shoots.',
+      D: 'Roots also make abscisic acid, especially during drought. The clue that separates the two hormones is shoot cell division, which cytokinins promote.',
       E: 'Ethylene is a gas involved in ripening and stress responses. The prompt describes a mobile division signal.',
     },
     aim: 'Connect the root-to-shoot signal with its effect on dividing cells.',
@@ -287,13 +287,13 @@ export const coaching2025: Record<number, OpenCoaching> = {
   18: {
     distractors: {
       A: 'The last far-red pulse reverses the red pulse, so I fails. That already eliminates A, B and E.',
-      B: 'Test I first. Far-red reverses the red night break. Then test III. A peak at 480 nm is in the blue, far from red.',
+      B: 'I fails because far-red reverses the red pulse. III also fails because Pr absorbs red near 660 nm, while 480 nm is blue.',
       D: 'C and D differ only in III. Pr absorbs red light near 660 nm. A blue wavelength eliminates D.',
       E: 'A final far-red pulse cancels the red night break in this model. One false statement rules out an all-true set.',
     },
-    aim: 'Can you decide between the last two combinations by checking just one wavelength?',
+    aim: 'Which light pulse comes last, and which color does Pr absorb best?',
     steps: [
-      'Translate long day into short night. A final far-red flash reverses the red night break. I fails, eliminating A, B and E.',
+      'A 12-hour night leaves 12 hours of daylight, below the 13-hour threshold. Far-red reverses the red flash, so I fails. Eliminate A, B and E.',
       'C and D share II and IV. Only III separates them. Pr absorbs red near 660 nm, well away from 480 nm. Cross out D.',
       'Florigen travels long distances in phloem and can cross local cell boundaries through plasmodesmata.',
     ],
@@ -338,7 +338,7 @@ export const coaching2025: Record<number, OpenCoaching> = {
     distractors: {
       B: 'Faster breathing removes CO₂. That shifts the buffer equilibrium toward less free H⁺ and helps correct the disturbance.',
       C: 'Bone mineral can buffer acid at a long-term cost. A harmful consequence can still accompany compensation.',
-      D: 'Follow H⁺ from blood into urine. Excreting more removes acid from blood. The question asks which change fails to help.',
+      D: 'Excreting H⁺ in urine removes acid from the blood. D describes a real response, so cross it out when looking for the exception.',
       E: 'Less CO₂ reduces carbonic acid. This is the same compensating direction as faster ventilation.',
     },
     focus: true,
@@ -348,7 +348,7 @@ export const coaching2025: Record<number, OpenCoaching> = {
       'Kidneys excrete more acid. In the tubule, NH₃ binds H⁺ to form NH₄⁺ that leaves in urine.',
       'Making less NH₃ would reduce this capacity. That is the exception.',
     ],
-    trap: 'Increased H⁺ excretion is a real response. Cross it out when the question asks for the exception.',
+    trap: 'The kidneys can remove more acid by increasing the amount carried as ammonium. That requires more ammonia to bind H⁺.',
     check: 'Which way should renal ammonia production move?',
     answer: 'Up, so more H⁺ can be excreted as NH₄⁺.',
   },
@@ -365,14 +365,14 @@ export const coaching2025: Record<number, OpenCoaching> = {
       'A conventional CD8 cytotoxic T cell recognizes a specific peptide displayed on MHC I. Less display makes recognition harder.',
       'MHC I also supplies an inhibitory signal to many natural killer cells. Reduced inhibition can permit killing if activating signals are present.',
     ],
-    trap: 'MHC II pairs with CD4 helper T cells. Switching I to II changes which T cell recognizes the peptide.',
+    trap: 'Loss of one surface marker can weaken recognition by one cell and release inhibition in another.',
     check: 'Does low MHC I alone guarantee natural killer activity?',
     answer: 'No. The balance of activating and inhibitory inputs matters.',
   },
   23: {
     distractors: {
       A: 'Methylation can vary with cell type and measurement. The clearest large difference is how many genomes each compartment contains.',
-      B: 'Some mitochondrial codons are read differently. That involves only part of the code, whereas genome counts can differ by orders of magnitude.',
+      B: 'Codon usage describes how often codons occur. The number of mitochondrial genomes per cell can exceed nuclear chromosome copy number by hundreds of times.',
       C: 'Both use double-stranded DNA. A different genome size does not require a different helical pitch.',
       D: 'Base composition can differ between genomes. Compare that modest shift with many mitochondrial DNA copies in one cell.',
     },
@@ -405,7 +405,7 @@ export const coaching2025: Record<number, OpenCoaching> = {
   25: {
     distractors: {
       A: 'Cooling generally slows channel gating. It delays propagation instead of speeding it.',
-      B: 'Length changes the distance to travel. Speed describes the time per unit distance.',
+      B: 'Speed is distance traveled per unit time. A longer axon gives the impulse farther to travel without increasing its speed.',
       C: 'Dendrite number affects input integration. The question asks how fast an impulse moves once in the axon.',
       E: 'Thinner insulation can increase current leak. Increasing axon caliber instead lowers internal resistance.',
     },
@@ -478,14 +478,14 @@ export const coaching2025: Record<number, OpenCoaching> = {
       'A seasonal peak tells you when cases cluster within a year. A multiyear trend needs a factor that changes across years.',
       'Climate change can expand suitable mosquito habitat. More overlap between vectors and hosts can increase exposure.',
     ],
-    trap: 'Improved detection can raise reported counts even if the actual number of infections stays constant.',
+    trap: 'The date of a seasonal peak and the total number of infections over a year answer different questions.',
     caution: 'The stem supplies no data establishing a single nationwide cause.',
     check: 'Would the same seasonal peak every year explain a rising annual total?',
     answer: 'No. Timing alone leaves the annual total unknown.',
   },
   30: {
     distractors: {
-      A: 'Equal resistance gives equal flow only for equal pressure drops. Y shares its endpoints with Z. X feeds both.',
+      A: 'X and Y have equal resistance, but some blood from X goes into Z. X supplies both branches and carries more flow than Y.',
       C: 'Two to one compares Y with Z. Add the two branch flows to obtain X before forming X:Y.',
       D: 'Three to one is X:Z. The denominator asked for is Y, the higher-flow branch.',
       E: 'Set Z to one unit. Y has half its resistance, so Y carries two units and X must carry three.',
@@ -519,18 +519,18 @@ export const coaching2025: Record<number, OpenCoaching> = {
   },
   32: {
     distractors: {
-      B: 'Multiple nuclei in fungal tissue are a different clue from extra chromosome sets per nucleus. The key assumes cultivated octoploid strawberry.',
+      B: 'A mushroom cell can have multiple nuclei. The question gives neither the number of nuclei per cell nor the DNA per nucleus.',
       C: 'A large animal cell need not have more DNA. Compare genome sizes and chromosome sets, not body size.',
       D: 'Fern genomes can be very large. This is plausible, and the missing species and genome sizes limit the key.',
       E: 'A vertebrate label alone gives no DNA mass per cell. The key relies on a known polyploid crop.',
     },
-    aim: 'What does “per cell” require you to compare?',
+    aim: 'Which facts would let you compare DNA amounts in one cell of each food?',
     steps: [
-      'Estimate the DNA in one typical somatic nucleus, accounting for chromosome sets. The size of the food portion drops out.',
-      'Cultivated strawberries are often octoploid. That explains the intended answer, but fern genomes can be very large even with fewer chromosome sets.',
+      'To compare nuclear DNA per cell, count the nuclei and the chromosome sets in each. Also consider how much DNA each set contains.',
+      'Cultivated strawberries often have eight chromosome sets per nucleus. Even with fewer sets, a fern could have more DNA if its sets are larger.',
     ],
-    trap: 'A mushroom contains many cells. A high cell count says little about the DNA in each one.',
-    caution: 'The published key assumes A. A rigorous ranking needs the species and the amount of DNA per chromosome set.',
+    trap: 'Counting chromosome sets alone assumes that each set contains the same amount of DNA across species.',
+    caution: 'The class key gives A. Without species, cell types and DNA amounts, a unique ranking does not follow.',
     check: 'Would doubling a portion double its DNA per cell?',
     answer: 'No. It increases total DNA while leaving the per-cell value unchanged.',
   },
@@ -583,7 +583,7 @@ export const coaching2025: Record<number, OpenCoaching> = {
       'A conventional fluorescent in situ hybridization probe needs a specified complementary sequence. That makes it a poor first search for an unknown transcript.',
     ],
     trap: 'ATAC sequencing measures accessible chromatin and can suggest candidates indirectly.',
-    caution: 'Several methods need a separate RNA measurement. The key assumes discovery.',
+    caution: 'The key assumes a search for unknown transcripts. Several options reveal clues about regulation without measuring RNA abundance directly.',
     check: 'Once the transcript is known, what can a probe reveal?',
     answer: 'Which cells contain that RNA and where it is located.',
   },
@@ -744,7 +744,7 @@ export const coaching2025: Record<number, OpenCoaching> = {
     aim: 'Answer two questions separately. Where does the fern grow, and who benefits?',
     steps: [
       'The fern uses the tree as a surface. A plant that grows on another plant this way is an epiphyte.',
-      'The fern gains support. With no effect on the tree described, the best interpretation is a benefit to one partner and neutrality for the other, or commensalism.',
+      'The fern benefits from support. If the tree is unaffected, one species benefits and the other is neutral. This is commensalism.',
     ],
     trap: 'Physical attachment alone gives no evidence of nutrient theft.',
     check: 'What if both species gained a measurable benefit?',
@@ -769,7 +769,7 @@ export const coaching2025: Record<number, OpenCoaching> = {
   47: {
     distractors: {
       A: 'Some fish have unisexual lineages. Check whether sperm is required to trigger development before classifying a particular example.',
-      C: 'Your objection is reasonable. Occasional parthenogenesis in frogs would not establish a species that reproduces only that way. The key is disputed.',
+      C: 'Occasional parthenogenesis in frogs would not establish a species that reproduces only that way. Frogs are a defensible alternative to the key.',
       D: 'Some whiptail species have all-female lineages maintained by parthenogenesis.',
       E: 'Bdelloid rotifers are a standard example of lineages reproducing by parthenogenesis.',
     },
@@ -779,7 +779,7 @@ export const coaching2025: Record<number, OpenCoaching> = {
       'Inducing development of an unfertilized frog egg in a laboratory would leave the question about natural reproduction unanswered.',
     ],
     trap: '“Solely” excludes occasional cases in an otherwise sexually reproducing species.',
-    caution: 'The class key lists flies. The fruit fly exception is worth raising in class. Ask whether the question intends frogs.',
+    caution: 'The class key lists flies, but Drosophila mangabeirai is a counterexample. The stem gives no comparable example for frogs.',
     check: 'Would one confirmed obligate species suffice to include a group?',
     answer: 'Yes. The question asks whether the group contains any such species.',
   },
@@ -804,7 +804,7 @@ export const coaching2025: Record<number, OpenCoaching> = {
       B: 'The label says sac fungi, but corn smut is a basidiomycete. Check both halves of the pair.',
       C: 'Maitake is a club fungus. Its spores form on basidia rather than inside asci.',
       D: 'Morels fit the sac clue, but the printed classification assigns them to the wrong group.',
-      E: 'The species and its group match, but a basidium bears spores externally. The question requires spores inside a sac.',
+      E: 'The white mushroom belongs to Basidiomycota. Its spores form on the outside of a basidium. “In sac-like spaces” calls for spores inside an ascus.',
     },
     aim: 'Can you find a choice where both the fungus and its phylum fit the spore clue?',
     steps: [

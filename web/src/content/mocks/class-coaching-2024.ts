@@ -5,8 +5,8 @@ export const classCoaching2024: Record<number, OpenCoaching> = {
     distractors: {
       A: 'At five residues you have reached AAT. TAC and GAG still encode amino acids before TAA.',
       B: 'GAG immediately before TAA adds glutamate as residue seven.',
-      D: 'TAA recruits a release factor. It adds no eighth residue.',
-      E: 'Translation starts at the first ATG. Bases upstream of it contribute no residues.',
+      D: 'TAA corresponds to UAA in the message. A release factor recognizes UAA and ends translation before an eighth residue is added.',
+      E: 'The first ATG begins at base 15. Skip the 14 bases before it and count in threes from ATG up to, but excluding, TAA.',
     },
     aim: 'Count complete codons in the reading frame set by the first ATG.',
     steps: [
@@ -23,7 +23,7 @@ export const classCoaching2024: Record<number, OpenCoaching> = {
       A: 'The amino group lacks the same stabilization that the nearby carbonyl gives the ring nitrogen after proton loss.',
       C: 'An alcohol loses its proton less readily than this ring NH, whose negative charge can spread onto oxygen.',
       D: 'Removing a carbon-bound hydrogen here would leave an unstable negative charge on the sugar carbon.',
-      E: 'The hydrogen bonded directly to carbon is much harder to remove than the ring NH proton.',
+      E: 'The 3′ C–H would leave charge on carbon. With the ring N–H, the neighboring carbonyl oxygen can share the charge.',
     },
     aim: 'Find the hydrogen whose removal leaves the most stable negative charge.',
     steps: [
@@ -84,7 +84,7 @@ export const classCoaching2024: Record<number, OpenCoaching> = {
   },
   6: {
     distractors: {
-      A: 'Estradiol can cross the lipid bilayer and bind a receptor inside the cell.',
+      A: 'An estrogen receptor in the nucleus can respond because estradiol passes through the membrane. A surface receptor is optional.',
       B: 'Carrier proteins can transport hydrophobic hormones through blood to distant targets.',
       D: 'A receptor that binds DNA can regulate transcription without opening an ion channel.',
       E: 'An intracellular receptor can regulate transcription directly, so a kinase cascade is optional.',
@@ -135,7 +135,7 @@ export const classCoaching2024: Record<number, OpenCoaching> = {
       C: 'Asparagine has the needed carbonyl oxygen in its short amide side chain.',
       D: 'Aspartate offers two carboxylate oxygens that can coordinate a positive ion.',
     },
-    aim: 'Look for oxygen-bearing groups in the side chains only.',
+    aim: 'Which side chain lacks the oxygen needed to mimic a carbonyl group?',
     steps: [
       'Glutamine and asparagine have amide carbonyls. Glutamate and aspartate have carboxylate oxygens.',
       'Histidine has a nitrogen-containing ring with no side-chain oxygen to mimic the filter’s carbonyl oxygen.',
@@ -151,7 +151,7 @@ export const classCoaching2024: Record<number, OpenCoaching> = {
       D: 'An insertion could shift the reading frame, but the stated mutations replace individual bases.',
       E: 'A deletion can shorten a gene, but a substitution leaves its nucleotide count intact.',
     },
-    aim: 'Match the substitution constraint to a shorter protein.',
+    aim: 'How could replacing just one base shorten a protein?',
     steps: [
       'In a size-separating protein gel, greater migration suggests a smaller protein.',
       'One base substitution can convert a sense codon to a stop. Translation ends early, producing a shorter chain.',
@@ -228,7 +228,7 @@ export const classCoaching2024: Record<number, OpenCoaching> = {
       'Plant cell walls contain cellulose microfibrils made of linked glucose residues.',
       'Animal plasma membranes contain phospholipids, proteins and cholesterol. They lack the cellulose framework.',
     ],
-    trap: 'Glucose derivatives occur on animal cell surfaces too, so the broad sugar category is insufficient.',
+    trap: 'A plant cell has a plasma membrane as well as a wall. The question singles out the rigid layer outside that membrane.',
     check: 'Which structure resists plant cell expansion under turgor?',
     answer: 'The cell wall.',
   },
@@ -377,8 +377,8 @@ export const classCoaching2024: Record<number, OpenCoaching> = {
   25: {
     aim: 'Trace cortisol feedback across all three endocrine organs.',
     steps: [
-      'External cortisol suppresses hypothalamic releasing hormone and pituitary ACTH. Prolonged loss of ACTH stimulation can weaken adrenal cortisol output.',
-      'The hypothalamus and pituitary both contribute upstream. The adrenal cortex produces the final hormone.',
+      'External cortisol suppresses hypothalamic signaling and the pituitary’s release of adrenocorticotropic hormone (ACTH). The adrenal cortex then gets less stimulation.',
+      'After withdrawal, cortisol output can remain low until the hypothalamus, pituitary and adrenal cortex recover. This history alone cannot isolate one organ.',
     ],
     trap: 'Skin darkening can suggest high ACTH, which conflicts with the expected suppression here.',
     check: 'Which pituitary region releases ACTH?',
@@ -409,7 +409,7 @@ export const classCoaching2024: Record<number, OpenCoaching> = {
       C: 'Adrenocorticotropic hormone targets the adrenal cortex and stimulates cortisol secretion.',
       D: 'The duration of nightly melatonin secretion carries information about day length and season.',
     },
-    aim: 'Check the direction of each hormone’s effect.',
+    aim: 'Which pairing reverses a hormone’s usual effect?',
     steps: [
       'Thyroxine generally increases basal metabolic activity and promotes heat production.',
       'The option claiming a decrease reverses that effect. Insulin promoting storage and ACTH stimulating adrenal glucocorticoid release both fit.',
@@ -457,14 +457,14 @@ export const classCoaching2024: Record<number, OpenCoaching> = {
       C: 'A class I molecule can present a viral peptide for recognition by a CD8 T cell.',
       D: 'Recognition of self peptides on histocompatibility molecules can contribute to the immune damage in multiple sclerosis.',
     },
-    aim: 'Check the cell marker and the immune response separately.',
+    aim: 'Which proposed cell type is missing a surface marker that its vial requires?',
     steps: [
       'Population 3 displays major histocompatibility complex molecules, even though the observed response does not depend on them.',
       'Mature human red blood cells lack these markers. That alone rules out the proposed pairing in E.',
     ],
     trap: 'B cells can recognize intact antigen directly, but that fact cannot supply a missing marker.',
     check: 'What might recognize a cell missing class I markers?',
-    answer: 'A natural killer cell.',
+    answer: 'A natural killer cell can respond if enough activating signals are present.',
     caution: 'Vial 1 is best read as recognition of a missing inhibitory signal.',
     focus: true,
   },
@@ -519,7 +519,7 @@ export const classCoaching2024: Record<number, OpenCoaching> = {
   34: {
     distractors: {
       A: 'A fusion between two acrocentric chromosomes usually changes chromosome count and creates a visible large chromosome.',
-      B: 'A missing whole chromosome is visible by counting chromosomes in a karyotype.',
+      B: 'Monosomy removes an entire chromosome. One member of a pair would be visibly absent.',
       C: 'An extra whole chromosome is large enough to detect by ordinary chromosome counting.',
       D: 'A large inversion spanning the centromere can change visible band order and arm proportions.',
     },
@@ -607,8 +607,8 @@ export const classCoaching2024: Record<number, OpenCoaching> = {
     },
     aim: 'Update III-3’s genotype odds before calculating the child’s risk.',
     steps: [
-      'II-2 is Aa from AA × aa. With an aa partner, an unaffected III-3 has odds 2 Aa to 1 aa because half of aa individuals show disease.',
-      'III-3 passes a with probability ⅔. III-4 always passes a. Multiply ⅔ by ½ for expression and ½ for a son to get ⅙.',
+      'II-2 is Aa. With an aa partner, half the children are Aa and half aa. Of four expected children, two Aa and one aa would be unaffected.',
+      'III-3 passes a with probability (⅔ × ½) + (⅓ × 1) = ⅔. III-4 always passes a. Multiply ⅔ × ½ for expression × ½ for a son = ⅙.',
     ],
     trap: 'An unaffected person can still be aa here.',
     check: 'What if the child is already known to be male?',
@@ -618,7 +618,7 @@ export const classCoaching2024: Record<number, OpenCoaching> = {
   40: {
     distractors: {
       A: 'Equal allele frequencies would require 500 copies of A. The AA individuals alone supply 700.',
-      C: 'Counting each AA just once gives 450 copies. Each actually contributes two A alleles.',
+      C: 'There are 450 individuals carrying A. The 350 AA individuals supply a second copy each, bringing the total to 800 copies.',
       D: 'This counts only one copy from each AA and also omits the 100 A copies in heterozygotes.',
       E: 'Two copies from each aa plus one from each Aa gives 200 copies of lowercase a.',
     },
@@ -639,7 +639,7 @@ export const classCoaching2024: Record<number, OpenCoaching> = {
       C: 'Thirty counts just the C⁻ subset. Include the other ten with both A⁺ and B⁺.',
       E: 'Two qualifying rows out of four need not mean half the observations. Sum the counts in those rows.',
     },
-    aim: 'Read the table as a conditional proportion.',
+    aim: 'Among the observations with A⁺, what fraction also have B⁺?',
     steps: [
       'Every row contains A⁺, so the denominator is 10 + 30 + 20 + 40 = 100 observations.',
       'Count both rows that also contain B⁺, regardless of C. The fraction is (10 + 30)/100 = 0.40.',

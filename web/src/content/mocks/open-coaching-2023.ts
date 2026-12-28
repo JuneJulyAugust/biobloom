@@ -27,7 +27,7 @@ export const coaching2023: Record<number, OpenCoaching> = {
     focus: true,
     aim: 'Compare particles at equal molarity, pressure and temperature.',
     steps: [
-      'Ideally CaCl₂ separates into three ions per unit. NaCl separates into two.',
+      'With complete dissociation, CaCl₂ gives three ions (one Ca²⁺ and two Cl⁻). NaCl gives two (one Na⁺ and one Cl⁻).',
       'More particles make solute potential more negative. The calcium chloride solution therefore has lower water potential.',
     ],
     trap: 'Equal numbers of formula units need not give equal particle counts.',
@@ -41,7 +41,7 @@ export const coaching2023: Record<number, OpenCoaching> = {
       C: 'Infected cells can release interferons that put neighboring cells into an early antiviral state.',
       E: 'Natural killer cells are innate lymphocytes. Their existence is why the broader keyed term needs qualification.',
     },
-    aim: 'Distinguish immune function from cell family.',
+    aim: 'Which group does the key associate with adaptive immunity?',
     steps: [
       'Mucus, phagocytes and interferons support rapid innate defenses. Natural killer cells also act in innate immunity.',
       'The key uses “lymphocytes” to mean adaptive B and T cells, which recognize specific antigens.',
@@ -73,7 +73,7 @@ export const coaching2023: Record<number, OpenCoaching> = {
       C: 'Ethanal is acetaldehyde. It accepts electrons from NADH during conversion to ethanol.',
       E: 'Some anaerobic respiratory chains transfer their final electrons to sulfate and reduce it to sulfide.',
     },
-    aim: 'Follow the electron into the reduced product.',
+    aim: 'Which molecule is the product of accepting electrons during lactic fermentation?',
     steps: [
       'In lactic fermentation, pyruvate accepts electrons from NADH and becomes lactate. In alcoholic fermentation, ethanal (acetaldehyde) accepts them.',
       'Oxygen and sulfate can serve as respiratory acceptors. Lactate is the product in the pathway tested.',
@@ -89,7 +89,7 @@ export const coaching2023: Record<number, OpenCoaching> = {
       D: 'Succinate oxidation reduces the enzyme’s bound FAD as fumarate forms.',
       E: 'Citrate synthase releases free coenzyme A when the acetyl group joins oxaloacetate.',
     },
-    aim: 'Identify the nucleotide formed directly in this version of the cycle.',
+    aim: 'Which nucleotide forms only in a later reaction if this cycle makes GTP?',
     steps: [
       'The cycle forms CO₂, NADH and FADH₂. Converting succinyl-CoA to succinate also releases free coenzyme A.',
       'With the GTP-forming enzyme, the phosphate goes to GDP. ATP can then form by a separate phosphate transfer.',
@@ -133,7 +133,7 @@ export const coaching2023: Record<number, OpenCoaching> = {
   },
   9: {
     distractors: {
-      A: 'Carbon spans many oxidation states. Gaining three electrons would leave its valence shell one short of eight.',
+      A: 'Carbon can have an oxidation number of −3 in ethane. That is different from forming a stable single-atom ion with three extra electrons.',
       B: 'Hydrogen needs one additional electron to fill its first shell, giving −1 in a hydride.',
       D: 'Calcium usually loses its two outer electrons to form Ca²⁺.',
       E: 'Calcium alone rules out a universal −3 preference because its usual ion is positive.',
@@ -149,7 +149,7 @@ export const coaching2023: Record<number, OpenCoaching> = {
   },
   10: {
     distractors: {
-      B: 'Your reading matches the drawing. The top tails are saturated and the bottom tails are unsaturated. The class key conflicts.',
+      B: 'B matches the drawing. The top tails have only single carbon–carbon bonds. The lower tails have double bonds. The printed key reverses the definitions.',
       C: 'The bond counts fit, but both terms are reversed. A carbon–carbon double bond means unsaturation.',
       D: 'Check the top tails again. Their double bonds to oxygen belong to ester groups and do not count.',
       E: 'The definitions fit, but the order is reversed. The lower molecule has the carbon–carbon double bonds.',
@@ -415,7 +415,7 @@ export const coaching2023: Record<number, OpenCoaching> = {
       E: 'Both gill gas exchange and heat recovery in penguin feet depend on opposing flows. Remove II and IV.',
     },
     focus: true,
-    aim: 'Keep the two systems without opposing parallel flows.',
+    aim: 'Find the two systems where the fluids do not flow past each other in opposite directions.',
     steps: [
       'Fish gills use opposite water and blood flows. Penguin feet exchange heat between opposing arterial and venous flows.',
       'Mammalian alveoli use tidal ventilation. Bird parabronchi use crosscurrent gas exchange. Keep I and III.',
@@ -593,7 +593,7 @@ export const coaching2023: Record<number, OpenCoaching> = {
       E: 'Both II and III have a carrier mother. She can provide an affected X for one son and a normal X for another.',
     },
     focus: true,
-    aim: 'Ask who can provide two affected X copies.',
+    aim: 'Which pair of parents cannot provide two affected X copies?',
     steps: [
       'The exam assumes both X chromosomes in an affected XXY child carry the recessive allele. In I, the mother has no affected X to provide.',
       'In II and III, maternal nondisjunction can supply two altered copies. A normal X can pass to another son.',
@@ -678,11 +678,11 @@ export const coaching2023: Record<number, OpenCoaching> = {
     },
     aim: 'Trace one recessive allele back through the mother.',
     steps: [
-      'An affected child inherits one altered copy from each parent. The unaffected mother therefore carries one.',
-      'Assuming one carrier among her parents, either could have supplied it. The maternal grandmother’s probability is ½.',
+      'In the usual recessive model, one altered copy came from the mother. Assume she is unaffected, so she carries one altered copy.',
+      'Suppose exactly one maternal grandparent carries the allele and either is equally likely. Then the chance for the grandmother is ½.',
     ],
     trap: 'The mother is the known carrier. Her mother is one possible source.',
-    caution: 'The class key gives 67%. That familiar two-thirds rule applies to an unaffected sibling of an affected child with two carrier parents. It does not follow for this grandmother.',
+    caution: 'The key gives 67%. The two-thirds rule applies to an unaffected child of two carriers. The grandmother’s parents are unknown.',
     check: 'What if the maternal grandfather is confirmed to lack the allele?',
     answer: 'The grandmother must have supplied it, barring a new mutation.',
   },

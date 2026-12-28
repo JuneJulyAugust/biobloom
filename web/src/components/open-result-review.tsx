@@ -28,6 +28,19 @@ type Props = {
   guide: ReactNode
 }
 
+function readingCue(instruction: string, question: MockQuestion) {
+  switch (instruction) {
+    case 'True / false': return 'Judge each statement separately'
+    case 'True or false': return 'Decide whether the statement is true or false'
+    case 'Contrast': return 'Check both groups · the claim must fit only the first'
+    case 'Both extremes': return 'Find the greatest first, then the least'
+    case 'TRUE': return question.format === 'single' ? 'Find what is TRUE' : 'Find all true statements'
+    case 'Least': return 'Compare all choices · choose the least'
+    case 'INCORRECTLY': return 'Find the mismatched pair'
+    default: return `Find the exception · ${instruction}`
+  }
+}
+
 export function OpenResultReview({ paper, attempt, plan, current, heading, navigate, onRecord, choices, map, answer, keyLabel, score, nextFlagged, guide }: Props) {
   const { question, missed, lesson, unflagged, instruction, seconds, reflection } = current
   const { id, number, printedNumber } = question
@@ -46,14 +59,21 @@ export function OpenResultReview({ paper, attempt, plan, current, heading, navig
   const unscored = (original ?? paper.questions).filter(item => item.unscored).length
   const newCount = plan.entries.filter(item => item.question.newForClass).length
   const newPending = pending.filter(item => item.question.newForClass).length
-  const unmarked = queue.filter(item => item.unflagged).length
-  const reversed = queue.filter(item => item.instruction).length
+  const unmarked = queue.filter(item => item.unflagged)
+  const exceptions = plan.exceptions.filter(item => item.missed)
   const remaining = Math.ceil(session.reduce((sum, entry) => sum + entry.seconds, 0) / 60)
   const areas = new Set(pending.flatMap(item => item.question.lesson ? [item.question.lesson.area] : []))
   const itinerary = pending.length ? pending : queue
   const next = itinerary[itinerary.indexOf(current) + 1] ?? itinerary.find(item => item !== current)
   const previous = trail.at(-1) ?? paper.questions[index - 1]?.id
   const disputed = paper.id !== '2023' && paper.id !== '2024' && disputedMockKeys.has(id)
+
+  function revisit(group: Plan['entries']) {
+    const item = group[group.indexOf(current) + 1] ?? group[0]!
+    if (item === current) return
+    setTrail([...trail, id])
+    navigate(item.question.id)
+  }
 
   function advance(choice?: 'ask' | 'got-it') {
     if (choice) onRecord(question, choice)
@@ -126,7 +146,17 @@ export function OpenResultReview({ paper, attempt, plan, current, heading, navig
             : pending.length > 0 && <span>{pending.length > session.length && <>{session.length} this round · </>}About {remaining} min left at the suggested pace</span>}
           {queue.length > 0 && <progress value={queue.length - pending.length} max={queue.length} aria-label="Questions reviewed" />}
         </div>
-        <p>{unmarked > 0 && <span>{unmarked} unflagged misses</span>}{reversed > 0 && <span>{reversed} wording checks</span>}<a href="#mock-question-map">All questions ↓</a></p>
+        <p>
+          {unmarked.length > 0 && <button type="button" className="prepTextButton"
+            disabled={unmarked.length === 1 && unmarked[0] === current} onClick={() => revisit(unmarked)}>
+            Unflagged misses · {unmarked.length}
+          </button>}
+          {exceptions.length > 0 && <button type="button" className="prepTextButton"
+            disabled={exceptions.length === 1 && exceptions[0] === current} onClick={() => revisit(exceptions)}>
+            Exception questions · {exceptions.length} of {plan.exceptions.length} missed
+          </button>}
+          <a href="#mock-question-map">All questions ↓</a>
+        </p>
       </section>
 
       {forClass.length > 0 && <div className="openAsk">
@@ -142,7 +172,7 @@ export function OpenResultReview({ paper, attempt, plan, current, heading, navig
           <span className="prepBadge" data-tone={question.unscored || question.newForClass || question.originalCredit !== undefined ? 'neutral' : missed ? 'amber' : 'green'}>
             {question.newForClass ? 'New for class' : question.unscored ? 'Unscored' : question.originalCredit !== undefined ? 'Different key' : unflagged ? 'Check answer · No flag' : missed ? 'Check this answer' : 'Matches key'}
           </span>
-          {instruction && <strong className="openDirection">{instruction === 'True / false' ? 'Check each statement' : instruction === 'TRUE' ? 'Find what is TRUE' : instruction === 'Least' ? 'Look for the minimum' : `Find the exception · ${instruction}`}</strong>}
+          {instruction && <strong className="openDirection">{readingCue(instruction, question)}</strong>}
           {seconds > 0 && <small>Target {Math.floor(seconds / 60)}:{String(seconds % 60).padStart(2, '0')}</small>}
         </header>
         <div className="openColumns">
@@ -191,7 +221,7 @@ export function OpenResultReview({ paper, attempt, plan, current, heading, navig
           {[...areas].map(area => {
             const group = pending.filter(item => item.question.lesson?.area === area)
             return <button key={area} type="button" className="secondaryAction compact"
-              onClick={() => navigate((group.find(item => item !== current) ?? group[0]!).question.id)}>
+              onClick={() => revisit(group)}>
               {area} · {group.length}
             </button>
           })}

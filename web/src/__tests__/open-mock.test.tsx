@@ -220,6 +220,35 @@ describe('USABO Open mocks', () => {
     expect(screen.getAllByRole('button', { name: /Open paper for BioBloom original/ })).toHaveLength(3)
   })
 
+  it('cycles through exception misses and unflagged misses without modifying saved answers', async () => {
+    const user = userEvent.setup()
+    const questions = Array.from({ length: 49 }, (_, index): MockQuestion => ({
+      id: `2026-Q${String(index + 1).padStart(2, '0')}`,
+      number: index + 1,
+      format: 'single',
+      choices: ['a', 'b'].map(id => ({ id, label: id.toUpperCase(), text: id, markdown: id })),
+      correctChoiceIds: ['a'],
+      promptMarkdown: index === 0 ? 'Identify the receptor.' : `Which statement in group ${index} is FALSE?`,
+      hints: [],
+      explanation: 'Worked example',
+    }))
+    const answers = { '2026-Q01': ['b'], '2026-Q02': ['b'], '2026-Q03': ['b'], '2026-Q04': ['a'] }
+    const attempt = { startedAt: 1, submittedAt: 2, currentQuestionId: '2026-Q01', answers, flagged: ['2026-Q02', '2026-Q03'] }
+    const store = JSON.stringify({ 2026: attempt })
+    vi.stubGlobal('localStorage', { getItem: (key: string) => key.includes('openMocks') ? store : null, setItem: vi.fn() })
+    render(<StudentStudyWorkspace chapters={mockChapters} initialStudyArea="mock" initialMockId="2026"
+      mockOnlyPapers={[{ year: 2026, questions }]} studentId="review-navigation" />)
+    const exceptions = await screen.findByRole('button', { name: 'Exception questions · 2 of 3 missed' })
+    expect(screen.getByText('Identify the receptor.')).toBeVisible()
+    await user.click(exceptions)
+    expect(screen.getByText('Which statement in group 1 is FALSE?')).toBeVisible()
+    await user.click(exceptions)
+    expect(screen.getByText('Which statement in group 2 is FALSE?')).toBeVisible()
+    await user.click(screen.getByRole('button', { name: 'Unflagged misses · 1' }))
+    expect(screen.getByText('Identify the receptor.')).toBeVisible()
+    expect(localStorage.setItem).not.toHaveBeenCalled()
+  })
+
   it('runs the 49-question 2026 import without chapter membership and shows help after submission', async () => {
     const user = userEvent.setup()
     const questions = Array.from({ length: 49 }, (_, index): MockQuestion => ({
@@ -446,7 +475,7 @@ describe('SpringLight mock workspace', () => {
     await click('Check my answer')
     expect(screen.getByText(/Incorrect on retry/)).toHaveFocus()
     expect(screen.getByText(/50 left to review/)).toBeVisible()
-    expect(screen.getByText(/A disulfide requires two sulfur-bearing thiols/)).toBeVisible()
+    expect(screen.getByText(/Neither aspartate nor lysine supplies a thiol/)).toBeVisible()
     await click('Retry without the solution')
     expect(screen.getByText('Retry the original question')).toHaveFocus()
     expect(screen.queryByText(/Worked solution/)).toBeNull()

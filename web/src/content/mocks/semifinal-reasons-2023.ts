@@ -7,7 +7,7 @@ export const reasons2023: Record<string, Record<string, string>> = {
   },
   'semi-2023-Q02': {
     B: 'Pumping H⁺ out makes the matrix more alkaline than cytosol.',
-    C: 'The lysosome maintains the most acidic lumen.',
+    C: 'This makes the intermembrane space more acidic than the lysosome. The lysosome actively concentrates protons to digest material.',
     D: 'The lysosome should come first and the matrix last.',
     E: 'No fifth compartment is listed. Place the alkaline matrix last.',
   },
@@ -54,7 +54,7 @@ export const reasons2023: Record<string, Record<string, string>> = {
     E: 'Nine 3-PGA molecules would require 27 carbons. Three five-carbon acceptors plus three CO₂ provide 18.',
   },
   'semi-2023-Q10': {
-    A: 'An A-rich template gives the weak U-rich tract. Distinguish that from the pause hairpin.',
+    A: 'A run of A bases in the template can encode the U-rich tract. That is part of a terminator, but it does not encode the paired stem.',
     B: 'An RNA fold can stall polymerase without histone binding.',
     D: 'Intrinsic termination can occur without Rho.',
     E: 'The GC-rich repeat in C encodes the pausing structure.',
@@ -75,7 +75,7 @@ export const reasons2023: Record<string, Record<string, string>> = {
     B: 'P700 in photosystem I can absorb far-red light.',
     C: 'Carotenes absorb mainly blue wavelengths.',
     D: 'Cytochrome b₆f oxidizes plastoquinol between the photosystems.',
-    E: 'Different pigments have different absorption peaks.',
+    E: 'Absorption by chlorophyll alone misses the extra gain when two wavelengths illuminate both photosystems together.',
   },
   'semi-2023-Q14': {
     A: 'A companion cell is a living phloem cell. The circled feature is a cavity surrounded by cells.',
@@ -86,7 +86,7 @@ export const reasons2023: Record<string, Record<string, string>> = {
   'semi-2023-Q15': {
     B: 'This objection is defensible. Modern trees group both Welwitschia and Ginkgo among living gymnosperms.',
     C: 'Gnetophytes are unusual gymnosperms with vessels as well as tracheids.',
-    D: 'This is also defensible. Welwitschia lacks typical archegonia, so the key misses a second false claim.',
+    D: 'D is also a reasonable answer to a question asking for a false statement. Welwitschia lacks typical archegonia.',
     E: 'Pollen carries the male gametophyte to the ovule in gymnosperms, including this one.',
   },
   'semi-2023-Q16': {
@@ -123,7 +123,7 @@ export const reasons2023: Record<string, Record<string, string>> = {
     B: 'This egg-producing organ belongs to the haploid generation.',
     C: 'The gametophyte grows by mitosis from a haploid spore.',
     D: 'Meiosis produces haploid spores inside the diploid structure.',
-    E: 'This sperm-producing organ belongs to the haploid generation.',
+    E: 'An antheridium makes sperm by mitosis on the gametophyte. It has one chromosome set, just like the sperm.',
   },
   'semi-2023-Q22': {
     A: 'Count genotypes. Several stems may share one genotype.',
@@ -146,7 +146,7 @@ export const reasons2023: Record<string, Record<string, string>> = {
   'semi-2023-Q25': {
     A: 'Renin cleaves circulating angiotensinogen to make this peptide.',
     B: 'Converting enzyme produces this peptide from angiotensin I.',
-    C: 'Aldosterone comes from adrenal cortex.',
+    C: 'The adrenal cortex releases aldosterone. The discs identify heart muscle.',
     E: 'Juxtaglomerular cells in the kidney release renin.',
   },
   'semi-2023-Q26': {
@@ -169,14 +169,14 @@ export const reasons2023: Record<string, Record<string, string>> = {
   },
   'semi-2023-Q29': {
     A: 'These receptors recognize conserved patterns without prior exposure.',
-    B: 'Complement can act before antibodies form.',
+    B: 'Complement can work with antibodies, but it also has pathways that act without them. That makes it part of innate defense.',
     C: 'Physical barriers work before specific recognition.',
-    D: 'Innate antiviral signaling includes interferons.',
+    D: 'Cells can release interferons early in an infection, before a specific antibody response develops.',
   },
   'semi-2023-Q30': {
-    A: 'Calyces collect fluid after tubular processing.',
-    B: 'The pelvis receives urine from calyces.',
-    C: 'Descending flow comes before ascending flow.',
+    A: 'The descending limb must come before the calyx. A calyx collects urine only after it leaves the collecting ducts.',
+    B: 'The renal pelvis receives urine from the calyces, so ii must follow i. This choice reverses both.',
+    C: 'First follow the loop down, then up. This order reverses both the loop and the path from calyx to pelvis.',
     E: 'The renal pelvis is the last listed destination.',
   },
   'semi-2023-Q31': {
@@ -189,18 +189,18 @@ export const reasons2023: Record<string, Record<string, string>> = {
     A: 'Transitional cells permit the bladder to stretch.',
     B: 'Large airways have ciliated cells with nuclei at varying heights.',
     C: 'Lymphatic endothelium really is a single flat layer.',
-    D: 'Renal tubules contain cuboidal epithelium.',
+    D: 'Many kidney tubules have a single layer of cube-shaped cells for transport. This pairing fits.',
   },
   'semi-2023-Q33': {
     A: 'All three spare the direct somatic input and spike trigger.',
-    B: 'Myelin affects propagation after a spike begins.',
+    B: 'IV and V fit. Damage to myelin (I) could block a spike farther along the axon even if it started normally.',
     C: 'The far terminal can fail even if a spike starts.',
-    D: 'A somatic synapse bypasses the dendrites.',
+    D: 'The synapse is on the cell body. Dendrite damage (III) need not prevent this particular input from arriving.',
   },
   'semi-2023-Q34': {
     B: 'Growth hormone is a protein with a surface receptor.',
     C: 'Calcitonin is a peptide with a surface receptor.',
-    D: 'Scientifically defensible. Melatonin can cross membranes too.',
+    D: 'D also meets the stated test. Melatonin can cross a lipid bilayer even when its signaling receptor sits on the cell surface.',
     E: 'Oxytocin is a peptide that signals at the cell surface.',
   },
   'semi-2023-Q35': {
@@ -230,7 +230,7 @@ export const reasons2023: Record<string, Record<string, string>> = {
   'semi-2023-Q39': {
     A: 'Subtract 0.10 baseline survival first. The weighted gain of 0.255 is below the cost of 0.70.',
     B: 'The three offspring gain 1.5 × 0.27 = 0.405 after weighting, still below the 0.70 cost.',
-    C: 'Subtract baseline survival first. At 0.47 the weighted gain is 1.5 × 0.37 = 0.555.',
+    C: 'At 0.47 each offspring gains 0.37. Even after counting all three, the weighted benefit is 0.555, below 0.70.',
     E: 'This works, but 0.57 already gives 1.5 × 0.47 = 0.705, just above the 0.70 cost.',
   },
   'semi-2023-Q40': {
@@ -243,7 +243,7 @@ export const reasons2023: Record<string, Record<string, string>> = {
     A: 'Self-fertilization raises homozygosity and can violate random mating.',
     B: 'Haploid cells lack the diploid genotype pairs in this model.',
     C: 'Mate choice may violate random mating if it depends on plumage.',
-    D: 'Reasonable as a testable null. Island residence alone cannot rule out random mating.',
+    D: 'A null model is a prediction to test. An island population could meet it even if its allele frequencies differ from mainland frequencies.',
   },
   'semi-2023-Q42': {
     A: 'This counts green homozygotes, whose frequency is 0.36. Take the square root to get the allele frequency.',
@@ -252,7 +252,7 @@ export const reasons2023: Record<string, Record<string, string>> = {
     E: 'This would require a heterozygote frequency above the two-allele maximum of 0.5.',
   },
   'semi-2023-Q43': {
-    A: 'One quarter is a homozygote’s prior probability.',
+    A: 'A quarter of all offspring inherit two variant copies. The question asks about one copy among cancer-free offspring.',
     B: 'Condition on all three cancer-free classes. Their combined weight is 0.45.',
     D: 'One half is the carrier probability before considering health.',
     E: 'The usual two-thirds shortcut assumes one homozygote is entirely excluded.',
@@ -290,7 +290,7 @@ export const reasons2023: Record<string, Record<string, string>> = {
   'semi-2023-Q49': {
     A: 'An intermediate heterozygote would look the same in reciprocal crosses.',
     B: 'Incomplete penetrance alone does not predict a paternal pattern.',
-    D: 'The observed phenotype follows the father.',
+    D: 'Compare the second cross. A striped mother has unstriped offspring that match their father. A maternal effect predicts the opposite pattern here.',
     E: 'Complementation usually involves defects at different loci.',
   },
   'semi-2023-Q50': {
@@ -337,7 +337,7 @@ export const reasons2023: Record<string, Record<string, string>> = {
   },
   'semi-2023-Q57': {
     A: 'Warming alone does not expand the tidal interval.',
-    C: 'Removing cold stress can expand predator range.',
+    C: 'Cold currently limits predators. Warming relaxes that limit, so predators could occupy more of the mussel bed.',
     D: 'Drying limits the upper edge. The change described concerns predators.',
     E: 'The question gives a temperature constraint specifically for predators.',
   },
@@ -368,9 +368,9 @@ export const reasons2023: Record<string, Record<string, string>> = {
   },
   'semi-2023-Q62': {
     A: 'Nucleoli typically disperse as mitosis begins.',
-    B: 'Scientifically defensible. Interpolar and astral fibers need no kinetochores.',
+    B: 'One fiber extending toward the cell edge without attaching to a chromosome is enough to satisfy “not all.” The key overlooks these fibers.',
     C: 'Chromosome separation often takes only a few minutes.',
-    D: 'Scientifically defensible. Microtubules can shorten at kinetochores or poles.',
+    D: 'Shortening at the kinetochore can pull a chromosome toward the pole. Loss at the pole is also possible, so D describes a real mechanism.',
     E: 'Actin and myosin provide the contractile force.',
   },
   'semi-2023-Q63': {
@@ -401,17 +401,17 @@ export const reasons2023: Record<string, Record<string, string>> = {
   },
   'semi-2023-Q67': {
     A: 'The key identifies the sensing domain. Heat sensing usually describes an RNA thermometer.',
-    B: 'The aptamer contains the ligand-binding pocket.',
+    B: 'The ligand fits into a pocket in the aptamer. This option assigns recognition to the part that produces the response.',
     C: 'The effector converts a conformational change into a response.',
     D: 'The aptamer senses input. The expression platform executes control.',
-    E: 'B swaps the binding and response domains.',
+    E: 'B assigns the binding pocket to the wrong domain. That one reversal rules out “all” even if A is accepted.',
   },
   'semi-2023-Q68': {
     A: 'Tubulin shares the cytoplasmic location. Expression still needs direct evidence.',
     B: 'HDAC6 shares the compartment and enzyme class. Neither establishes upregulation.',
     C: 'Nuclear HDAC1 lacks the compartment match assumed by the key.',
     D: 'Nuclear pore localization gives no specific link to this proposed cytoplasmic effect.',
-    E: 'Mitochondrial ATP synthase is outside the assumed compartment.',
+    E: 'The protein functions in mitochondria, so it misses the location cue. Its RNA level would still need to be compared with a control.',
   },
   'semi-2023-Q69': {
     A: 'Drosha acts chiefly on primary microRNAs.',
@@ -444,13 +444,13 @@ export const reasons2023: Record<string, Record<string, string>> = {
     A: 'Freezing excludes gases from ice. Bubbles may expand during thaw.',
     B: 'A reasonable objection. Pressure affects gas solubility even though the key omits B.',
     C: 'Tension can draw air across pit membranes from an adjacent vessel.',
-    D: 'The key credits D. Pit membranes between vessels are the stronger barrier.',
+    D: 'D names a connection within a vessel. The barrier between neighboring vessels is the pit membrane, whose small pores resist air entry.',
     E: 'Active absorption would remove gas rather than create an embolism.',
   },
   'semi-2023-Q74': {
     A: 'Activation can raise transport above the single-carrier prediction.',
     B: 'The key credits B, although a high-affinity carrier should contribute even at low concentrations.',
-    C: 'Defensible. A lower-affinity carrier contributes more at high concentrations.',
+    C: 'C fits the late rise. A carrier requiring more sugar to approach its maximum would add little uptake at low concentrations.',
     D: 'Relative speed alone does not establish a parallel diffusion pathway.',
     E: 'Greater transporter abundance could raise capacity given enough time.',
   },
@@ -459,7 +459,7 @@ export const reasons2023: Record<string, Record<string, string>> = {
     B: 'IAA is an auxin. A higher auxin ratio generally favors roots.',
     C: 'High auxin relative to cytokinin suppresses shoot initiation.',
     D: 'The triple response describes a germinating seedling with an axis.',
-    E: 'The key assumes zeatin is the only available cytokinin.',
+    E: 'Even one shoot forming without added zeatin would contradict “no shoot differentiation.” The tissue could supply its own cytokinin.',
   },
   'semi-2023-Q76': {
     A: 'Blue light often inhibits extension. Its loss need not prevent elongation.',
@@ -470,7 +470,7 @@ export const reasons2023: Record<string, Record<string, string>> = {
   'semi-2023-Q77': {
     A: 'The gritty cells in pears have lignified secondary walls.',
     B: 'Storage parenchyma is mostly thin-walled.',
-    C: 'The supporting collenchyma has thickened primary walls.',
+    C: 'The thick walls of celery collenchyma rely mainly on cellulose and pectin. Wall thickness alone does not predict the red stain.',
     D: 'The endodermal strip contains lignin.',
     E: 'Tracheid walls resist collapse because they are lignified.',
   },
@@ -479,7 +479,7 @@ export const reasons2023: Record<string, Record<string, string>> = {
     B: 'Spreading strong light deeper is a different response from escaping shade.',
     C: 'Auxin promotes elongation that can lift leaves out of shade.',
     D: 'Shade avoidance typically favors extension of aerial organs.',
-    E: 'Plausible in some species. The key emphasizes the elongation pathway.',
+    E: 'Early flowering can occur in shaded Arabidopsis. Showing that this spreads reproductive risk would require more evidence than flowering time alone.',
   },
   'semi-2023-Q79': {
     A: 'A longer hypocotyl directly measures escape growth.',
@@ -499,7 +499,7 @@ export const reasons2023: Record<string, Record<string, string>> = {
     A: 'Proton leakage can relieve backpressure on electron flow, even as ATP yield falls.',
     B: 'Blocking proton return can slow electron flow by increasing backpressure.',
     C: 'Electrons diverted from cyclic flow may instead reduce NADP⁺.',
-    D: 'Plastocyanin delivers electrons to photosystem I.',
+    D: 'Plastocyanin supplies electrons to photosystem I. Blocking that supply leaves fewer electrons available to reduce NADP⁺.',
     E: 'A more negative lumen electrically favors proton entry during electron transport.',
   },
   'semi-2023-Q82': {
@@ -525,9 +525,9 @@ export const reasons2023: Record<string, Record<string, string>> = {
   'semi-2023-Q85': {
     A: 'The key credits A, but angiotensin II usually constricts systemic arterioles.',
     B: 'Vascular V₁ receptor activation usually constricts smooth muscle.',
-    C: 'Defensible. β₂ activation can dilate skeletal muscle vessels.',
+    C: 'Epinephrine can relax smooth muscle through β₂ receptors in skeletal muscle vessels. That example satisfies “can” even if other vessels constrict.',
     D: 'The key credits D, but α₁-mediated constriction is the usual effect.',
-    E: 'Defensible. Prostacyclin is a vasodilating prostaglandin.',
+    E: 'Prostacyclin is one prostaglandin that dilates vessels. That example suffices even though different prostaglandins can have opposite effects.',
   },
   'semi-2023-Q86': {
     A: 'The conventional theca-to-granulosa substrate is androstenedione.',
@@ -539,7 +539,7 @@ export const reasons2023: Record<string, Record<string, string>> = {
   'semi-2023-Q87': {
     A: 'Read the right edge. Red reaches about 195 mL versus 120 mL for black.',
     B: 'The key credits stenosis. Loss of vertical segments instead suggests valve leakage, so this diagnosis is uncertain.',
-    C: 'The key accepts this range. The black loop gives 70 mL divided by 120 mL, or roughly 58%.',
+    C: 'The key accepts C, but the loop width is 70 mL and the starting volume is 120 mL. Their ratio is about 58%, above 50%.',
     D: 'During relaxation, rising volume can also reflect blood returning through a leaky aortic valve.',
     E: 'The wider red loop accompanies greater filling. This is consistent with a preload effect but cannot establish it alone.',
   },

@@ -330,7 +330,7 @@ export const reasons2024: Record<string, Record<string, string>> = {
   },
   'semi-2024-Q56': {
     A: 'Removing a neighbor would leave Balanus exposed to the same drying conditions higher on the rock.',
-    B: 'This is the biologically defensible choice. Downward expansion after removing Balanus is evidence of competition, contrary to the key’s III.',
+    B: 'II alone fits the competition model. Expansion after removal would show that Balanus had limited Chthamalus, contrary to III in the key.',
     C: 'II fits the classic experiment. I overlooks the upper limit imposed by desiccation.',
     D: 'I overlooks drying stress, and III dismisses the competition that can restrict Chthamalus to the upper shore.',
   },
@@ -427,7 +427,7 @@ export const reasons2024: Record<string, Record<string, string>> = {
     B: 'Growth at the right edge occurs without obligatory retreat of the left edge, ruling out continuous treadmilling.',
     C: 'Desmosomes connect to intermediate filaments. This trace follows a microtubule.',
     D: 'The interior marks stay at fixed horizontal positions over time even as the filament changes length.',
-    E: 'Loss of the stabilizing GTP cap exposes less stable GDP-bound tubulin and favors rapid shortening.',
+    E: 'Loss of the GTP cap can expose less stable GDP-bound tubulin. The two shortening episodes fit that model, but the image cannot locate individual hydrolysis events.',
   },
   'semi-2024-Q72': {
     A: 'Both can cycle daily, but protein accumulation lags behind transcription. Their peaks need not coincide.',
@@ -444,7 +444,7 @@ export const reasons2024: Record<string, Record<string, string>> = {
     E: 'Conifer pollen grows a tube that delivers sperm to the female gametophyte.',
   },
   'semi-2024-Q74': {
-    A: 'Opposite leaves fit mints too, but the stipules between the leaf bases favor the coffee family.',
+    A: 'Mints also have opposite leaves. The extra clue is the pair of small structures between leaf stalks, which mints typically lack.',
     B: 'Buttercups commonly have separate floral parts and lack the distinctive stipules between paired leaf bases.',
     C: 'Roses can have stipules, usually paired on individual leaf stalks. Check their position between opposite leaves here.',
     E: 'Nightshades typically lack stipules. The structures between the paired leaf stalks are the more diagnostic clue.',
@@ -469,7 +469,7 @@ export const reasons2024: Record<string, Record<string, string>> = {
   },
   'semi-2024-Q78': {
     A: 'Wild type maintains nearly control pigment levels in I. The key infers red-rich light, though the spectrum is unmeasured.',
-    B: 'The key credits phytochrome A, but mutant and wild-type bars look similar under shade. Evidence for this claim is weak.',
+    B: 'Compare phyA with wild type in condition I. Both are near 1.0. A much larger drop in phyA would be stronger evidence that it helps maintain chlorophyll.',
     C: 'A greater proportional loss of chlorophyll a would lower the a/b ratio. Dark bars remain near control ratios.',
     D: 'Active phytochrome can favor gibberellin-mediated germination. This is background physiology, since the experiment measured pigments.',
     E: 'Magnesium can move from older leaves into developing tissue. Some label can remain behind while some reaches new leaves.',
@@ -477,7 +477,7 @@ export const reasons2024: Record<string, Record<string, string>> = {
   'semi-2024-Q79': {
     A: 'The green structure outside the floral whorls is a bract. Conspicuous bracts can attract visitors.',
     B: 'Count five free outer sepals and five lobes on the united corolla. The petal bases are joined.',
-    C: 'Fivefold symmetry suggests a eudicot. Its pollen typically has three apertures, and the drawing shows no single-release mechanism.',
+    C: 'An opening in an anther releases pollen. An aperture in a pollen grain is a different structure. The diagram does not show a single opening for pollen release.',
     D: 'Scattered stem bundles would favor a monocot. This five-part flower instead suggests a eudicot with bundles in a ring.',
     E: 'Fibrous roots are common among monocots. The flower suggests a eudicot, and no roots are pictured.',
   },

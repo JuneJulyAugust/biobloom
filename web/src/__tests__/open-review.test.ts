@@ -162,3 +162,27 @@ it('keeps semifinal rounds within 30 minutes and saves reflections after time ex
   expect(next.forClass).toHaveLength(30)
   expect(next.session[0]).toEqual(plan.queue[30])
 })
+
+it('separates exceptions from true/false instructions and negatives in the background', () => {
+  const tasks = [
+    'Which of these statements is TRUE regarding the effect of NOT eating?',
+    'A parent does not show the trait. What is the chance of transmission?',
+    'Which option is incorrectly paired?',
+    'Which is not a feature of the group?',
+    'Which statement is FALSE?',
+    'Choose all of the following except:',
+    'Which group will have the greatest volume and which the least?',
+    'Indicate if the statement is TRUE or FALSE.',
+    'Which is present in plants but NOT in animals?',
+  ]
+  const questions = tasks.map((promptMarkdown, i) => ({ ...bank[i]!, promptMarkdown }))
+  questions[7]!.choices = questions[7]!.choices.slice(0, 2).map((c, i) => ({ ...c, text: i ? 'False' : 'True' }))
+  questions[3]!.originalCredit = 1
+  questions[4]!.newForClass = true
+  const answers = Object.fromEntries(questions.slice(0, 5).map(q => [q.id, ['a']]))
+  const plan = openReviewPlan('2025', questions, { ...blank, answers })
+  expect(plan.entries.map(item => item.instruction)).toEqual([
+    'TRUE', undefined, 'INCORRECTLY', 'NOT', 'FALSE', 'EXCEPT', 'Both extremes', 'True or false', 'Contrast',
+  ])
+  expect(plan.exceptions.map(item => item.question.number)).toEqual([3])
+})
