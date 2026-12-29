@@ -598,6 +598,21 @@ describe('SpringLight mock workspace', () => {
     expect(screen.queryByRole('radio', { name: /It doubles to 800/ })).toBeNull()
   })
 
+  it('shows the final saved follow-up choice from a legacy review without reopening it', async () => {
+    const id = 'legacy-review'
+    const paper = buildMockPlan(buildOpenMockPapers([])).find(p => p.id === 'original-a')!
+    const item = paper.previousQuestions![0]!
+    const [, options, correct] = item.lesson!.transfer
+    updateMockAttempt(id, paper.id, () => ({
+      startedAt: 1, submittedAt: 2, answers: {}, currentQuestionId: item.id, flagged: [],
+      review: { [item.id]: { transfer: [1 - correct, correct], retries: [] } },
+    }))
+    render(<StudentStudyWorkspace chapters={mockChapters} studentId={id}
+      initialStudyArea="mock" initialMockId={paper.id} />)
+    expect(await screen.findByText('Correct.')).toBeVisible()
+    expectPracticeLocked(options[correct], options[1 - correct]!)
+  })
+
   it('keeps the timed answer and solution visible after one practice choice and reload', async () => {
     const user = userEvent.setup()
     const saved = new Map<string, string>()

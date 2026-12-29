@@ -76,7 +76,7 @@ export function MockLessonReview({ question, attempt, onRecord }: {
 }) {
   const [prompt, options, correct, explanation] = question.lesson!.transfer
   const history = attempt.review?.[question.id]
-  const check = history?.transfer[0]
+  const check = history?.transfer.at(-1)
   const passed = check === correct
   return (
     <div className="originalLesson">
