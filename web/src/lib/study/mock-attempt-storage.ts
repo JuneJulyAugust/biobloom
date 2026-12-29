@@ -53,7 +53,7 @@ export function isMockAttempt(value: unknown): value is MockAttempt {
   if (!value || typeof value !== 'object') return false
   const attempt = value as Partial<MockAttempt>
   return typeof attempt.startedAt === 'number' &&
-    (attempt.edition === undefined || attempt.edition === 'class') &&
+    (attempt.edition === undefined || attempt.edition === 'class' || attempt.edition === 'original-2027') &&
     Number.isFinite(attempt.startedAt) && validRetestPauses(attempt as MockAttempt, Infinity) &&
     (attempt.submittedAt === undefined || Number.isFinite(attempt.submittedAt)) &&
     typeof attempt.currentQuestionId === 'string' &&

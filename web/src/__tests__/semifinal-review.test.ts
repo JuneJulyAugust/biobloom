@@ -105,16 +105,16 @@ it('keeps all practice-only answers out of the provisional 2025 denominator', ()
   )
 })
 
-it('keeps a partial retry pending and rejects malformed selections', () => {
+it('rejects every attempt to answer the same multi-select question again', () => {
   const question = semifinals['semi-2020'].questions[8]!
   const initial: MockAttempt = { startedAt: 1, submittedAt: 2, currentQuestionId: question.id, answers: {}, flagged: [] }
   const attempt = recordMockReview(initial, question, question.lesson!.transfer[2], 3)
   for (const invalid of ['', 'db', 'bb', 'bf', 'reviewed']) {
     expect(recordMockReview(attempt, question, invalid, 4)).toBe(attempt)
   }
-  const partial = recordMockReview(attempt, question, 'd', 4)
-  expect(needsReview(question, partial)).toBe(true)
-  expect(needsReview(question, recordMockReview(partial, question, 'bd', 5))).toBe(false)
+  expect(recordMockReview(attempt, question, 'd', 4)).toBe(attempt)
+  expect(recordMockReview(attempt, question, 'bd', 5)).toBe(attempt)
+  expect(needsReview(question, attempt)).toBe(true)
 })
 
 describe('semifinal practice', () => {
@@ -136,13 +136,11 @@ describe('semifinal practice', () => {
         expect(choices[correct].trim(), question.id).toBeTruthy()
         expect(explanation.trim().length, question.id).toBeGreaterThan(30)
         expect(recordMockReview(attempt, question, correct, deadline - 1)).toBe(attempt)
-        const retry = question.unscored ? 'reviewed' : question.format === 'single'
-          ? question.correctChoiceIds[0]! : question.correctChoiceIds.join('')
         attempt = recordMockReview(attempt, question, 1 - correct, deadline)
-        expect(recordMockReview(attempt, question, retry, deadline)).toBe(attempt)
-        attempt = recordMockReview(attempt, question, correct, deadline)
+        expect(recordMockReview(attempt, question, question.correctChoiceIds.join(''), deadline)).toBe(attempt)
+        expect(recordMockReview(attempt, question, correct, deadline)).toBe(attempt)
         expect(needsReview(question, attempt)).toBe(true)
-        attempt = recordMockReview(attempt, question, retry, deadline)
+        attempt = recordMockReview(attempt, question, question.unscored ? 'reviewed' : 'got-it', deadline)
         expect(needsReview(question, attempt), question.id).toBe(false)
       }
       const restored = parseMockAttempts(JSON.stringify({ [id]: attempt }))[id]!

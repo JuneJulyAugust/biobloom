@@ -326,7 +326,7 @@ button {
   align-items: start;
   display: grid;
   gap: 20px;
-  grid-template-columns: 168px minmax(0, 1fr);
+  grid-template-columns: 196px minmax(0, 1fr);
   margin-inline: auto;
   max-width: var(--student-layout-width);
   width: 100%;
@@ -2433,7 +2433,7 @@ button {
     border-width: 1px 0 0;
     bottom: 0;
     box-shadow: 0 -7px 26px rgb(37 39 31 / 8%);
-    grid-template-columns: repeat(3, minmax(0, 1fr));
+    grid-template-columns: repeat(4, minmax(0, 1fr));
     left: 0;
     padding: 5px max(12px, env(safe-area-inset-right)) max(5px, env(safe-area-inset-bottom)) max(12px, env(safe-area-inset-left));
     position: fixed;
@@ -2444,7 +2444,11 @@ button {
 
   .studyAreaNav button {
     flex-direction: column;
-    font-size: 12px;
+    min-width: 0;
+    padding: 4px 1px;
+    font-size: clamp(11px, 3.15vw, 12px);
+    line-height: 1.15;
+    text-wrap: balance;
     gap: 3px;
     justify-content: center;
     text-align: center;
@@ -3716,9 +3720,7 @@ kbd {
 /* Guided mock review */
 .originalShelf,
 .originalLesson,
-.originalTransfer,
-.originalSolution,
-.originalRetry {
+.originalTransfer {
   display: grid;
   gap: 12px;
   min-width: 0;
@@ -3785,10 +3787,6 @@ kbd {
   white-space: normal;
 }
 
-.originalRetry .prepChoices legend {
-  font-size: 14px;
-}
-
 .originalLesson [data-outcome] {
   border-radius: var(--radius);
   opacity: 1;
@@ -3803,10 +3801,4 @@ kbd {
 .originalLesson [data-outcome="wrong"] {
   background: var(--review-soft);
   color: var(--review-text);
-}
-
-.originalRetry,
-.originalSolution:not(:empty) {
-  border-top: 1px solid var(--border);
-  padding-top: 14px;
 }

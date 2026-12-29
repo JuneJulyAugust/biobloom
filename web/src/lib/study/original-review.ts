@@ -11,13 +11,14 @@ export function needsReview(question: MockQuestion, attempt: MockAttempt) {
   if (history?.reflection) return false
   if (!lesson) return !question.unscored && (question.newForClass || !fullCredit(question, attempt.answers[id]))
   if (question.unscored) return !history?.selfReviewed
+  // Preserve completion from earlier versions without accepting new retries.
   const retry = history?.retries.at(-1)
   if (retry !== undefined) return !fullCredit(question, [...retry])
   return attempt.flagged.includes(id) || !fullCredit(question, attempt.answers[id]) ||
     Boolean(history?.transfer.some(index => index !== lesson.transfer[2]))
 }
 
-// Rechecks have their own history. Even after a timeout the exam answers and submission date stay fixed.
+// Only reflection and a single optional follow-up can be recorded after the exam.
 export function recordMockReview(attempt: MockAttempt, question: MockQuestion, choice: string | number, now: number): MockAttempt {
   const { id } = question
   const lesson = question.lesson
@@ -28,21 +29,9 @@ export function recordMockReview(attempt: MockAttempt, question: MockQuestion, c
     return { ...attempt, review: { ...attempt.review, [id]: { ...previous, reflection: choice } } }
   }
   if (!lesson) return attempt
-  const passed = previous.transfer.at(-1) === lesson.transfer[2]
-  if (typeof choice === 'number') {
-    if (passed || (choice !== 0 && choice !== 1)) return attempt
-  } else {
-    if (!passed) return attempt
-    if (question.unscored) {
-      if (choice !== 'reviewed' || previous.selfReviewed) return attempt
-      return { ...attempt, review: { ...attempt.review, [id]: { ...previous, selfReviewed: true } } }
-    }
-    if (question.format === 'single' && choice.length !== 1) return attempt
-    if (!choice && question.format !== 'true-false') return attempt
-    if (choice !== question.choices.filter(option => choice.includes(option.id)).map(option => option.id).join('')) return attempt
+  if (choice === 'reviewed' && question.unscored && previous.transfer.length && !previous.selfReviewed) {
+    return { ...attempt, review: { ...attempt.review, [id]: { ...previous, selfReviewed: true } } }
   }
-  const next = typeof choice === 'number'
-    ? { ...previous, transfer: [...previous.transfer, choice] }
-    : { ...previous, retries: [...previous.retries, choice] }
-  return { ...attempt, review: { ...attempt.review, [id]: next } }
+  if (previous.transfer.length || (choice !== 0 && choice !== 1)) return attempt
+  return { ...attempt, review: { ...attempt.review, [id]: { ...previous, transfer: [choice] } } }
 }

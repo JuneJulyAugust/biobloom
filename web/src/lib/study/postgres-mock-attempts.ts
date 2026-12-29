@@ -37,7 +37,13 @@ function canSave(current: SavedMock, write: MockWrite) {
   }
   if (!previous) return next !== null
   if (!next) return canUndoMockStart(previous)
-  if (previous.startedAt !== next.startedAt) return false
+  if (previous.startedAt !== next.startedAt || previous.edition !== next.edition) return false
+  // Legacy imports can carry practice history. Once synced it is read-only.
+  for (const [id, record] of Object.entries(next.review ?? {})) {
+    const prior = previous.review?.[id]
+    if (!isDeepStrictEqual(record.retries, prior?.retries ?? [])) return false
+    if (prior?.transfer.length ? !isDeepStrictEqual(record.transfer, prior.transfer) : record.transfer.length > 1) return false
+  }
   const minutes = write.paperKey === 'dec-retest' ? decemberRetestMinutes
     : write.paperKey.startsWith('semi-') ? semifinalMinutes(Number(write.paperKey.slice(5))) : undefined
   // A single offline save can contain a whole break. Only append to the clock history.
@@ -49,9 +55,7 @@ function canSave(current: SavedMock, write: MockWrite) {
   return isDeepStrictEqual({ ...previous, review: next.review }, next) &&
     Object.entries(previous.review ?? {}).every(([id, record]) => {
       const updated = next.review?.[id]
-      return updated && (!record.selfReviewed || updated.selfReviewed) &&
-        record.retries.every((value, index) => updated.retries[index] === value) &&
-        record.transfer.every((value, index) => updated.transfer[index] === value)
+      return updated && (!record.selfReviewed || updated.selfReviewed)
     })
 }
 

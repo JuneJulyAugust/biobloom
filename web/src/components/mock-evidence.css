@@ -1,0 +1,79 @@
+.mockEvidence {
+  --first-series: #146863;
+  --second-series: #b25923;
+  margin: 14px 0;
+  padding: 14px 16px;
+  border: 1px solid #cedcd6;
+  border-radius: 10px;
+  background: #f7faf7;
+  color: #18332c;
+  font-size: 14px;
+  line-height: 1.35;
+  font-variant-numeric: tabular-nums;
+  max-width: 660px;
+}
+
+.mockEvidence figcaption {
+  font-size: 16px;
+  font-weight: 720;
+}
+
+.evidenceLegend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 16px;
+  font-size: 13px;
+  margin: 5px 0 10px;
+}
+
+.evidenceLegend span::before {
+  content: '';
+  display: inline-block;
+  height: 9px;
+  width: 14px;
+  margin-right: 5px;
+  background: var(--first-series);
+}
+
+.evidenceRow {
+  display: grid;
+  grid-template-columns: min(31%, 9em) 1fr;
+  align-items: center;
+  gap: 8px;
+  padding: 5px 0;
+  border-top: 1px solid #dce6df;
+  overflow-wrap: anywhere;
+}
+
+.evidenceMeasure {
+  display: grid;
+  grid-template-columns: 1fr 5ch;
+  gap: 8px;
+  text-align: right;
+  align-items: center;
+}
+
+.evidenceMeasure b span {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.evidenceMeasure > span {
+  background: #e6ede9;
+  border-left: 1px solid #7a9d90;
+}
+
+.evidenceMeasure i {
+  display: block;
+  height: 11px;
+  background: var(--first-series);
+}
+
+.evidenceLegend span:nth-child(2)::before,
+.evidenceMeasure:nth-child(2) i {
+  background: repeating-linear-gradient(120deg, var(--second-series) 0 5px, #d88349 5px 7px);
+}

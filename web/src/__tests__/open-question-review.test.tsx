@@ -106,7 +106,7 @@ describe('Open question review', () => {
     ])
 
     const { unmount } = render(<StudentStudyWorkspace chapters={data.chapters} studentId="student-demo" />)
-    await user.click(screen.getByRole('button', { name: 'Review' }))
+    await user.click(screen.getByRole('button', { name: 'December review' }))
     await user.click(screen.getByRole('button', { name: 'Question browser' }))
     expect(screen.getByRole('button', { name: /2024-Q03/ })).toHaveTextContent('Missed')
     expect(screen.getByRole('button', { name: /2020-Q01/ })).toHaveTextContent('Solved')
@@ -157,7 +157,7 @@ describe('Open question review', () => {
     unmount()
 
     render(<StudentStudyWorkspace chapters={data.chapters} studentId="student-demo" />)
-    await user.click(screen.getByRole('button', { name: 'Review' }))
+    await user.click(screen.getByRole('button', { name: 'December review' }))
     await user.click(screen.getByRole('button', { name: 'Question browser' }))
     await user.click(screen.getByRole('button', { name: 'Browse by topic' }))
     expect(screen.getByRole('status')).toHaveTextContent('4 to review · 1 reviewed')

@@ -5,7 +5,7 @@ export const formA: OriginalItem[] = [
   ['Cell biology',
     'A predicted protein structure places residues 38 and 92 opposite each other in a dry pocket. A lab measures the stability of four versions. Replacing Leu38 with Asp or Val92 with Lys destabilizes the fold. The double mutant is nearly as stable as the original. Which interaction best accounts for the rescue if both new side chains are ionized?',
     ['A disulfide bridge', 'An ionic attraction', 'A new peptide bond', 'Packing of two nonpolar side chains', 'Repulsion of like charges'], 'B',
-    'Leu and Val fit a dry core. Replacing just one leaves an ion without a partner. When both sites change, Asp⁻ and Lys⁺ face each other. An attractive salt bridge can offset part of the cost of burying two charges.',
+    'Leu and Val fit a dry core. Replacing just one leaves an ion without a partner. When both sites change, Asp⁻ and Lys⁺ face each other. An attractive salt bridge can offset part of the cost of burying two charges. The recovery in the double mutant supplies experimental support for the contact suggested by the model.',
     {
       concept: 'A buried charge loses favorable contact with water. Oppositely charged side chains can compensate by forming a salt bridge when they are close enough.',
       transfer: ['A buried Lys⁺ already faces Glu⁻. Which replacement at Glu is more likely to preserve that attraction?', ['Ionized Asp', 'Neutral Gln'], 0, 'Lysine is positive. Ionized aspartate, like glutamate, supplies a negative partner. Glutamine has a neutral side chain.'],
@@ -14,7 +14,7 @@ export const formA: OriginalItem[] = [
   ['Cell biology',
     'A mitochondrial suspension consumes oxygen at a steady rate with an excess of respiratory substrate. At time X, oxygen consumption slows sharply and the proton gradient grows. At Y, oxygen consumption rises again but ATP production stays low. Which pair of changes best fits X and Y, in that order?',
     ['Stop electron transfer, then add ADP', 'Increase proton leakage, then block ATP synthase', 'Remove oxygen, then add phosphate', 'Block ATP synthase, then increase proton leakage', 'Add ADP, then block the terminal oxidase'], 'D',
-    'Closing the return path through ATP synthase builds a gradient that opposes more proton pumping. A leak relieves that opposing force. Electrons flow again, but the returning protons bypass ATP synthase.',
+    'Closing the return path through ATP synthase builds a gradient that opposes more proton pumping. A leak relieves that opposing force. Electrons flow again, but the returning protons bypass ATP synthase. The combination at Y distinguishes leakage from simply reopening ATP synthase, which should restore ATP production too.',
     {
       concept: 'Proton pumps work against a gradient. ATP synthase and leaks both relieve the opposing force, but only the synthase couples return to ATP production.',
       transfer: ['Protons now cross through a leak. At the same oxygen use, what happens to ATP yield?', ['Lower yield', 'Higher yield'], 0, 'A leak lets some protons return without turning ATP synthase. Each oxygen consumed now supports less ATP production.'],
@@ -23,7 +23,7 @@ export const formA: OriginalItem[] = [
   ['Cell biology',
     'A peptide has the sequence Met–Leu–Ser–Trp. In the standard code the numbers of codons for these residues are 1, 6, 6 and 1. A short messenger RNA encodes only this peptide followed immediately by one of the three stop codons. How many different coding sequences, including the stop, meet these conditions?',
     ['108', '36', '15', '72', '216'], 'A',
-    'Start with one message per combination of sense codons. There are 1 × 6 × 6 × 1 = 36 ways to write the peptide. Each can end in UAA, UAG or UGA. Including that last choice gives 36 × 3 = 108 messages.',
+    'Start with one message per combination of sense codons. There are 1 × 6 × 6 × 1 = 36 ways to write the peptide. Each can end in UAA, UAG or UGA. Including that last choice gives 36 × 3 = 108 messages. The stop contributes a sequence choice even though it adds no amino acid to the chain.',
     {
       concept: 'Count full sequences by multiplying the number of independent choices at each position. Include every signal the question asks you to encode.',
       transfer: ['A fixed two-residue sequence has three possible codons at each position. With two allowed stop codons, how many coding sequences including a stop are possible?', ['8', '18'], 1, 'There are three choices at each residue and two choices for termination. Multiply 3 × 3 × 2 = 18.'],
@@ -32,7 +32,7 @@ export const formA: OriginalItem[] = [
   ['Cell biology',
     'The two curves show initial rates for the same amount of enzyme with and without compound X. Both level off at 80 units. What changes in the presence of X?\n\n![Without X the rate reaches 40 at 2 mM substrate. With X it reaches 40 at 6 mM. Both approach 80.](/mocks/kinetics.svg)',
     ['Maximum rate falls threefold', 'Apparent Michaelis constant falls threefold', 'Apparent Michaelis constant rises threefold', 'Maximum rate rises threefold', 'Both parameters remain constant'], 'C',
-    'Both rates approach 80. Locate 40 on the rate axis, draw across to each curve and then drop to the concentration axis. The readings move from 2 to 6 mM, so apparent Kₘ triples. A lower rate at one concentration alone cannot establish a lower maximum.',
+    'Both rates approach 80. Locate 40 on the rate axis, draw across to each curve and then drop to the concentration axis. The readings move from 2 to 6 mM, so apparent Kₘ triples. A lower rate at one concentration alone cannot establish a lower maximum. At a substrate concentration of 2 mM, only the untreated enzyme has reached its halfway rate.',
     {
       concept: 'A plateau estimates maximum rate. Read the substrate concentration at half that height to find the apparent Michaelis constant.',
       transfer: ['Two enzymes follow Michaelis–Menten kinetics and both reach half speed at 4 mM. One has double the plateau. Which parameter matches?', ['Michaelis constant', 'Maximum rate'], 0, 'For Michaelis–Menten kinetics, the substrate concentration at half of each enzyme’s own maximum is its Michaelis constant. Both are 4 mM.'],
@@ -41,7 +41,7 @@ export const formA: OriginalItem[] = [
   ['Cell biology',
     'A small, freely permeable solute reaches equal concentrations across a cell membrane within minutes. The cytosol contains 300 mOsm/L of trapped solute. Which large bath is initially isosmotic to the cell but will cause it to swell? The cell initially lacks the permeable solute. Water crosses freely and hydrostatic pressure is equal on both sides.',
     ['300 mOsm/L trapped solute alone', '400 mOsm/L trapped solute alone', '300 mOsm/L trapped plus 100 mOsm/L permeable solute', '200 mOsm/L trapped plus 100 mOsm/L permeable solute', '200 mOsm/L trapped solute alone'], 'D',
-    'The starting total must match 300 mOsm/L. Only 200 trapped plus 100 mobile also puts fewer trapped particles outside. The mobile solute can equilibrate across the membrane, leaving the trapped particles to determine the final volume. Water enters and dilutes the cell.',
+    'The starting total must match 300 mOsm/L. Only 200 trapped plus 100 mobile also puts fewer trapped particles outside. The mobile solute can equilibrate across the membrane, leaving the trapped particles to determine the final volume. Water enters and dilutes the cell. With equal hydrostatic pressures, dilution from 300 to 200 mOsm/L of trapped solute would require 1.5 times the starting volume.',
     {
       concept: 'Initial osmolarity counts every particle. Lasting tonicity depends on particles that cannot equilibrate across the membrane.',
       transfer: ['A cell and bath both have 250 mOsm/L of trapped solute. The bath also has permeable urea. After urea equilibrates, what happens to cell volume?', ['Stays smaller', 'Returns to its starting value'], 1, 'Urea may draw water out at first. Once urea equilibrates, equal concentrations of trapped particles at the starting volume balance the two sides.'],
@@ -50,7 +50,7 @@ export const formA: OriginalItem[] = [
   ['Cell biology',
     'An extracellular ligand binds its receptor and normally activates a G protein, which stimulates adenylyl cyclase. Cyclic AMP then activates a kinase. A mutant makes no cyclic AMP in response to ligand. Direct stimulation of cyclase restores both cyclic AMP and kinase activity. Which defect remains consistent with both results?',
     ['Loss of the kinase catalytic site', 'Loss of all cyclase catalytic activity', 'Loss of receptor–G protein coupling', 'Failure of cyclic AMP to bind the kinase', 'Complete absence of ATP'], 'C',
-    'Start with the intervention that worked. Directly activating cyclase bypassed the receptor and G protein and restored both readouts. A kinase defect could not explain the first missing signal or its own recovery.',
+    'Start with the intervention that worked. Directly activating cyclase bypassed the receptor and G protein and restored both readouts. A kinase defect could not explain the first missing signal or its own recovery. Loss of receptor coupling would block the normal signal while leaving cyclase available for direct stimulation.',
     {
       concept: 'A bypass is informative because everything downstream still has to function. Find the earliest step restored by the bypass.',
       transfer: ['Ligand binding raises cyclic AMP normally, but the target protein is never phosphorylated. Which site deserves a closer look?', ['Ligand binding', 'Downstream kinase'], 1, 'Normal cyclic AMP places the defect after receptor activation. A kinase normally transfers phosphate to the target.'],
@@ -59,7 +59,7 @@ export const formA: OriginalItem[] = [
   ['Cell biology',
     'A pulse labels proteins moving through the secretory pathway. Which protein domain will face extracellular fluid immediately after a secretory vesicle fuses with the plasma membrane?',
     ['A domain on the inner nuclear lamina', 'A domain bound to cytosolic coat proteins', 'A ribosome-binding domain on rough endoplasmic reticulum', 'A domain facing the cytosol throughout transport', 'A domain facing the vesicle lumen'], 'E',
-    'Membrane fusion preserves orientation. The lumen opens to extracellular fluid while the cytosolic face stays cytosolic. Follow the side of the membrane rather than the direction the vesicle moved.',
+    'Membrane fusion preserves orientation. The lumen opens to extracellular fluid while the cytosolic face stays cytosolic. Follow the side of the membrane rather than the direction the vesicle moved. For example, a sugar on the luminal domain will be exposed at the surface without having crossed the bilayer.',
     {
       concept: 'Fusion joins continuous membrane surfaces. A protein segment facing the lumen of a transport vesicle retains that orientation as the vesicle fuses.',
       transfer: ['A sugar chain is added inside the Golgi to a receptor bound for the cell surface. Where will it face?', ['The cytosol', 'Outside the cell'], 1, 'The Golgi lumen becomes continuous with the exterior upon vesicle fusion. The sugar remains on that side of the membrane.'],
@@ -68,7 +68,7 @@ export const formA: OriginalItem[] = [
   ['Cell biology',
     'A diploid cell in G1 contains 8 pg of nuclear DNA and 12 chromosomes. DNA replication finishes normally. At metaphase of mitosis, how many chromosomes and how much nuclear DNA does the cell contain, counting a joined sister pair as one chromosome?',
     ['6 and 8 pg', '12 and 8 pg', '24 and 8 pg', '24 and 16 pg', '12 and 16 pg'], 'E',
-    'Sketch a single chromosome as an X. There are still 12 joined units at metaphase, but each now contains two DNA molecules. DNA mass is 2 × 8 = 16 pg. A count of 24 chromosomes would require the sisters to have separated.',
+    'Sketch a single chromosome as an X. There are still 12 joined units at metaphase, but each now contains two DNA molecules. DNA mass is 2 × 8 = 16 pg. A count of 24 chromosomes would require the sisters to have separated. The 24 individual DNA molecules at metaphase are distributed among 12 pairs of sister chromatids.',
     {
       concept: 'Chromosome number tracks joined or separated centromeres. DNA amount tracks the number of double helices. Those counts change at different times.',
       transfer: ['A cell has 8 chromosomes at metaphase. How many are in the whole cell just after sisters separate?', ['8', '16'], 1, 'Each of eight replicated chromosomes separates into two independent chromosomes. The undivided cell briefly contains sixteen.'],
@@ -77,7 +77,7 @@ export const formA: OriginalItem[] = [
   ['Cell biology',
     'A transcription factor is proposed to increase protein P by increasing transcription of its gene. Which observation would most directly support the proposed step over a change in messenger RNA stability?',
     ['More P on a protein blot', 'More newly synthesized RNA from the gene per minute', 'A greater steady-state abundance of mature messenger RNA', 'Slower disappearance of P after translation stops', 'More ribosomes per transcript'], 'B',
-    'A production rate measures the proposed process. The amount of mature RNA can rise through faster synthesis or slower loss. Ribosome occupancy and protein turnover address later steps.',
+    'A production rate measures the proposed process. The amount of mature RNA can rise through faster synthesis or slower loss. Ribosome occupancy and protein turnover address later steps. Measuring newly made transcripts during a brief interval tests whether the gene produces more RNA before differences in decay can dominate the count.',
     {
       concept: 'A pool can grow through increased entry or slower exit. Measure one of these rates directly to distinguish the mechanisms.',
       transfer: ['RNA production stays constant, but half-life doubles under first-order decay. What happens to steady-state abundance?', ['It doubles', 'It halves'], 0, 'Doubling half-life halves the first-order decay constant. Twice as much RNA must accumulate for loss to balance the same production rate.'],
@@ -86,7 +86,7 @@ export const formA: OriginalItem[] = [
   ['Cell biology',
     'A linear double-stranded DNA molecule is 3,400 nm long. Adjacent base pairs are 0.34 nm apart. If adenine makes up 30% of all nucleotides, approximately how many guanine nucleotides are present in the entire molecule?',
     ['1,000', '4,000', '3,000', '2,000', '6,000'], 'B',
-    'The length gives 3,400 ÷ 0.34 = 10,000 paired positions. Two strands mean 20,000 nucleotides. A and T account for 60%, leaving 40% for G and C. Only half of that is G, so count 0.20 × 20,000 = 4,000 G residues.',
+    'The length gives 3,400 ÷ 0.34 = 10,000 paired positions. Two strands mean 20,000 nucleotides. A and T account for 60%, leaving 40% for G and C. Only half of that is G, so count 0.20 × 20,000 = 4,000 G residues. Pairing requires one C for every G, so the remaining 40% divides equally between them.',
     {
       concept: 'Each DNA base pair contains two nucleotides. In double-stranded DNA, complementary bases occur in equal numbers across the molecule.',
       transfer: ['A 500-base-pair duplex is 40% GC. How many cytosines does it contain?', ['400', '200'], 1, 'Of 500 pairs, 0.40 × 500 = 200 are GC pairs. Each pair contains exactly one cytosine.'],
@@ -95,7 +95,7 @@ export const formA: OriginalItem[] = [
   ['Plant physiology',
     'In a flower, A activity alone specifies sepals, A with B specifies petals, B with C specifies stamens and C alone specifies carpels. The normal whorls are arranged in that order from outside inward. What develops after complete loss of B activity if A and C retain their normal domains?',
     ['Sepal, petal, petal, sepal', 'Carpel, stamen, stamen, carpel', 'Sepal, sepal, carpel, carpel', 'Sepal, carpel, sepal, carpel', 'Sepal, petal, carpel, carpel'], 'C',
-    'Remove B from each whorl separately. Whorl 2 keeps A and becomes a sepal. Whorl 3 keeps C and becomes a carpel. The first and fourth whorls never required B.',
+    'Remove B from each whorl separately. Whorl 2 keeps A and becomes a sepal. Whorl 3 keeps C and becomes a carpel. The first and fourth whorls never required B. Reading from the outside inward now gives two sepal whorls followed by two carpel whorls.',
     {
       concept: 'Write each whorl’s active factors as a set. Remove only the lost activity, then translate the remaining set into organ identity.',
       transfer: ['B activity is lost only in whorl 3, with no change elsewhere. Which organ now forms in two adjacent whorls?', ['Stamen', 'Carpel'], 1, 'Loss of B leaves C activity alone in that whorl. The remaining specification is carpel identity.'],
@@ -104,7 +104,7 @@ export const formA: OriginalItem[] = [
   ['Plant physiology',
     'A water-filled plant cell has solute potential −0.85 MPa and pressure potential +0.35 MPa. It is moved into a large open bath with solute potential −0.65 MPa. The solute cannot cross. What happens initially?',
     ['Water enters because intracellular solute concentration is higher', 'Water enters and pressure potential falls', 'No movement because the wall prevents volume change', 'Water leaves and pressure potential rises', 'Water leaves and pressure potential falls'], 'E',
-    'Inside, −0.85 + 0.35 = −0.50 MPa. The open bath has zero pressure potential, giving −0.65 MPa. On a number line −0.65 is lower. Water therefore moves out, reducing the pressure against the cell wall.',
+    'Inside, −0.85 + 0.35 = −0.50 MPa. The open bath has zero pressure potential, giving −0.65 MPa. On a number line −0.65 is lower. Water therefore moves out, reducing the pressure against the cell wall. Comparing the solutes alone would predict the opposite direction because it would omit the pressure already inside the cell.',
     {
       concept: 'Add solute and pressure potentials before comparing water potential. Water moves toward the more negative total, and water entry tends to increase turgor.',
       transfer: ['A cell at −0.8 MPa is placed in a bath at −0.2 MPa. Which way does water move initially?', ['Out of the cell', 'Into the cell'], 1, 'Water moves toward lower water potential. The cell at −0.8 MPa is lower than the bath at −0.2 MPa.'],
@@ -113,7 +113,7 @@ export const formA: OriginalItem[] = [
   ['Plant physiology',
     'A seedling growing in darkness converts stored fatty acids to sucrose. Which pair of enzymes allows the seedling to conserve carbon by bypassing the two decarboxylations of the usual citric acid cycle?',
     ['Citrate synthase and aconitase', 'Isocitrate lyase and malate synthase', 'Malate dehydrogenase and fumarase', 'Pyruvate kinase and hexokinase', 'Rubisco and phosphoribulokinase'], 'B',
-    'Isocitrate lyase yields succinate and glyoxylate. Malate synthase combines glyoxylate with a second acetyl group. This glyoxylate-cycle bypass permits net production of four-carbon precursors for sugars.',
+    'Isocitrate lyase yields succinate and glyoxylate. Malate synthase combines glyoxylate with a second acetyl group. This glyoxylate-cycle bypass permits net production of four-carbon precursors for sugars. An ordinary turn of the citric acid cycle loses two carbons as carbon dioxide, offsetting the two supplied by an acetyl group.',
     {
       concept: 'A seedling needs carbon skeletons before its leaves can make sugar. The ordinary citric acid cycle releases two carbons as CO₂ per turn, so acetyl groups alone cannot build up a net supply of four-carbon intermediates.',
       transfer: ['A germinating seed relies on fat reserves. If it loses the glyoxylate bypass, which product is harder to make from acetyl groups?', ['Net carbohydrate', 'Carbon dioxide'], 0, 'Without the glyoxylate bypass, the ordinary cycle releases two carbons as CO₂ for each two-carbon input. This prevents a net supply of sugar precursors.'],
@@ -122,7 +122,7 @@ export const formA: OriginalItem[] = [
   ['Plant physiology',
     'Three leaves take up carbon dioxide as shown. The values are net uptake per hour in the same units. Which leaf most strongly suggests crassulacean acid metabolism (CAM), and when should its stored acid be greatest?\n\n| Leaf | Light | Dark |\n|---|---:|---:|\n| P | 12 | −1 |\n| Q | 1 | 8 |\n| R | 7 | −2 |',
     ['P at dusk', 'Q at dusk', 'R at dawn', 'Q at dawn', 'P at dawn'], 'D',
-    'Q takes up 8 units in darkness and only 1 in light. The other leaves lose carbon in darkness. A CAM leaf stores the carbon in organic acids overnight. By dawn the store is fullest, ready to supply CO₂ to Rubisco during the day.',
+    'Q takes up 8 units in darkness and only 1 in light. The other leaves lose carbon in darkness. A CAM leaf stores the carbon in organic acids overnight. By dawn the store is fullest, ready to supply CO₂ to Rubisco during the day. The negative dark values for P and R indicate net carbon dioxide release during those hours.',
     {
       concept: 'CAM plants use time to separate initial carbon uptake from Calvin cycle activity. Overnight carbon is stored in organic acids and released as CO₂ in daylight.',
       transfer: ['In an ordinary CAM cycle, when would leaf sap generally have the lower pH?', ['Just before sunrise', 'Just before sunset'], 0, 'Overnight carbon fixation stores malic acid. Acidity rises through the night and pH falls, reaching a low near dawn.'],
@@ -131,7 +131,7 @@ export const formA: OriginalItem[] = [
   ['Plant physiology',
     'A narrow ring of bark containing all the phloem is removed around a tree trunk. The xylem remains intact. The leaves above are net exporters, and the roots below depend on their sugars. Which change should occur first?',
     ['Sugar accumulates above the cut while water can still ascend', 'Sugar accumulates below the cut as water ascent stops', 'Water accumulates above the cut because xylem is severed', 'Root sugar supply increases because the source is isolated', 'Mineral delivery stops immediately because minerals travel only in phloem'], 'A',
-    'Trace the two streams separately. The cut interrupts sucrose transport toward the roots, allowing sugar to accumulate on the source side. Intact xylem still conducts water in the short term.',
+    'Trace the two streams separately. The cut interrupts sucrose transport toward the roots, allowing sugar to accumulate on the source side. Intact xylem still conducts water in the short term. The first excess should appear just above the missing ring, where downward transport from the leaves stops.',
     {
       concept: 'Mature leaves export sugars through phloem. Xylem carries the transpiration stream independently, so a selective interruption can separate the two effects.',
       transfer: ['A developing fruit above a phloem cut receives all its sugar from lower leaves. What suffers first?', ['Water movement in intact xylem', 'Sugar delivery to the fruit'], 1, 'The phloem cut separates this fruit from its sugar sources. Water can still rise through the intact xylem.'],
@@ -140,7 +140,7 @@ export const formA: OriginalItem[] = [
   ['Plant physiology',
     'A diploid flowering plant has 2n = 18. In the usual embryo sac, two polar nuclei fuse with one sperm during double fertilization. What chromosome counts are expected in a pollen grain’s vegetative nucleus, the embryo and the primary endosperm nucleus, respectively?',
     ['9, 18, 27', '18, 18, 27', '9, 9, 27', '9, 18, 18', '18, 27, 36'], 'A',
-    'The vegetative nucleus is haploid. Egg plus sperm yields two sets in the embryo. Two maternal polar nuclei plus one sperm give three sets in the endosperm. Each set has nine chromosomes.',
+    'The vegetative nucleus is haploid. Egg plus sperm yields two sets in the embryo. Two maternal polar nuclei plus one sperm give three sets in the endosperm. Each set has nine chromosomes. Multiplying by the respective numbers of sets gives 9 in pollen, 18 in the embryo and 27 in the endosperm.',
     {
       concept: 'Meiosis produces haploid spores. In a typical flowering plant, one sperm joins the egg while another joins two polar nuclei. Count the sets separately.',
       transfer: ['A flowering plant has a haploid number of 7. How many chromosomes enter its usual primary endosperm nucleus?', ['14', '21'], 1, 'The two polar nuclei and one sperm each contribute seven chromosomes, giving 7 + 7 + 7 = 21.'],
@@ -149,7 +149,7 @@ export const formA: OriginalItem[] = [
   ['Plant physiology',
     'An obligate short-day plant flowers only after at least 11 continuous hours of darkness per cycle. A brief red flash resets its night measurement. Which 24-hour schedule induces flowering?',
     ['14 hours light, 10 dark', '12 hours light, 12 uninterrupted dark', '10 hours light, 14 dark with red at hour 7 of darkness', '12 hours light, 12 dark with red at hour 6 of darkness', '16 hours light, 8 dark'], 'B',
-    'Measure the longest continuous dark interval. The 14-hour night looks promising until the red pulse divides it into two 7-hour intervals. Only the unbroken 12-hour night clears the threshold.',
+    'Measure the longest continuous dark interval. The 14-hour night looks promising until the red pulse divides it into two 7-hour intervals. Only the unbroken 12-hour night clears the threshold. Adding the two shorter intervals would count darkness before the reset toward a requirement that starts over after the flash.',
     {
       concept: 'A light pulse can restart the darkness measurement. Compare the longest uninterrupted dark segment with the threshold.',
       transfer: ['A plant needs 10 continuous dark hours. A reset at hour 3 of a 14-hour night leaves how much effective darkness afterward?', ['11 hours, enough', '3 hours, too little'], 0, 'Start counting again at the flash. The remaining 14 − 3 = 11 continuous hours exceed the ten-hour requirement.'],
@@ -158,7 +158,7 @@ export const formA: OriginalItem[] = [
   ['Plant physiology',
     'Chloroplasts already have enough NADPH, but their ATP supply is low. Which change in electron flow could increase ATP formation without net production of either oxygen or NADPH in that route?',
     ['Transfer more electrons from water to NADP⁺', 'Block movement of protons through ATP synthase', 'Increase oxidation of water at photosystem II alone', 'Dissipate the thylakoid proton gradient', 'Return electrons to plastoquinone via ferredoxin'], 'E',
-    'Cyclic flow returns electrons to photosystem I through a route that promotes proton movement into the lumen. The gradient powers ATP synthesis. There is no net removal of electrons from water or transfer to NADP⁺ in the cycle.',
+    'Cyclic flow returns electrons to photosystem I through a route that promotes proton movement into the lumen. The gradient powers ATP synthesis. There is no net removal of electrons from water or transfer to NADP⁺ in the cycle. The same electrons can therefore help supply additional ATP without adding to the existing NADPH pool.',
     {
       concept: 'In cyclic electron flow, electrons return to the photosystem I pathway. Their passage through the transport chain contributes to proton separation without net reduction of NADP⁺.',
       transfer: ['If a chloroplast increases cyclic flow while linear flow holds steady, what happens to the ATP to NADPH output ratio?', ['It falls', 'It rises'], 1, 'Cyclic flow adds to the proton gradient and ATP supply. With linear flow unchanged, NADPH production stays fixed.'],
@@ -167,7 +167,7 @@ export const formA: OriginalItem[] = [
   ['Animal physiology',
     'A blood cell has a multilobed nucleus, abundant fine granules and the ability to engulf particles. Which classification includes this cell and also includes a natural killer cell?',
     ['Leukocytes', 'Granulocytes', 'Lymphocytes', 'Monocytes', 'Adaptive effector cells'], 'A',
-    'The first cell is a neutrophil, a granulocyte. A natural killer cell is a lymphocyte that acts in innate defense. Their common parent category is white blood cells, or leukocytes.',
+    'The first cell is a neutrophil, a granulocyte. A natural killer cell is a lymphocyte that acts in innate defense. Their common parent category is white blood cells, or leukocytes. Granulocyte excludes the natural killer cell, while lymphocyte excludes the neutrophil. The shared classification must include both branches.',
     {
       concept: 'Leukocyte is the broad category for white blood cells. Granulocytes, monocytes and lymphocytes are different groups within it. Cell family and immune response are separate classifications.',
       transfer: ['A natural killer cell responds rapidly without a rearranged antigen receptor. Can it still be a lymphocyte?', ['No, all lymphocytes are adaptive', 'Yes, lineage and response differ'], 1, 'Natural killer cells belong to the lymphocyte family. Their rapid response uses innate recognition, so the lineage alone cannot identify the type of defense.'],
@@ -176,7 +176,7 @@ export const formA: OriginalItem[] = [
   ['Animal physiology',
     'A blood sample still deposits C3b on target surfaces and releases C5a, but lacks functional C8. Which event is most directly impaired?',
     ['Formation of a complement pore', 'Recognition of C3b by phagocytes', 'Attraction of cells toward C5a', 'Binding of antibody to antigen', 'Release of soluble C3a during C3 cleavage'], 'A',
-    'C3b on the surface shows that tagging works. C5a in solution shows that C5 has been cleaved. Follow the other fragment, C5b. It assembles with C6 and C7 on the target. Without C8, the complex cannot form the usual membrane attack pore with C9.',
+    'C3b on the surface shows that tagging works. C5a in solution shows that C5 has been cleaved. Follow the other fragment, C5b. It assembles with C6 and C7 on the target. Without C8, the complex cannot form the usual membrane attack pore with C9. The defect therefore separates terminal membrane damage from earlier tagging and recruitment signals.',
     {
       concept: 'Separate three complement tasks. Surface C3b tags a target, soluble C5a recruits immune cells, and terminal components assemble a pore in susceptible membranes.',
       transfer: ['A target is coated with C3b and pores are intact, but cells fail to follow a C5a gradient. Which task is impaired?', ['Membrane perforation', 'Recruitment'], 1, 'C5a guides cell movement. C3b tags surfaces and the membrane attack complex forms pores, both of which still work here.'],
@@ -185,7 +185,7 @@ export const formA: OriginalItem[] = [
   ['Animal physiology',
     'During sustained external delivery of a hormone that activates glucocorticoid receptors, a healthy pituitary and hypothalamus continue to respond to negative feedback. Which combination is expected relative to baseline?',
     ['High ACTH and high adrenal cortisol output', 'High ACTH and low adrenal cortisol output', 'Low ACTH and high adrenal cortisol output', 'Low ACTH and low adrenal cortisol output', 'Unchanged ACTH and unchanged adrenal cortisol output'], 'D',
-    'The external signal suppresses hypothalamic and pituitary drive. Less adrenocorticotropic hormone (ACTH) reaches the adrenal cortex, so its own cortisol production falls even while receptor stimulation stays high.',
+    'The external signal suppresses hypothalamic and pituitary drive. Less adrenocorticotropic hormone (ACTH) reaches the adrenal cortex, so its own cortisol production falls even while receptor stimulation stays high. The feedback sensors detect receptor activation from both sources. The question asks specifically about the hormone produced by the adrenal gland.',
     {
       concept: 'A hormone-like input can activate feedback sensors even when the gland itself produces little hormone. Trace pituitary drive separately from total receptor activation.',
       transfer: ['A thyroid hormone substitute increases feedback at the pituitary. Which direction should thyroid-stimulating hormone move?', ['Down', 'Up'], 0, 'The pituitary senses a stronger thyroid hormone signal. Negative feedback reduces the stimulus it sends to the thyroid.'],
@@ -194,7 +194,7 @@ export const formA: OriginalItem[] = [
   ['Animal physiology',
     'A person has high circulating aldosterone, low renin activity, a high arterial pressure and increased urinary potassium loss. Which hypothetical primary change accounts for all four observations?',
     ['Reduced salt recovery in the thick ascending limb', 'A loss of aldosterone receptors in the collecting duct', 'A sustained reduction in renal arterial perfusion', 'An isolated increase in water permeability under antidiuretic hormone', 'Aldosterone secretion independent of angiotensin II'], 'E',
-    'Start with the high pressure and low renin. Those fit sodium retention and volume expansion. If aldosterone secretion continues independently of renin and angiotensin II, it can keep promoting sodium uptake and potassium loss. A salt leak would tend to raise renin.',
+    'Start with the high pressure and low renin. Those fit sodium retention and volume expansion. If aldosterone secretion continues independently of renin and angiotensin II, it can keep promoting sodium uptake and potassium loss. A salt leak would tend to raise renin. The low renin is then the expected response to expanded volume, even though aldosterone remains high.',
     {
       concept: 'Aldosterone promotes sodium retention and potassium secretion. Greater volume tends to suppress renin, so compare the upstream signal with the downstream response.',
       transfer: ['An isolated loss of renal salt recovery lowers effective circulating volume. What happens to renin if feedback is intact?', ['It rises', 'It falls'], 0, 'Losing salt lowers effective circulating volume. Renin release increases as the kidney responds to reduced perfusion.'],
@@ -203,7 +203,7 @@ export const formA: OriginalItem[] = [
   ['Animal physiology',
     'Two capillary beds connect the same arterial and venous reservoirs. Bed X has resistance 3 and bed Y has resistance 6, in the same units. Resistance in bed X doubles while both reservoir pressures stay fixed. What happens to flow through bed Y and to total flow?\n\n![X of resistance 3 and Y of resistance 6 are parallel paths between the same two pressure reservoirs.](/mocks/parallel.svg)',
     ['Y doubles, total is unchanged', 'Y is unchanged, total falls by one third', 'Y halves, total halves', 'Y is unchanged, total falls by one half', 'Y rises by one third, total falls by one third'], 'B',
-    'Choose 6 pressure units across both paths. Initially X carries 6/3 = 2 and Y carries 6/6 = 1. Doubling the resistance of X halves its flow while Y still carries 1. The total drops from 3 to 2, a loss of one third of the original 3.',
+    'Choose 6 pressure units across both paths. Initially X carries 6/3 = 2 and Y carries 6/6 = 1. Doubling the resistance of X halves its flow while Y still carries 1. The total drops from 3 to 2, a loss of one third of the original 3. The unchanged second path keeps total flow from falling by half.',
     {
       concept: 'Parallel branches share a pressure drop. Divide that pressure drop by each resistance, then sum flows. A fixed total flow would be a different constraint.',
       transfer: ['Two equal parallel beds share fixed pressures. One closes completely. How much total flow remains?', ['All', 'Half'], 1, 'Each bed had the same pressure drop and carried half the total flow. The open bed retains its original flow.'],
@@ -212,7 +212,7 @@ export const formA: OriginalItem[] = [
   ['Animal physiology',
     'At one instant the left atrial, left ventricular and aortic pressures are 9, 52 and 82 mmHg, respectively. Ventricular pressure is rising rapidly. Which event is occurring?',
     ['Rapid ventricular filling', 'Ventricular ejection', 'Isovolumetric contraction', 'Isovolumetric relaxation', 'Passive backflow into the atrium'], 'C',
-    'Read 9 < 52 < 82 mmHg from atrium to ventricle to aorta. Blood cannot flow forward through either valve. With both closed, ventricular volume is fixed. Pressure is rising, which distinguishes contraction from relaxation.',
+    'Read 9 < 52 < 82 mmHg from atrium to ventricle to aorta. Blood cannot flow forward through either valve. With both closed, ventricular volume is fixed. Pressure is rising, which distinguishes contraction from relaxation. The ventricle has closed the mitral valve but has yet to reach the pressure needed to open the aortic valve.',
     {
       concept: 'A pressure difference opens each valve in the forward direction. When both are closed, the direction of the pressure change distinguishes contraction from relaxation.',
       transfer: ['Left ventricular pressure is falling, but it still exceeds atrial pressure and has just dropped below aortic pressure. Which valve state follows?', ['Both left valves closed', 'Mitral open, aortic closed'], 0, 'The pressure reversal closes the aortic valve. The mitral valve must wait until ventricular pressure falls below atrial pressure.'],
@@ -221,7 +221,7 @@ export const formA: OriginalItem[] = [
   ['Animal physiology',
     'A sarcomere in a skeletal muscle shortens while its H zone remains visible. Assume the sliding filament model. Which distance stays constant while the two Z discs approach each other?',
     ['Width of the H zone', 'Width of the I band', 'Length of the sarcomere', 'Length of a thick filament', 'Distance from a Z disc to the M line'], 'D',
-    'The A band spans a thick filament and remains constant. Sliding increases overlap, reducing the thin-only I band and the thick-only H zone. Shortening of the whole sarcomere does not require shortening either filament.',
+    'The A band spans a thick filament and remains constant. Sliding increases overlap, reducing the thin-only I band and the thick-only H zone. Shortening of the whole sarcomere does not require shortening either filament. The visible H zone means there is still a central region that thin filaments have yet to reach.',
     {
       concept: 'Sliding changes the overlap of thin and thick filaments. Each band is defined by which filaments occupy it, so identify its boundaries before predicting its width.',
       transfer: ['If overlap decreases as a relaxed sarcomere stretches, what happens to the thick-only H zone?', ['It widens', 'It narrows'], 0, 'The H zone contains thick filament without thin filament overlap. Pulling the thin filaments farther apart exposes more of that region.'],
@@ -230,7 +230,7 @@ export const formA: OriginalItem[] = [
   ['Animal physiology',
     'Hemoglobin starts fully saturated. Keep oxygen capacity and tissue oxygen pressure fixed. Each change would promote oxygen unloading **EXCEPT** one. Which would reduce unloading instead?',
     ['A decrease in local pH', 'An increase in local carbon dioxide', 'An increase in tissue temperature', 'An increase in red-cell 2,3-BPG', 'Fetal in place of adult hemoglobin'], 'E',
-    'Hold tissue oxygen pressure fixed. Fetal hemoglobin binds 2,3-BPG less strongly than adult hemoglobin. Its higher oxygen affinity leaves more oxygen bound at that pressure. If both samples start equally loaded, the one retaining more has delivered less. Heat, lower pH, more CO₂ and more 2,3-BPG generally favor unloading.',
+    'Hold tissue oxygen pressure fixed. Fetal hemoglobin binds 2,3-BPG less strongly than adult hemoglobin. Its higher oxygen affinity leaves more oxygen bound at that pressure. If both samples start equally loaded, the one retaining more has delivered less. Heat, lower pH, more CO₂ and more 2,3-BPG generally favor unloading. The amount delivered equals the full starting load minus the amount retained.',
     {
       concept: 'Oxygen delivery depends on the decline in bound oxygen from loading to unloading. Higher tissue saturation can mean less oxygen delivered.',
       transfer: ['Two oxygen-binding pigments start 98% saturated. One ends at 70% and the other at 40%. With equal capacities, which delivers more oxygen?', ['The one ending at 70%', 'The one ending at 40%'], 1, 'The two decreases are 58 and 28 percentage points. At equal capacity, the larger fall releases more oxygen.'],
@@ -239,7 +239,7 @@ export const formA: OriginalItem[] = [
   ['Animal physiology',
     'An axon is initially much more permeable to potassium than to sodium. Extracellular potassium increases while intracellular concentrations initially stay fixed. What is the immediate shift in the potassium equilibrium potential and resting voltage?',
     ['Both become less negative', 'Both become more negative', 'The equilibrium potential rises but resting voltage falls', 'The equilibrium potential falls but resting voltage rises', 'Neither changes until the sodium–potassium pump stops'], 'A',
-    'Raising external potassium narrows its concentration difference across the membrane. Less inward electrical pull is now needed to balance outward diffusion. The potassium equilibrium potential becomes less negative, and the resting voltage follows it when potassium conductance dominates.',
+    'Raising external potassium narrows its concentration difference across the membrane. Less inward electrical pull is now needed to balance outward diffusion. The potassium equilibrium potential becomes less negative, and the resting voltage follows it when potassium conductance dominates. If the outside concentration approached the inside value, the potassium concentration difference would approach zero.',
     {
       concept: 'A positive ion tends to diffuse down its concentration gradient. The equilibrium voltage is the electrical force needed to balance that tendency.',
       transfer: ['With the inside fixed, extracellular potassium falls. How does the voltage needed to retain potassium change?', ['Less negative', 'More negative'], 1, 'Lower outside potassium increases the outward chemical tendency. A more negative interior provides a stronger inward electrical pull.'],
@@ -248,7 +248,7 @@ export const formA: OriginalItem[] = [
   ['Animal physiology',
     'A mammal loses the ability to insert aquaporin-2 into the apical membrane of collecting duct cells. The medullary osmotic gradient is intact. Which response to dehydration is most likely?',
     ['Low antidiuretic hormone and a small volume of concentrated urine', 'High antidiuretic hormone and unusually dilute urine', 'Low antidiuretic hormone and no glomerular filtration', 'High antidiuretic hormone and more concentrated urine than normal', 'Normal concentration because the medullary gradient alone is sufficient'], 'B',
-    'Rising plasma osmolality still stimulates hormone release. The collecting duct lacks the water permeability needed to use the medullary gradient. An osmotic driving force requires a path for water to move.',
+    'Rising plasma osmolality still stimulates hormone release. The collecting duct lacks the water permeability needed to use the medullary gradient. An osmotic driving force requires a path for water to move. Water stays in the tubular fluid, so urine remains relatively dilute despite a strong antidiuretic signal.',
     {
       concept: 'A water potential difference provides the driving force for water recovery. Aquaporins provide a path. Concentration requires both.',
       transfer: ['Aquaporins are inserted normally in the apical membrane of collecting duct cells, but the medullary gradient disappears. Can the duct still concentrate the fluid strongly?', ['No, the driving force is missing', 'Yes, the channels create the gradient'], 0, 'Aquaporins provide a route for water. Without a concentrated medulla there is little osmotic force to draw water out.'],
@@ -257,7 +257,7 @@ export const formA: OriginalItem[] = [
   ['Animal physiology',
     'Iodine supply limits thyroid hormone production for several months. Assume normal feedback control. How can an enlarged thyroid coexist with low thyroid hormone concentrations?',
     ['High thyroxine stimulates growth of thyroid follicles', 'Iodine stores inhibit secretion of pituitary thyrotropin', 'Low thyroid hormone suppresses release of thyrotropin', 'Weaker feedback raises thyrotropin and promotes growth', 'Excess iodine draws water into the thyroid follicles'], 'D',
-    'Insufficient iodine limits hormone synthesis. Less negative feedback allows thyroid-stimulating hormone to rise and stimulate follicular growth. More tissue cannot fully replace the missing substrate.',
+    'Insufficient iodine limits hormone synthesis. Less negative feedback allows thyroid-stimulating hormone to rise and stimulate follicular growth. More tissue cannot fully replace the missing substrate. The same signal has two effects. It drives the gland to work harder and promotes enlargement, even when the supply of iodine limits hormone output.',
     {
       concept: 'A trophic signal promotes both secretion and growth of its target gland. If a raw material is scarce, growth can continue while hormone production remains low.',
       transfer: ['A gland cannot convert its abundant precursor into the final hormone. With intact negative feedback, what happens to the pituitary signal driving the gland?', ['It falls', 'It rises'], 1, 'The final hormone supplies the inhibitory signal. A shortage reduces that inhibition even when precursor is plentiful.'],
@@ -266,7 +266,7 @@ export const formA: OriginalItem[] = [
   ['Animal physiology',
     'A digestive enzyme is secreted as an inactive precursor by the pancreas. Its activation in the small intestine depends directly on enteropeptidase at the intestinal surface. Which precursor fits both clues?',
     ['Pepsinogen', 'Chymotrypsinogen', 'Procarboxypeptidase', 'Trypsinogen', 'Pancreatic amylase'], 'D',
-    'Enteropeptidase cleaves trypsinogen to yield trypsin. Trypsin then activates several other pancreatic precursors. Those downstream zymogens share the location but differ in the enzyme that first acts on them.',
+    'Enteropeptidase cleaves trypsinogen to yield trypsin. Trypsin then activates several other pancreatic precursors. Those downstream zymogens share the location but differ in the enzyme that first acts on them. A failure of the first cleavage could therefore impair digestion by several enzymes even if the pancreas secreted all their precursors.',
     {
       concept: 'Digestive proteases travel as inactive zymogens. A brush-border enzyme starts an activation cascade, then the first active pancreatic protease activates other precursors.',
       transfer: ['Enteropeptidase works, but active trypsin cannot cleave other precursors. What happens to active chymotrypsin?', ['It stays normal', 'It declines'], 1, 'Trypsin normally activates chymotrypsinogen. If this cleavage fails, the precursor accumulates instead of supplying active enzyme.'],
@@ -275,7 +275,7 @@ export const formA: OriginalItem[] = [
   ['Genetics & evolution',
     'A heterozygous plant with alleles in the arrangement AB/ab is crossed to ab/ab. The recombination fraction between the loci is 16%. Assume equal frequencies within each reciprocal pair and equal offspring survival. Among 500 offspring, how many are expected to be Aabb?',
     ['20', '40', '80', '210', '420'], 'B',
-    'The tester always supplies ab. To make Aabb the other parent must supply Ab. Ab and aB share the 16% recombinant fraction equally. Only 8% fit, so expect 500 × 0.08 = 40 offspring.',
+    'The tester always supplies ab. To make Aabb the other parent must supply Ab. Ab and aB share the 16% recombinant fraction equally. Only 8% fit, so expect 500 × 0.08 = 40 offspring. Counting all recombinant offspring would also include the reciprocal genotype produced by the aB gamete.',
     {
       concept: 'In a testcross, a recessive tester exposes the other parent’s gamete. The recombination fraction combines both reciprocal recombinant classes.',
       transfer: ['An Ab/aB parent gives 10% recombinants in a testcross. With equal recovery of reciprocal classes, what fraction of offspring receive AB?', ['45%', '5%'], 1, 'AB and ab are reciprocal recombinant classes. Together they account for 10%, so each contributes 5% under equal recovery.'],
@@ -284,7 +284,7 @@ export const formA: OriginalItem[] = [
   ['Genetics & evolution',
     'An Aa × Aa cross produces embryos in Mendelian proportions. Every aa embryo dies before germination and all others germinate. A dominant leaf marker is present in AA and Aa. Two germinated seedlings are sampled independently from a very large family. What is the probability that both are heterozygous?',
     ['1/4', '4/9', '1/2', '1/3', '2/3'], 'B',
-    'Write the four equally likely outcomes as AA, Aa, Aa, aa. Germination removes aa. Two of the three surviving outcomes are Aa. For two independent seedlings, multiply 2/3 × 2/3 = 4/9.',
+    'Write the four equally likely outcomes as AA, Aa, Aa, aa. Germination removes aa. Two of the three surviving outcomes are Aa. For two independent seedlings, multiply 2/3 × 2/3 = 4/9. The denominator changes as soon as the question restricts sampling to seedlings that have survived.',
     {
       concept: 'When a genotype dies, first remove it from the sample space. For two independent survivors, multiply the conditional probabilities.',
       transfer: ['Among survivors in a 2 Aa to 1 AA ratio, what is the chance two independent picks are both AA?', ['1/9', '1/3'], 0, 'One third of survivors are AA. Independent draws give 1/3 × 1/3 = 1/9.'],
@@ -293,7 +293,7 @@ export const formA: OriginalItem[] = [
   ['Genetics & evolution',
     'An RNA transcript has the sequence 5′-AUG GAA UCU UAA-3′. GAA and GAG both specify glutamate. Which change to the DNA **template strand**, written 3′ to 5′ at the second codon, preserves the amino acid?',
     ['CTT to CTC', 'GAA to GAG', 'CTT to GAA', 'CTT to TCT', 'CTT to CAT'], 'A',
-    'The template is complementary and antiparallel to the RNA. GAA pairs with CTT and GAG pairs with CTC. Changing GAA to GAG describes the coding strand, which is the wrong strand here.',
+    'The template is complementary and antiparallel to the RNA. GAA pairs with CTT and GAG pairs with CTC. Changing GAA to GAG describes the coding strand, which is the wrong strand here. At the third template position, switching T to C directs insertion of G in place of A in the message.',
     {
       concept: 'Polymerase reads the template 3′ to 5′ to build complementary RNA 5′ to 3′. Translate the RNA only after checking strand identity.',
       transfer: ['A DNA coding strand reads 5′-TAC-3′. What appears at the same position in the RNA?', ['5′-UAC-3′', '5′-AUG-3′'], 0, 'The coding strand matches the transcript in the same direction, with U replacing T. Complementing it again would treat it as the template.'],
@@ -302,7 +302,7 @@ export const formA: OriginalItem[] = [
   ['Genetics & evolution',
     'A testcross yields the following reciprocal pairs of offspring. Assume the two rarest classes came from double crossovers. Which gene is in the middle and what is the map distance between A and B?\n\n| Gametes | Total |\n|---|---:|\n| ABC and abc | 720 |\n| Abc and aBC | 160 |\n| ABc and abC | 100 |\n| AbC and aBc | 20 |',
     ['A, 16 cM', 'B, 16 cM', 'B, 18 cM', 'C, 12 cM', 'B, 28 cM'], 'C',
-    'Compare ABC with AbC. Only B switches, putting B in the middle. For A–B, add the 160 single crossovers in that interval and the 20 doubles that cross it too. The map distance is 100 × 180/1,000 = 18 cM.',
+    'Compare ABC with AbC. Only B switches, putting B in the middle. For A–B, add the 160 single crossovers in that interval and the 20 doubles that cross it too. The map distance is 100 × 180/1,000 = 18 cM. The reciprocal comparison of abc with aBc identifies the same middle gene.',
     {
       concept: 'Compare a double crossover with its closest parental class to identify the middle gene. Count double crossovers once in each neighboring interval.',
       transfer: ['In a three-point testcross, 70 of 1,000 offspring show a crossover only in A–B. Another 10 show one crossover in A–B and one in B–C. What is the estimated A–B distance?', ['8 cM', '7 cM'], 0, 'The double exchanges include one crossover in this interval. Count 80 of 1,000 progeny for an estimated 8 map units.'],
@@ -311,7 +311,7 @@ export const formA: OriginalItem[] = [
   ['Genetics & evolution',
     'In an isolated population of 200 diploids, 72 are AA, 96 are Aa and 32 are aa. Which statement about allele A and the observed genotype proportions is accurate?',
     ['Frequency 0.36, consistent with Hardy–Weinberg proportions', 'Frequency 0.48, inconsistent with Hardy–Weinberg proportions', 'Frequency 0.60, inconsistent with Hardy–Weinberg proportions', 'Frequency 0.84, consistent with Hardy–Weinberg proportions', 'Frequency 0.60, consistent with Hardy–Weinberg proportions'], 'E',
-    'Count A copies first. The 72 AA individuals supply 144 and the 96 Aa add 96. Divide by 2 × 200 to get 0.60. Hardy–Weinberg proportions predict 2 × 0.60 × 0.40 × 200 = 96 heterozygotes. The match is consistent with equilibrium but cannot rule out selection.',
+    'The allele frequency sets the expected heterozygote count under random mating. Count A copies first. The 72 AA individuals supply 144 and the 96 Aa add 96. Divide by 2 × 200 to get 0.60. Hardy–Weinberg proportions predict 2 × 0.60 × 0.40 × 200 = 96 heterozygotes. The match is consistent with equilibrium but cannot rule out selection.',
     {
       concept: 'Count allele copies first. Under random union of gametes, the heterozygote fraction is twice the product of the two allele frequencies.',
       transfer: ['Under Hardy–Weinberg equilibrium at a two-allele locus, A has frequency 0.7. What heterozygote frequency is expected?', ['0.21', '0.42'], 1, 'With a at 0.3, either parent can supply A. The two possible orders give 2 × 0.7 × 0.3 = 0.42.'],
@@ -320,7 +320,7 @@ export const formA: OriginalItem[] = [
   ['Genetics & evolution',
     'One parent contributes two different homologs of chromosome 8 to a gamete. Markers tightly adjacent to the centromere distinguish both homologs. The other parent contributes one normal copy. Assuming no crossover between marker and centromere, which event most directly explains the finding?',
     ['Nondisjunction in meiosis II only', 'Failure of DNA replication in the zygote', 'Nondisjunction in meiosis I', 'A duplication confined to one chromosome arm', 'Loss of a chromosome after fertilization'], 'C',
-    'Track the marker near the centromere, where the question allows us to ignore crossing over. Two different versions from one parent point to two homologs traveling together in meiosis I. A meiosis II error alone would send two sisters with the same marker.',
+    'Track the marker near the centromere, where the question allows us to ignore crossing over. Two different versions from one parent point to two homologs traveling together in meiosis I. A meiosis II error alone would send two sisters with the same marker. Farther from the centromere, crossing over could make two sisters differ at a marker.',
     {
       concept: 'Homologs normally separate in the first meiotic division. Sisters separate in the second. A marker close to the centromere helps distinguish the two errors.',
       transfer: ['A gamete contains two identical copies of one parent’s centromere marker despite distinct homologs and no crossing over. Which division likely failed?', ['Meiosis II', 'Meiosis I'], 0, 'Identical centromere markers point to sister chromatids traveling together. Sisters normally separate in the second division.'],
@@ -329,7 +329,7 @@ export const formA: OriginalItem[] = [
   ['Genetics & evolution',
     'A lineage accumulated 12 nonsynonymous changes across 600 possible nonsynonymous sites and 6 synonymous changes across 100 possible synonymous sites. Ignoring repeat substitutions, what is the ratio of nonsynonymous to synonymous substitutions per site, and what does it suggest?',
     ['2, positive selection', '1/3, purifying selection', '3, purifying selection', '1/2, neutral evolution', '1, neutral evolution'], 'B',
-    'Compare rates per opportunity. The ratio is (12/600)/(6/100) = 1/3. Fewer amino-acid changes per available site are consistent with selection removing some of them. Raw counts give the misleading value 2.',
+    'Compare rates per opportunity. The ratio is (12/600)/(6/100) = 1/3. Fewer amino-acid changes per available site are consistent with selection removing some of them. Raw counts give the misleading value 2. The per-site rates are 0.02 for replacements and 0.06 for synonymous changes, reversing the impression given by counts.',
     {
       concept: 'Normalize substitutions by the number of sites that could change in each way. A lower replacement rate is consistent with selection against amino acid changes.',
       transfer: ['There are 8 replacements in 400 sites and 2 silent changes in 100 sites. What is the ratio of rates?', ['1', '4'], 0, 'Both per-site rates are 0.02 since 8/400 = 2/100. Their ratio is one.'],
@@ -338,7 +338,7 @@ export const formA: OriginalItem[] = [
   ['Genetics & evolution',
     'Two orchid populations share a habitat and flower at the same time. Their pollen sticks to different parts of the same visiting insect, so cross-pollination rarely occurs. Hand crosses yield fertile hybrids. Which barrier best describes the usual isolation?',
     ['Temporal isolation', 'Hybrid breakdown', 'Mechanical isolation', 'Hybrid sterility', 'Gametic incompatibility'], 'C',
-    'The pollen is placed where it rarely contacts the other flower’s stigma. This physical mismatch acts before fertilization. Successful hand crosses show that the gametes and hybrid offspring can function.',
+    'The pollen is placed where it rarely contacts the other flower’s stigma. This physical mismatch acts before fertilization. Successful hand crosses show that the gametes and hybrid offspring can function. Sharing a habitat and flowering time rules against separation in space or season as the principal barrier here.',
     {
       concept: 'A prezygotic barrier acts before fertilization. A postzygotic barrier affects survival or reproduction after a hybrid forms.',
       transfer: ['Two populations mate readily and produce healthy but sterile hybrids. When does the barrier act?', ['After fertilization', 'Before fertilization'], 0, 'A living hybrid already passed fertilization. Its sterility limits gene flow later in the life cycle.'],
@@ -347,7 +347,7 @@ export const formA: OriginalItem[] = [
   ['Genetics & evolution',
     'A new island population descends from five randomly dispersed founders. An allele has frequency 0.7 there and 0.1 on the mainland. Which additional observation would best favor a founder effect over local selection at this one locus?',
     ['A higher survival rate specifically among island carriers', 'The allele changes an enzyme needed only on the island', 'The same allele rises independently on every island with the same soil', 'Diversity falls and frequencies shift at many unlinked neutral loci', 'Heterozygotes at this locus produce more seeds on the island'], 'D',
-    'A small sample carries only part of the source gene pool. Random changes should affect many loci in different directions. A consistent environment-specific fitness benefit instead points toward selection.',
+    'A small sample carries only part of the source gene pool. Random changes should affect many loci in different directions. A consistent environment-specific fitness benefit instead points toward selection. Checking unrelated markers gives a comparison against the shifts that sampling just five individuals could produce elsewhere in the genome.',
     {
       concept: 'A small founding sample changes frequencies by chance across many loci. Selection tied to one environmental pressure can give a repeatable advantage at particular loci.',
       transfer: ['The same allele repeatedly rises in dry sites and improves seed set only there. Which explanation gains support?', ['Local selection', 'Random founding alone'], 0, 'Repeated increases tied to a local reproductive advantage give a reason for the direction of change across independent sites.'],
@@ -356,7 +356,7 @@ export const formA: OriginalItem[] = [
   ['Genetics & evolution',
     'An autosomal recessive allele causes a trait only in homozygotes. An unaffected adult has an affected full sibling and two unaffected parents. The adult has a child with a known heterozygote. Assuming complete penetrance and no new mutations, what is the probability that the child is affected?',
     ['1/6', '1/4', '1/8', '1/3', '1/12'], 'A',
-    'The affected sibling makes both unaffected parents carriers. Cross out aa for the unaffected adult. Among AA, Aa and Aa, two of three outcomes are carriers. Only then can two carriers pass on aa with probability 1/4. Overall risk is 2/3 × 1/4 = 1/6.',
+    'The affected sibling makes both unaffected parents carriers. Cross out aa for the unaffected adult. Among AA, Aa and Aa, two of three outcomes are carriers. Only then can two carriers pass on aa with probability 1/4. Overall risk is 2/3 × 1/4 = 1/6. The unaffected phenotype changes the carrier probability for this adult, while the known partner is already a carrier.',
     {
       concept: 'Condition carrier risk on what is known about the adult. Then multiply by the chance that each parent transmits the recessive allele.',
       transfer: ['For an autosomal recessive trait, two unaffected adults each have a 2/3 carrier probability. Assuming independent risks and complete penetrance, what is their chance of an affected child?', ['1/9', '2/9'], 0, 'Both must be carriers and each must transmit the recessive allele. The probability is 2/3 × 2/3 × 1/4 = 1/9.'],
@@ -365,7 +365,7 @@ export const formA: OriginalItem[] = [
   ['Behavior',
     'Birds trained to find seeds beside a particular landmark are tested after the landmark moves. What is the strongest conclusion from these first-search locations?\n\n![With a landmark in its old location 18 of 20 birds search there. When it moves 15 search at the new location and 5 at the old one.](/mocks/landmark.svg)',
     ['The birds lack spatial memory', 'Moving the landmark improves accuracy', 'The birds rely exclusively on odor', 'Many birds follow the landmark', 'All birds use the same navigation strategy'], 'D',
-    'The old position stays fixed while the landmark moves. Most searches shift with it. Five birds still visit the old position, so the data do not justify an exclusive strategy.',
+    'The old position stays fixed while the landmark moves. Most searches shift with it. Five birds still visit the old position, so the data do not justify an exclusive strategy. Once the cues separate, 15 of 20 birds choose the new location. The original trials with the landmark in place could not separate those cues.',
     {
       concept: 'When two cues are separated, the first search reveals which cue the animal followed on that trial. A group trend need not describe every individual.',
       transfer: ['Bees always find a reward beside a blue marker on the north wall. Which test best separates use of the marker from memory of the room location?', ['Remove the reward and leave the marker in place', 'Remove the reward and move the marker south'], 1, 'When the marker moves, its position and the remembered location predict different first searches. Leaving it in place makes both explanations predict the north wall.'],
@@ -374,7 +374,7 @@ export const formA: OriginalItem[] = [
   ['Behavior',
     'An alarm call costs its caller 0.4 expected surviving offspring. It saves two full siblings, each of whom gains 0.5 expected surviving offspring. Assume the benefits are independent and no other effects occur. Under Hamilton’s rule, what is the net inclusive fitness change?',
     ['−0.15', '+0.10', '+0.60', '+0.25', '−0.40'], 'B',
-    'Each sibling contributes 0.5 relatedness × 0.5 benefit = 0.25. Add both contributions and subtract the cost once. The result is 0.50 − 0.40 = 0.10.',
+    'Each sibling contributes 0.5 relatedness × 0.5 benefit = 0.25. Add both contributions and subtract the cost once. The result is 0.50 − 0.40 = 0.10. Saving only one sibling would give 0.25 − 0.40 = −0.15. The second independent benefit changes the sign of the result.',
     {
       concept: 'Weight each relative’s reproductive benefit by relatedness, sum those contributions, then subtract the actor’s cost once.',
       transfer: ['Helping yields two extra offspring for one half-sibling with relatedness 0.25, at a cost of 0.4. What is the net change?', ['+0.1', '+0.6'], 0, 'The weighted benefit is 0.25 × 2 = 0.5. Subtract the 0.4 cost to get a net gain of 0.1.'],
@@ -383,7 +383,7 @@ export const formA: OriginalItem[] = [
   ['Behavior',
     'A snail withdraws less and less to the same harmless shadow. Sensory neurons still respond just as strongly to each shadow, and a new vibration triggers vigorous withdrawal. After a rest, the original shadow again causes withdrawal. What is the simplest explanation?',
     ['Operant conditioning', 'Imprinting', 'Permanent loss of sensation', 'Exhaustion of the withdrawal muscles', 'Habituation'], 'E',
-    'The response declines with repetition and recovers after a pause. A strong response to vibration shows that the muscles can still act. No reward or pairing with a second stimulus was required.',
+    'The response declines with repetition and recovers after a pause. A strong response to vibration shows that the muscles can still act. No reward or pairing with a second stimulus was required. Stable sensory responses also show that the shadow continues to be detected. Together these controls favor habituation.',
     {
       concept: 'Habituation is a reduced response to repeated harmless stimulation. A preserved response to a different cue helps rule out general motor failure.',
       transfer: ['An animal stops responding to both familiar and novel stimuli after intense activity. What alternative now needs checking?', ['Fatigue', 'Imprinting'], 0, 'Reduced response to a new stimulus as well as the old one could reflect a general inability to perform the response.'],
@@ -392,7 +392,7 @@ export const formA: OriginalItem[] = [
   ['Ecology',
     'A cohort begins with 1,000 individuals. Survivors at ages 1, 2 and 3 number 600, 300 and 240. During which interval is the probability of dying, conditional on being alive at the start of that interval, highest?',
     ['Age 1 to 2', 'Age 0 to 1', 'Age 2 to 3', 'The first two intervals tie', 'All three intervals tie'], 'A',
-    'Start each interval with the individuals still alive. The three risks are 400/1,000 = 40%, 300/600 = 50% and 60/300 = 20%. The first loses the most individuals. The second puts each survivor at greatest risk.',
+    'Start each interval with the individuals still alive. The three risks are 400/1,000 = 40%, 300/600 = 50% and 60/300 = 20%. The first loses the most individuals. The second puts each survivor at greatest risk. Only 600 individuals can experience the second interval, so its denominator excludes all earlier deaths.',
     {
       concept: 'Conditional mortality divides deaths by the number alive at the start of that interval. Use a new denominator at each age.',
       transfer: ['Of 1,000 newborns, 250 reach age two and 200 reach age three. What is mortality from two to three?', ['5%', '20%'], 1, 'Of the 250 alive at age two, 50 die before age three. That interval’s mortality is 50/250 = 20%.'],
@@ -401,7 +401,7 @@ export const formA: OriginalItem[] = [
   ['Ecology',
     'A wetland fixes 1,200 g C per square meter each year. Plants respire 500 and heterotrophs respire 450 in the same units. Ignore transport across the boundary. What are net primary production and net ecosystem production, respectively?',
     ['1,200 and 700', '750 and 250', '700 and 250', '700 and 450', '250 and 700'], 'C',
-    'Subtract plant respiration alone for net primary production, 1,200 − 500 = 700. Subtract heterotroph respiration as well to obtain the carbon remaining in the ecosystem, 250.',
+    'Subtract plant respiration alone for net primary production, 1,200 − 500 = 700. Subtract heterotroph respiration as well to obtain the carbon remaining in the ecosystem, 250. Both values are annual gains in grams of carbon per square meter. The smaller one also accounts for carbon released by consumers and decomposers.',
     {
       concept: 'A plant uses some of the carbon it fixes to fuel its own cells. The rest can build plant tissue or feed consumers. A budget for the whole ecosystem also counts what consumers and decomposers release.',
       transfer: ['A forest has net primary production of 300 and heterotroph respiration of 340. What is net ecosystem production?', ['−40', '+40'], 0, 'Net primary production already deducts plant respiration. Subtracting 340 from 300 leaves a net loss of 40.'],
@@ -410,7 +410,7 @@ export const formA: OriginalItem[] = [
   ['Ecology',
     'A lake population follows logistic growth with carrying capacity 800 fish and intrinsic growth rate 0.4 per year. At which population size is the **total** instantaneous increase greatest, and what is that increase?',
     ['200 fish, 60 fish per year', '400 fish, 80 fish per year', '400 fish, 160 fish per year', '800 fish, 320 fish per year', 'Near zero fish, 0.4 fish per year'], 'B',
-    'Total growth is 0.4N(1 − N/800). Its two factors balance at half the carrying capacity. Substitution gives 0.4 × 400 × 0.5 = 80 fish per year. Per-capita growth is greatest at low density.',
+    'Total growth is 0.4N(1 − N/800). Its two factors balance at half the carrying capacity. Substitution gives 0.4 × 400 × 0.5 = 80 fish per year. Per-capita growth is greatest at low density. At 200 and 600 fish, for example, the total increase is only 60 fish per year in each case.',
     {
       concept: 'Total logistic growth is the number of individuals times the growth rate per individual. The former rises and the latter falls with density.',
       transfer: ['Two populations follow the same logistic model with carrying capacity 1,000. One contains 250 individuals and the other 750. How do their total growth rates compare?', ['The larger population grows faster', 'They are equal'], 1, 'The size and unused-capacity factors trade places. Both 250 × 0.75 and 750 × 0.25 equal 187.5 before multiplication by the intrinsic rate.'],
@@ -419,7 +419,7 @@ export const formA: OriginalItem[] = [
   ['Ecology',
     'Removing predatory fish causes large zooplankton to decline and phytoplankton to increase. Which missing link best explains both observations?',
     ['Small fish released from predation consume large grazing zooplankton', 'Large zooplankton normally fertilize phytoplankton', 'Predatory fish compete directly with large zooplankton for algae', 'Predatory fish eat only phytoplankton', 'Removing predators reduces the number of small fish that eat zooplankton'], 'A',
-    'Trace a release from predation through each link. More small fish consume more grazers. Fewer grazers leave more algae. An explanation that stops at the increase in algae misses the intermediate observation.',
+    'Trace a release from predation through each link. More small fish consume more grazers. Fewer grazers leave more algae. An explanation that stops at the increase in algae misses the intermediate observation. The missing link is a consumer of large zooplankton that the removed predators normally keep in check.',
     {
       concept: 'For a chain of feeding links, fewer predators release their prey. Trace the effect across one link at a time and reverse the sign at each consumption step.',
       transfer: ['Wolves increase, deer decrease, and plants face less browsing. What is the indirect effect of wolves on plants?', ['Positive', 'Negative'], 0, 'Wolves reduce a population that removes plant tissue. Less browsing lets more plant tissue survive.'],
@@ -428,7 +428,7 @@ export const formA: OriginalItem[] = [
   ['Ecology',
     'A barnacle species sustains reproducing populations at both low and high shore levels in the absence of competitors. When another barnacle species competes for space, the first persists only high on the shore. Removing the second species allows the first population to persist low on the shore. What does this demonstrate?',
     ['Competition narrows the first species’ realized niche', 'The first species’ fundamental niche excludes the low shore', 'The second species is required for low-shore survival', 'Abiotic stress alone defines the lower boundary', 'The two species have identical fundamental niches'], 'A',
-    'The population can replace itself on the low shore when alone, placing that habitat within its fundamental niche. The removal experiment identifies a biotic limit on the range actually occupied. It does not measure the entire niche of the second species.',
+    'The population can replace itself on the low shore when alone, placing that habitat within its fundamental niche. The removal experiment identifies a biotic limit on the range actually occupied. It does not measure the entire niche of the second species. Competition narrows the realized niche by excluding the barnacle from an otherwise suitable part of the shore.',
     {
       concept: 'The fundamental niche includes conditions where populations can sustain themselves in the absence of limiting interactions. Interactions such as competition can restrict where a species actually persists.',
       transfer: ['A grass grows in shade only after a competing shrub is removed without changing light. Which limit did the removal reveal?', ['A biotic limit', 'A physiological inability to tolerate shade'], 0, 'The grass succeeds at the same light level once the shrub is gone. A living competitor was limiting its range.'],
@@ -437,7 +437,7 @@ export const formA: OriginalItem[] = [
   ['Systematics',
     'A fungus produces eight sexual spores inside each sac. An unrelated specimen bears four sexual spores externally on each club-shaped structure. Which pairing best matches the reproductive structures in that order?',
     ['Basidium then ascus', 'Sorus then cone', 'Antheridium then archegonium', 'Sporangium then ascus', 'Ascus then basidium'], 'E',
-    'An ascus encloses ascospores, whereas basidiospores are borne externally on a basidium. Position is a stronger diagnostic character than the spore count by itself.',
+    'An ascus encloses ascospores, whereas basidiospores are borne externally on a basidium. Position is a stronger diagnostic character than the spore count by itself. The first specimen therefore points to the sac fungi and the second to the club fungi, even before counting the spores.',
     {
       concept: 'An ascus is a sac that contains spores. A basidium carries spores on its outer surface. Position is more diagnostic than a typical count.',
       transfer: ['The number of sexual spores is obscured. The wall of a single reproductive cell surrounds them all. Which structure did you section?', ['Basidium', 'Ascus'], 1, 'An ascus encloses its spores. A basidium ordinarily bears spores on the outside, so location is more diagnostic than the count.'],
@@ -446,7 +446,7 @@ export const formA: OriginalItem[] = [
   ['Systematics',
     'The rooted tree shows five sampled species. Which set contains every sampled descendant of its most recent common ancestor and no other species?\n\n![Root splits into A and a branch containing two sister pairs, B with C and D with E.](/mocks/clade.svg)',
     ['A and B', 'C and D', 'B, C, D and E', 'A, B and C', 'B, D and E'], 'C',
-    'Find the node joining the two sister pairs. It gives rise to B, C, D and E. A split off earlier. A set such as B, D and E would omit C, another descendant of that same node.',
+    'Find the node joining the two sister pairs. It gives rise to B, C, D and E. A split off earlier. A set such as B, D and E would omit C, another descendant of that same node. The two sister pairs together include every tip below that node, which is what makes this group a clade.',
     {
       concept: 'A clade includes a branch point and every descendant. Trace the tips back to their shared node, then trace every branch forward.',
       transfer: ['In a tree where X and Y are sisters and Z joins them next, is the pair X and Z a complete clade?', ['Yes, any shared ancestor suffices', 'No, it excludes Y'], 1, 'The common ancestor of X and Z also gave rise to Y. A complete clade must include that descendant too.'],

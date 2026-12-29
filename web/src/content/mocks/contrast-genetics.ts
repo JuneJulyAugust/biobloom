@@ -211,7 +211,7 @@ export const ecologyContrast: Contrast[][] = [
     ["The modeled population benefit is smaller despite five points of improvement.", "Changes in different survival rates have unequal effects on population growth.", "The model predicts a greater benefit from preventing adult deaths.", "High adult survival can still strongly influence lifetime reproductive output."],
   ],
   [ // N
-    ["The fungus continues to obtain sugar from its partner.", "Sugar transfer continues and the plant now pays a net cost.", "The plant loses growth while the fungus still gains sugar.", "Paying sugar can outweigh the value of additional phosphorus."],
+    ["The fungus grows better with the plant even in phosphate-rich soil, so its net benefit persists.", "Sugar transfer continues and the plant now pays a net cost.", "The plant grows less with its partner in rich soil, while the fungus still grows more.", "Paying sugar can outweigh the value of additional phosphorus."],
     ["This is the rate per fish before multiplying by abundance.", "Deaths exceed births, so the population must decline.", "This counts all births while omitting deaths.", "This counts deaths without subtracting replacements from births."],
     ["The extinction coefficient alone does not determine equilibrium occupancy.", "This is the equilibrium fraction of empty patches.", "Subtracting coefficients ignores the need for vacant destinations.", "At ninety percent occupancy, too few empty patches remain to offset extinction."],
     ["The moth continues visiting and using the resource.", "Both consumers use the same flowers in the same forest.", "The visitors feed on nectar without attacking each other.", "Their activity periods differ and no selection experiment is described."],
@@ -277,6 +277,6 @@ export const systematicsContrast: Contrast[][] = [
   [ // O
     ["Puffballs release dry basidiospores without swimming appendages.", "Morels form nonmotile sexual spores inside asci.", "Shelf fungi typically release nonflagellated spores from basidia.", "Rust fungi disperse nonmotile spores during their complex life cycles."],
     ["Turtles are reptiles and sharks are cartilaginous fishes.", "Penguins belong to the bird lineage despite sharing endothermy with mammals.", "Salamanders are amphibians outside the entire amniote group.", "Crocodiles fall on the reptilian branch alongside birds."],
-    ["The junction of the sister branches directly identifies their shared ancestor.", "Nested branching establishes which ancestral split happened first.", "Relative recency follows from the shared node without a numerical date.", "Rotation preserves connections between all ancestors and their descendants."],
+    ["The junction of the sister branches directly identifies their shared ancestor.", "Nested branching establishes which ancestral split happened first.", "Relative recency follows from the shared node without a numerical date.", "Tracing Z back to either X or Y reaches the same ancestral split, so Z is equally related to both."],
   ],
 ]
