@@ -1,4 +1,5 @@
 export type OpenCoaching = {
+  foundation?: string
   aim: string
   steps: string[]
   trap: string

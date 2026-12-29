@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="448" height="254" viewBox="0 0 448 254" role="img">
+<title>Rooted tree of five species</title>
+<desc>One branch joins A and B. The other joins C to the sister pair D and E.</desc>
+<rect x="0" y="0" width="448" height="254" rx="10" fill="#f7faf8"/>
+<g font-family="Arial, sans-serif">
+<text x="224" y="29" text-anchor="middle" font-weight="700" font-size="19" fill="#173d40">Rooted tree of five species</text>
+<path d="M20 134H69V79H158V57H245M158 79V101H245M69 134V178H116V145H245M116 178V211H183V189H245M183 211V233H245" fill="none" stroke="#1d6863" stroke-width="3" stroke-linejoin="round"/>
+<text x="260" y="63" text-anchor="start" font-weight="400" font-size="17" fill="#173d40">A</text>
+<text x="260" y="107" text-anchor="start" font-weight="400" font-size="17" fill="#173d40">B</text>
+<text x="260" y="151" text-anchor="start" font-weight="400" font-size="17" fill="#173d40">C</text>
+<text x="260" y="195" text-anchor="start" font-weight="400" font-size="17" fill="#173d40">D</text>
+<text x="260" y="239" text-anchor="start" font-weight="400" font-size="17" fill="#173d40">E</text>
+<text x="17" y="157" text-anchor="start" font-weight="400" font-size="15" fill="#173d40">Root</text>
+</g>
+</svg>

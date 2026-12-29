@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="448" height="254" viewBox="0 0 448 254" role="img">
+<title>Distribution of an ornament</title>
+<desc>A and B are sisters. C branches next and D is the outgroup. The ornament occurs in A and C only.</desc>
+<rect x="0" y="0" width="448" height="254" rx="10" fill="#f7faf8"/>
+<g font-family="Arial, sans-serif">
+<text x="224" y="29" text-anchor="middle" font-weight="700" font-size="19" fill="#173d40">Distribution of an ornament</text>
+<path d="M20 173H65V129H128V92H184V67H245M184 92V117H245M128 129V167H245M65 173V217H245" fill="none" stroke="#1d6863" stroke-width="3" stroke-linejoin="round"/>
+<text x="260" y="73" text-anchor="start" font-weight="400" font-size="17" fill="#173d40">A   ·   Present</text>
+<text x="260" y="123" text-anchor="start" font-weight="400" font-size="17" fill="#173d40">B   ·   Absent</text>
+<text x="260" y="173" text-anchor="start" font-weight="400" font-size="17" fill="#173d40">C   ·   Present</text>
+<text x="260" y="223" text-anchor="start" font-weight="400" font-size="17" fill="#173d40">D   ·   Absent</text>
+<text x="16" y="194" text-anchor="start" font-weight="400" font-size="15" fill="#173d40">Root</text>
+</g>
+</svg>

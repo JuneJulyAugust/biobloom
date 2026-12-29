@@ -3,8 +3,8 @@ import { complete2019Open } from '@/content/mocks/open-2019'
 import { decemberClassQuestions } from '@/content/mocks/class-opens-december'
 import { januaryClassQuestions } from '@/content/mocks/class-opens-january'
 import { semifinals } from '@/content/mocks/semifinals'
-import { isOriginal, mockSchedule, mockTitle, type MockAssignment } from './mock-schedule'
-import { isMockFinished, mockQuestionPoints, mockResult, openMockMinutes, type MockAttempt, type MockPaper, type MockQuestion } from './open-mock'
+import { isOriginal, mockCatalog, mockTitle, type MockAssignment } from './mock-schedule'
+import { decemberRetestMinutes, isMockFinished, mockQuestionPoints, mockResult, openMockMinutes, type MockAttempt, type MockPaper, type MockQuestion } from './open-mock'
 import { inClassOrder2025 } from './class-order'
 
 export type PlannedPaper = MockAssignment & {
@@ -49,12 +49,13 @@ function isSemifinal(id: string): id is keyof typeof semifinals {
 export function guidedMock(assignment: MockAssignment): PlannedPaper | undefined {
   const { id } = assignment
   const paper = { ...assignment, title: mockTitle(id), playable: true }
+  if (id === 'dec-retest') return { ...paper, questions: [], minutes: decemberRetestMinutes, playable: false }
   if (isOriginal(id)) return { ...paper, minutes: openMockMinutes, questions: originalQuestions(id) }
   if (isSemifinal(id)) return { ...paper, ...semifinals[id] }
 }
 
 export function buildMockPlan(opens: MockPaper[]): PlannedPaper[] {
-  return mockSchedule.map(assignment => {
+  return mockCatalog.map(assignment => {
     const guided = guidedMock(assignment)
     if (guided) return guided
     const { id } = assignment

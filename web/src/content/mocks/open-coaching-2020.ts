@@ -2,6 +2,7 @@ import type { OpenCoaching } from './open-coaching'
 
 export const coaching2020: Record<number, OpenCoaching> = {
   1: {
+    foundation: 'A hydrogen bond needs a donor carrying a polar hydrogen and an acceptor with an available lone pair. Inspect the atom each arrow touches before inferring what a matching partner needs.',
     distractors: {
       A: 'One hydroxyl has only one donor hydrogen. Count the two acceptors on guanine.',
       B: 'A thiol is a weak hydrogen donor with only one attached hydrogen.',
@@ -18,6 +19,7 @@ export const coaching2020: Record<number, OpenCoaching> = {
     answer: 'The amino acid does.',
   },
   2: {
+    foundation: 'Animal cells divide by pulling the surface inward. Look for a cytoskeletal track paired with a motor that can generate tension. The apparatus that moved chromosomes has a different job.',
     distractors: {
       A: 'Chromatids move along spindle microtubules. The drug targets a different filament system.',
       C: 'Equatorial alignment depends chiefly on microtubule attachment at kinetochores.',
@@ -34,6 +36,7 @@ export const coaching2020: Record<number, OpenCoaching> = {
     answer: 'Yes. One cell can retain two nuclei.',
   },
   3: {
+    foundation: 'A band represents many fragments with similar mobility. Regularly spaced fragment sizes can reflect repeated structural units. Random breaks over many positions are more likely to produce a broad smear.',
     distractors: {
       A: 'Mitosis distributes intact chromosomes. It would not create regularly spaced fragments.',
       B: 'Meiotic recombination exchanges segments without producing a repeating ladder of fragment sizes.',
@@ -50,6 +53,7 @@ export const coaching2020: Record<number, OpenCoaching> = {
     answer: 'DNA wrapped around histones, separated by short stretches of linker DNA.',
   },
   4: {
+    foundation: 'Topology describes how the ends of a molecule are connected. Replication requires a separate biological process that begins at a recognized starting region. Shape alone does not establish autonomous copying.',
     distractors: {
       A: 'Antibiotic resistance affects survival under selection. The question concerns duplication of DNA.',
       B: 'Thymidine kinase participates in nucleotide metabolism. The question asks where DNA synthesis starts.',
@@ -66,6 +70,7 @@ export const coaching2020: Record<number, OpenCoaching> = {
     answer: 'No. Selection and replication serve different functions.',
   },
   5: {
+    foundation: 'Surface imaging shows exposed contours. A cross section can instead reveal structures inside an object. Decide which side of the boundary contains the feature the question asks you to identify.',
     distractors: {
       A: 'The nuclear envelope is internal. Which structure projects beyond the cell surface?',
       C: 'Bound ribosomes lie on an internal membrane network hidden by the cell boundary.',
@@ -82,6 +87,7 @@ export const coaching2020: Record<number, OpenCoaching> = {
     answer: 'A thin cross section viewed by transmission electron microscopy.',
   },
   6: {
+    foundation: 'Most cells use different parts of a shared genome. Developing lymphocytes are an exception because assembling an antigen receptor can change the DNA of the cell itself.',
     distractors: {
       A: 'Eosinophil granules specialize in defense without permanent rearrangement of antibody genes.',
       C: 'Natural killer cells are lymphocytes, but their recognition receptors do not undergo antibody gene rearrangement.',
@@ -98,6 +104,7 @@ export const coaching2020: Record<number, OpenCoaching> = {
     answer: 'No. The DNA sequence itself changed.',
   },
   7: {
+    foundation: 'A plasma membrane separates a cell from its surroundings. Internal membranes create additional compartments. Locate the actual site of each process before asking whether it depends on the outer surface.',
     distractors: {
       A: 'More exposed membrane accommodates more nutrient transporters, so absorption fits.',
       B: 'An axon extending a long distance also needs membrane along its length for conduction.',
@@ -111,9 +118,10 @@ export const coaching2020: Record<number, OpenCoaching> = {
     ],
     trap: 'Export eventually uses the cell surface, but production happens internally.',
     check: 'Which membrane expands in antibody-producing plasma cells?',
-    answer: 'Rough endoplasmic reticulum.',
+    answer: 'Rough endoplasmic reticulum. Its ribosomes make the antibody chains, which enter its lumen before moving through the Golgi to the cell surface.',
   },
   8: {
+    foundation: 'At near-neutral pH, lysine and arginine usually contribute positive side-chain charges, while aspartate and glutamate contribute negative ones. Count contributions across the entire binding region.',
     distractors: {
       A: 'D and E contribute negative charge. Most histidines are neutral at cytosolic pH.',
       B: 'Two D and two E side chains outweigh one R and one K.',
@@ -130,6 +138,7 @@ export const coaching2020: Record<number, OpenCoaching> = {
     answer: 'Their charges approximately cancel.',
   },
   9: {
+    foundation: 'ATP synthase converts rotation into changes in the shape of catalytic sites. For rotation to change those sites, part of the complex must remain fixed while another part turns.',
     distractors: {
       B: 'ATP production falls downstream. First ask which part keeps the catalytic head stationary.',
       C: 'The respiratory chain establishes the proton gradient. ATP synthase uses its energy.',
@@ -143,9 +152,10 @@ export const coaching2020: Record<number, OpenCoaching> = {
     ],
     trap: 'Reduced ATP synthesis follows the mechanical defect.',
     check: 'What drives catalytic shape changes?',
-    answer: 'Rotation of the shaft relative to the head.',
+    answer: 'The shaft must rotate relative to the head. If they spin together, each catalytic site keeps facing the same part of the shaft.',
   },
   10: {
+    foundation: 'An ion exchanger is named for the ions it binds. Its fixed charges therefore have the opposite sign. Determine the protein’s net charge before predicting whether it is retained.',
     distractors: {
       A: 'A cation carries positive charge, so attraction to negative groups has the correct sign.',
       C: 'Aspartate-rich proteins tend to be negative near neutral pH, consistent with anion exchange.',
@@ -159,9 +169,10 @@ export const coaching2020: Record<number, OpenCoaching> = {
     ],
     trap: 'The word cation names the captured ion, not the resin’s charge.',
     check: 'What happens as the pH rises toward the protein’s isoelectric point?',
-    answer: 'Its net positive charge decreases.',
+    answer: 'The protein loses net positive charge. Near its isoelectric point it binds a negatively charged resin less strongly, provided the resin itself stays ionized.',
   },
   11: {
+    foundation: 'Interlocked DNA circles can remain connected without sharing covalent bonds. Ask whether the change separates whole rings or cuts each ring into smaller pieces. Their movement gives different clues.',
     distractors: {
       A: 'Unwinding paired strands leaves the topological problem of linked rings.',
       B: 'General DNA digestion alone would not explain two distinct circular forms.',
@@ -178,6 +189,7 @@ export const coaching2020: Record<number, OpenCoaching> = {
     answer: 'No. It provides evidence about topology.',
   },
   12: {
+    foundation: 'The apoplast is a continuous route through cell walls. A seal along that route forces solutes to encounter a membrane, where transport proteins can discriminate among them.',
     distractors: {
       A: 'Lateral roots originate in the pericycle, one layer inward from the endodermis.',
       B: 'The strip seals the wall route. The symplast connects cytoplasm through plasmodesmata.',
@@ -191,9 +203,10 @@ export const coaching2020: Record<number, OpenCoaching> = {
     ],
     trap: 'Material already in the symplast has crossed a membrane earlier.',
     check: 'Where do lateral roots arise?',
-    answer: 'In the pericycle.',
+    answer: 'The pericycle. Lateral roots grow from inside the parent root and emerge through the endodermis and cortex.',
   },
   13: {
+    foundation: 'The embryo sac contains several specialized cells. Receiving the pollen tube, fusing with sperm and nourishing the developing embryo are distinct tasks. Place them in time before assigning a cell.',
     distractors: {
       A: 'This is the more direct biological answer. The printed key instead follows the loss of successful fertilization through to missing seeds.',
       B: 'The male gametophyte forms in anthers. Synergids belong to the female gametophyte.',
@@ -211,6 +224,7 @@ export const coaching2020: Record<number, OpenCoaching> = {
     caution: 'The key names germination, a downstream consequence. Double fertilization is the closer choice.',
   },
   14: {
+    foundation: 'A hormone’s destination, transport route and effect are separate properties. Verify each part of an option. Knowing a correct effect does not establish how the hormone reaches its site of action.',
     distractors: {
       A: 'This excludes II, a reasonable concern because hormone responses depend on tissue context. The key assumes no response here.',
       B: 'IV overlooks local signals such as diffusing ethylene. V correctly connects drought to abscisic acid.',
@@ -224,10 +238,11 @@ export const coaching2020: Record<number, OpenCoaching> = {
     ],
     trap: 'Callus responses depend on the balance of hormones.',
     check: 'When does stored starch supply sugars?',
-    answer: 'During germination.',
+    answer: 'During germination. The young seedling can use these sugars before its leaves supply enough through photosynthesis.',
     caution: 'The key assumes cytokinin alone has no effect here. That is context dependent.',
   },
   15: {
+    foundation: 'A cambial ring must increase its circumference as the stem thickens. Picture the orientation of the new wall. Will the daughters lie side by side or one inside the other?',
     distractors: {
       A: 'A labeled initial marks continuing meristem identity. There is no evidence of uncontrolled growth.',
       B: 'Circumference can increase while the cambium still supplies both conducting tissues.',
@@ -244,6 +259,7 @@ export const coaching2020: Record<number, OpenCoaching> = {
     answer: 'A periclinal division, parallel to the stem surface.',
   },
   16: {
+    foundation: 'A high rate of oxygen delivery can coexist with a low free oxygen concentration when a binding protein carries most of the oxygen. Compare the needs of respiration and nitrogen fixation.',
     distractors: {
       A: 'Nodule cells can indeed be nonvascular. Their location alone cannot distinguish the organisms as reliably as the oxygen-binding pigment clue.',
       B: 'Many familiar legume symbionts belong to Alphaproteobacteria. The image alone cannot establish a bacterial subgroup.',
@@ -260,6 +276,7 @@ export const coaching2020: Record<number, OpenCoaching> = {
     answer: 'Iron, which binds oxygen reversibly.',
   },
   17: {
+    foundation: 'An essential micronutrient is required in small amounts for a normal life cycle. The requirement depends on the organism. Look for a function associated with a structure that mammals lack.',
     distractors: {
       A: 'Mn, Mo and Se all have mammalian enzyme functions. Boron is the strongest plant-specific candidate.',
       B: 'Mammals also require all three. Plants need magnesium in macronutrient quantities.',
@@ -273,10 +290,11 @@ export const coaching2020: Record<number, OpenCoaching> = {
     ],
     trap: 'Magnesium is a plant macronutrient.',
     check: 'Which nutrient best fits the stated contrast?',
-    answer: 'Boron alone.',
+    answer: 'Boron alone. The mammalian enzyme requirement rules out molybdenum even though plants also need it.',
     caution: 'The key includes molybdenum. No listed combination cleanly satisfies the question.',
   },
   18: {
+    foundation: 'Opening a stoma requires increased turgor in its guard cells. Connect transport of charge to solute accumulation. Water movement follows the resulting change in water potential.',
     distractors: {
       B: 'Removing positive charge makes the interior negative, attracting K⁺ inward.',
       C: 'K⁺ accumulation lowers water potential. Water should enter, raising turgor.',
@@ -293,6 +311,7 @@ export const coaching2020: Record<number, OpenCoaching> = {
     answer: 'Turgor falls and the pore narrows.',
   },
   19: {
+    foundation: 'In typical C4 leaves, initial carbon fixation and the Calvin cycle occur in different cell types. The arrangement around the vascular tissue shortens the distance between those two sites.',
     distractors: {
       A: 'I puts mesophyll next to the vein. Bundle sheath occupies that inner ring.',
       B: 'IV concerns pigment quantity. Look for anatomy that shortens diffusion distance, as in V.',
@@ -310,10 +329,11 @@ export const coaching2020: Record<number, OpenCoaching> = {
     caution: 'The key includes succulence, which C4 photosynthesis does not require.',
   },
   20: {
+    foundation: 'The A band covers the full length of the thick filaments, including any overlap. Distinguish a protein that can occur in the overlap from one confined to a sarcomere boundary.',
     distractors: {
-      A: 'Tropomyosin follows thin filaments into regions overlapping the thick filaments.',
+      A: 'The A band spans the thick filaments, including the overlap with thin ones. Tropomyosin follows actin into that overlap, so it can occur in the A band.',
       B: 'Myomesin links thick filaments at the central M line inside the A band.',
-      C: 'Titin reaches from a Z disc toward the M line, crossing into the A band.',
+      C: 'Titin spans the distance from the Z disc toward the M line. A protein anchored outside the A band can still cross into it.',
       E: 'Nebulin extends along thin filaments, including the part overlapping thick filaments.',
     },
     aim: 'Which protein sits outside the region spanned by the thick filament?',
@@ -326,6 +346,7 @@ export const coaching2020: Record<number, OpenCoaching> = {
     answer: 'The A band, because thick filament length stays constant.',
   },
   21: {
+    foundation: 'Urine concentration depends on both the osmotic gradient and the collecting duct’s permeability to water. Compare the amount of water lost with the amount of solute it carries.',
     distractors: {
       A: 'Epinephrine mediates stress responses. The clue is loss of water without much accompanying solute.',
       B: 'Renin initiates a blood pressure response. Vasopressin acts directly on collecting ducts, increasing the number of water channels in their membranes.',
@@ -342,6 +363,7 @@ export const coaching2020: Record<number, OpenCoaching> = {
     answer: 'Urine volume falls and concentration rises.',
   },
   22: {
+    foundation: 'Saltatory conduction relies on local current spreading under myelin and action potentials being regenerated at nodes. Ask which physical property reduces leakage and which reduces the charge needed to change voltage.',
     distractors: {
       A: 'Insulation reduces current leakage generally. Selective prevention of potassium diffusion alone misses the mechanism.',
       C: 'The question asks about impulse speed. Immune recognition cannot explain rapid conduction in an intact axon.',
@@ -359,6 +381,7 @@ export const coaching2020: Record<number, OpenCoaching> = {
     caution: 'B is the closest option. Myelin limits current loss between nodes. The sodium concentration gradient and the traveling voltage change are different quantities.',
   },
   23: {
+    foundation: 'Mineralized tissue is continually remodeled. A disturbance affecting calcium balance can change both bone strength and blood chemistry. Look for one mechanism that accounts for both kinds of evidence.',
     distractors: {
       A: 'Sluggishness fits several disorders. Which gland also links a fragile skeleton to symptoms of high calcium?',
       B: 'Kidneys influence mineral balance. Excess parathyroid signaling offers one direct explanation for both bone loss and thirst.',
@@ -375,6 +398,7 @@ export const coaching2020: Record<number, OpenCoaching> = {
     answer: 'Blood calcium would be informative in this example.',
   },
   24: {
+    foundation: 'Conventional helper T cells recognize peptides displayed by class II MHC. Repetitive nonprotein antigens present a different clue because they can engage several B-cell receptors at once.',
     distractors: {
       B: 'A dormant survival structure gives little information about the antigen pattern recognized by splenic B cells.',
       C: 'Genome type says little about repetitive surface carbohydrates.',
@@ -391,6 +415,7 @@ export const coaching2020: Record<number, OpenCoaching> = {
     answer: 'Peptides displayed by MHC class II.',
   },
   25: {
+    foundation: 'An electrocardiogram records electrical events. Atrial activation, ventricular activation and ventricular recovery produce distinct deflections. Identify the same landmark in consecutive beats before estimating an interval.',
     distractors: {
       B: 'Broad oscillations replace the small P wave, narrow QRS and separate T wave sequence.',
       C: 'Count the small atrial waves. Several occur without a following ventricular spike.',
@@ -404,9 +429,10 @@ export const coaching2020: Record<number, OpenCoaching> = {
     ],
     trap: 'A regular rhythm alone is insufficient.',
     check: 'Which event produces the T wave?',
-    answer: 'Ventricular repolarization.',
+    answer: 'Ventricular repolarization. The T wave follows the QRS complex as ventricular cells recover electrically.',
   },
   26: {
+    foundation: 'A circulating cell count is a stock, whereas formation is a rate. At steady state, a longer-lived cell can build a much larger stock even with a similar rate of production.',
     distractors: {
       A: 'In healthy adults, bone marrow supplies most circulating red cells. Liver production is prominent during fetal development.',
       B: 'The counts alone show no sequence of malignant replacement. Lifespan differences can explain the pattern.',
@@ -423,6 +449,7 @@ export const coaching2020: Record<number, OpenCoaching> = {
     answer: 'Entry rate multiplied by average residence time.',
   },
   27: {
+    foundation: 'An intervention can show that a component contributes to a process without establishing that it is the only route. Residual activity could also reflect incomplete inhibition. Keep both possibilities open.',
     distractors: {
       A: 'Microtubules transport internal vesicles. A residual signal alone does not implicate that transport step.',
       C: 'Clathrin participates in some uptake routes. Soluble antigen alone does not identify a particular coat.',
@@ -439,6 +466,7 @@ export const coaching2020: Record<number, OpenCoaching> = {
     answer: 'No. The evidence is compatible with either explanation.',
   },
   28: {
+    foundation: 'Skin combines an outer epithelial barrier with deeper connective tissue. A protein inside an epithelial cell and a fiber secreted into an extracellular matrix report different locations.',
     distractors: {
       A: 'Spectrin supports the flexible red cell membrane, helping it withstand distortion in small vessels.',
       B: 'Dendritic cells present peptides to CD4 cells using class II molecules. This pairing fits.',
@@ -452,9 +480,10 @@ export const coaching2020: Record<number, OpenCoaching> = {
     ],
     trap: 'A protein found in skin need not occur in both layers.',
     check: 'What supports a red cell’s flexible membrane?',
-    answer: 'A spectrin network.',
+    answer: 'A spectrin network runs beneath the membrane and lets a red cell deform as it passes through narrow capillaries.',
   },
   29: {
+    foundation: 'Complement can mark a target for phagocytosis, recruit immune cells or directly disrupt a membrane. Decide whether the observed outcome requires a second cell or a pore in the target itself.',
     distractors: {
       A: 'Macrophages engulf targets. The terminal complement proteins assemble the pore themselves.',
       B: 'Opsonization helps a macrophage bind a coated target. The pore would form on that target.',
@@ -471,6 +500,7 @@ export const coaching2020: Record<number, OpenCoaching> = {
     answer: 'C5b, C6, C7, C8 and several C9 molecules.',
   },
   30: {
+    foundation: 'A delivery route determines the initial path into circulation. Duration also depends on distribution and clearance. Separate claims about reaching blood from claims about what happens afterward.',
     distractors: {
       A: 'The intended advantage is bypassing the first liver pass. Later metabolism remains possible, making this wording imprecise.',
       C: 'Direct entry into blood can increase bioavailability. The word “can” allows for drugs that already absorb well.',
@@ -488,6 +518,7 @@ export const coaching2020: Record<number, OpenCoaching> = {
     caution: 'The claim that all oral drugs are small molecules is also too broad.',
   },
   31: {
+    foundation: 'A marine bony fish gains salts from its environment and loses water by osmosis. To keep the internal concentration stable, balance the ions entering against those leaving through specialized surfaces.',
     distractors: {
       A: 'Marine bony fish lose water to more concentrated seawater. This describes the opposite gradient.',
       B: 'Drinking adds ions. Excreting the excess keeps tissue salt levels stable.',
@@ -504,6 +535,7 @@ export const coaching2020: Record<number, OpenCoaching> = {
     answer: 'From blood into seawater.',
   },
   32: {
+    foundation: 'In operant conditioning, positive and negative refer to adding and removing a consequence. Reinforcement and punishment refer to the change in future behavior. Classify these two axes independently.',
     distractors: {
       A: 'Shock adds an unpleasant stimulus. The sign describes addition or removal, independent of how it feels.',
       C: 'A bite adds a consequence after noise. Negative punishment would remove something desirable.',
@@ -520,6 +552,7 @@ export const coaching2020: Record<number, OpenCoaching> = {
     answer: 'That is negative reinforcement.',
   },
   33: {
+    foundation: 'Relatedness weights the contribution of a relative’s offspring to indirect fitness. Compare the additional offspring produced because of help with the helper’s own reproductive opportunities lost.',
     distractors: {
       A: 'I fits directly. The key adds II under the assumption that helpers eventually leave to reproduce.',
       C: 'This omits help to related siblings in I. Better local resources need not trigger departure in III.',
@@ -537,6 +570,7 @@ export const coaching2020: Record<number, OpenCoaching> = {
     caution: 'The key assumes eventual dispersal.',
   },
   34: {
+    foundation: 'An X-linked gene can be present but transcriptionally silent. Separate the number of physical copies from the number that can produce protein. In a mosaic, different cells may express different copies.',
     distractors: {
       A: 'A second X can supply an intact copy in some cells. That tends to buffer the effect in heterozygotes.',
       B: 'Dominant inheritance describes expression in heterozygotes. It does not guarantee equal severity between sexes.',
@@ -553,6 +587,7 @@ export const coaching2020: Record<number, OpenCoaching> = {
     answer: 'Their patterns of X inactivation can differ.',
   },
   35: {
+    foundation: 'A repeat expansion can change in length between generations. Track which parent supplies the relevant chromosome first. Only then ask how repeat length might change during transmission.',
     distractors: {
       A: 'The pedigree says nothing about I-1’s mother. A 50% estimate assumes she was heterozygous.',
       B: 'A father always gives his sole X to a daughter. Its FMR1 status here is unknown.',
@@ -569,6 +604,7 @@ export const coaching2020: Record<number, OpenCoaching> = {
     answer: 'The repeat can expand during maternal transmission.',
   },
   36: {
+    foundation: 'Recombination rearranges existing alleles into new combinations. Evaluate its genetic effects separately from the time, energy or risk associated with locating and mating with another individual.',
     distractors: {
       A: 'Recombination can bring favorable alleles from different lineages together in one offspring.',
       B: 'Recombination can regenerate low-mutation genotypes lost by chance, countering Muller’s ratchet.',
@@ -585,6 +621,7 @@ export const coaching2020: Record<number, OpenCoaching> = {
     answer: 'The cost of locating a mate.',
   },
   37: {
+    foundation: 'Different modes of inheritance make distinct predictions about transmission through each parent. Trace one maternal line and one paternal line before assigning the trait to a chromosome or organelle.',
     distractors: {
       A: 'Several unrelated partners would need to carry the same rare recessive allele.',
       B: 'Dominance could fit by chance, but offers no reason for transmission to track mothers so closely.',
@@ -601,6 +638,7 @@ export const coaching2020: Record<number, OpenCoaching> = {
     answer: 'Consistent transmission from affected fathers to their children.',
   },
   38: {
+    foundation: 'Successive growth factors multiply. To infer one generation’s factor from two identical generations, take the square root of the total factor. Normalize only after comparing the same time span.',
     distractors: {
       A: 'The final ratio 115/105 ignores that C already outnumbered A at the start.',
       C: 'Squaring 0.75 gives 0.56, too small for the observed two-generation ratio of 0.72.',
@@ -617,6 +655,7 @@ export const coaching2020: Record<number, OpenCoaching> = {
     answer: 'Take a cube root.',
   },
   39: {
+    foundation: 'The number of measurements affects workload. Predictive accuracy depends on their relationship to the outcome. Compare what was measured with what was validated on independent observations.',
     distractors: {
       A: 'Cells can acquire additional mutations throughout life, even with an inherited predisposition.',
       B: 'High sanitation standards cannot eliminate all infections linked to cancer.',
@@ -633,6 +672,7 @@ export const coaching2020: Record<number, OpenCoaching> = {
     answer: 'Follow-up comparing predictions with outcomes.',
   },
   40: {
+    foundation: 'An incompatibility can arise when the product of one pathway interferes with a key enzyme in another. Follow the product from its source and identify which process is sensitive to it.',
     distractors: {
       A: 'Cell density alone cannot explain the direct conflict between oxygen production and nitrogen fixation.',
       C: 'This proposes a regulatory signal where oxygen sensitivity already explains the incompatibility.',
@@ -646,9 +686,10 @@ export const coaching2020: Record<number, OpenCoaching> = {
     ],
     trap: 'Having both gene sets does not guarantee simultaneous activity.',
     check: 'Which process needs protection from oxygen?',
-    answer: 'Nitrogen fixation.',
+    answer: 'Nitrogen fixation. Oxygen can inactivate nitrogenase even when nitrogen gas is abundant.',
   },
   41: {
+    foundation: 'Frequency-dependent fitness changes with how common a phenotype is. Imagine increasing the number of harmless mimics while keeping the number of defended models fixed. A predator’s experience then changes.',
     distractors: {
       A: 'Predators usually learn to avoid familiar warning signals, favoring the common type.',
       C: 'A hurricane can shift frequencies by chance without favoring rare fur colors.',
@@ -662,10 +703,11 @@ export const coaching2020: Record<number, OpenCoaching> = {
     ],
     trap: 'A trait spreading rapidly need not enjoy a rarity advantage.',
     check: 'Which example fits directly?',
-    answer: 'Batesian mimicry.',
+    answer: 'Batesian mimicry. Each extra edible mimic makes the warning pattern a less reliable predictor of danger.',
     caution: 'The key lists B, but D shows the advantage of rarity directly. The outbreak in B gives no evidence of frequency dependence.',
   },
   42: {
+    foundation: 'In a maternal effect, molecules deposited in the egg influence early development. The offspring’s own genotype may first become visible in the phenotype of the next generation.',
     distractors: {
       A: 'The offspring’s coiling tracks the mother’s genotype, the hallmark of a maternal effect.',
       B: 'A Dd mother produces dextral offspring, so one D copy suffices in her.',
@@ -682,6 +724,7 @@ export const coaching2020: Record<number, OpenCoaching> = {
     answer: 'Those with genotype dd.',
   },
   43: {
+    foundation: 'Classify an interaction by the net effect on each participant. A visitor may still obtain a reward when its partner gets nothing. Track pollen delivery as well as nectar removal.',
     distractors: {
       A: 'Both partners gain when nectar collection also delivers pollen.',
       C: 'Tougher sepals increase the cost of cheating, which can favor legitimate visits.',
@@ -698,6 +741,7 @@ export const coaching2020: Record<number, OpenCoaching> = {
     answer: 'Piercing them could cost more than a legitimate visit.',
   },
   44: {
+    foundation: 'A reproductive episode can contain many offspring. Count separate opportunities to reproduce across the adult lifetime rather than the number of young produced during one event.',
     distractors: {
       B: 'Binary fission describes how one cell divides. The salmon illustrates a terminal breeding season.',
       C: 'Every other year means repeated breeding episodes, the hallmark of iteroparity.',
@@ -714,6 +758,7 @@ export const coaching2020: Record<number, OpenCoaching> = {
     answer: 'Yes. The defining feature is timing.',
   },
   45: {
+    foundation: 'A functional response relates prey density to the number eaten per predator per unit time. Even if search time approaches zero, a predator still needs time to process each prey item.',
     distractors: {
       A: 'A straight line allows unlimited capture despite the time spent digesting each prey item.',
       B: 'Exponential growth accelerates as prey increase. Digestion instead limits the rate.',
@@ -730,6 +775,7 @@ export const coaching2020: Record<number, OpenCoaching> = {
     answer: 'The reciprocal of handling time per prey.',
   },
   46: {
+    foundation: 'A doubling time specifies multiplicative growth over a fixed interval. For a fraction of that interval, raise two to the elapsed fraction. An estimate should lie between the starting value and twice that value.',
     distractors: {
       B: 'Adding 5/70 of the population assumes equal numerical gains each year. Exponential growth compounds.',
       C: 'A 20% increase in five years would double the population in about nineteen years.',
@@ -746,6 +792,7 @@ export const coaching2020: Record<number, OpenCoaching> = {
     answer: 'Four hundred, assuming the same growth rate.',
   },
   47: {
+    foundation: 'Relative fitness compares reproductive contribution against a reference in the same population. An absolute offspring count alone is missing the denominator. Check which reference the question specifies.',
     distractors: {
       A: 'Population growth averages across individuals and hides this bird’s reproductive output.',
       B: 'The raw offspring count measures absolute output. Relative fitness also needs the population mean.',
@@ -762,6 +809,7 @@ export const coaching2020: Record<number, OpenCoaching> = {
     answer: 'Relative fitness of 0.5.',
   },
   48: {
+    foundation: 'Bioaccumulation describes buildup within one organism. Biomagnification compares concentrations across feeding levels. Identify which comparison is being made and whether elimination keeps pace with intake.',
     distractors: {
       A: 'A trophic level’s complexity says little about how much persistent material its predators accumulate.',
       B: 'Sensitivity describes the response to a dose. Magnification concerns concentration across feeding levels.',
@@ -778,6 +826,7 @@ export const coaching2020: Record<number, OpenCoaching> = {
     answer: 'Rapid metabolism or excretion.',
   },
   49: {
+    foundation: 'Homology refers to shared evolutionary origin. A similar anatomical arrangement is an observation. To infer that it arose once, you also need evidence about the history of the lineages.',
     distractors: {
       A: 'Calling it derived requires identifying the ancestral state for the lineage under discussion.',
       B: 'A plesiomorphy would require evidence of inheritance from an ancestor with that arrangement.',
@@ -794,6 +843,7 @@ export const coaching2020: Record<number, OpenCoaching> = {
     answer: 'Map the anatomy onto a phylogeny and compare close relatives.',
   },
   50: {
+    foundation: 'Oxidation raises an element’s oxidation number and reduction lowers it. Assign the usual values to hydrogen and oxygen and make the total match the ion’s charge.',
     distractors: {
       A: 'Mycoplasma has a cell membrane but lacks a rigid cell wall, so the pairing fits.',
       B: 'This objection is valid. Some chlamydiae form a peptidoglycan ring during division. The key targets the reversal of ammonium oxidation.',

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="372" viewBox="0 0 660 372" font-family="Arial, sans-serif">
+<title>Tension measured at three muscle lengths</title>
+<rect width="660" height="372" rx="8" fill="#fbfcfa"/>
+<text x="25" y="28" font-size="20" fill="#183d37" text-anchor="start">Tension measured at three muscle lengths</text><text x="350" y="359" font-size="16" fill="#183d37" text-anchor="middle">Muscle length (mm)</text><g transform="translate(23,197) rotate(-90)"><text x="0" y="0" font-size="16" fill="#183d37" text-anchor="middle">Tension (N)</text></g>
+<path d="M85 302L625 302" stroke="#ccdbd8" /><text x="74" y="307" font-size="15" fill="#183d37" text-anchor="end">0</text>
+<path d="M85 275.8L625 275.8" stroke="#ccdbd8" /><text x="74" y="280.8" font-size="15" fill="#183d37" text-anchor="end">2</text>
+<path d="M85 249.5L625 249.5" stroke="#ccdbd8" /><text x="74" y="254.5" font-size="15" fill="#183d37" text-anchor="end">4</text>
+<path d="M85 223.3L625 223.3" stroke="#ccdbd8" /><text x="74" y="228.3" font-size="15" fill="#183d37" text-anchor="end">6</text>
+<path d="M85 197L625 197" stroke="#ccdbd8" /><text x="74" y="202" font-size="15" fill="#183d37" text-anchor="end">8</text>
+<path d="M85 170.8L625 170.8" stroke="#ccdbd8" /><text x="74" y="175.8" font-size="15" fill="#183d37" text-anchor="end">10</text>
+<path d="M85 144.5L625 144.5" stroke="#ccdbd8" /><text x="74" y="149.5" font-size="15" fill="#183d37" text-anchor="end">12</text>
+<path d="M85 118.3L625 118.3" stroke="#ccdbd8" /><text x="74" y="123.3" font-size="15" fill="#183d37" text-anchor="end">14</text>
+<path d="M85 92L625 92" stroke="#ccdbd8" /><text x="74" y="97" font-size="15" fill="#183d37" text-anchor="end">16</text>
+<path d="M162.1 302L162.1 309" stroke="#30524b" /><text x="162.1" y="327" font-size="15" fill="#183d37" text-anchor="middle">20</text>
+<path d="M355 302L355 309" stroke="#30524b" /><text x="355" y="327" font-size="15" fill="#183d37" text-anchor="middle">25</text>
+<path d="M547.9 302L547.9 309" stroke="#30524b" /><text x="547.9" y="327" font-size="15" fill="#183d37" text-anchor="middle">30</text>
+<path d="M85 92L85 302" stroke="#30524b" /><path d="M85 302L625 302" stroke="#30524b" />
+<text x="147.1" y="205.1" font-size="15" fill="#183d37" text-anchor="middle">7</text><text x="340" y="139.5" font-size="15" fill="#183d37" text-anchor="middle">12</text><text x="532.9" y="100.1" font-size="15" fill="#183d37" text-anchor="middle">15</text><text x="147.1" y="297" font-size="15" fill="#183d37" text-anchor="middle">0</text><text x="340" y="270.8" font-size="15" fill="#183d37" text-anchor="middle">2</text><text x="532.9" y="178.9" font-size="15" fill="#183d37" text-anchor="middle">9</text><path d="M85 59L112 59" stroke="#04685d" stroke-width="3"/><text x="119" y="64" font-size="15" fill="#04685d" text-anchor="start">Total on stimulation</text><polyline points="162.1,210.1 355,144.5 547.9,105.1" stroke="#04685d" fill="none" stroke-width="3.5" stroke-linejoin="round"/>
+<circle cx="162.1" cy="210.1" r="5" fill="#04685d"/><circle cx="355" cy="144.5" r="5" fill="#04685d"/><circle cx="547.9" cy="105.1" r="5" fill="#04685d"/><path d="M355 59L382 59" stroke="#aa4021" stroke-width="3" stroke-dasharray="8 5"/><text x="389" y="64" font-size="15" fill="#aa4021" text-anchor="start">Passive</text><polyline points="162.1,302 355,275.8 547.9,183.9" stroke="#aa4021" fill="none" stroke-width="3.5" stroke-linejoin="round" stroke-dasharray="8 5"/>
+<circle cx="162.1" cy="302" r="5" fill="#aa4021"/><circle cx="355" cy="275.8" r="5" fill="#aa4021"/><circle cx="547.9" cy="183.9" r="5" fill="#aa4021"/></svg>

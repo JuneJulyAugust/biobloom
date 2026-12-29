@@ -888,7 +888,8 @@ describe('December review journeys', () => {
     ['2026-12-27', 'SpringLight USABO Test Prep', '2018 USABO Open', '/?study=mock&year=2018'],
     ['2027-01-15', 'SpringLight USABO Test Prep', '2020 USABO Open', '/?study=mock&year=2020'],
     ['2027-01-16', 'SpringLight USABO Test Prep', 'All mock exams', '/?study=mock'],
-    ['2027-01-17', 'SpringLight USABO Test Prep', '2026 USABO Open', '/?study=mock&year=2026'],
+    ['2026-12-29', 'SpringLight USABO Test Prep', 'Open retest · December papers', '/?study=mock&paper=dec-retest'],
+    ['2027-01-03', 'Open exam practice', '2026 USABO Open', '/?study=mock&year=2026'],
   ])('pauses the daily deck on %s', async (date, heading, label, href) => {
     vi.setSystemTime(new Date(date + 'T14:00:00Z'))
     try {

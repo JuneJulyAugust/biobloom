@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="268" viewBox="0 0 480 268" font-family="Arial, sans-serif">
+<title>Alveoli at the same surface tension</title>
+<rect x="0" y="0" width="480" height="268" rx="9" fill="#f7faf9"/>
+<text x="240" y="28" text-anchor="middle" fill="#183e39" font-size="20" font-weight="bold">Alveoli at the same surface tension</text>
+<circle cx="111" cy="146" r="48" stroke="#157065" stroke-width="3" fill="#ddf1e9"/>
+<circle cx="330" cy="146" r="96" stroke="#356da1" stroke-width="3" fill="#e2eef8"/>
+<circle cx="111" cy="146" r="2" stroke="#183e39" stroke-width="3" fill="#183e39"/>
+<path d="M111 146h48m0 -5v10" fill="none" stroke="#183e39" stroke-width="2" />
+<text x="127" y="134" text-anchor="middle" fill="#183e39" font-size="17" font-weight="bold">60 µm</text>
+<circle cx="330" cy="146" r="2" stroke="#183e39" stroke-width="3" fill="#183e39"/>
+<path d="M330 146h96m0 -5v10" fill="none" stroke="#183e39" stroke-width="2" />
+<text x="362" y="134" text-anchor="middle" fill="#183e39" font-size="17" font-weight="bold">120 µm</text>
+</svg>

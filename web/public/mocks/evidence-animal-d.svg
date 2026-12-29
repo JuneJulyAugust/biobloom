@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="261" viewBox="0 0 480 261" font-family="Arial, sans-serif">
+<title>Oxygen stored before a dive</title>
+<rect x="0" y="0" width="480" height="261" rx="9" fill="#f7faf9"/>
+<text x="240" y="28" text-anchor="middle" fill="#183e39" font-size="20" font-weight="bold">Oxygen stored before a dive</text>
+<path d="M120 46V196" fill="none" stroke="#c8dad4" stroke-width="1.2" />
+<text x="120" y="218" text-anchor="middle" fill="#183e39" font-size="18">0</text>
+<path d="M175.5 46V196" fill="none" stroke="#c8dad4" stroke-width="1.2" />
+<text x="175.5" y="218" text-anchor="middle" fill="#183e39" font-size="18">2</text>
+<path d="M231 46V196" fill="none" stroke="#c8dad4" stroke-width="1.2" />
+<text x="231" y="218" text-anchor="middle" fill="#183e39" font-size="18">4</text>
+<path d="M286.5 46V196" fill="none" stroke="#c8dad4" stroke-width="1.2" />
+<text x="286.5" y="218" text-anchor="middle" fill="#183e39" font-size="18">6</text>
+<path d="M342 46V196" fill="none" stroke="#c8dad4" stroke-width="1.2" />
+<text x="342" y="218" text-anchor="middle" fill="#183e39" font-size="18">8</text>
+<path d="M397.5 46V196" fill="none" stroke="#c8dad4" stroke-width="1.2" />
+<text x="397.5" y="218" text-anchor="middle" fill="#183e39" font-size="18">10</text>
+<path d="M453 46V196" fill="none" stroke="#c8dad4" stroke-width="1.2" />
+<text x="453" y="218" text-anchor="middle" fill="#183e39" font-size="18">12</text>
+<text x="111" y="70" text-anchor="end" fill="#183e39" font-size="18">Lungs</text>
+<rect x="120" y="48" width="111" height="32" rx="2" fill="#157065"/>
+<text x="223" y="70" text-anchor="end" fill="#fff" font-size="18" font-weight="bold">4</text>
+<text x="111" y="117" text-anchor="end" fill="#183e39" font-size="18">Blood</text>
+<rect x="120" y="95" width="333" height="32" rx="2" fill="#356da1"/>
+<text x="445" y="117" text-anchor="end" fill="#fff" font-size="18" font-weight="bold">12</text>
+<text x="111" y="164" text-anchor="end" fill="#183e39" font-size="18">Muscle</text>
+<rect x="120" y="142" width="222" height="32" rx="2" fill="#157065"/>
+<text x="334" y="164" text-anchor="end" fill="#fff" font-size="18" font-weight="bold">8</text>
+<text x="240" y="245" text-anchor="middle" fill="#183e39" font-size="18">Oxygen volume (L)</text>
+</svg>

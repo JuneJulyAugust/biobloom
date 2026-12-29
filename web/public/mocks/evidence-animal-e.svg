@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="214" viewBox="0 0 480 214" font-family="Arial, sans-serif">
+<title>Blood sampled across an active leg</title>
+<rect x="0" y="0" width="480" height="214" rx="9" fill="#f7faf9"/>
+<text x="240" y="28" text-anchor="middle" fill="#183e39" font-size="20" font-weight="bold">Blood sampled across an active leg</text>
+<path d="M120 46V149" fill="none" stroke="#c8dad4" stroke-width="1.2" />
+<text x="120" y="171" text-anchor="middle" fill="#183e39" font-size="18">0</text>
+<path d="M186.6 46V149" fill="none" stroke="#c8dad4" stroke-width="1.2" />
+<text x="186.6" y="171" text-anchor="middle" fill="#183e39" font-size="18">4</text>
+<path d="M253.2 46V149" fill="none" stroke="#c8dad4" stroke-width="1.2" />
+<text x="253.2" y="171" text-anchor="middle" fill="#183e39" font-size="18">8</text>
+<path d="M319.8 46V149" fill="none" stroke="#c8dad4" stroke-width="1.2" />
+<text x="319.8" y="171" text-anchor="middle" fill="#183e39" font-size="18">12</text>
+<path d="M386.4 46V149" fill="none" stroke="#c8dad4" stroke-width="1.2" />
+<text x="386.4" y="171" text-anchor="middle" fill="#183e39" font-size="18">16</text>
+<path d="M453 46V149" fill="none" stroke="#c8dad4" stroke-width="1.2" />
+<text x="453" y="171" text-anchor="middle" fill="#183e39" font-size="18">20</text>
+<text x="111" y="70" text-anchor="end" fill="#183e39" font-size="18">Artery</text>
+<rect x="120" y="48" width="316.3" height="32" rx="2" fill="#157065"/>
+<text x="428.34999999999997" y="70" text-anchor="end" fill="#fff" font-size="18" font-weight="bold">19</text>
+<text x="111" y="117" text-anchor="end" fill="#183e39" font-size="18">Vein</text>
+<rect x="120" y="95" width="83.3" height="32" rx="2" fill="#356da1"/>
+<text x="195.25" y="117" text-anchor="end" fill="#fff" font-size="18" font-weight="bold">5</text>
+<text x="240" y="198" text-anchor="middle" fill="#183e39" font-size="18">Oxygen content (mL per 100 mL of blood)</text>
+</svg>

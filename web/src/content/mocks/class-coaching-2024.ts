@@ -64,7 +64,7 @@ export const classCoaching2024: Record<number, OpenCoaching> = {
     ],
     trap: 'Many carbon atoms in a tail do not make that tail a polymer.',
     check: 'What repeats in glycogen?',
-    answer: 'Glucose.',
+    answer: 'Glucose. Branches change how the glucose units connect, while the repeated building block stays the same.',
   },
   5: {
     distractors: {
@@ -80,7 +80,7 @@ export const classCoaching2024: Record<number, OpenCoaching> = {
     ],
     trap: 'Aspartate is also charged, but its negative charge would repel the backbone.',
     check: 'Which other basic residue is common in histones?',
-    answer: 'Arginine.',
+    answer: 'Arginine. Its positively charged side chain also attracts the negative phosphates on DNA.',
   },
   6: {
     distractors: {
@@ -96,7 +96,7 @@ export const classCoaching2024: Record<number, OpenCoaching> = {
     ],
     trap: 'A hormone in blood reaches many cells. Only responsive targets change their behavior.',
     check: 'Would an unrelated cell without estrogen receptors respond specifically?',
-    answer: 'No.',
+    answer: 'No. Estradiol may enter the cell, but the cell needs a receptor to convert its presence into a specific response.',
     caution: 'C is the best fit for endocrine signaling. Hydrophobicity alone does not establish that every exposure triggers a response.',
   },
   7: {
@@ -174,7 +174,7 @@ export const classCoaching2024: Record<number, OpenCoaching> = {
     ],
     trap: 'Restricting branch growth and suppressing seed germination are separate processes.',
     check: 'Which hormone promotes fruit ripening?',
-    answer: 'Ethylene.',
+    answer: 'Ethylene helps many fruits ripen. A signal that changes ripening need not have the same effect on seed germination.',
   },
   12: {
     aim: 'Identify what must fit between adjacent thylakoid membranes.',
@@ -184,7 +184,7 @@ export const classCoaching2024: Record<number, OpenCoaching> = {
     ],
     trap: 'The important constraint is space for protein complexes. Protons themselves are tiny.',
     check: 'Which photosystem is enriched in tightly stacked regions?',
-    answer: 'Photosystem II.',
+    answer: 'Photosystem II is concentrated in the closely appressed membranes of the grana.',
     caution: 'B identifies a bulky complex. D points to another process requiring stromal access. The question does not separate them cleanly.',
     focus: true,
   },
@@ -202,7 +202,7 @@ export const classCoaching2024: Record<number, OpenCoaching> = {
     ],
     trap: 'P680⁺ has lost an electron. A downstream block leaves upstream carriers reduced.',
     check: 'What if water could no longer supply electrons to P680⁺?',
-    answer: 'Its re-reduction would slow.',
+    answer: 'P680⁺ would regain an electron more slowly. A block on the electron supply side can leave P680 oxidized, while a block farther downstream tends to back up reduced carriers.',
     focus: true,
   },
   14: {
@@ -262,7 +262,7 @@ export const classCoaching2024: Record<number, OpenCoaching> = {
     ],
     trap: 'Lower transpiration is the result of narrowing pores in this pathway.',
     check: 'What else enters a leaf more slowly through closed pores?',
-    answer: 'Carbon dioxide.',
+    answer: 'Carbon dioxide. Saving water by closing pores can also slow the carbon supply for photosynthesis.',
   },
   18: {
     distractors: {
@@ -278,7 +278,7 @@ export const classCoaching2024: Record<number, OpenCoaching> = {
     ],
     trap: 'Separate the structure that releases pollen from the structure that receives it.',
     check: 'Which floral part catches airborne pollen?',
-    answer: 'The stigma.',
+    answer: 'The stigma receives pollen. Its feathery shape in many wind-pollinated plants increases the area available to catch grains.',
   },
   19: {
     distractors: {
@@ -294,7 +294,7 @@ export const classCoaching2024: Record<number, OpenCoaching> = {
     ],
     trap: 'The question asks what happens passively. Compensation runs in the opposite direction.',
     check: 'Which process replaces lost ions?',
-    answer: 'Active uptake at the gills.',
+    answer: 'Active uptake at the gills. The passive arrow points out of the fish, so the compensating ion transport must point inward.',
   },
   20: {
     distractors: {
@@ -310,7 +310,7 @@ export const classCoaching2024: Record<number, OpenCoaching> = {
     ],
     trap: 'The lower bars show how often horses chose each gait, measured on the right axis.',
     check: 'Which gait costs less near 1 m/s?',
-    answer: 'Walking.',
+    answer: 'Walking. Compare points directly above the same speed and choose the lower oxygen cost per meter.',
     focus: true,
   },
   21: {
@@ -371,7 +371,7 @@ export const classCoaching2024: Record<number, OpenCoaching> = {
     ],
     trap: 'An ingredient can activate one pathway without determining the whole mixture’s perception. Never taste laboratory chemicals.',
     check: 'Which option links sodium chloride to a channel?',
-    answer: 'E.',
+    answer: 'E. Sodium ions can enter through an ion channel, whereas a bitter compound can signal through a G protein.',
     caution: 'No unique taste follows from the information given. Treat this as a receptor question only.',
   },
   25: {
@@ -396,11 +396,11 @@ export const classCoaching2024: Record<number, OpenCoaching> = {
     aim: 'Express the annual fraction of new cases per thousand people.',
     steps: [
       'Divide 500 new cases by 100,000 people to obtain 0.005 for that year.',
-      'Multiply by 1,000 to get 5 new cases per 1,000 people.',
+      'There are 100 groups of 1,000 people in 100,000. Distribute 500 new cases across those groups to obtain 5 cases per 1,000 people.',
     ],
     trap: 'A expresses the same fraction per hundred. B uses the requested denominator.',
     check: 'How many cases would the same fraction predict among 2,000 people?',
-    answer: 'Ten.',
+    answer: 'Ten. Two groups of 1,000 each contribute five expected cases. The number of cases doubles while incidence per thousand stays fixed.',
   },
   27: {
     distractors: {
@@ -416,7 +416,7 @@ export const classCoaching2024: Record<number, OpenCoaching> = {
     ],
     trap: 'A hormone that increases energy use can reduce energy stores. Those two changes move in opposite directions.',
     check: 'Which listed hormone helps set daily rhythms?',
-    answer: 'Melatonin.',
+    answer: 'Melatonin. Its secretion normally rises during darkness, providing a timing signal.',
   },
   28: {
     distractors: {
@@ -438,8 +438,8 @@ export const classCoaching2024: Record<number, OpenCoaching> = {
     distractors: {
       A: 'Retinal pathways branch, combine inputs and compare signals from neighboring cells. These fit A, B and D.',
       B: 'E includes a direct route to the motor output alongside longer routes through interneurons, consistent with reflex circuitry.',
-      D: 'Feedback in C can renew excitation. Longer paths in E can deliver later inputs to the same output.',
-      E: 'Only C sends output back through X. Delayed inhibition followed by recovery can support rhythmic activity.',
+      D: 'Excitatory feedback can reactivate the output in C. Unequal path lengths in E can spread arrivals over time. Either mechanism could prolong the response.',
+      E: 'Circuit C returns a signal through X. Delayed inhibition can silence the output, then fade enough to allow renewed firing. That feedback makes a rhythm possible.',
     },
     aim: 'Test whether timing requires a particular wiring pattern.',
     steps: [
@@ -448,7 +448,7 @@ export const classCoaching2024: Record<number, OpenCoaching> = {
     ],
     trap: 'Postsynaptic potentials add together. Individual all-or-none action potentials do not grow by summing.',
     check: 'What if several different synapses contribute simultaneously?',
-    answer: 'That is spatial summation.',
+    answer: 'Spatial summation. Different input locations distinguish it from repeatedly activating one synapse. Both patterns can occur in the same neuron.',
   },
   30: {
     distractors: {
@@ -514,7 +514,7 @@ export const classCoaching2024: Record<number, OpenCoaching> = {
     ],
     trap: 'Habituation is a waning response to repeated stimulation, which would not explain learning to sit on command.',
     check: 'What if the dog gradually ignored a harmless sound?',
-    answer: 'Habituation.',
+    answer: 'Habituation. The response fades with repetition even though no reward or punishment follows the sound.',
   },
   34: {
     distractors: {
@@ -530,7 +530,7 @@ export const classCoaching2024: Record<number, OpenCoaching> = {
     ],
     trap: 'A normal chromosome count does not guarantee that every chromosome segment remains intact.',
     check: 'Does a microdeletion necessarily change chromosome number?',
-    answer: 'No.',
+    answer: 'No. A chromosome missing a small internal segment can still be counted as one chromosome.',
   },
   35: {
     distractors: {
@@ -563,7 +563,7 @@ export const classCoaching2024: Record<number, OpenCoaching> = {
     ],
     trap: 'A variant near a causal gene may show an association through linkage.',
     check: 'Would a protein abundance measurement directly identify the DNA base at each site?',
-    answer: 'No.',
+    answer: 'No. Even two different DNA codons can encode the same amino acid, leaving the protein unchanged.',
   },
   37: {
     distractors: {
@@ -629,7 +629,7 @@ export const classCoaching2024: Record<number, OpenCoaching> = {
     ],
     trap: 'Taking the square root of the observed AA fraction assumes equilibrium unnecessarily.',
     check: 'How many copies of a are present?',
-    answer: 'Two hundred.',
+    answer: 'There are 1,000 allele copies in all. Subtract the 800 A copies to get 200 copies of a.',
     caution: 'The observed genotype counts do not fit exact Hardy–Weinberg proportions. Direct counting still works.',
   },
   41: {
@@ -694,7 +694,7 @@ export const classCoaching2024: Record<number, OpenCoaching> = {
     ],
     trap: 'The observed barrier acts after fertilization because offspring exist.',
     check: 'What is the directly observed barrier?',
-    answer: 'Hybrid sterility.',
+    answer: 'Hybrid sterility. Fertilization succeeds, placing the barrier after the zygote forms.',
     caution: 'Sharing a field today does not establish where the species first diverged.',
     focus: true,
   },
@@ -729,7 +729,7 @@ export const classCoaching2024: Record<number, OpenCoaching> = {
     ],
     trap: 'A node feeding many consumers need not be a predator. Read the arrowheads first.',
     check: 'What animal role would require arrows from prey into X?',
-    answer: 'A predator.',
+    answer: 'A predator receives energy from prey, so the arrows would point from those prey toward X.',
   },
   47: {
     distractors: {
@@ -745,7 +745,7 @@ export const classCoaching2024: Record<number, OpenCoaching> = {
     ],
     trap: 'A red tide is an event, so its name need not match the name of the organism.',
     check: 'Do all dinoflagellates cause harmful blooms?',
-    answer: 'No.',
+    answer: 'No. Identifying the group alone does not establish that a species produces toxins or will reach bloom density.',
   },
   48: {
     distractors: {
@@ -766,9 +766,9 @@ export const classCoaching2024: Record<number, OpenCoaching> = {
   49: {
     distractors: {
       A: 'Cnidarians develop from two primary germ layers, so this statement fits the stinging structures.',
-      B: 'A central digestive cavity with one opening is characteristic of cnidarians.',
+      B: 'Food enters a central cavity that both digests and distributes nutrients. This shared function explains why “gastrovascular” fits cnidarians.',
       C: 'In many jellyfish, the swimming medusa produces gametes. The statement needs only some examples.',
-      D: 'Reef-building corals host photosynthetic symbionts and can receive organic nutrients from them.',
+      D: 'Reef-building corals can receive sugars from photosynthetic symbionts that gain shelter and nutrients. A single valid example satisfies “some members.”',
     },
     aim: 'Use the stinging structure to identify the phylum, then find the false trait.',
     steps: [
@@ -777,7 +777,7 @@ export const classCoaching2024: Record<number, OpenCoaching> = {
     ],
     trap: 'The question asks for the false statement. A medusa stage occurs in some cnidarians.',
     check: 'Which term names the whole stinging cell?',
-    answer: 'Cnidocyte.',
+    answer: 'The cnidocyte is the entire cell. Its nematocyst is the capsule containing a thread that can discharge.',
   },
   50: {
     distractors: {

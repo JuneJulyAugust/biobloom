@@ -4,6 +4,9 @@ import { afterEach, describe, expect, it, vi } from 'vitest'
 
 // Compile the large lazy-loaded exam bank before starting the DOM query timeout.
 import '@/components/open-mock-workspace'
+import { OpenStudyGuide } from '@/components/open-study-guide'
+import { buildMockPlan } from '@/lib/study/mock-plan'
+import { topics } from '@/content/mocks/open-study-topics'
 import { StudentStudyWorkspace } from '@/components/student-study-workspace'
 import { ch05AuthoredQuestions } from '@/lib/study/generated-question-fixtures'
 import { parseMockAttempts, updateMockAttempt } from '@/lib/study/mock-attempt-storage'
@@ -22,6 +25,98 @@ function question(id: string, overrides: Partial<StudyQuestion> = {}): StudyQues
 }
 
 describe('USABO Open mocks', () => {
+  it('keeps a 110-minute retest across reloads and reports shuffled choices in source order', async () => {
+    const user = userEvent.setup()
+    const id = 'retest-demo'
+    const questions = (year: number) => Array.from({ length: 50 }, (_, i) =>
+      question(year + '-Q' + String(i + 1).padStart(2, '0'), {
+        correctChoiceIds: ['a'],
+        ...(year === 2018 && i === 0 && { choices: ['a', 'b'].map((id, j) => ({
+          id, label: id.toUpperCase(), text: String(j + 4) + '.', markdown: String(j + 4) + '.',
+        })) }),
+      }))
+    const chapters = [{ ...mockChapters[0], officialQuestions: [2018, 2019, 2024, 2025].flatMap(questions) }]
+    for (const year of [2018, 2019, 2024, 2025]) {
+      updateMockAttempt(id, year, () => ({
+        startedAt: 1, submittedAt: 2, answers: { [year + '-Q01']: ['b'] },
+        currentQuestionId: year + '-Q01', flagged: [],
+      }))
+    }
+    const mount = () => render(<StudentStudyWorkspace chapters={chapters} studentId={id} initialStudyArea="mock" initialMockId="dec-retest" />)
+    const start = Date.now()
+    const clock = vi.spyOn(Date, 'now').mockReturnValue(start)
+    const view = mount()
+    await user.click(await screen.findByRole('button', { name: 'Start 110-minute retest' }))
+    expect(screen.getByRole('timer')).toHaveTextContent('110:00')
+    expect(screen.getByText('4.')).toBeVisible()
+    expect(screen.getByText('5.')).toBeVisible()
+    await user.keyboard('a')
+    expect(screen.getAllByRole('radio')[0]).toBeChecked()
+    await user.click(screen.getByRole('button', { name: 'Pause · 2 left' }))
+    expect(screen.queryByRole('radio')).toBeNull()
+    view.unmount()
+    clock.mockReturnValue(start + 86_400_000)
+    const paused = mount()
+    expect(await screen.findByText(/110:00 remaining · 1 pause left/)).toBeVisible()
+    await user.click(screen.getByRole('button', { name: 'Resume retest' }))
+    await user.click(screen.getByRole('button', { name: 'Pause · 1 left' }))
+    clock.mockReturnValue(start + 86_400_000 + 5000)
+    await user.click(screen.getByRole('button', { name: 'Resume retest' }))
+    expect(screen.getByRole('button', { name: 'No pauses left' })).toBeDisabled()
+    paused.unmount()
+    const adjusted = start + 86_400_000 + 5000
+    clock.mockReturnValue(adjusted + 109 * 60_000)
+    const resumed = mount()
+    expect((await screen.findAllByRole('radio'))[0]).toBeChecked()
+    expect(screen.getByRole('timer')).toHaveTextContent('01:00')
+    resumed.unmount()
+    clock.mockReturnValue(adjusted + 110 * 60_000)
+    mount()
+    expect(await screen.findByLabelText('Retest comparison')).toHaveTextContent('New · 2025 class')
+    expect(screen.getByText('First attempt')).toBeVisible()
+    expect(screen.getByText('Same choice twice')).toBeVisible()
+    clock.mockRestore()
+  })
+
+  it('opens the study map and returns to the library without starting an exam', async () => {
+    const user = userEvent.setup()
+    render(<StudentStudyWorkspace chapters={mockChapters} studentId="map-demo" initialStudyArea="mock" />)
+    await user.click(await screen.findByRole('button', { name: 'January study map' }))
+    expect(screen.getByText(/Finish a December Open/)).toBeVisible()
+    await user.click(screen.getByRole('button', { name: 'All mock exams' }))
+    expect(screen.getByRole('heading', { name: 'Mock exam plan' })).toBeVisible()
+  })
+
+  it('counts only comparable answers and loads video segments with explicit boundaries on demand', async () => {
+    const user = userEvent.setup()
+    const papers = buildMockPlan(buildOpenMockPapers([]))
+    const paper = papers.find(p => p.id === '2018')!
+    const item = papers.find(p => p.id === 'original-a')!.questions[0]!
+    paper.playable = true
+    paper.questions = [20, 24, 11, 25, 12, 4].map(number => ({ ...item, id: 'q' + number, number,
+      promptMarkdown: 'Which is FALSE?', correctChoiceIds: ['a'], newForClass: number === 12 ? true : undefined,
+      originalCredit: number === 25 ? 1 : undefined }))
+    const attempt = { startedAt: 1, submittedAt: 2, currentQuestionId: 'q20', flagged: ['q20'],
+      answers: { q20: ['b'], q24: ['a'], q11: ['b'], q25: ['b'], q12: ['b'], 'semi-2023-Q61': ['a'] } }
+    render(<OpenStudyGuide papers={papers} attempts={{ 2018: attempt, 'semi-2023': attempt }} now={3} back={() => {}} />)
+    expect(screen.getByText('2 misses in 3 comparable answers')).toBeVisible()
+    expect(screen.getByText(/2023 Semifinal · Separate/)).toBeVisible()
+    expect(screen.getByText(/2018 Q20 · B → A/)).toBeVisible()
+    for (const topic of topics) {
+      await user.click(screen.getByRole('button', { name: new RegExp(topic.title) }))
+      for (const [label, video, start, end] of topic.clips) {
+        const toSeconds = (stamp: string) => stamp.split(':').reduce((n, v) => n * 60 + Number(v), 0)
+        expect(toSeconds(end)).toBeGreaterThan(toSeconds(start))
+        const button = screen.getByRole('button', { name: new RegExp(label) })
+        expect(button).toHaveTextContent(start + ' – ' + end)
+        fireEvent.click(button)
+        expect(screen.getByTitle(label).getAttribute('src')).toContain(video + '?start=' + toSeconds(start) + '&end=' + toSeconds(end))
+        fireEvent.click(button)
+        expect(screen.queryByTitle(label)).toBeNull()
+      }
+    }
+  })
+
   it('ends a choice before the next subject heading in older chapter imports', () => {
     for (const heading of ['5% Biosystematics (1 Question)', 'BIOSYSTEMATICS (5%, 2 questions) ## Questions49 and 50: ![tree](tree.png)']) {
       const text = 'Natural selection. ## ' + heading
@@ -125,7 +220,7 @@ describe('USABO Open mocks', () => {
     await user.click(navigation.getByRole('button', { name: 'Mock exams' }))
     expect(navigation.getByRole('button', { name: 'Mock exams' })).toHaveAttribute('aria-current', 'page')
     expect(within(await screen.findByRole('region', { name: 'December 2026' })).getAllByRole('heading', { level: 4 }).map((heading) => heading.textContent))
-      .toEqual(['2025 USABO Open', '2019 USABO Open', '2024 USABO Open', '2018 USABO Open', '2023 Semifinal', '2022 Semifinal', '2020 Semifinal'])
+      .toEqual(['2025 USABO Open', '2019 USABO Open', '2024 USABO Open', '2018 USABO Open', '2023 Semifinal', 'Open retest · December papers', 'BioBloom original D', 'BioBloom original E'])
     await user.click(screen.getByRole('button', { name: 'Open paper for 2022' }))
     await user.click(screen.getByRole('button', { name: 'Start 50-minute mock' }))
     expect(screen.getByRole('timer')).toHaveTextContent('50:00')
@@ -216,8 +311,8 @@ describe('USABO Open mocks', () => {
     expect(await screen.findByRole('heading', { name: 'Mock exam plan' })).toBeInTheDocument()
     expect(screen.getByRole('button', { name: 'Open paper for BioBloom original A' })).toBeEnabled()
     expect(screen.getByRole('button', { name: 'Open paper for BioBloom original B' })).toBeEnabled()
-    expect(screen.getByText('4 Sunday mocks')).toBeVisible()
-    expect(screen.getAllByRole('button', { name: /Open paper for BioBloom original/ })).toHaveLength(3)
+    expect(screen.getByText('16 independent mocks · 1 retest')).toBeVisible()
+    expect(screen.getAllByRole('button', { name: /Open paper for BioBloom original/ })).toHaveLength(15)
   })
 
   it('cycles through exception misses and unflagged misses without modifying saved answers', async () => {
@@ -474,6 +569,10 @@ describe('SpringLight mock workspace', () => {
     await user.click(screen.getByRole('radio', { name: /A new peptide bond/ }))
     await click('Check my answer')
     expect(screen.getByText(/Incorrect on retry/)).toHaveFocus()
+    const retryOption = screen.getByText('Check your retry').closest('li')!
+    expect(within(retryOption).getByText(/A new peptide bond/)).toBeVisible()
+    expect(within(retryOption).getByText(/Peptide bonds join backbone groups/)).toBeVisible()
+    expect(screen.getByText('You chose A')).toBeVisible()
     expect(screen.getByText(/50 left to review/)).toBeVisible()
     expect(screen.getByText(/Neither aspartate nor lysine supplies a thiol/)).toBeVisible()
     await click('Retry without the solution')
@@ -482,6 +581,7 @@ describe('SpringLight mock workspace', () => {
     await user.click(screen.getByRole('radio', { name: /An ionic attraction/ }))
     await click('Check my answer')
     expect(screen.getByText(/Correct on retry/)).toBeVisible()
+    expect(screen.queryByText('Check your retry')).toBeNull()
     expect(screen.getByText('Worked solution')).toBeVisible()
     expect(screen.getByText(/49 left to review/)).toBeVisible()
     const { review, ...unchanged } = read()
@@ -493,7 +593,7 @@ describe('SpringLight mock workspace', () => {
     await click('Review')
     await click('Mock review')
     expect(await screen.findByText('49 left to review')).toBeVisible()
-    expect(screen.getByRole('link', { name: 'Open exam for 2024 Semifinal' })).toHaveAttribute('href', '/?study=mock&paper=semi-2024')
+    expect(screen.queryByRole('link', { name: 'Open exam for 2024 Semifinal' })).not.toBeInTheDocument()
     expect(screen.getByRole('link', { name: 'Resume review for BioBloom original A' }))
       .toHaveAttribute('href', '/?study=mock&paper=original-a')
   })
@@ -589,7 +689,8 @@ describe('SpringLight mock workspace', () => {
     expect(parseMockAttempts(raw!)['semi-2025']!.review!['semi-2025-QC1']!.selfReviewed).toBe(true)
     expect(screen.queryByRole('textbox')).toBeNull()
     await click('All mock exams')
-    expect(screen.getByText(/1\.4 \/ 98 points · Provisional · 97 to review/)).toBeVisible()
+    expect(screen.queryByRole('heading', { name: '2025 Semifinal' })).toBeNull()
+    expect(parseMockAttempts(raw!)['semi-2025']!.submittedAt).toBeDefined()
   })
 
   it('undoes an empty start even after timeout without touching other attempts or newer responses', async () => {

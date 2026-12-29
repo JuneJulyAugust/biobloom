@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="372" viewBox="0 0 660 372" font-family="Arial, sans-serif">
+<title>Resting metabolic rate across temperatures</title>
+<rect width="660" height="372" rx="8" fill="#fbfcfa"/>
+<text x="25" y="28" font-size="20" fill="#183d37" text-anchor="start">Resting metabolic rate across temperatures</text><text x="350" y="359" font-size="16" fill="#183d37" text-anchor="middle">Air temperature (°C)</text><g transform="translate(23,197) rotate(-90)"><text x="0" y="0" font-size="16" fill="#183d37" text-anchor="middle">Metabolic rate (W)</text></g>
+<path d="M85 302L625 302" stroke="#ccdbd8" /><text x="74" y="307" font-size="15" fill="#183d37" text-anchor="end">0</text>
+<path d="M85 249.5L625 249.5" stroke="#ccdbd8" /><text x="74" y="254.5" font-size="15" fill="#183d37" text-anchor="end">4</text>
+<path d="M85 197L625 197" stroke="#ccdbd8" /><text x="74" y="202" font-size="15" fill="#183d37" text-anchor="end">8</text>
+<path d="M85 144.5L625 144.5" stroke="#ccdbd8" /><text x="74" y="149.5" font-size="15" fill="#183d37" text-anchor="end">12</text>
+<path d="M85 92L625 92" stroke="#ccdbd8" /><text x="74" y="97" font-size="15" fill="#183d37" text-anchor="end">16</text>
+<path d="M85 302L85 309" stroke="#30524b" /><text x="85" y="327" font-size="15" fill="#183d37" text-anchor="middle">0</text>
+<path d="M152.5 302L152.5 309" stroke="#30524b" /><text x="152.5" y="327" font-size="15" fill="#183d37" text-anchor="middle">5</text>
+<path d="M220 302L220 309" stroke="#30524b" /><text x="220" y="327" font-size="15" fill="#183d37" text-anchor="middle">10</text>
+<path d="M287.5 302L287.5 309" stroke="#30524b" /><text x="287.5" y="327" font-size="15" fill="#183d37" text-anchor="middle">15</text>
+<path d="M355 302L355 309" stroke="#30524b" /><text x="355" y="327" font-size="15" fill="#183d37" text-anchor="middle">20</text>
+<path d="M422.5 302L422.5 309" stroke="#30524b" /><text x="422.5" y="327" font-size="15" fill="#183d37" text-anchor="middle">25</text>
+<path d="M490 302L490 309" stroke="#30524b" /><text x="490" y="327" font-size="15" fill="#183d37" text-anchor="middle">30</text>
+<path d="M557.5 302L557.5 309" stroke="#30524b" /><text x="557.5" y="327" font-size="15" fill="#183d37" text-anchor="middle">35</text>
+<path d="M625 302L625 309" stroke="#30524b" /><text x="625" y="327" font-size="15" fill="#183d37" text-anchor="middle">40</text>
+<path d="M85 92L85 302" stroke="#30524b" /><path d="M85 302L625 302" stroke="#30524b" />
+<path d="M85 59L112 59" stroke="#04685d" stroke-width="3"/><text x="119" y="64" font-size="15" fill="#04685d" text-anchor="start">Metabolic rate</text><polyline points="85,118.3 152.5,144.5 220,170.8 287.5,197 355,223.3 422.5,249.5 490,249.5 557.5,236.4 625,197" stroke="#04685d" fill="none" stroke-width="3.5" stroke-linejoin="round"/>
+<circle cx="85" cy="118.3" r="5" fill="#04685d"/><circle cx="152.5" cy="144.5" r="5" fill="#04685d"/><circle cx="220" cy="170.8" r="5" fill="#04685d"/><circle cx="287.5" cy="197" r="5" fill="#04685d"/><circle cx="355" cy="223.3" r="5" fill="#04685d"/><circle cx="422.5" cy="249.5" r="5" fill="#04685d"/><circle cx="490" cy="249.5" r="5" fill="#04685d"/><circle cx="557.5" cy="236.4" r="5" fill="#04685d"/><circle cx="625" cy="197" r="5" fill="#04685d"/></svg>

@@ -29,10 +29,10 @@ export const coaching2019: Record<number, OpenCoaching> = {
       'As drug concentration rises, the Taxol curve climbs from about 125 to 350. The colchicine curve drops from about 95 to 30.',
       'Spindle fibers consist of microtubules assembled from tubulin. The key takes the higher reading as support for spindle assembly.',
     ],
-    trap: 'The vertical axis measures tubulin. It gives no count of successful cell divisions.',
+    trap: 'Make two columns. The graph measures tubulin, but the question asks about division. To connect them, you must assume that more material makes a functional spindle.',
     caution: 'The key uses a simplified model. Taxol can stabilize microtubules so strongly that mitosis stalls.',
     check: 'Could an assembled spindle still fail to move chromosomes?',
-    answer: 'Yes. Chromosome movement depends on microtubules growing and shortening.',
+    answer: 'Yes. A spindle must both assemble and change length. Stabilizing a microtubule can help it persist while preventing the shortening needed to move a chromosome.',
   },
   3: {
     distractors: {
@@ -64,7 +64,7 @@ export const coaching2019: Record<number, OpenCoaching> = {
     ],
     trap: 'The ring nitrogen has a lone pair and can accept a hydrogen bond when neutral. The arrows near it point to C–N bonds.',
     check: 'Can the neutral hydroxyl oxygen also accept a hydrogen bond?',
-    answer: 'Yes. It has available lone pairs.',
+    answer: 'Yes. The hydrogen on O–H can be donated in a hydrogen bond. The lone pairs on that same oxygen allow it to accept a bond from another molecule.',
   },
   5: {
     distractors: {
@@ -76,12 +76,12 @@ export const coaching2019: Record<number, OpenCoaching> = {
     aim: 'Track the electron donor and the ring carbons separately.',
     steps: [
       'At step 1, NADH becomes NAD⁺. It gives up electrons, and O₂ accepts electrons as two hydroxyl groups appear on the ring.',
-      'Each affected carbon gains a bond to oxygen. Its oxidation state rises. The product at step 2 is acetyl-CoA, which can enter the citric acid cycle.',
+      'Check the substrate separately. Each affected carbon gains a bond to oxygen and loses a share of electron density, so its oxidation state rises. The acetyl-CoA shown later can feed the citric acid cycle.',
     ],
     trap: 'Seeing NADH used does not identify which molecule gained electrons.',
     caution: 'The key gives B. It correctly identifies a redox step but reverses the change in toluene. The ring is oxidized.',
     check: 'Which cofactor is oxidized in step 1?',
-    answer: 'NADH. It becomes NAD⁺.',
+    answer: 'NADH loses electrons to become NAD⁺. Oxygen gains electrons. The substrate can be oxidized in the same step as NADH.',
   },
   6: {
     distractors: {
@@ -180,7 +180,7 @@ export const coaching2019: Record<number, OpenCoaching> = {
     trap: 'A channel crossing a membrane can have its pore lined by protein. The two descriptions refer to different surfaces.',
     caution: 'I is imprecise. Desmosomes anchor intermediate filaments. Cardiac muscle uses desmin, while keratins are typical in epithelia.',
     check: 'Which way would a polar residue usually face in a water-filled pore?',
-    answer: 'Inward toward the water.',
+    answer: 'A polar side chain can face water inside the pore while a nonpolar side chain on the same helix faces lipid tails. Ask which surface the question names.',
   },
   12: {
     distractors: {
@@ -326,7 +326,7 @@ export const coaching2019: Record<number, OpenCoaching> = {
     ],
     trap: 'One central nucleus is common in cardiac cells, whereas skeletal fibers have many peripheral nuclei. That difference rules out E.',
     check: 'Would intercalated discs be a shared feature?',
-    answer: 'No. They connect adjacent cardiac muscle cells.',
+    answer: 'No. They connect cardiac muscle cells. To find a shared feature, trace how both muscle types release stored calcium even though they use different triggers.',
     focus: true,
   },
   21: {
@@ -344,15 +344,15 @@ export const coaching2019: Record<number, OpenCoaching> = {
     trap: 'Epinephrine also activates receptors in other organs. Use the target tissue to separate the two cyclic AMP choices.',
     caution: 'The published key gives A. B pairs β₁ and cAMP, the standard cardiac pathway discussed in class. Calcium handling changes downstream.',
     check: 'What does adenylyl cyclase make from ATP?',
-    answer: 'Cyclic AMP (cAMP).',
+    answer: 'It converts ATP to cyclic AMP. A question about the direct product of this enzyme and a question about calcium entry ask about different steps.',
     focus: true,
   },
   22: {
     distractors: {
       B: 'Two percent of the filtered 25,200 mmol would be 504 mmol. The urine contains only 150 mmol.',
       C: 'Fifteen percent would mean losing 3,780 mmol per day, far more than 1.2 liters of this urine contains.',
-      D: 'The concentrations look similar, but the volumes differ 150-fold. Concentration alone cannot yield the excreted fraction.',
-      E: 'The 150 mmol excreted matches daily intake. The denominator here is the much larger amount filtered before reabsorption.',
+      D: 'The urine concentration is almost as high as that of the filtrate. But 1.2 L leaves the body for every 180 L filtered. Compare mmol per day by multiplying each concentration by its volume.',
+      E: 'Intake and excretion can match even when the kidney reabsorbs most of its filtered sodium. Begin with the 25,200 mmol crossing the glomeruli each day.',
     },
     aim: 'Sketch the two ends of a nephron. What fraction of the sodium entering the filter leaves in urine?',
     steps: [
@@ -382,20 +382,22 @@ export const coaching2019: Record<number, OpenCoaching> = {
     focus: true,
   },
   24: {
+    foundation: 'A T-cell receptor reads two things together. A class I MHC molecule displays a short peptide at the cell surface. The receptor must recognize the combination. CD8 helps the T cell interact with class I.',
     distractors: {
       A: 'Relatedness between viruses alone cannot establish which antigen a T-cell receptor recognizes.',
-      B: 'Antibodies can bind intact antigen. A conventional CD8 T cell recognizes a peptide bound to class I MHC. B confuses these two recognition systems.',
+      B: 'The word “specific” is tempting. An antibody can bind an intact antigen directly. That tells you nothing about which peptide–MHC pair the CD8 cell recognizes.',
       C: 'Class II is the wrong restriction for a conventional CD8 response. The claimed CD4 target is also absent from the description.',
       D: 'Naming an antigen-presenting cell does not fix the class II mismatch or explain the unexplained switch to a CD4 target.',
     },
-    aim: 'Identify the two features a cytotoxic T cell must recognize on a target.',
+    aim: 'Separate the killer from the target. Which cell has CD8, and what must the other cell display?',
     steps: [
-      'CD8 identifies a T-cell subset. Each clone has its own receptor specificity for a particular peptide bound to a compatible class I MHC molecule.',
-      'A CD4 T cell is nucleated and displays class I MHC too. It can be a target if it displays the matching peptide, as in E.',
+      'Start with the killer. It is a CD8 T cell, so class II in C and D cannot establish the required match.',
+      'Next check the target. A CD4 T cell has a nucleus and can display peptides on class I, even though its own receptor normally recognizes class II.',
+      'E supplies a compatible class I molecule and a source of the relevant peptide. Killing is possible if the target displays that peptide. Infection alone does not guarantee it.',
     ],
     trap: 'Check the subject of each claim. C and D name one target at the start and switch to an unexplained CD4 target at the end.',
-    check: 'Is sharing the right class I molecule alone enough?',
-    answer: 'No. The displayed peptide also has to match.',
+    check: 'Keep class I the same but replace the peptide with one this clone does not recognize. Does recognition persist?',
+    answer: 'No. A compatible display molecule satisfies only the first condition.',
     focus: true,
   },
   25: {
@@ -442,9 +444,9 @@ export const coaching2019: Record<number, OpenCoaching> = {
       'The hypothalamus releases CRH, which stimulates the anterior pituitary to release ACTH. ACTH stimulates cortisol secretion by the adrenal cortex.',
       'Cortisol normally suppresses both upstream signals. Low cortisol removes some inhibition, so an intact pituitary releases more ACTH.',
     ],
-    trap: 'D predicts less CRH. Lower output reduces the feedback brake, so the hypothalamus should increase CRH.',
+    trap: 'Low cortisol alone cannot locate a defect. The expected rise in ACTH requires a working hypothalamus and pituitary. A damaged pituitary could instead leave both hormones low.',
     check: 'If an adrenal tumor independently released excess cortisol, what would happen to ACTH?',
-    answer: 'ACTH would fall as negative feedback increased.',
+    answer: 'ACTH would fall because cortisol still suppresses the pituitary. A tumor making cortisol independently can keep secreting it despite the drop in ACTH.',
     focus: true,
   },
   28: {
@@ -509,7 +511,7 @@ export const coaching2019: Record<number, OpenCoaching> = {
     ],
     trap: 'Trial-and-error learning requires consequences that depend on the animal’s behavior. Both stimuli here occur regardless of what the worm does.',
     check: 'What if repeated harmless light simply evoked a weaker response over time?',
-    answer: 'That would suggest habituation.',
+    answer: 'That suggests habituation. To show conditioning, you would need evidence that the light acquired meaning by predicting a second stimulus.',
   },
   32: {
     distractors: {
@@ -573,12 +575,12 @@ export const coaching2019: Record<number, OpenCoaching> = {
     ],
     trap: 'The expression 2pq predicts a heterozygote frequency under Hardy–Weinberg assumptions. The census already gives the observed count.',
     check: 'What is the observed frequency of AA instead?',
-    answer: '95 ÷ 200 = 0.475.',
+    answer: '95 ÷ 200 = 0.475. An AA individual counts once for genotype frequency but contributes two A copies if the next question asks for allele frequency.',
   },
   36: {
     distractors: {
       A: 'This is approximately the frequency of a. The 70 aa and 35 Aa individuals contribute 175 lowercase copies.',
-      B: 'The fraction 95/200 counts AA individuals. Include both their A copies and one from each heterozygote.',
+      B: 'The ratio 95/200 answers “How many individuals are AA?” For an allele frequency, count two A copies in each AA and one in each Aa, out of 400 copies.',
       C: 'Count each allele directly. The 95 homozygotes supply 190 copies and the 35 heterozygotes add another 35.',
       E: 'Taking the square root of 95/200 assumes equilibrium. The actual heterozygote count is given and permits direct counting.',
     },
@@ -618,9 +620,9 @@ export const coaching2019: Record<number, OpenCoaching> = {
     aim: 'Count distinct sequences among possible gametes.',
     steps: [
       'Call the two starting alleles A and B. Replication before meiosis normally gives four chromatids carrying A, A, B and B.',
-      'If just one copy changes, the list becomes A, A′, B and B. An egg could carry A, A′ or B, giving three possible versions.',
+      'Assume the change creates a new sequence in just one chromatid. A, A′, B and B then represent three distinct sequences. Only one chromatid at this locus will enter the mature egg.',
     ],
-    trap: 'Two counts the original alleles. Four counts chromatids, including the identical copies of B.',
+    trap: 'Four chromatids do not yield four eggs. The question counts which versions a single egg could receive before chromosome segregation is known.',
     check: 'How many of the three versions would a single normal egg carry at this locus?',
     answer: 'One. The three are alternative outcomes.',
   },
@@ -638,7 +640,7 @@ export const coaching2019: Record<number, OpenCoaching> = {
     ],
     trap: 'The granules become concentrated before the first division. The posterior daughter inherits more of them because that distribution is already uneven.',
     check: 'Which daughter should inherit more granules at the first cleavage?',
-    answer: 'The posterior daughter, P₁.',
+    answer: 'P₁, the posterior daughter. The starting distribution already favors the posterior, so uneven inheritance does not require new protein synthesis after division.',
   },
   40: {
     distractors: {
@@ -701,7 +703,7 @@ export const coaching2019: Record<number, OpenCoaching> = {
       'The exam assumes a heterozygous affected father and a mother without the allele. Each child has a 1/2 chance of inheriting it.',
       'Of those who inherit it, 90% show a sign. Multiply 0.50 × 0.90 = 0.45, or 45%.',
     ],
-    trap: 'Penetrance describes whether any sign appears. The number or severity of signs reflects variable expressivity.',
+    trap: 'Penetrance asks whether any sign appears. Expressivity asks how severe it is. With incomplete penetrance, a symptom-free parent could still carry the allele, so the calculation depends on the stated genotype assumptions.',
     check: 'With complete penetrance and the same parental genotypes, what fraction would show signs?',
     answer: '50%. Every child who inherits the allele would express it.',
   },

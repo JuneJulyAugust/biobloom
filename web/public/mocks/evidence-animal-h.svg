@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="320" viewBox="0 0 480 320" font-family="Arial, sans-serif">
+<title>Food collected during a patch visit</title>
+<rect x="0" y="0" width="480" height="320" rx="9" fill="#f7faf9"/>
+<text x="240" y="28" text-anchor="middle" fill="#183e39" font-size="20" font-weight="bold">Food collected during a patch visit</text>
+<path d="M72 252h370" fill="none" stroke="#c8dad4" stroke-width="1.2" />
+<text x="62" y="258" text-anchor="end" fill="#183e39" font-size="18">0</text>
+<path d="M72 206h370" fill="none" stroke="#c8dad4" stroke-width="1.2" />
+<text x="62" y="212" text-anchor="end" fill="#183e39" font-size="18">4</text>
+<path d="M72 160h370" fill="none" stroke="#c8dad4" stroke-width="1.2" />
+<text x="62" y="166" text-anchor="end" fill="#183e39" font-size="18">8</text>
+<path d="M72 114h370" fill="none" stroke="#c8dad4" stroke-width="1.2" />
+<text x="62" y="120" text-anchor="end" fill="#183e39" font-size="18">12</text>
+<path d="M72 68h370" fill="none" stroke="#c8dad4" stroke-width="1.2" />
+<text x="62" y="74" text-anchor="end" fill="#183e39" font-size="18">16</text>
+<path d="M72 252v-184" fill="none" stroke="#dbe7e3" stroke-width="1.2" />
+<text x="72" y="274" text-anchor="middle" fill="#183e39" font-size="18">0</text>
+<path d="M146 252v-184" fill="none" stroke="#dbe7e3" stroke-width="1.2" />
+<text x="146" y="274" text-anchor="middle" fill="#183e39" font-size="18">1</text>
+<path d="M220 252v-184" fill="none" stroke="#dbe7e3" stroke-width="1.2" />
+<text x="220" y="274" text-anchor="middle" fill="#183e39" font-size="18">2</text>
+<path d="M294 252v-184" fill="none" stroke="#dbe7e3" stroke-width="1.2" />
+<text x="294" y="274" text-anchor="middle" fill="#183e39" font-size="18">3</text>
+<path d="M368 252v-184" fill="none" stroke="#dbe7e3" stroke-width="1.2" />
+<text x="368" y="274" text-anchor="middle" fill="#183e39" font-size="18">4</text>
+<path d="M442 252v-184" fill="none" stroke="#dbe7e3" stroke-width="1.2" />
+<text x="442" y="274" text-anchor="middle" fill="#183e39" font-size="18">5</text>
+<path d="M72 68V252h370" fill="none" stroke="#183e39" stroke-width="2" />
+<text x="238" y="300" text-anchor="middle" fill="#183e39" font-size="18">Time in patch (min)</text>
+<g transform="translate(22 160) rotate(-90)"><text x="0" y="0" text-anchor="middle" fill="#183e39" font-size="18">Total energy (kJ)</text>
+</g>
+<path d="M72 252L146 183L220 137L294 102.5L368 79.5L442 68" fill="none" stroke="#157065" stroke-width="4" />
+<circle cx="72" cy="252" r="4" stroke="#157065" stroke-width="3" fill="#fff"/>
+<circle cx="146" cy="183" r="4" stroke="#157065" stroke-width="3" fill="#fff"/>
+<text x="146" y="170" text-anchor="middle" fill="#157065" font-size="18" font-weight="bold">6</text>
+<circle cx="220" cy="137" r="4" stroke="#157065" stroke-width="3" fill="#fff"/>
+<text x="220" y="124" text-anchor="middle" fill="#157065" font-size="18" font-weight="bold">10</text>
+<circle cx="294" cy="102.5" r="4" stroke="#157065" stroke-width="3" fill="#fff"/>
+<text x="294" y="89.5" text-anchor="middle" fill="#157065" font-size="18" font-weight="bold">13</text>
+<circle cx="368" cy="79.5" r="4" stroke="#157065" stroke-width="3" fill="#fff"/>
+<text x="368" y="66.5" text-anchor="middle" fill="#157065" font-size="18" font-weight="bold">15</text>
+<circle cx="442" cy="68" r="4" stroke="#157065" stroke-width="3" fill="#fff"/>
+<text x="442" y="55" text-anchor="middle" fill="#157065" font-size="18" font-weight="bold">16</text>
+</svg>

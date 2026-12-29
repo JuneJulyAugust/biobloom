@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="448" height="254" viewBox="0 0 448 254" role="img">
+<title>Canyon strata in deposition order</title>
+<desc>A fossil lies between ash dated to 34 million years above and 36 million years below.</desc>
+<rect x="0" y="0" width="448" height="254" rx="10" fill="#f7faf8"/>
+<g font-family="Arial, sans-serif">
+<text x="224" y="29" text-anchor="middle" font-weight="700" font-size="19" fill="#173d40">Canyon strata in deposition order</text>
+<rect x="24" y="58" width="400" height="55" rx="5" fill="#d2e1e6"/>
+<text x="38" y="92" text-anchor="start" font-weight="400" font-size="17" fill="#173d40">Upper ash</text>
+<text x="409" y="92" text-anchor="end" font-weight="700" font-size="17" fill="#173d40">34 million years</text>
+<rect x="24" y="116" width="400" height="55" rx="5" fill="#f5e1bd"/>
+<text x="38" y="150" text-anchor="start" font-weight="400" font-size="17" fill="#173d40">Sediment</text>
+<text x="409" y="150" text-anchor="end" font-weight="700" font-size="17" fill="#173d40">Fossil</text>
+<rect x="24" y="174" width="400" height="55" rx="5" fill="#d2e1e6"/>
+<text x="38" y="208" text-anchor="start" font-weight="400" font-size="17" fill="#173d40">Lower ash</text>
+<text x="409" y="208" text-anchor="end" font-weight="700" font-size="17" fill="#173d40">36 million years</text>
+<path d="M216 146q22 -18 35 0q-10 16 -35 0l-9 -8v16l9 -8" fill="none" stroke="#975e26" stroke-width="2" stroke-linejoin="round"/>
+</g>
+</svg>

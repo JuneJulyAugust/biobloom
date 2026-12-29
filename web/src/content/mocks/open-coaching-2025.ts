@@ -112,8 +112,8 @@ export const coaching2025: Record<number, OpenCoaching> = {
       'UGY appears twice. CAY and AAY supply two more Y positions. All four Ys have two possibilities. Multiply 4³ × 2⁶ = 4,096.',
     ],
     trap: 'The two GARs can vary independently. A repeated codon pattern does not link the two choices.',
-    check: 'What if the last base were fixed?',
-    answer: 'One fewer two-way choice gives 2,048.',
+    check: 'If the last R were fixed as A, how many RNA sequences would remain?',
+    answer: 'Fixing one R removes one factor of two. The other GAR still varies independently, so 4,096 ÷ 2 = 2,048 sequences remain.',
   },
   8: {
     distractors: {
@@ -127,7 +127,7 @@ export const coaching2025: Record<number, OpenCoaching> = {
       '70 kDa is 70,000 Da. Divide by 120 Da per amino acid to estimate 583 residues per protein.',
       'Each residue needs three coding bases. Multiply 583 × 3 × 25,000 for about 43.7 million base pairs. The nearest choice is 45 million.',
     ],
-    trap: 'The complementary DNA strand already forms the other half of each base pair. Doubling would count each pair twice.',
+    trap: 'The question estimates coding DNA. A complementary strand is already counted in a base pair. Adding introns or intergenic DNA would answer a different question about genome size.',
     check: 'If average protein mass halved, how would the estimate change?',
     answer: 'It would halve to about 22 million base pairs.',
   },
@@ -153,7 +153,7 @@ export const coaching2025: Record<number, OpenCoaching> = {
     distractors: {
       A: 'CO₂ acidifies the surroundings and promotes unloading. This pair also omits the stronger binding of fetal hemoglobin.',
       C: 'At a fixed oxygen pressure, extra CO₂ lowers saturation. Crossing out I removes this combination.',
-      D: 'Both increased CO₂ and oxidation work against oxygen loading at the affected sites. The pair also misses III.',
+      D: 'This set omits fetal hemoglobin. Increased CO₂ favors unloading and a ferric site cannot carry oxygen.',
       E: 'A ferric site cannot bind oxygen. Tighter binding at remaining ferrous sites is a separate effect from the lost carrying capacity.',
     },
     focus: true,
@@ -163,7 +163,7 @@ export const coaching2025: Record<number, OpenCoaching> = {
       'Extra CO₂ favors oxygen release. Ferric iron cannot bind oxygen at the oxidized site. Eliminate choices containing increased CO₂.',
       'On rapid ascent, hyperventilation can lower CO₂ and raise pH, favoring tighter binding. Pair acute ascent with fetal hemoglobin.',
     ],
-    trap: 'A low oxygen supply and low binding affinity describe different things.',
+    trap: 'Separate oxygen pressure, binding strength and capacity. A left shift means tighter binding at the same pressure. Oxidizing a binding site removes capacity.',
     caution: 'The key assumes an acute response. During acclimatization, rising 2,3-BPG favors unloading and can oppose the left shift. Altitude alone is ambiguous.',
     check: 'Which direction does increased affinity shift the curve?',
     answer: 'Left. Half saturation occurs at lower oxygen pressure.',
@@ -182,7 +182,7 @@ export const coaching2025: Record<number, OpenCoaching> = {
     ],
     trap: 'The kitchen categories “seed,” “flake” and “flour” describe what we eat. Each ingredient must be classified by its parent plant.',
     check: 'Would replacing cornmeal with rice flour introduce a eudicot?',
-    answer: 'No. Rice is also a grass.',
+    answer: 'No. Rice and corn both belong to the grass family. Changing the form of an ingredient from a grain to a flour leaves its plant lineage unchanged.',
   },
   12: {
     distractors: {
@@ -192,13 +192,13 @@ export const coaching2025: Record<number, OpenCoaching> = {
       E: 'Removing C allows A to extend inward, and removing D affects ovules. This also makes the first four positions symmetrical.',
     },
     focus: true,
-    aim: 'Make the two ends match, then check the two middle whorls.',
+    aim: 'Separate the gene names from the option letters. A palindrome requires matching outermost and innermost organs, then matching middle organs.',
     steps: [
       'In a simplified four-whorl model the normal sequence from outside in is sepal, petal, stamen, carpel. A and C restrict one another.',
       'Loss of C lets A function extend inward. B still acts in the middle pair, giving sepal, petal, petal, sepal.',
       'D controls ovule identity. Losing D alone leaves the four whorls asymmetric. Losing C can also allow additional whorls in real flowers.',
     ],
-    trap: 'Deleting B and D leaves C active inside. The outer and inner identities still differ.',
+    trap: 'Deleting gene D changes ovules. It leaves the identities of the four surrounding floral whorls unchanged.',
     caution: 'The key gives choice C (D function only). In the four-whorl model, choices B and E both remove C function and make the pattern symmetrical.',
     check: 'Which single loss makes the first four positions symmetrical in this model?',
     answer: 'Loss of C function, listed as choice B.',
@@ -320,7 +320,7 @@ export const coaching2025: Record<number, OpenCoaching> = {
   },
   20: {
     distractors: {
-      A: 'The adrenal medulla comes from neural crest. The adrenal cortex has a different origin.',
+      A: 'The medulla comes from neural crest, a derivative of ectoderm. The cortex comes from mesoderm. Switching the two regions changes the answer.',
       B: 'The neural tube forms the spinal cord and arises from ectoderm.',
       C: 'Melanocytes migrate into skin from neural crest. Trace those cells back one more step to ectoderm.',
       E: 'Sweat glands grow inward from epidermis. Their depth in the adult skin can hide that ectodermal origin.',
@@ -367,7 +367,7 @@ export const coaching2025: Record<number, OpenCoaching> = {
     ],
     trap: 'Loss of one surface marker can weaken recognition by one cell and release inhibition in another.',
     check: 'Does low MHC I alone guarantee natural killer activity?',
-    answer: 'No. The balance of activating and inhibitory inputs matters.',
+    answer: 'No. Less class I display removes a brake on natural killer cells. They still need enough activating signals to trigger killing.',
   },
   23: {
     distractors: {
@@ -432,7 +432,7 @@ export const coaching2025: Record<number, OpenCoaching> = {
     ],
     trap: 'A neuron can conduct an impulse rapidly along its axon. This question starts the comparison where that axon meets another cell.',
     check: 'Which channel connects the cells at an electrical synapse?',
-    answer: 'A gap junction channel.',
+    answer: 'A gap junction channel connects the two cytoplasms. Electrical current passes through, so the second cell need not wait for transmitter release and diffusion.',
   },
   27: {
     distractors: {
@@ -543,8 +543,8 @@ export const coaching2025: Record<number, OpenCoaching> = {
     },
     aim: 'What changes when starch is scarce?',
     steps: [
-      'The genes are active during starvation. If abundant starch turns them off, expression fits a repressible system.',
-      'A small molecule that activates the repressor is a corepressor. An inducer instead promotes expression.',
+      'Start with two conditions. We know transcription occurs when starch is scarce. The prompt never reports transcription when starch is abundant.',
+      'If adding starch turns transcription off by activating a repressor, the system is repressible and the regulator acts as a corepressor. An inducer would increase transcription instead.',
     ],
     trap: 'The operator is the DNA site that a repressor binds. A nutrient cannot serve as that site.',
     check: 'What evidence would support an inducer?',
@@ -553,9 +553,9 @@ export const coaching2025: Record<number, OpenCoaching> = {
   },
   34: {
     distractors: {
-      A: 'Count both recombinant classes. Even the smaller class alone contributes 67 of 1,058 offspring.',
+      A: 'One crossover can give two reciprocal recombinant classes. The 67 and 68 offspring both count, so the fraction must exceed 10% of the 1,058 offspring.',
       C: 'Dividing 135 by 923 uses only parental offspring. The denominator must include the recombinants too.',
-      D: 'The two rare groups should give a small fraction. Also check that all four classes enter the denominator.',
+      D: 'This subtracts 135/923 from one. Normalize to all 1,058 offspring first, then ask for recombinants directly. No subtraction is needed.',
       E: 'This is the parental fraction, 923 of 1,058. Subtract it from one to get the recombinant fraction.',
     },
     aim: 'Which offspring reveal new combinations, and which belong in the denominator?',
@@ -617,7 +617,7 @@ export const coaching2025: Record<number, OpenCoaching> = {
     ],
     trap: 'Incompatible sperm and egg proteins also block fertilization, but the barrier there is gametic. The animals have already released gametes.',
     check: 'What if the snails could align but bred in different months?',
-    answer: 'That would be temporal isolation.',
+    answer: 'Temporal isolation. Fertilization still fails to occur, but the obstacle is when the animals mate rather than whether their bodies fit.',
   },
   38: {
     distractors: {
@@ -634,7 +634,7 @@ export const coaching2025: Record<number, OpenCoaching> = {
     trap: 'Sisters normally remain joined in prophase. Locate the first event that requires their separation.',
     caution: 'The key names the blocked event, anaphase. The last visible arrangement can still resemble metaphase.',
     check: 'If sisters have moved toward opposite poles, which stage has begun?',
-    answer: 'Anaphase.',
+    answer: 'Anaphase. If a question asks for the last completed stage before sister separation fails, choose metaphase instead.',
   },
   39: {
     distractors: {
@@ -684,7 +684,7 @@ export const coaching2025: Record<number, OpenCoaching> = {
     ],
     trap: 'A scattered group can still have an average arrow. Check the spread of the dots around it.',
     check: 'Which treatment removes both reliable cues?',
-    answer: 'Magnets under overcast skies.',
+    answer: 'Magnets under overcast skies. Compare that group separately with cloudy skies alone and with magnets in sunshine. Restoring either cue improves orientation.',
   },
   42: {
     distractors: {
@@ -748,7 +748,7 @@ export const coaching2025: Record<number, OpenCoaching> = {
     ],
     trap: 'Physical attachment alone gives no evidence of nutrient theft.',
     check: 'What if both species gained a measurable benefit?',
-    answer: 'That would support mutualism.',
+    answer: 'That would support mutualism. If the host instead grew more slowly because of the fern, the original assumption of no host effect would fail.',
   },
   46: {
     distractors: {
@@ -764,7 +764,7 @@ export const coaching2025: Record<number, OpenCoaching> = {
     ],
     trap: 'The number dying can fall even as the risk per individual stays constant. The population at risk is shrinking.',
     check: 'How many would survive one more year at that rate?',
-    answer: 'About 606, from 659 × 0.92.',
+    answer: 'About 606. Apply the 92% survival probability to the 659 still alive. Starting again from 1,000 would count individuals that already died.',
   },
   47: {
     distractors: {
@@ -831,6 +831,6 @@ export const coaching2025: Record<number, OpenCoaching> = {
     ],
     trap: 'A roundworm looks wormlike, but its molting lineage branches outside Spiralia. Body shape alone misleads here.',
     check: 'Would a clam cluster with the octopus or the sea cucumber?',
-    answer: 'The octopus. Both are mollusks.',
+    answer: 'The octopus. Both are mollusks despite their different body shapes. A shared derived trait is a stronger clue than a general resemblance.',
   },
 }

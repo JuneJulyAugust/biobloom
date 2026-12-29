@@ -2,6 +2,7 @@ import type { OpenCoaching } from './open-coaching'
 
 export const coaching2023: Record<number, OpenCoaching> = {
   1: {
+    foundation: 'Cell division has two physical jobs. Chromosome separation gives each nucleus a genome. Cytoplasmic separation gives each daughter its own cell boundary. Identify which job is unfinished.',
     distractors: {
       A: 'Mitosis separates duplicated chromosomes into daughter nuclei. A shared cytoplasm can persist afterward.',
       B: 'Meiosis reduces chromosome number in a reproductive lineage. Each physical cell split has its own name.',
@@ -18,6 +19,7 @@ export const coaching2023: Record<number, OpenCoaching> = {
     answer: 'One cell containing two nuclei.',
   },
   2: {
+    foundation: 'Osmosis depends on the number of dissolved particles. A mole of a salt can supply several moles of ions, whereas a mole of intact sugar molecules supplies one mole of particles.',
     distractors: {
       B: 'An impermeant solute maintains osmotic pressure. The classic isosmotic but hypotonic solution contains a permeating solute.',
       C: 'At fixed concentration, raising absolute temperature makes the negative solute term −iCRT more negative.',
@@ -32,9 +34,10 @@ export const coaching2023: Record<number, OpenCoaching> = {
     ],
     trap: 'Equal numbers of formula units need not give equal particle counts.',
     check: 'Which way would water move across a membrane permeable only to water?',
-    answer: 'Toward CaCl₂.',
+    answer: 'Toward CaCl₂. At equal formula concentrations and pressure, its extra dissolved particles lower water potential.',
   },
   3: {
+    foundation: 'Innate defenses use preexisting recognition mechanisms. Adaptive responses expand particular lymphocyte clones after recognition. Classify the mechanism carefully because a broad cell family can include exceptions.',
     distractors: {
       A: 'Many phagocytes engulf microbes using receptors for shared patterns without prior antigen-specific priming.',
       B: 'Mucus traps particles at the body surface before any specific immune response is needed.',
@@ -47,10 +50,11 @@ export const coaching2023: Record<number, OpenCoaching> = {
       'The key uses “lymphocytes” to mean adaptive B and T cells, which recognize specific antigens.',
     ],
     trap: 'Natural killer cells are themselves lymphocytes. The broad label overlaps both branches.',
-    check: 'Is every lymphocyte adaptive?',
-    answer: 'No. Natural killer cells provide a counterexample.',
+    check: 'A cell is a lymphocyte but kills without prior antigen-specific priming. Must it be adaptive?',
+    answer: 'No. A natural killer cell fits both clues. Lymphocyte names a cell family, whereas innate and adaptive describe how cells recognize and respond to threats.',
   },
   4: {
+    foundation: 'An enzyme can lose its active shape when heat disrupts the interactions holding it together. Look for both the correct biochemical activity and evidence of stability under the conditions described.',
     distractors: {
       A: 'Poly(A) polymerase adds an adenine tail to RNA. The requested activity copies a DNA template.',
       C: 'This enzyme copies DNA, but its source is a moderate-temperature bacterium. Repeated heating disrupts its activity.',
@@ -67,6 +71,7 @@ export const coaching2023: Record<number, OpenCoaching> = {
     answer: 'The enzyme tolerates heat without permanently losing its function.',
   },
   5: {
+    foundation: 'Reduction is gain of electrons. During fermentation, transferring electrons to an organic molecule restores the oxidized carrier needed for glycolysis. Follow the recipient to identify the reduced product.',
     distractors: {
       A: 'Pyruvate accepts electrons from NADH when it becomes lactate. Trace the reaction toward the reduced product.',
       B: 'Oxygen accepts electrons at the end of the aerobic respiratory chain and becomes water.',
@@ -80,14 +85,15 @@ export const coaching2023: Record<number, OpenCoaching> = {
     ],
     trap: 'The final product can have a different name from the accepting molecule.',
     check: 'What does acetaldehyde become?',
-    answer: 'Ethanol.',
+    answer: 'Ethanol. Reducing acetaldehyde oxidizes NADH back to NAD⁺, allowing glycolysis to continue.',
   },
   6: {
+    foundation: 'Substrate-level phosphorylation transfers a phosphate directly to a nucleotide. Track the identity of that nucleotide at the named reaction before counting ATP equivalents in the larger pathway.',
     distractors: {
-      B: 'Follow the two oxidative decarboxylations. Each removes a carbon as carbon dioxide.',
+      B: 'Isocitrate loses one carbon and α-ketoglutarate loses another. Each carbon leaves immediately as CO₂, satisfying “directly formed.”',
       C: 'Three dehydrogenase reactions per turn transfer electrons to NAD⁺ and generate NADH.',
-      D: 'Succinate oxidation reduces the enzyme’s bound FAD as fumarate forms.',
-      E: 'Citrate synthase releases free coenzyme A when the acetyl group joins oxaloacetate.',
+      D: 'Succinate dehydrogenase reduces its bound FAD to FADH₂. The carrier remains on the enzyme, but the reduction still occurs in this step.',
+      E: 'Citrate synthase transfers the acetyl group to oxaloacetate. Free CoA appears as the acetyl group leaves, so CoA counts as a direct product.',
     },
     aim: 'Which nucleotide forms only in a later reaction if this cycle makes GTP?',
     steps: [
@@ -97,9 +103,10 @@ export const coaching2023: Record<number, OpenCoaching> = {
     trap: 'A transferable energy equivalent and a molecule of ATP are different things.',
     caution: 'The class key assumes GTP formation. Some tissues express an ATP-forming isoenzyme.',
     check: 'Which compound delivers the entering acetyl group?',
-    answer: 'Acetyl-CoA.',
+    answer: 'Acetyl-CoA delivers an acetyl group to oxaloacetate. Coenzyme A is released, so free CoA is a direct product even though it entered as part of a larger molecule.',
   },
   7: {
+    foundation: 'An alpha helix is held together by hydrogen bonds along the peptide backbone. Distinguish the donor N–H from the acceptor carbonyl before deciding which way to count.',
     distractors: {
       A: 'Regular structure requires recurring backbone angles. The two separate angles can recur at different values.',
       B: 'A disulfide tether keeps regions near one another and therefore raises their effective local concentration.',
@@ -113,9 +120,10 @@ export const coaching2023: Record<number, OpenCoaching> = {
     ],
     trap: 'Helix ends can lack partners, so “each” is too strong.',
     check: 'Which donor pairs with carbonyl 8?',
-    answer: 'Residue 12.',
+    answer: 'Residue 12. In an α helix, the backbone carbonyl at position i accepts a hydrogen bond from the NH at i + 4.',
   },
   8: {
+    foundation: 'The sequence of a polypeptide contains information about its fold. In a crowded cell, exposed hydrophobic regions can also bind other chains. A folding helper limits those competing contacts.',
     distractors: {
       B: 'Proteasomes dismantle damaged or tagged proteins. Their activity cannot explain formation of a functional fold.',
       C: 'Folding can begin during translation, but many chains continue folding or refold away from the ribosome.',
@@ -132,6 +140,7 @@ export const coaching2023: Record<number, OpenCoaching> = {
     answer: 'No. Favorable interactions guide folding.',
   },
   9: {
+    foundation: 'The octet rule is a model for counting outer-shell electrons. Complete the shell first and then assign charge. This exercise alone cannot predict the predominant chemical species in water.',
     distractors: {
       A: 'Carbon can have an oxidation number of −3 in ethane. That is different from forming a stable single-atom ion with three extra electrons.',
       B: 'Hydrogen needs one additional electron to fill its first shell, giving −1 in a hydride.',
@@ -148,6 +157,7 @@ export const coaching2023: Record<number, OpenCoaching> = {
     answer: '+5, balancing four oxygens at −2 each.',
   },
   10: {
+    foundation: 'Saturation describes whether a hydrocarbon chain could accept more hydrogen across carbon–carbon double bonds. Ignore carbonyl bonds in the head region when classifying the tails.',
     distractors: {
       B: 'B matches the drawing. The top tails have only single carbon–carbon bonds. The lower tails have double bonds. The printed key reverses the definitions.',
       C: 'The bond counts fit, but both terms are reversed. A carbon–carbon double bond means unsaturation.',
@@ -165,6 +175,7 @@ export const coaching2023: Record<number, OpenCoaching> = {
     answer: 'Straight saturated tails.',
   },
   11: {
+    foundation: 'Pollination is transfer of pollen to a receptive surface. Ask which plant can accomplish that step without an animal visitor, independent of what happens later during fertilization.',
     distractors: {
       A: 'White clover flowers attract bees that carry pollen between flower heads.',
       B: 'Wild figs depend on specialized fig wasps. Fruit production in some cultivated varieties can obscure that association.',
@@ -181,6 +192,7 @@ export const coaching2023: Record<number, OpenCoaching> = {
     answer: 'A large, feathery stigma.',
   },
   12: {
+    foundation: 'A cuticle is a water-resistant layer on the epidermis. For each surface, decide whether it must resist evaporation or admit water and dissolved minerals.',
     distractors: {
       A: 'Each organ has both tissues. Leaf veins receive xylem water and export sugars through phloem.',
       B: 'Leaf cells also have cellulose walls. The waxy surface layer is a separate structure.',
@@ -197,10 +209,11 @@ export const coaching2023: Record<number, OpenCoaching> = {
     answer: 'No. It would impede uptake.',
   },
   13: {
+    foundation: 'Vascular plants divide transport between xylem and phloem. Within a tissue, the conducting cell and the living cell that supports it can perform different jobs.',
     distractors: {
       A: 'Mesophyll cells contain chloroplasts and perform much of a leaf’s carbon fixation.',
-      B: 'Guard-cell turgor changes stomatal aperture and thereby regulates water-vapor loss.',
-      C: 'Sieve tube members form the conducting pathway for sugar-rich phloem sap.',
+      B: 'Changing guard-cell turgor changes pore width. A wider pore lets more vapor diffuse out under the same conditions, so this pairing fits.',
+      C: 'Sieve-tube elements carry the sugar-rich sap. Their living companion cells support that transport. Neither cell type produces secondary wood.',
       D: 'Hollow vessel elements connect into xylem conduits that conduct water.',
     },
     aim: 'Find the function assigned to the wrong cell.',
@@ -213,6 +226,7 @@ export const coaching2023: Record<number, OpenCoaching> = {
     answer: 'The inner side.',
   },
   14: {
+    foundation: 'Pollination brings a pollen grain to the female flower structure. Fertilization occurs later inside an ovule. Trace the intervening route rather than jumping from pollen directly to the egg.',
     distractors: {
       A: 'The micropyle is an opening in the ovule, reached only after the tube grows through the style.',
       B: 'The ovule lies inside the ovary. Pollination deposits pollen on the exposed stigma first.',
@@ -229,6 +243,7 @@ export const coaching2023: Record<number, OpenCoaching> = {
     answer: 'One sperm cell.',
   },
   15: {
+    foundation: 'Pressure flow moves sugar solution from a source to a sink. Separate the osmotic entry of water across a membrane from the resulting bulk movement along a sieve tube.',
     distractors: {
       B: 'Sugar loading can consume energy. Water follows the resulting water-potential difference by osmosis.',
       C: 'Transpiration helps pull xylem sap. Phloem flow depends on a pressure difference created by sugar loading and unloading.',
@@ -246,6 +261,7 @@ export const coaching2023: Record<number, OpenCoaching> = {
     answer: 'Pressure-driven bulk flow stops.',
   },
   16: {
+    foundation: 'A cell can temporarily retain a functioning organelle acquired from another organism. Photosynthesis is evidence of functional machinery, but by itself says little about the origin of that machinery.',
     distractors: {
       A: 'The slug retains photosynthetic organelles from algae it eats. It does not need a community of intact photosynthetic microbes.',
       B: 'Juveniles acquire the chloroplasts by feeding. The eggs do not supply the working chloroplasts.',
@@ -262,6 +278,7 @@ export const coaching2023: Record<number, OpenCoaching> = {
     answer: 'No. It acquires them through feeding.',
   },
   17: {
+    foundation: 'The apoplast includes walls and spaces outside plasma membranes. A waterproof barrier in that route forces water and solutes across a selectively permeable membrane before they reach the stele.',
     distractors: {
       A: 'The seal joins neighboring endodermal cells. Locating it only at the cortex-facing surface leaves gaps between cells.',
       B: 'The strip blocks a route. Membrane transporters and cellular metabolism supply the work of selective uptake.',
@@ -275,9 +292,10 @@ export const coaching2023: Record<number, OpenCoaching> = {
     ],
     trap: 'The strip is a barrier. It supplies no transport energy.',
     check: 'What is the blocked wall route called?',
-    answer: 'The apoplast.',
+    answer: 'The apoplast includes cell walls and extracellular spaces. The Casparian strip interrupts this route.',
   },
   18: {
+    foundation: 'Root pressure is positive pressure generated when water enters the xylem osmotically. At equal starting pressure, water tends to move toward the solution containing more effective solute particles.',
     distractors: {
       A: 'Fewer stomata generally reduce evaporative demand and weaken the tension pulling water up.',
       B: 'Sieve tubes belong to phloem and their conducting cells lose nuclei at maturity. They cannot replace hollow xylem conduits.',
@@ -294,6 +312,7 @@ export const coaching2023: Record<number, OpenCoaching> = {
     answer: 'Tension from evaporation at the leaves.',
   },
   19: {
+    foundation: 'In the sliding filament model, muscle length changes through changes in overlap. Draw a fixed-length thick filament and move both thin filaments inward to see which bands shrink.',
     distractors: {
       A: 'Elastic recoil can release stored energy. Active shortening requires myosin to pull on actin.',
       C: 'Low muscle tone describes a state. It gives no mechanism for bringing the ends of a sarcomere together.',
@@ -310,6 +329,7 @@ export const coaching2023: Record<number, OpenCoaching> = {
     answer: 'The A band, which spans the thick filaments.',
   },
   20: {
+    foundation: 'A heart valve is a passive pressure gate. The onset of ventricular contraction and the onset of ejection are different moments. Compare the pressure on the two sides of the valve.',
     distractors: {
       B: 'As ventricular pressure falls below aortic pressure, the valve closes. Forward ejection has already occurred.',
       C: 'Ventricular relaxation ends ejection. The pulses correspond to the earlier rise in ventricular pressure.',
@@ -326,6 +346,7 @@ export const coaching2023: Record<number, OpenCoaching> = {
     answer: 'No. It stays closed during initial pressure buildup.',
   },
   21: {
+    foundation: 'A velocity trace gives direction through its sign and speed through its magnitude. Check the scale on the vertical axis before reading the height of a pulse.',
     distractors: {
       B: 'Mild stenosis starts at 2.6 m/s. The peak is only about 2 m/s from baseline.',
       C: 'The moderate range starts at 3 m/s. Read the deepest point of A against its vertical scale.',
@@ -342,6 +363,7 @@ export const coaching2023: Record<number, OpenCoaching> = {
     answer: 'Mild stenosis by the supplied ranges.',
   },
   22: {
+    foundation: 'At a given volume flow rate, narrowing an opening increases local speed. A severity cutoff stated as a speed must be compared with an absolute value in the same units.',
     distractors: {
       A: 'A negative velocity means flow away from the probe. Its magnitude exceeds the normal limit of 2.6 m/s.',
       B: 'The trace passes through 2.6–2.9 m/s on its way to a higher peak. Use the maximum.',
@@ -358,6 +380,7 @@ export const coaching2023: Record<number, OpenCoaching> = {
     answer: 'Moderate stenosis by the supplied ranges.',
   },
   23: {
+    foundation: 'A Doppler plot uses a chosen positive direction. Above zero does not automatically mean healthy forward flow. Translate each side of the baseline into an anatomical direction first.',
     distractors: {
       A: 'The stated convention plots motion away from the probe below zero. Here the trace is above it.',
       B: 'Perpendicular motion has no component along the beam and would give no Doppler shift.',
@@ -374,6 +397,7 @@ export const coaching2023: Record<number, OpenCoaching> = {
     answer: 'Flow away from the probe.',
   },
   24: {
+    foundation: 'A valve should prevent reversal once the forward pressure gradient disappears. Compare the anomalous signal with the main pulse to determine which phase of the heartbeat contains it.',
     distractors: {
       A: 'Compare C with the timing of the downward ejection pulses in A and B. C’s positive portion falls between them.',
       C: 'Ventricular contraction drives the downward ejection pulse. The positive portion follows that pulse.',
@@ -391,6 +415,7 @@ export const coaching2023: Record<number, OpenCoaching> = {
     answer: 'Essentially no sustained reverse flow.',
   },
   25: {
+    foundation: 'Antibody valency counts potential antigen-binding sites. Joining several identical units changes that count while preserving the molecular target recognized at each site.',
     distractors: {
       A: 'Strong classical complement activation points to IgM or certain IgG subclasses. The mucus clue favors secretory IgA.',
       B: 'IgM appears early in a primary response. The specimen’s location points to the antibody enriched in secretions.',
@@ -405,9 +430,10 @@ export const coaching2023: Record<number, OpenCoaching> = {
     trap: 'A recent infection does not make IgM the dominant class in mucus.',
     caution: 'The two-site answer assumes a monomer. The usual secretory IgA dimer has no exact option.',
     check: 'Which class crosses the placenta?',
-    answer: 'IgG.',
+    answer: 'IgG. Placental receptors transport this antibody from maternal blood to the fetus.',
   },
   26: {
+    foundation: 'Countercurrent exchange requires adjacent streams moving in opposite directions. Parallel geometry alone is insufficient. Put arrowheads on both streams and ask what heat or solute moves between them.',
     distractors: {
       A: 'I fits, but III also belongs. Bird parabronchi use crosscurrent exchange.',
       B: 'II uses countercurrent exchange because water and blood travel in opposite directions across fish gills. III should replace it.',
@@ -425,6 +451,7 @@ export const coaching2023: Record<number, OpenCoaching> = {
     answer: 'Across it, at an angle.',
   },
   27: {
+    foundation: 'An exception question about a report tests the claims in that report. List the outcomes the authors describe as advantages before bringing in facts from a different situation.',
     distractors: {
       A: 'The difficult rescue conditions made field performance an advantage. The question asks for the drawback.',
       B: 'The rescue account treats relative practicality as an advantage in this setting. It gives no general assurance of safety.',
@@ -441,6 +468,7 @@ export const coaching2023: Record<number, OpenCoaching> = {
     answer: '“Except” asks for the drawback.',
   },
   28: {
+    foundation: 'A food can contain a nutrient that is poorly available for absorption. Separate nutrient content from bioavailability and translate between the chemical name and the vitamin number.',
     distractors: {
       A: 'Beriberi follows thiamine deficiency. The released nutrient here is niacin, vitamin B3.',
       C: 'Rickets reflects impaired bone mineralization, often from low vitamin D. The maize treatment changes niacin availability.',
@@ -457,6 +485,7 @@ export const coaching2023: Record<number, OpenCoaching> = {
     answer: 'Vitamin C deficiency.',
   },
   29: {
+    foundation: 'Detecting light requires rods or cones. A region with many nerve fibers can still have a visual blind spot if those fibers pass through a gap in the receptor layer.',
     distractors: {
       A: 'The fovea is packed with cones and provides the sharpest vision. Look for an area lacking receptors.',
       B: 'The macula includes the central high-acuity area. The missing image region is where nerve fibers leave the eye.',
@@ -473,6 +502,7 @@ export const coaching2023: Record<number, OpenCoaching> = {
     answer: 'No. The receptors are missing there.',
   },
   30: {
+    foundation: 'A procedural control should experience everything except the variable being tested. Compare handling, delivery and environment before deciding which difference can explain an outcome.',
     distractors: {
       A: 'Weight gain is the measured outcome. A control must provide a comparison group for that measurement.',
       B: 'The vitamin group receives the factor being tested. Which group experiences the same injection without it?',
@@ -489,6 +519,7 @@ export const coaching2023: Record<number, OpenCoaching> = {
     answer: 'Injection effects could then confound the comparison.',
   },
   31: {
+    foundation: 'Operant conditioning requires a consequence that changes later behavior. A response to a misleading environmental cue can occur on first exposure without any history of reinforcement.',
     distractors: {
       A: 'Habituation predicts a weaker response with repetition. The mayflies continue to follow the misleading cue.',
       B: 'No experience pairing a new stimulus with a familiar one is described. The asphalt supplies the usual visual cue.',
@@ -505,6 +536,7 @@ export const coaching2023: Record<number, OpenCoaching> = {
     answer: 'Future behavior changing after a consequence.',
   },
   32: {
+    foundation: 'An animal needs a direction to orient and a relation to its destination to navigate. Test whether each example supplies a compass, a position or a route.',
     distractors: {
       A: 'A map can guide a journey, but the local’s ordered directions describe navigation rather than merely finding a bearing.',
       B: 'The single trip to a farm gives no evidence for a recurring migratory journey.',
@@ -521,6 +553,7 @@ export const coaching2023: Record<number, OpenCoaching> = {
     answer: 'That is orientation.',
   },
   33: {
+    foundation: 'Foraging profitability is a rate. A large reward may take long enough to reduce intake over a fixed feeding period. Express each option in the same energy and time units.',
     distractors: {
       A: 'Minimizing intake per minute would favor poor returns. A forager benefits by increasing net energy gained over time.',
       B: 'A high-energy prey item may take so long to catch that several smaller items yield more in the same time.',
@@ -537,6 +570,7 @@ export const coaching2023: Record<number, OpenCoaching> = {
     answer: 'Its rate would rise to 15 calories per minute.',
   },
   34: {
+    foundation: 'Resolution sets a lower limit on what a method can reveal. A chromosome can retain its normal visible outline even when the sequence within a gene has changed.',
     distractors: {
       A: 'A Robertsonian fusion often produces a conspicuously large chromosome and changes the count, visible on a karyotype.',
       B: 'Loss of a whole chromosome can be seen by counting the chromosomes in a spread.',
@@ -553,6 +587,7 @@ export const coaching2023: Record<number, OpenCoaching> = {
     answer: 'Monosomy or trisomy.',
   },
   35: {
+    foundation: 'X inactivation is copied into descendants of a cell. If lineages subsequently grow at different rates, their final proportions can differ even when the initial choice was random.',
     distractors: {
       A: 'The initial choice can be random. Later selection can remove cells expressing excess copies of the duplicated genes.',
       B: 'Silencing the normal chromosome leaves both copies of the duplicated region active, increasing the dosage imbalance.',
@@ -570,6 +605,7 @@ export const coaching2023: Record<number, OpenCoaching> = {
     answer: 'Generally the inactivation affects most of one X.',
   },
   36: {
+    foundation: 'An autosomal allele is transmitted independently of the sex of the child. Distinguish the probability for one particular birth order from the probability of any order yielding the stated count.',
     distractors: {
       A: 'A son’s response cannot exclude the variant in his sister. Each child receives a separate paternal allele.',
       B: 'One copy suffices for dominant susceptibility. The daughter needs only the father’s variant under the rare-allele assumption.',
@@ -586,6 +622,7 @@ export const coaching2023: Record<number, OpenCoaching> = {
     answer: 'No. Susceptibility and an observed reaction differ.',
   },
   37: {
+    foundation: 'Nondisjunction can give a gamete two copies of a sex chromosome. Track the parental source and allele on each copy. Counting only the final number of chromosomes loses that information.',
     distractors: {
       B: 'II permits an affected paternal X and a maternal affected X in an XXY son. The mother can also pass a normal X.',
       C: 'III permits two affected maternal X copies after a division II error. A paternal Y then gives XXY.',
@@ -596,13 +633,14 @@ export const coaching2023: Record<number, OpenCoaching> = {
     aim: 'Which pair of parents cannot provide two affected X copies?',
     steps: [
       'The exam assumes both X chromosomes in an affected XXY child carry the recessive allele. In I, the mother has no affected X to provide.',
-      'In II and III, maternal nondisjunction can supply two altered copies. A normal X can pass to another son.',
+      'In II and III, the mother carries one altered X. If its sister chromatids fail to separate in meiosis II, an egg can receive two altered copies. A Y-bearing sperm gives XXY. A separate normal egg can supply an unaffected X to the other son.',
     ],
     trap: 'The extra X need not come from the father.',
     check: 'Which pairing is impossible under this model?',
-    answer: 'Only I.',
+    answer: 'Only I. The father could supply his affected X together with a Y, but the mother could supply only a normal X. That leaves just one affected copy in XXY.',
   },
   38: {
+    foundation: 'Under Hardy–Weinberg assumptions, recessive phenotype frequency is a genotype frequency. Take its square root to recover the allele frequency before estimating the heterozygote frequency.',
     distractors: {
       A: 'Short ears give q² = 0.16, so q = 0.4. With p = 0.6, even one ordering gives 24%.',
       B: 'That counts only one ordering of the alleles. Either parent can supply the recessive copy.',
@@ -620,6 +658,7 @@ export const coaching2023: Record<number, OpenCoaching> = {
     answer: '0.6² = 36%.',
   },
   39: {
+    foundation: 'An inversion changes the orientation of a segment. A deletion changes the amount present. Follow the relative directions of the repeated sequences and ask what remains between them.',
     distractors: {
       B: 'A duplication adds a copy. The model here describes loss of the interval within a single molecule.',
       C: 'A reading-frame change depends on whether the lost sequence is coding and how many bases are removed.',
@@ -636,6 +675,7 @@ export const coaching2023: Record<number, OpenCoaching> = {
     answer: 'No. Losing a complete codon preserves it.',
   },
   40: {
+    foundation: 'Penetrance is the chance of showing a phenotype given a genotype. Build separate branches for inheritance and expression. Multiply along each branch and add mutually exclusive routes.',
     distractors: {
       A: 'Four percent is the risk only in the quarter of offspring who inherit neither variant.',
       B: 'That average weights the groups equally. Two carrier parents produce three chances in four of inheriting the dominant variant.',
@@ -653,6 +693,7 @@ export const coaching2023: Record<number, OpenCoaching> = {
     answer: 'The total would rise to 54.5%.',
   },
   41: {
+    foundation: 'An informative marker can reveal parental origin. A child can carry two copies of a chromosome and still lack a contribution from one parent. Inspect several markers together.',
     distractors: {
       A: 'The symptoms fit, but the child has two distinct maternal marker variants. A simple paternal deletion leaves just one.',
       C: 'Angelman involves loss of maternal expression at the relevant locus. Here the child carries both maternal marker variants.',
@@ -670,6 +711,7 @@ export const coaching2023: Record<number, OpenCoaching> = {
     answer: 'The father’s chromosome 15 markers.',
   },
   42: {
+    foundation: 'For a recessive trait, an unaffected individual may carry one copy. Trace the obligatory transmissions first. Then calculate which unobserved family members could have passed that copy along.',
     distractors: {
       A: 'The child establishes that the mother carries the variant. Either maternal grandparent could have passed it to her.',
       C: 'Half is defensible despite the key. With exactly one carrier grandparent and no sex bias, either source is equally likely.',
@@ -687,6 +729,7 @@ export const coaching2023: Record<number, OpenCoaching> = {
     answer: 'The grandmother must have supplied it, barring a new mutation.',
   },
   43: {
+    foundation: 'Inbreeding increases homozygosity. Rare recessive alleles can therefore affect more individuals even without an initial change in allele frequency. Separate genotype proportions from allele proportions.',
     distractors: {
       B: 'Overshoot involves a population exceeding available resources. The difficulty described occurs at low numbers.',
       C: 'Competitive exclusion involves competition between species. Inbreeding changes genetic combinations within one population.',
@@ -703,6 +746,7 @@ export const coaching2023: Record<number, OpenCoaching> = {
     answer: 'Finding a mate when individuals are scarce.',
   },
   44: {
+    foundation: 'Anhydrobiosis is survival in an extremely dehydrated state. Distinguish a protective structure assembled before drying from a process that would require sustained metabolism during dormancy.',
     distractors: {
       B: 'Drying can damage cellular components through oxidation, so protective stress responses are consistent with survival.',
       C: 'Dormancy conserves resources by slowing metabolic reactions. That fits the response to severe water loss.',
@@ -719,6 +763,7 @@ export const coaching2023: Record<number, OpenCoaching> = {
     answer: 'No. Replication requires substantial resources.',
   },
   45: {
+    foundation: 'Seasonal variation and a long-term trend can coexist in the same graph. Compare equivalent months across years to isolate the trend, then examine changes within one year.',
     distractors: {
       B: 'Heating emissions can contribute, but they alone miss the large seasonal drawdown as northern vegetation grows.',
       C: 'At otherwise equal conditions, colder water dissolves more carbon dioxide. The proposed physical effect runs backward.',
@@ -733,9 +778,10 @@ export const coaching2023: Record<number, OpenCoaching> = {
     ],
     trap: 'Fossil fuels drive the long-term increase. Seasonal energy use alone misses the major biological cycle.',
     check: 'Which season has stronger plant uptake in Washington?',
-    answer: 'Summer.',
+    answer: 'Summer. Longer days and active leaf growth allow plants to remove more CO₂ from the air.',
   },
   46: {
+    foundation: 'An interaction depends on both variables if changing one alters the effect of the other. Compare rows that share temperature before comparing rows that share humidity.',
     distractors: {
       A: 'At 34 °C the same species wins 100% of humid trials and 10% of dry trials. That is an interpretable pattern.',
       B: 'The table records winners under fixed conditions. It cannot establish inevitable exclusion when the environment changes.',
@@ -753,6 +799,7 @@ export const coaching2023: Record<number, OpenCoaching> = {
     answer: 'T. confusum, with 90% of wins.',
   },
   47: {
+    foundation: 'Ecological interaction names encode a pair of effects on fitness. Assign each species a plus, minus or zero relative to its performance alone. The mechanism can be considered afterward.',
     distractors: {
       A: 'Competition would imply both species suffer from using a limiting resource. Biofilm production alone gives no evidence of that.',
       B: 'A consumer or parasite must gain at another organism’s expense. Neither feeding nor such a benefit is described.',
@@ -770,6 +817,7 @@ export const coaching2023: Record<number, OpenCoaching> = {
     answer: 'Each species doing worse when the other is present.',
   },
   48: {
+    foundation: 'A representative recapture should contain roughly the same marked fraction as the population. This assumes marks persist, individuals mix and marking does not change the chance of capture.',
     distractors: {
       A: 'The second catch alone contains 33 animals. A population of seven cannot contain that sample.',
       B: 'The catches contain 25 + 33 − 5 = 53 distinct animals already, which rules out 38.',
@@ -786,6 +834,7 @@ export const coaching2023: Record<number, OpenCoaching> = {
     answer: 'Upward. Fewer recognized recaptures inflate the estimate.',
   },
   49: {
+    foundation: 'Common ancestry predicts inherited similarities across many independent characters. Similar aquatic habits can also evolve independently. Compare homologous features across several candidate relatives.',
     distractors: {
       A: 'Fossils can illuminate the transition to water, but comparing many inherited sequence characters gives finer resolution among living relatives.',
       B: 'Hippo anatomy alone provides no comparison with whales and alternative relatives.',
@@ -802,6 +851,7 @@ export const coaching2023: Record<number, OpenCoaching> = {
     answer: 'No. Relatedness requires comparison across lineages.',
   },
   50: {
+    foundation: 'A close living relative can illuminate an ancestral trait without being the ancestor itself. Look for a specialized arrangement of structures serving the same function in both organisms.',
     distractors: {
       B: 'Signaling proteins matter for multicellularity, but the stated fungal similarity gives no direct example of a shared animal cell structure.',
       C: 'A colonial habit can arise independently. Resemblance to fungi lacks the specific structural correspondence with sponge feeding cells.',

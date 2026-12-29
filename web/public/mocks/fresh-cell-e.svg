@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 280" width="560" height="280" role="img">
+<title>Free energy (kJ/mol) and Reaction progress</title>
+<rect width="560" height="280" rx="10" fill="#fafbf8"/>
+<g font-family="Arial, sans-serif" font-size="15">
+<text x="18" y="23" fill="#244441" text-anchor="start" font-weight="600">Free energy (kJ/mol)</text>
+<text x="292" y="264" fill="#244441" text-anchor="middle" font-weight="600">Reaction progress</text>
+<text x="55" y="211.67" fill="#244441" text-anchor="end" font-weight="400">5</text>
+<path d="M68 206.67 L518 206.67" fill="none" stroke="#dbe4df" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="55" y="183.67" fill="#244441" text-anchor="end" font-weight="400">20</text>
+<path d="M68 178.67 L518 178.67" fill="none" stroke="#dbe4df" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="55" y="127.67" fill="#244441" text-anchor="end" font-weight="400">50</text>
+<path d="M68 122.67 L518 122.67" fill="none" stroke="#dbe4df" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="55" y="71.67" fill="#244441" text-anchor="end" font-weight="400">80</text>
+<path d="M68 66.67 L518 66.67" fill="none" stroke="#dbe4df" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="113" y="238" fill="#244441" text-anchor="middle" font-weight="400">Reactants</text>
+<path d="M113 216 L113 221" fill="none" stroke="#244441" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="473" y="238" fill="#244441" text-anchor="middle" font-weight="400">Products</text>
+<path d="M473 216 L473 221" fill="none" stroke="#244441" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M68 41V216H524" fill="none" stroke="#244441" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M68 178.66666666666666 C220 178.66666666666666 225 66.66666666666666 293 66.66666666666666 S365 206.66666666666666 518 206.66666666666666" fill="none" stroke="#007568" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="293" y="58.67" fill="#007568" text-anchor="middle" font-weight="700">I</text>
+<path d="M68 178.66666666666666 C220 178.66666666666666 225 122.66666666666667 293 122.66666666666667 S365 206.66666666666666 518 206.66666666666666" fill="none" stroke="#a34221" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 4"/>
+<text x="293" y="114.67" fill="#a34221" text-anchor="middle" font-weight="700">II</text>
+</g>
+</svg>
