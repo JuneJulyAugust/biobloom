@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 280" width="560" height="280" role="img">
+<title>Protein abundance (relative units) and Time in culture (h)</title>
+<rect width="560" height="280" rx="10" fill="#fafbf8"/>
+<g font-family="Arial, sans-serif" font-size="15">
+<text x="18" y="23" fill="#244441" text-anchor="start" font-weight="600">Protein abundance (relative units)</text>
+<text x="292" y="264" fill="#244441" text-anchor="middle" font-weight="600">Time in culture (h)</text>
+<text x="55" y="221" fill="#244441" text-anchor="end" font-weight="400">0</text>
+<path d="M68 216 L518 216" fill="none" stroke="#dbe4df" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="55" y="153.8" fill="#244441" text-anchor="end" font-weight="400">50</text>
+<path d="M68 148.8 L518 148.8" fill="none" stroke="#dbe4df" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="55" y="86.6" fill="#244441" text-anchor="end" font-weight="400">100</text>
+<path d="M68 81.6 L518 81.6" fill="none" stroke="#dbe4df" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="68" y="238" fill="#244441" text-anchor="middle" font-weight="400">0</text>
+<path d="M68 216 L68 221" fill="none" stroke="#244441" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="180.5" y="238" fill="#244441" text-anchor="middle" font-weight="400">6</text>
+<path d="M180.5 216 L180.5 221" fill="none" stroke="#244441" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="293" y="238" fill="#244441" text-anchor="middle" font-weight="400">12</text>
+<path d="M293 216 L293 221" fill="none" stroke="#244441" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="405.5" y="238" fill="#244441" text-anchor="middle" font-weight="400">18</text>
+<path d="M405.5 216 L405.5 221" fill="none" stroke="#244441" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="518" y="238" fill="#244441" text-anchor="middle" font-weight="400">24</text>
+<path d="M518 216 L518 221" fill="none" stroke="#244441" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M68 41V216H524" fill="none" stroke="#244441" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M274.25 62.78 L274.25 212" fill="none" stroke="#244441" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 5"/>
+<text x="274.25" y="60.1" fill="#244441" text-anchor="middle" font-weight="400">End of M</text>
+<path d="M499.25 62.78 L499.25 212" fill="none" stroke="#244441" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 5"/>
+<text x="499.25" y="60.1" fill="#244441" text-anchor="middle" font-weight="400">End of M</text>
+<path d="M68 202.56L264.88 81.6L274.25 202.56L293 202.56L489.88 81.6L499.25 202.56L518 202.56" fill="none" stroke="#007568" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M68 162.24L518 162.24" fill="none" stroke="#a34221" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5"/>
+<text x="227.38" y="89.66" fill="#007568" text-anchor="middle" font-weight="700">X</text>
+<text x="180.5" y="178.37" fill="#a34221" text-anchor="middle" font-weight="700">Y</text>
+</g>
+</svg>

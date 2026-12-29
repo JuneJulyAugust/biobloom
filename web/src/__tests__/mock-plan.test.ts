@@ -25,26 +25,19 @@ describe('SpringLight preparation for the 2027 Open', () => {
       '2026-12-27': ['2025', '2019'],
       '2026-12-28': ['2024', '2018'],
       '2026-12-29': ['semi-2023'],
-      '2026-12-30': ['semi-2022'],
-      '2026-12-31': ['semi-2020'],
       '2027-01-09': ['2023', '2021'],
       '2027-01-16': ['2022', '2020'],
-      '2027-01-23': ['semi-2025'],
-      '2027-01-30': ['semi-2024'],
-      '2027-01-31': ['semi-2021'],
     })
-    const originals = mockSchedule.filter(entry => isOriginal(entry.id))
-    expect(originals.map(({ date, id }) => [date, id])).toEqual([
-      ['2027-01-03', 'original-a'], ['2027-01-10', 'original-b'], ['2027-01-24', 'original-c'],
+    const scheduled = plan.filter(p => p.date)
+    expect(scheduled.filter(p => !p.classDate).map(p => [p.date, p.id])).toEqual([
+      ['2026-12-29', 'dec-retest'], ['2026-12-30', 'original-d'], ['2026-12-31', 'original-e'],
+      ['2027-01-01', 'original-f'], ['2027-01-02', 'original-g'], ['2027-01-03', '2026'],
+      ['2027-01-10', 'original-b'], ['2027-01-11', 'original-h'], ['2027-01-17', 'original-a'],
+      ['2027-01-19', 'original-i'], ['2027-01-21', 'original-j'], ['2027-01-23', 'original-k'], ['2027-01-24', 'original-c'],
+      ['2027-01-26', 'original-l'], ['2027-01-28', 'original-m'], ['2027-01-30', 'original-n'], ['2027-01-31', 'original-o'],
     ])
-    expect(plan.find(p => p.id === '2026')?.date).toBe('2027-01-17')
-    expect(plan.find(p => p.id === '2026')?.classDate).toBeUndefined()
-    expect(plan.filter(p => !p.classDate).map(p => p.date)).toEqual([
-      '2027-01-03', '2027-01-10', '2027-01-17', '2027-01-24',
-    ])
-    expect(plan.some(p => p.date >= '2027-01-30')).toBe(false)
-    expect(plan.map(p => p.date)).toEqual(plan.map(p => p.date).sort())
-    expect(new Set(plan.map(p => mockHref(p.id))).size).toBe(18)
+    expect(scheduled.map(p => p.date)).toEqual(scheduled.map(p => p.date).sort())
+    expect(new Set(scheduled.map(p => mockHref(p.id))).size).toBe(26)
     expect(plan.filter(p => /^\d{4}$/.test(p.id)).map(p => p.id).sort())
       .toEqual(['2018', '2019', '2020', '2021', '2022', '2023', '2024', '2025', '2026'])
   })
@@ -137,6 +130,9 @@ describe('SpringLight preparation for the 2027 Open', () => {
     for (const paper of plan.filter(p => isOriginal(p.id))) {
       expect(paper).toMatchObject({ minutes: 50, playable: true })
       expect(paper.questions).toHaveLength(50)
+      if (paper.id.slice(-1) >= 'd') {
+        for (const label of 'abcde') expect(paper.questions.filter(q => q.correctChoiceIds[0] === label)).toHaveLength(10)
+      }
       expect(new Set(paper.questions.map(q => q.lesson!.area)).size).toBe(7)
       expect(paper.questions.filter(q => q.promptMarkdown.includes('![')).length).toBeGreaterThanOrEqual(3)
       expect(paper.questions.filter(q => q.promptMarkdown.includes('|---')).length).toBeGreaterThanOrEqual(2)
@@ -154,6 +150,9 @@ describe('SpringLight preparation for the 2027 Open', () => {
         expect(transfer[3].trim().length).toBeGreaterThan(30)
         if (!reasons) throw new Error(question.id)
         expect(reasons).toHaveLength(5)
+        expect(new Set(reasons).size, question.id).toBe(5)
+        expect(question.lesson!.bridge?.trim(), question.id).toBeTruthy()
+        expect(concept).not.toEqual(question.explanation)
         for (const [i, choice] of question.choices.entries()) {
           if (question.correctChoiceIds.includes(choice.id)) expect(reasons[i]).toBeNull()
           else expect(reasons[i]?.trim()).toBeTruthy()
@@ -170,8 +169,8 @@ describe('SpringLight preparation for the 2027 Open', () => {
       const answers = Object.fromEntries(paper.questions.map(q => [q.id, q.correctChoiceIds]))
       expect(mockResult(paper, { ...empty, answers })).toEqual({ points: 50, maximumPoints: 50, fullyCorrect: 50, unanswered: 0 })
     }
-    for (const values of [ids, prompts, concepts, transfers]) expect(values.size).toBe(150)
-    expect(figures.size).toBe(32)
+    for (const values of [ids, prompts, concepts, transfers]) expect(values.size).toBe(750)
+    expect(figures.size).toBe(68)
   })
 
   it('can clear every blank by applying its concept and answering again without adding timed points', () => {

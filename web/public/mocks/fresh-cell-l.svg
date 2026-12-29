@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 280" width="560" height="280" role="img">
+<title>Particles with a scale bar</title>
+<rect width="560" height="280" rx="10" fill="#fafbf8"/>
+<g font-family="Arial, sans-serif" font-size="15">
+<circle cx="95" cy="101" r="39" fill="#72b4a0"/>
+<circle cx="250" cy="73" r="25" fill="#72b4a0"/>
+<circle cx="476" cy="62" r="22" fill="#72b4a0"/>
+<circle cx="416" cy="136" r="32" fill="#72b4a0"/>
+<circle cx="193" cy="152" r="20" fill="#74777b"/>
+<path d="M200 228 L360 228" fill="none" stroke="#244441" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="280" y="254" fill="#244441" text-anchor="middle" font-weight="700">2 µm</text>
+</g>
+</svg>

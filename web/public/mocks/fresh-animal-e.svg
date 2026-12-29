@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="372" viewBox="0 0 660 372" font-family="Arial, sans-serif">
+<title>Response to a change in membrane permeability</title>
+<rect width="660" height="372" rx="8" fill="#fbfcfa"/>
+<text x="25" y="28" font-size="20" fill="#183d37" text-anchor="start">Response to a change in membrane permeability</text><text x="350" y="359" font-size="16" fill="#183d37" text-anchor="middle">Time (ms)</text><g transform="translate(23,197) rotate(-90)"><text x="0" y="0" font-size="16" fill="#183d37" text-anchor="middle">Membrane potential (mV)</text></g>
+<path d="M85 302L625 302" stroke="#ccdbd8" /><text x="74" y="307" font-size="15" fill="#183d37" text-anchor="end">−95</text>
+<path d="M85 263.8L625 263.8" stroke="#ccdbd8" /><text x="74" y="268.8" font-size="15" fill="#183d37" text-anchor="end">−85</text>
+<path d="M85 225.6L625 225.6" stroke="#ccdbd8" /><text x="74" y="230.6" font-size="15" fill="#183d37" text-anchor="end">−75</text>
+<path d="M85 187.5L625 187.5" stroke="#ccdbd8" /><text x="74" y="192.5" font-size="15" fill="#183d37" text-anchor="end">−65</text>
+<path d="M85 149.3L625 149.3" stroke="#ccdbd8" /><text x="74" y="154.3" font-size="15" fill="#183d37" text-anchor="end">−55</text>
+<path d="M85 111.1L625 111.1" stroke="#ccdbd8" /><text x="74" y="116.1" font-size="15" fill="#183d37" text-anchor="end">−45</text>
+<path d="M85 302L85 309" stroke="#30524b" /><text x="85" y="327" font-size="15" fill="#183d37" text-anchor="middle">-10</text>
+<path d="M175 302L175 309" stroke="#30524b" /><text x="175" y="327" font-size="15" fill="#183d37" text-anchor="middle">0</text>
+<path d="M265 302L265 309" stroke="#30524b" /><text x="265" y="327" font-size="15" fill="#183d37" text-anchor="middle">10</text>
+<path d="M355 302L355 309" stroke="#30524b" /><text x="355" y="327" font-size="15" fill="#183d37" text-anchor="middle">20</text>
+<path d="M445 302L445 309" stroke="#30524b" /><text x="445" y="327" font-size="15" fill="#183d37" text-anchor="middle">30</text>
+<path d="M535 302L535 309" stroke="#30524b" /><text x="535" y="327" font-size="15" fill="#183d37" text-anchor="middle">40</text>
+<path d="M625 302L625 309" stroke="#30524b" /><text x="625" y="327" font-size="15" fill="#183d37" text-anchor="middle">50</text>
+<path d="M85 92L85 302" stroke="#30524b" /><path d="M85 302L625 302" stroke="#30524b" />
+<path d="M175 92L175 302" stroke="#707070" stroke-dasharray="4 4"/><text x="187" y="113" font-size="15" fill="#183d37" text-anchor="start">Change begins</text><path d="M85 59L112 59" stroke="#04685d" stroke-width="3"/><text x="119" y="64" font-size="15" fill="#04685d" text-anchor="start">Membrane potential</text><polyline points="85,149.3 91,149.3 97,149.3 103,149.3 109,149.3 115,149.3 121,149.3 127,149.3 133,149.3 139,149.3 145,149.3 151,149.3 157,149.3 163,149.3 169,149.3 175,149.3 181,157.3 187,164.5 193,170.9 199,176.7 205,181.8 211,186.4 217,190.6 223,194.2 229,197.5 235,200.5 241,203.1 247,205.5 253,207.6 259,209.5 265,211.2 271,212.7 277,214.1 283,215.3 289,216.4 295,217.4 301,218.2 307,219 313,219.7 319,220.3 325,220.9 331,221.4 337,221.8 343,222.2 349,222.6 355,222.9 361,223.2 367,223.5 373,223.7 379,223.9 385,224.1 391,224.2 397,224.4 403,224.5 409,224.6 415,224.7 421,224.8 427,224.9 433,225 439,225.1 445,225.1 451,225.2 457,225.2 463,225.3 469,225.3 475,225.3 481,225.4 487,225.4 493,225.4 499,225.4 505,225.5 511,225.5 517,225.5 523,225.5 529,225.5 535,225.5 541,225.5 547,225.6 553,225.6 559,225.6 565,225.6 571,225.6 577,225.6 583,225.6 589,225.6 595,225.6 601,225.6 607,225.6 613,225.6 619,225.6 625,225.6" stroke="#04685d" fill="none" stroke-width="3.5" stroke-linejoin="round"/>
+</svg>

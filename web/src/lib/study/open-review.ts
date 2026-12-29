@@ -67,7 +67,11 @@ export function openReviewPlan(year: string, questions: MockQuestion[], attempt:
     const missed = !question.unscored && !fullCredit(question, answer)
     const unflagged = missed && question.originalCredit === undefined && answer !== undefined && !attempt.flagged.includes(question.id)
     const instruction = direction(question)
-    const lesson = lessons[year]?.[question.number]
+    const source = question.retest
+    const lesson = source
+      ? !source.classItem && (source.year === '2025' || source.year === '2024' || (source.year === '2019' && source.number === 49))
+        ? undefined : lessons[source.year]?.[source.number]
+      : lessons[year]?.[question.number]
     const reflection = attempt.review?.[question.id]?.reflection
     // A fast first pass makes time for a second reasoning step on higher-priority items.
     const priority = question.newForClass ? -1 : answer === undefined ? 0 : unflagged ? 3 : instruction ? 2 : lesson?.focus ? 1 : 0

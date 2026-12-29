@@ -2,6 +2,7 @@ import type { OpenCoaching } from './open-coaching'
 
 export const coaching2026: Record<number, OpenCoaching> = {
   1: {
+    foundation: 'A stoma is a pore for gas exchange. Evaporation depends on how steeply water vapor concentration falls between the inside of the leaf and the air immediately outside the pore.',
     distractors: {
       B: 'The rows tell you spacing in this image. Magnification limits comparisons of stomata per unit area.',
       C: 'The lip projects into moving air. Look for a sheltered opening deep inside the leaf.',
@@ -18,6 +19,7 @@ export const coaching2026: Record<number, OpenCoaching> = {
     answer: 'It would sweep humid air away and speed water loss.',
   },
   2: {
+    foundation: 'Natural selection requires differences in survival or reproduction associated with a trait. Sketch the size distribution before trapping, then erase the mice that are most likely to be caught.',
     distractors: {
       B: 'Stabilizing selection favors intermediate sizes. Here the largest mice gain an advantage.',
       C: 'For disruption, the smallest mice would also have to outperform the middle.',
@@ -34,6 +36,7 @@ export const coaching2026: Record<number, OpenCoaching> = {
     answer: 'That would favor both extremes, giving disruptive selection.',
   },
   3: {
+    foundation: 'Incomplete dominance makes the heterozygote visible. Count gene copies directly from colors first. Hardy–Weinberg proportions are a prediction you can then compare with the observed colors.',
     distractors: {
       A: 'Half the plants are pink. Only half of each pink plant’s alleles are red, plus both copies in red plants.',
       B: 'Calculate the expected pink fraction. 2 × 0.6 × 0.4 = 0.48 differs from the exact 0.50 observed.',
@@ -51,6 +54,7 @@ export const coaching2026: Record<number, OpenCoaching> = {
     focus: true,
   },
   4: {
+    foundation: 'Imprinting is rapid learning during a sensitive period. Ask separately whether the tendency to follow is inherited and whether the animal must learn whom to follow.',
     distractors: {
       B: 'A red underside acts as a sign stimulus for a stereotyped attack. The question asks for the exception.',
       C: 'The contrasting spot releases the chick’s pecking response. Look for a cue the animal first has to learn.',
@@ -67,6 +71,7 @@ export const coaching2026: Record<number, OpenCoaching> = {
     answer: 'The gosling could imprint on that person.',
   },
   5: {
+    foundation: 'A karyotype shows chromosome number and gross structure. A deletion can shorten one arm without changing the total number, so counting pairs alone misses part of the evidence.',
     distractors: {
       A: 'Klinefelter syndrome usually gives XXY. Count the displayed sex chromosomes again.',
       C: 'Edwards syndrome requires three copies of chromosome 18. The unequal pair is 5.',
@@ -83,6 +88,7 @@ export const coaching2026: Record<number, OpenCoaching> = {
     answer: 'Edwards syndrome.',
   },
   6: {
+    foundation: 'The adrenal cortex supplies both cortisol and aldosterone. Losing cortisol releases pituitary feedback inhibition. Losing aldosterone changes kidney transport. Check whether both clues point to the same site.',
     distractors: {
       A: 'Water retention can dilute sodium. It fails to explain potassium retention together with high ACTH and pigmentation.',
       B: 'Aldosterone excess should retain sodium, raise pressure and increase urinary potassium loss. All three clues point the other way.',
@@ -101,6 +107,7 @@ export const coaching2026: Record<number, OpenCoaching> = {
     focus: true,
   },
   7: {
+    foundation: 'Dominance means more than one genotype can produce the same phenotype. First list every genotype allowed by each trait, then multiply probabilities only if the loci assort independently.',
     distractors: {
       A: 'Wrinkled seeds require two recessive alleles. Each parent passes r with probability ½, making rr only ¼.',
       B: '9/16 describes yellow round seeds. The second trait must be recessive.',
@@ -117,6 +124,7 @@ export const coaching2026: Record<number, OpenCoaching> = {
     answer: 'Both traits require recessive pairs, giving (1/4)² = 1/16.',
   },
   8: {
+    foundation: 'A postsynaptic potential is a graded voltage change. The membrane takes time to return to rest, so closely spaced inputs can add together and reach threshold.',
     distractors: {
       A: 'The graph shows repeated spikes, with no comparison of synaptic strength before and after conditioning.',
       B: 'The dip below rest is real. Look earlier at the small steps that build toward threshold.',
@@ -134,6 +142,7 @@ export const coaching2026: Record<number, OpenCoaching> = {
     caution: 'Voltage alone cannot establish whether the inputs came from one synapse or several.',
   },
   9: {
+    foundation: 'A false eyespot can misdirect an observer about the location of a vulnerable body part. Compare the conspicuous mark with the real eye before deciding whether the animal is hiding.',
     distractors: {
       A: 'The high-contrast spot draws attention to a false eye. Camouflage would hide the animal against its background.',
       B: 'Batesian mimicry requires a defended model species. The decoy resembles an eye on the shark itself.',
@@ -150,6 +159,7 @@ export const coaching2026: Record<number, OpenCoaching> = {
     answer: 'Blending into the background would suggest cryptic coloration.',
   },
   10: {
+    foundation: 'Amplification means one activated molecule generates or activates many downstream molecules. Count outputs per input at each arrow. Passing the message onward once is a separate event.',
     distractors: {
       A: 'One active enzyme can convert many ATP molecules into cAMP.',
       B: 'Kinases can phosphorylate many targets. The wording skips an intermediate, but the step represents catalytic amplification.',
@@ -167,6 +177,7 @@ export const coaching2026: Record<number, OpenCoaching> = {
     caution: 'Option B skips phosphorylase kinase, the usual intermediary between protein kinase A and glycogen phosphorylase.',
   },
   11: {
+    foundation: 'Synonymous substitutions preserve the encoded amino acid. Nonsynonymous ones change it. The genetic code offers different numbers of opportunities for each, so the raw totals need denominators.',
     distractors: {
       A: '18/3 compares raw counts. There are twice as many sites available for nonsynonymous changes.',
       B: 'Equal rates would give 6 nonsynonymous changes for 3 synonymous ones at these site counts. You observe 18.',
@@ -183,6 +194,7 @@ export const coaching2026: Record<number, OpenCoaching> = {
     answer: 'The denominator would double to 0.02 and the ratio would fall to 1.5.',
   },
   12: {
+    foundation: 'Fluorescence resonance energy transfer depends steeply on the distance between two suitable dyes. Ask which signal would change if two labeled sites moved while the protein stayed intact.',
     distractors: {
       A: 'Crystal structures give snapshots of purified protein. The question requires a continuous readout in living cells.',
       C: 'Fluorescence recovery measures replacement of bleached molecules by mobile ones. It cannot resolve subunit spacing.',
@@ -199,6 +211,7 @@ export const coaching2026: Record<number, OpenCoaching> = {
     answer: 'Energy transfer becomes more efficient.',
   },
   13: {
+    foundation: 'Concentrating urine requires an osmotic gradient in the medulla. Trace water and dissolved salt separately. A segment can dilute its own fluid while concentrating its surroundings.',
     distractors: {
       A: 'In the proximal tubule, reabsorbed solutes draw water with them through a highly permeable epithelium.',
       B: 'The descending limb loses water into the concentrated medulla. Follow the bend to find the salt-exporting side.',
@@ -215,6 +228,7 @@ export const coaching2026: Record<number, OpenCoaching> = {
     answer: 'The descending limb.',
   },
   14: {
+    foundation: 'A reducing sugar needs a free anomeric center that permits the ring to open. Follow the bond joining the two sugars and mark which anomeric carbons participate.',
     distractors: {
       B: 'The upper sugar links to a side chain on the lower one. Its lower-right anomeric OH remains free.',
       C: 'The right ring is drawn in reverse. Its far end is cropped, so the linkage alone cannot establish that both ends are locked.',
@@ -232,6 +246,7 @@ export const coaching2026: Record<number, OpenCoaching> = {
     focus: true,
   },
   15: {
+    foundation: 'An Allee effect means per-capita growth improves as density rises at low density. If the growth curve crosses zero from below, a small population can decline despite ample resources.',
     distractors: {
       A: 'The horizontal line gives a positive growth rate per individual even when neighbors are scarce.',
       B: 'Growth per individual is greatest at low density. A strong Allee effect requires decline there.',
@@ -249,6 +264,7 @@ export const coaching2026: Record<number, OpenCoaching> = {
     focus: true,
   },
   16: {
+    foundation: 'The sarcomere is the contractile unit between two Z discs. Distinguish the anchors of each filament from the regions where the filaments overlap before assessing the proposed labels.',
     distractors: {
       A: 'The A band does span myosin from end to end. Thin filaments overlap part of that same region.',
       B: 'Thick filaments stop before the I band. Its thin-only definition is correct.',
@@ -265,6 +281,7 @@ export const coaching2026: Record<number, OpenCoaching> = {
     answer: 'They retain their length, so the A band stays the same width.',
   },
   17: {
+    foundation: 'A kinase transfers a phosphate group, often from ATP. The name of a phosphorylated sugar tells you which carbon bears the added group. Check that the carbon skeleton stays intact.',
     distractors: {
       A: 'Phosphatases remove phosphate. Here glucose gains one.',
       C: 'A hydrolase uses water to cleave a bond. Here glucose accepts a phosphate from ATP.',
@@ -281,6 +298,7 @@ export const coaching2026: Record<number, OpenCoaching> = {
     answer: 'It spends one ATP per glucose.',
   },
   18: {
+    foundation: 'A double crossover switches the middle marker relative to the two outside markers. Each event contributes once to each interval, even when the outside markers look parental.',
     distractors: {
       A: 'A zero-length interval would produce no detectable crossovers. Both intervals have single and double crossovers.',
       B: 'Compare the rarest classes with the parentals. Only vg switches relative to the other genes.',
@@ -298,6 +316,7 @@ export const coaching2026: Record<number, OpenCoaching> = {
     focus: true,
   },
   19: {
+    foundation: 'Primary succession begins where a developed soil community is absent. A pioneer is defined by its early arrival. Enriching soil describes a possible effect of that arrival.',
     distractors: {
       B: 'An umbrella species protects others when its habitat is conserved. The clue here is arrival on newly exposed substrate.',
       C: 'Early arrival alone cannot establish a community effect disproportionate to abundance.',
@@ -314,6 +333,7 @@ export const coaching2026: Record<number, OpenCoaching> = {
     answer: 'Recovery would usually be secondary succession, still with early colonizers.',
   },
   20: {
+    foundation: 'Cell junctions form a chain from outside the cell through the membrane to the cytoskeleton. Separate cell–matrix attachments from cell–cell attachments before identifying the support filament.',
     distractors: {
       A: 'Focal adhesions transmit tension through actin. Desmosomes distribute stress through intermediate filaments.',
       B: 'These links are reversed. An integrin junction that does anchor intermediate filaments is the hemidesmosome.',
@@ -330,6 +350,7 @@ export const coaching2026: Record<number, OpenCoaching> = {
     answer: 'The desmosome.',
   },
   21: {
+    foundation: 'An evolutionary explanation connects a heritable trait to reproductive output. A molecule can affect several organisms. Follow how each effect ultimately changes seed or pollen success.',
     distractors: {
       A: 'Heat shock proteins preserve folding under heat stress. Caffeine’s toxicity to feeding animals supplies a more direct benefit.',
       B: 'A molecule that affects animals need not carry messages between plant tissues. Check who consumes caffeine.',
@@ -346,6 +367,7 @@ export const coaching2026: Record<number, OpenCoaching> = {
     answer: 'No. Deterring feeding can also protect leaves.',
   },
   22: {
+    foundation: 'An unaffected child provides evidence about the parents. For each possible paternal genotype, ask how likely that observation would have been, then renormalize the weighted possibilities.',
     distractors: {
       B: 'Bob’s initial carrier probability is ⅔ because an affected sibling establishes both parents as carriers. Update it using the healthy first child.',
       C: '⅔ × ¼ is the risk before the first birth. A healthy child makes the carrier hypothesis slightly less likely.',
@@ -365,6 +387,7 @@ export const coaching2026: Record<number, OpenCoaching> = {
     focus: true,
   },
   23: {
+    foundation: 'A marker is informative only when it reveals which copy a parent passed on. Write down the possible parental sources for each allele before counting offspring.',
     distractors: {
       A: 'Three children of the AB × AB couple have AB markers. Each has two possible paternal marker alleles.',
       B: 'Children with two different marker alleles can still be informative when the mother lacks one of those alleles.',
@@ -382,6 +405,7 @@ export const coaching2026: Record<number, OpenCoaching> = {
     focus: true,
   },
   24: {
+    foundation: 'Beta oxidation shortens a fatty acyl chain by two carbons at a time. The last fragment of an odd chain still has three carbons, which changes its metabolic fate.',
     distractors: {
       A: 'Count the carboxyl carbon too. A has 12 carbons, enough for six complete two-carbon units.',
       C: 'Fourteen carbons divide evenly into seven acetyl groups.',
@@ -398,6 +422,7 @@ export const coaching2026: Record<number, OpenCoaching> = {
     answer: 'Eight, with no three-carbon remainder.',
   },
   25: {
+    foundation: 'Tertiary structure describes the folding of a single polypeptide. Disulfide formation oxidizes two thiols. Determine whether the surrounding compartment favors that reaction before predicting which contacts stabilize the fold.',
     distractors: {
       A: 'Quaternary structure depends on several polypeptide chains. This enzyme has one.',
       C: 'Local helices and sheets rely on backbone hydrogen bonds. A reducing environment specifically disfavors disulfide formation.',
@@ -414,6 +439,7 @@ export const coaching2026: Record<number, OpenCoaching> = {
     answer: 'Secondary structure, stabilized by backbone hydrogen bonds.',
   },
   26: {
+    foundation: 'A septum separates blood streams within the heart. Count atria and ventricles separately and inspect whether the ventricular wall spans the whole chamber. An incomplete partition still permits some mixing.',
     distractors: {
       A: 'II has a partial partition. A bird requires a complete wall between its ventricles.',
       B: 'I has one shared ventricle. Find two fully separated ventricles for the bird.',
@@ -430,6 +456,7 @@ export const coaching2026: Record<number, OpenCoaching> = {
     answer: 'No. Crocodilians have fully separated ventricles, an important exception among reptiles.',
   },
   27: {
+    foundation: 'A trophic cascade is an indirect effect across feeding levels. Give each predator-to-prey link a negative sign. Two consecutive negative effects reverse the direction twice.',
     distractors: {
       A: 'Accumulation would require tracking a substance through organisms. Here it is the abundance of grazers that changes.',
       B: 'The urchin increase follows loss of predators. Crowding within the urchin population would instead tend to slow growth.',
@@ -446,6 +473,7 @@ export const coaching2026: Record<number, OpenCoaching> = {
     answer: 'Less urchin grazing should allow kelp to recover.',
   },
   28: {
+    foundation: 'Some nutrients can be relocated from older to younger leaves during a shortage. Read both the color and the age of affected tissue. Pigment accumulation differs from loss of chlorophyll.',
     distractors: {
       B: 'Magnesium deficiency tends to yellow tissue between veins on older leaves. Look for the purple cast here.',
       C: 'Copper deficiency more often distorts young leaves or causes shoot-tip dieback.',
@@ -463,6 +491,7 @@ export const coaching2026: Record<number, OpenCoaching> = {
     caution: 'Purple coloration is suggestive. Other stresses can also cause it.',
   },
   29: {
+    foundation: 'A molecular chaperone helps other proteins reach or maintain a folded state. A defect shared across many unrelated proteins points toward common cellular machinery rather than their individual sequences.',
     distractors: {
       A: 'A ribosome defect could impair synthesis. The strongest clue is the accumulation of chains that already exist but fold poorly.',
       B: 'Elongation factors help extend the chain. The stated problem is the shape the chain adopts.',
@@ -479,6 +508,7 @@ export const coaching2026: Record<number, OpenCoaching> = {
     answer: 'No. A shared folding defect fits better.',
   },
   30: {
+    foundation: 'A porphyrin-like ring coordinates a central metal. Compare ring architecture and metal identity independently. Similar scaffolds can support quite different functions in light capture and gas transport.',
     distractors: {
       A: 'NADP⁺ is a nucleotide-derived electron acceptor at the end of linear flow.',
       B: 'The cytochrome complex contains hemes. Their ring chemistry alone does not make them altered chlorophyll.',
@@ -495,6 +525,7 @@ export const coaching2026: Record<number, OpenCoaching> = {
     answer: 'Reduced plastoquinone, called plastoquinol.',
   },
   31: {
+    foundation: 'A transmembrane helix satisfies polar backbone groups through internal hydrogen bonds. Its side chains face the surrounding lipids, so evaluate their compatibility with both the solvent and the helix.',
     distractors: {
       A: 'Proline is fairly nonpolar, but its rigid ring and missing backbone N–H can interrupt the helix.',
       C: 'Serine’s OH group needs a favorable polar contact, scarce among lipid tails.',
@@ -511,6 +542,7 @@ export const coaching2026: Record<number, OpenCoaching> = {
     answer: 'Yes. They could interact with water in the pore.',
   },
   32: {
+    foundation: 'Translation termination is a decoding event. A release factor recognizes a stop signal and frees the polypeptide. A general termination failure should affect many different transcripts.',
     distractors: {
       A: 'Changing one message would explain an extended product from that gene. Many unrelated messages are affected.',
       B: 'Small-subunit changes can affect decoding broadly. A new anticodon more directly explains a recurring stop-specific error.',
@@ -527,6 +559,7 @@ export const coaching2026: Record<number, OpenCoaching> = {
     answer: 'No. Speed and the point where translation ends are separate properties.',
   },
   33: {
+    foundation: 'Botanical families group related lineages. The part people harvest varies even within a family. Use relatives of the plant as clues instead of grouping crops by their culinary use.',
     distractors: {
       B: 'Cherry belongs to the rose family, Rosaceae, along with peaches.',
       C: 'Pineapple is a bromeliad in Bromeliaceae, a monocot family.',
@@ -543,6 +576,7 @@ export const coaching2026: Record<number, OpenCoaching> = {
     answer: 'Yes. Cacao belongs to Malvaceae.',
   },
   34: {
+    foundation: 'The Michaelis constant is the substrate concentration at half-maximal rate. At a smaller fraction of maximum, predict a concentration below that constant before rearranging the rate equation.',
     distractors: {
       A: 'Substitute ¼ into x/(1 + x). You get ¼ ÷ 1¼ = 1/5 of the maximum rate.',
       B: 'At twice Kₘ the rate is 2/(1 + 2) = 2/3. It must be below half here.',
@@ -559,6 +593,7 @@ export const coaching2026: Record<number, OpenCoaching> = {
     answer: '2/(1 + 2) = 2/3.',
   },
   35: {
+    foundation: 'Grass pollen typically has a single pore. Identify which crops share grass ancestry, then test the remaining crop. Being grown for edible seeds is a poor guide to ancestry.',
     distractors: {
       A: 'Rice is a grass. Its usual single pore fits the pictured pattern.',
       B: 'Despite its thick stalk, sugarcane is a grass and shares the characteristic pollen aperture.',
@@ -575,6 +610,7 @@ export const coaching2026: Record<number, OpenCoaching> = {
     answer: 'Rice. Both wheat and rice are grasses.',
   },
   36: {
+    foundation: 'Match the picture to a physical landmark. A duplicated chromosome still has joined sisters. After separation, each former chromatid is a chromosome moving toward its own daughter nucleus.',
     distractors: {
       B: 'Nuclear envelopes reform in telophase. Alignment must happen before the two nuclei appear.',
       C: 'Enclosing each set requires first pulling the sisters apart. Swap II and III.',
@@ -591,6 +627,7 @@ export const coaching2026: Record<number, OpenCoaching> = {
     answer: 'Anaphase, event III.',
   },
   37: {
+    foundation: 'An amphipathic helix has polar and nonpolar faces. Residues about three or four positions apart can face the same side because each turn contains about 3.6 residues.',
     distractors: {
       A: 'Turning the axis upright would put part of the polar stripe in the bilayer core, even with partial insertion.',
       B: 'The orientation works, but full burial would expose polar serines and glutamines to hydrocarbon tails.',
@@ -608,6 +645,7 @@ export const coaching2026: Record<number, OpenCoaching> = {
     focus: true,
   },
   38: {
+    foundation: 'A Hamming comparison keeps positions fixed. Edit distance also permits insertion and deletion. A one-place shift can misalign many letters yet require very few edits to repair.',
     distractors: {
       A: 'The last four positions differ and still require four edits. There is no gain from realignment.',
       C: 'A single substitution fixes the mismatch at position 3. Both distances equal one.',
@@ -626,6 +664,7 @@ export const coaching2026: Record<number, OpenCoaching> = {
     focus: true,
   },
   39: {
+    foundation: 'Photoperiodic flowering often depends on uninterrupted darkness. A light pulse can split a long night into two short intervals. Mark every interruption before adding up hours.',
     distractors: {
       B: 'The light pulse breaks the 15 hours into blocks of eight and seven. The longest continuous night is eight hours.',
       C: 'Fourteen hours here measure daylight. Only ten continuous hours remain dark.',
@@ -642,6 +681,7 @@ export const coaching2026: Record<number, OpenCoaching> = {
     answer: 'Together they would give 15 uninterrupted hours, exceeding A.',
   },
   40: {
+    foundation: 'A lineage relationship asks whether one cell actually produces the other. Two cell types can share a distant stem cell or work in the same pathway without one becoming the other.',
     distractors: {
       A: 'Basophils and B cells follow different developmental paths. Monocytes can give rise to macrophages.',
       B: 'Include II as well. A circulating monocyte can differentiate into a tissue macrophage.',
@@ -658,6 +698,7 @@ export const coaching2026: Record<number, OpenCoaching> = {
     answer: 'No. Some populations originate earlier and renew locally.',
   },
   41: {
+    foundation: 'Circular maps have no biological starting corner. Choose a reference mark and count intervals in a consistent direction. A segment crossing coordinate zero continues on the other side.',
     distractors: {
       A: 'Two labels beside one another on the page can point to different places. Check the ends of both leader lines.',
       B: 'A circle has two arcs between any two marks. Compare the landmarks on each arc.',
@@ -674,6 +715,7 @@ export const coaching2026: Record<number, OpenCoaching> = {
     answer: 'No. They are neighbors across the numbering boundary.',
   },
   42: {
+    foundation: 'A visible band supports a size estimate for material that was detected. Absence of a band can also reflect a detection limit. State only what the observation distinguishes.',
     distractors: {
       B: 'A band reports nucleic acid length. Magnesium ions have no base-pair length.',
       C: 'A short band alone cannot demonstrate that a protein enzyme was present or active.',
@@ -690,6 +732,7 @@ export const coaching2026: Record<number, OpenCoaching> = {
     answer: 'No. Different sequences can have the same length.',
   },
   43: {
+    foundation: 'Effective population size measures how strongly random sampling changes allele frequencies. When a small number of one sex contributes to every family, many offspring share parents.',
     distractors: {
       A: 'Doubling the smaller count ignores the genetic contributions from the other 16 females.',
       B: 'Twelve is the harmonic mean of the two sex counts. The effective size here is twice that mean.',
@@ -706,6 +749,7 @@ export const coaching2026: Record<number, OpenCoaching> = {
     answer: 'The estimate would rise to 32.',
   },
   44: {
+    foundation: 'The same transmitter can serve different circuits. Match the reward pathway first, then check which hypothalamic signal normally restrains prolactin secretion from the anterior pituitary.',
     distractors: {
       A: 'Thyroxine comes from tyrosine but is an iodinated thyroid hormone. The question specifies a catecholamine.',
       B: 'Glutamate is an excitatory amino acid transmitter. It fails the catecholamine clue.',
@@ -722,6 +766,7 @@ export const coaching2026: Record<number, OpenCoaching> = {
     answer: 'Prolactin secretion would tend to rise.',
   },
   45: {
+    foundation: 'In a mixed evolutionary equilibrium the competing strategies earn equal expected payoffs. Calculate each payoff against the same opponent distribution. The best action against one known opponent can differ.',
     distractors: {
       A: 'At 0.4, Hawk earns 2.8 and Dove earns 1.8. Switching to Hawk still pays.',
       B: 'At 0.8, Hawk earns −0.4 and Dove earns 0.6. A switch to Dove helps.',
@@ -740,6 +785,7 @@ export const coaching2026: Record<number, OpenCoaching> = {
     focus: true,
   },
   46: {
+    foundation: 'Abscisic acid coordinates responses to water shortage and seed dormancy. Translate each proposed effect into water conservation or growth promotion before looking for the exception.',
     distractors: {
       A: 'Abscisic acid helps maintain dormancy by holding back germination. Look for the exception.',
       C: 'During drought, abscisic acid drives guard cells to lose solutes and water, narrowing the pore.',
@@ -757,6 +803,7 @@ export const coaching2026: Record<number, OpenCoaching> = {
     caution: 'The key gives B. Ripening and immunity vary by species and tissue, so the wording of D and E makes the exception less clear.',
   },
   47: {
+    foundation: 'Distinguish the organ that makes an enzyme from the compartment where it first contacts its substrate in an active form. Trace the food along the digestive tract.',
     distractors: {
       A: 'Pepsin acts in the stomach before food meets chymotrypsin in the small intestine.',
       B: 'This misses salivary amylase. Starch digestion can begin before food reaches the stomach.',
@@ -773,6 +820,7 @@ export const coaching2026: Record<number, OpenCoaching> = {
     answer: 'Pepsin in the stomach.',
   },
   48: {
+    foundation: 'Insulin normally restrains fat breakdown. When that restraint fails, acidic ketone bodies can accumulate. Link the change in blood pH to the respiratory response separately from the cause of water loss.',
     distractors: {
       A: 'Abdominal pain fits, but the thirst, urination and weight loss began weeks earlier. Look for one mechanism connecting them with ketosis.',
       C: 'Loss of water conservation explains the thirst and urine volume. It leaves fruity breath and compensatory breathing unexplained.',
@@ -791,6 +839,7 @@ export const coaching2026: Record<number, OpenCoaching> = {
     focus: true,
   },
   49: {
+    foundation: 'A clade contains a common ancestor and all of its descendants. Rotating branches around a node changes the order of tips on the page while preserving the group.',
     distractors: {
       B: 'The node joining A and C also gives rise to B. The set excludes a descendant.',
       C: 'Any ancestor shared by B and D also gives rise to A through the A–B branch.',

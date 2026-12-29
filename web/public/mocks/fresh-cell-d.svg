@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 280" width="560" height="280" role="img">
+<title>Fluorescence (units) and Time (s)</title>
+<rect width="560" height="280" rx="10" fill="#fafbf8"/>
+<g font-family="Arial, sans-serif" font-size="15">
+<text x="18" y="23" fill="#244441" text-anchor="start" font-weight="600">Fluorescence (units)</text>
+<text x="292" y="264" fill="#244441" text-anchor="middle" font-weight="600">Time (s)</text>
+<text x="55" y="221" fill="#244441" text-anchor="end" font-weight="400">0</text>
+<path d="M68 216 L518 216" fill="none" stroke="#dbe4df" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="55" y="195.15" fill="#244441" text-anchor="end" font-weight="400">20</text>
+<path d="M68 190.15 L518 190.15" fill="none" stroke="#dbe4df" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="55" y="143.46" fill="#244441" text-anchor="end" font-weight="400">60</text>
+<path d="M68 138.46 L518 138.46" fill="none" stroke="#dbe4df" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="55" y="104.69" fill="#244441" text-anchor="end" font-weight="400">90</text>
+<path d="M68 99.69 L518 99.69" fill="none" stroke="#dbe4df" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="55" y="65.92" fill="#244441" text-anchor="end" font-weight="400">120</text>
+<path d="M68 60.92 L518 60.92" fill="none" stroke="#dbe4df" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="68" y="238" fill="#244441" text-anchor="middle" font-weight="400">0</text>
+<path d="M68 216 L68 221" fill="none" stroke="#244441" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="143" y="238" fill="#244441" text-anchor="middle" font-weight="400">5</text>
+<path d="M143 216 L143 221" fill="none" stroke="#244441" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="218" y="238" fill="#244441" text-anchor="middle" font-weight="400">10</text>
+<path d="M218 216 L218 221" fill="none" stroke="#244441" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="293" y="238" fill="#244441" text-anchor="middle" font-weight="400">15</text>
+<path d="M293 216 L293 221" fill="none" stroke="#244441" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="368" y="238" fill="#244441" text-anchor="middle" font-weight="400">20</text>
+<path d="M368 216 L368 221" fill="none" stroke="#244441" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="443" y="238" fill="#244441" text-anchor="middle" font-weight="400">25</text>
+<path d="M443 216 L443 221" fill="none" stroke="#244441" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="518" y="238" fill="#244441" text-anchor="middle" font-weight="400">30</text>
+<path d="M518 216 L518 221" fill="none" stroke="#244441" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M68 41V216H524" fill="none" stroke="#244441" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M68 60.92L143 60.92L143 190.15L143 190.15L150.5 178.11L158 167.67L165.5 158.62L173 150.78L180.5 143.98L188 138.08L195.5 132.97L203 128.54L210.5 124.7L218 121.37L225.5 118.49L233 115.98L240.5 113.81L248 111.93L255.5 110.31L263 108.89L270.5 107.67L278 106.61L285.5 105.69L293 104.89L300.5 104.2L308 103.6L315.5 103.08L323 102.63L330.5 102.24L338 101.9L345.5 101.6L353 101.35L360.5 101.13L368 100.94L375.5 100.77L383 100.63L390.5 100.5L398 100.4L405.5 100.3L413 100.22L420.5 100.15L428 100.09L435.5 100.04L443 99.99L450.5 99.95L458 99.92L465.5 99.89L473 99.86L480.5 99.84L488 99.82L495.5 99.8L503 99.79L510.5 99.77L518 99.76" fill="none" stroke="#007568" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="143" cy="190.15" r="4" fill="#007568"/>
+<text x="155" y="60.92" fill="#a34221" text-anchor="start" font-weight="400">Bleach</text>
+</g>
+</svg>

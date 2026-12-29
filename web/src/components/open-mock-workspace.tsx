@@ -5,18 +5,22 @@ import { memo, useEffect, useMemo, useRef, useState } from 'react'
 
 import { MarkdownContent } from '@/components/markdown-content'
 import { useStudyShortcuts } from '@/components/use-study-shortcuts'
+import { OpenStudyGuide } from './open-study-guide'
 import { OpenResultReview } from './open-result-review'
 import { openReviewPlan } from '@/lib/study/open-review'
 import { useMockAttempts } from './use-mock-attempts'
 import { needsReview, recordMockReview } from '@/lib/study/original-review'
 import { reviewDateInEasternTime, reviewDateLabel } from '@/lib/review/december-inputs'
 import { buildMockPlan, paperForAttempt, timedResult, type PlannedPaper } from '@/lib/study/mock-plan'
-import { springLightClassTime, springLightScheduleUrl } from '@/lib/study/mock-schedule'
+import { decemberRetest, sourceOrder } from '@/lib/study/december-retest'
+import { practiceLabel, springLightClassTime, springLightScheduleUrl } from '@/lib/study/mock-schedule'
 import { disputedMockKeys } from '@/lib/study/answer-key'
 import { canUndoMockStart, updateMockAttempt } from '@/lib/study/mock-attempt-storage'
 import {
   buildOpenMockPapers,
   isMockFinished,
+  pausedAt,
+  pausesLeft,
   mockQuestionPoints,
   mockRemainingSeconds,
   openMockQuestionCount,
@@ -39,6 +43,11 @@ type MockWorkspaceProps = {
   guideHref: (chapterId: string, documentId: string) => string
 }
 
+// A bare integer followed by a period starts an empty Markdown list.
+function optionMarkdown(markdown: string) {
+  return markdown.replace(/^(\d+)\.$/, '$1\\.')
+}
+
 function formatTimer(seconds: number) {
   return `${String(Math.floor(seconds / 60)).padStart(2, '0')}:${String(seconds % 60).padStart(2, '0')}`
 }
@@ -51,11 +60,19 @@ export function OpenMockWorkspace({ chapters, mockOnlyPapers, studentId, paperId
   const catalog = useMemo(() => buildMockPlan(buildOpenMockPapers(chapters, mockOnlyPapers)), [chapters, mockOnlyPapers])
   const { attempts, enabled, notice, loading, offline, save } = useMockAttempts(studentId)
   const [now, setNow] = useState(() => Date.now())
-  const papers = catalog.map(paper => paperForAttempt(paper, attempts[paper.id], now))
+  const papers = catalog.map(paper => {
+    if (paper.id !== 'dec-retest') return paperForAttempt(paper, attempts[paper.id], now)
+    const questions = decemberRetest(catalog, attempts, now)
+    const retest = attempts[paper.id]
+    return {
+      ...paper, playable: questions.length > 0,
+      questions: retest && isMockFinished(retest, now, paper.minutes) ? questions.map(sourceOrder) : questions,
+    }
+  })
   const [storageError, setStorageError] = useState(false)
   const hasRunningAttempt = papers.some(({ id, minutes, playable }) => {
     const saved = attempts[id]
-    return playable && saved && !isMockFinished(saved, now, minutes)
+    return playable && saved && pausedAt(saved) === undefined && !isMockFinished(saved, now, minutes)
   })
 
   useEffect(() => {
@@ -105,8 +122,17 @@ export function OpenMockWorkspace({ chapters, mockOnlyPapers, studentId, paperId
 
   function edit(update: (current: MockAttempt, changedAt: number) => MockAttempt) {
     write((current, changedAt) => {
-      if (!paper || !current || isMockFinished(current, changedAt, paper.minutes)) return current
+      if (!paper || !current || pausedAt(current) !== undefined || isMockFinished(current, changedAt, paper.minutes)) return current
       return update(current, changedAt)
+    })
+  }
+
+  function changePause(resume: boolean) {
+    if (paper?.id !== 'dec-retest') return
+    write((current, time) => {
+      if (!current || isMockFinished(current, time, paper.minutes)) return current
+      if ((pausedAt(current) !== undefined) !== resume || (!resume && !pausesLeft(current))) return current
+      return { ...current, pauseEvents: [...(current.pauseEvents ?? []), time] }
     })
   }
 
@@ -124,8 +150,10 @@ export function OpenMockWorkspace({ chapters, mockOnlyPapers, studentId, paperId
     <section ref={workspace} className="prepWorkspace" aria-label="Mock exams">
       {notice}
       {storageError && <p className="prepNotice" role="alert">The browser could not save this change. Check that local storage is available and try again.</p>}
-      {!paper ? (
-        <MockLibrary papers={papers} attempts={attempts} now={now} onOpen={selectPaper} sync={enabled} offline={offline}
+      {paperId === 'open-study' ? (
+        <OpenStudyGuide papers={papers} attempts={attempts} now={now} back={() => selectPaper(null)} />
+      ) : !paper ? (
+        <MockLibrary papers={papers.filter(item => item.date)} attempts={attempts} now={now} onOpen={selectPaper} sync={enabled} offline={offline}
           onUndo={(id, startedAt) => write(current => current?.startedAt === startedAt ? null : current, id)} />
       ) : (
         <>
@@ -141,20 +169,24 @@ export function OpenMockWorkspace({ chapters, mockOnlyPapers, studentId, paperId
                   <span><Clock3 aria-hidden="true" size={17} /> {paper.minutes} minutes</span>
                   <span><ClipboardList aria-hidden="true" size={17} /> {paper.questions.length} questions</span>
                 </div>
-                <p className="prepMuted">Practice on {reviewDateLabel(paper.date)}{paper.classDate ? ` · Class on ${reviewDateLabel(paper.classDate)} · ${springLightClassTime(paper.classDate)}` : ' · Sunday mock'}</p>
+                <p className="prepMuted">{paper.date ? 'Practice on ' + reviewDateLabel(paper.date) : 'Archive'}{paper.classDate ? ` · Class on ${reviewDateLabel(paper.classDate)} · ${springLightClassTime(paper.classDate)}` : ' · ' + practiceLabel(paper.id)}</p>
+                {paper.id === 'dec-retest' && <p>Redo {paper.questions.filter(q => q.retest?.firstAnswer).length} missed questions, then try {paper.questions.filter(q => !q.retest?.firstAnswer).length} new class questions. Choices have moved. Your original scores stay unchanged.</p>}
+                {paper.id === 'dec-retest' && <p><strong>You can pause twice.</strong> Pause before leaving or closing your laptop. The timer stops only when you press Pause.</p>}
                 {paper.notice && <p className="prepNotice">{paper.notice}</p>}
                 {paper.questions[0]?.lesson && <p>After the exam, see the reasoning and your choices together. Extra practice is optional. Your timed score stays the same.</p>}
                 {paper.sourceGap && <p className="prepNotice">{paper.sourceGap} missing from the source paper. The score uses the {paper.questions.length} available questions.</p>}
                 {unscoredCount > 0 && <p className="prepNotice">The score uses {paper.questions.length - unscoredCount} questions. The {unscoredCount} unscored questions are included in the exam and answer review.</p>}
-                <button type="button" className="primaryAction" onClick={start}><Play aria-hidden="true" size={16} /> Start {paper.minutes}-minute mock</button>
+                <button type="button" className="primaryAction" onClick={start}><Play aria-hidden="true" size={16} /> {`Start ${paper.minutes}-minute ${paper.id === 'dec-retest' ? 'retest' : 'mock'}`}</button>
               </div>
               <div className="mockIntroGuide">
                 <h3>How it works</h3>
                 <ul className="mockRules">
                   {writtenCount > 0 && <li>Reserve time for {writtenCount} written questions. Type your answers and check them after submission. They are self-graded.</li>}
                   <li>Jump between questions and flag any you want to revisit.</li>
-                  <li>{enabled ? 'Wait for “Synced to account” before switching devices.' : 'Your answers save in this browser.'} The timer keeps running if you leave or reload.</li>
-                  <li>Submit when ready. When time runs out, your saved answers become final.</li>
+                  <li>{enabled ? 'Wait for “Synced to account” before switching devices.' : 'Your answers save in this browser.'}</li>
+                  {paper.id === 'dec-retest'
+                    ? <li>Questions stay hidden during a pause. Your saved answers become final after {paper.minutes} minutes of active work.</li>
+                    : <li>The timer keeps running if you leave or reload. When time runs out, your saved answers become final.</li>}
                 </ul>
                 <div className="mockKeyboardHelp">
                   <h3>Keyboard</h3>
@@ -170,8 +202,16 @@ export function OpenMockWorkspace({ chapters, mockOnlyPapers, studentId, paperId
             <MockScorecard paper={paper} attempt={attempt} guideHref={guideHref} chapters={chapters}
               key={paper.id} onRecord={(question, choice) => write((current, changedAt) =>
                 current && recordMockReview(current, question, choice, changedAt))} />
+          ) : pausedAt(attempt) !== undefined ? (
+            <section className="prepSurface">
+              <h2>Retest paused</h2>
+              <p>{formatTimer(mockRemainingSeconds(attempt, now, paper.minutes))} remaining · {pausesLeft(attempt) ? '1 pause left' : 'No pauses left'}</p>
+              <p>Your timer is stopped. Resume when you are ready to continue.</p>
+              <button type="button" className="primaryAction" onClick={() => changePause(true)}>Resume retest</button>
+            </section>
           ) : (
             <MockExam
+              onPause={() => changePause(false)}
               paper={paper}
               attempt={attempt}
               remainingSeconds={mockRemainingSeconds(attempt, now, paper.minutes)}
@@ -227,10 +267,11 @@ function MockLibrary({ papers, attempts, now, onOpen, onUndo, sync, offline }: {
       <header className="prepHero prepHeroArtwork mockLibraryHero">
         <div>
           <h2>Mock exam plan</h2>
-          <p>{classPapers} class papers · <span>{papers.length - classPapers} Sunday mocks</span></p>
-          <p>{completed} of {playable.length} timed exams complete</p>
+          <p>{classPapers} class papers · <span>{papers.length - classPapers - 1} independent mocks · 1 retest</span></p>
+          <p>{completed} of {playable.length} activities complete</p>
         </div>
       </header>
+      <button className="secondaryAction" type="button" onClick={() => onOpen('open-study')}>January study map <ArrowRight size={16} aria-hidden="true" /></button>
       {next && !offline && <MockNextStepCard paper={next} attempt={attempts[next.id]} now={now} onOpen={onOpen} />}
       <p className="mockScheduleNote">Practice dates come first. <a href={springLightScheduleUrl} target="_blank" rel="noreferrer">SpringLight class dates</a> appear below each paper. {sync ? 'Missing a past result? Open BioBloom once in the browser you used for that exam.' : 'Progress saves in this browser.'}</p>
       {groups.map(({ title, month }) => (
@@ -242,8 +283,8 @@ function MockLibrary({ papers, attempts, now, onOpen, onUndo, sync, offline }: {
               const finished = attempt && isMockFinished(attempt, now, paper.minutes)
               const count = paper.questions.length
               const result = finished && paper.playable ? timedResult(paper, attempt) : null
-              const status = !paper.playable ? count ? 'Incomplete import' : 'Awaiting import'
-                : finished ? 'Completed' : attempt ? 'In progress' : offline ? 'Sync needed' : paper.sourceGap ? 'Partial paper' : 'Ready'
+              const status = !paper.playable ? paper.id === 'dec-retest' ? 'Finish four Opens' : count ? 'Incomplete import' : 'Awaiting import'
+                : finished ? 'Completed' : attempt ? pausedAt(attempt) !== undefined ? 'Paused' : 'In progress' : offline ? 'Sync needed' : paper.sourceGap ? 'Partial paper' : 'Ready'
               const pending = finished ? paper.questions.filter(question => needsReview(question, attempt)).length : 0
               const action = finished ? pending && paper.questions[0]?.lesson ? 'Review exam' : 'View results' : attempt ? 'Resume exam' : 'Open paper'
 
@@ -255,9 +296,10 @@ function MockLibrary({ papers, attempts, now, onOpen, onUndo, sync, offline }: {
                   </time>
                   <div className="mockPaperDetails">
                     <h4>{paper.title}</h4>
-                    <p>{paper.classDate ? `Class on ${reviewDateLabel(paper.classDate)} · ${springLightClassTime(paper.classDate)}` : 'Sunday mock'}
-                      {count > 0 && (paper.playable ? ` · ${count} questions · ${paper.minutes} min` : ` · ${count} of ${openMockQuestionCount} questions loaded`)}</p>
-                    {result && <strong className="mockCardScore">{result.points} / {result.maximumPoints} points{(paper.id === '2021' || paper.id === '2024' || paper.id === 'semi-2025') && ' · Provisional'}{pending > 0 && ' · ' + pending + ' to review'}</strong>}
+                    <p>{paper.classDate ? `Class on ${reviewDateLabel(paper.classDate)} · ${springLightClassTime(paper.classDate)}` : practiceLabel(paper.id)}
+                      {count > 0 && (paper.playable ? ` · ${count} questions · ${paper.minutes} minutes` : ` · ${count} of ${openMockQuestionCount} questions loaded`)}</p>
+                    {paper.id === 'dec-retest' && !paper.playable && <p>Complete and sync the 2018, 2019, 2024 and 2025 Opens first.</p>}
+                    {result && <strong className="mockCardScore">{result.points} / {result.maximumPoints} points{(paper.id === '2021' || paper.id === '2024' || paper.id === 'semi-2025' || paper.questions.some(q => q.retest?.year === '2024')) && ' · Provisional'}{pending > 0 && ' · ' + pending + ' to review'}</strong>}
                     {attempt && !finished && paper.playable && <span className="mockCardScore">{answeredCount(paper, attempt)} / {count} answered</span>}
                     {attempt && canUndoMockStart(attempt) && (
                       <button type="button" className="prepTextButton" aria-label={'Undo empty start for ' + paper.title}
@@ -292,17 +334,17 @@ function MockNextStepCard({ paper, attempt, now, onOpen }: {
   return (
     <section className="upNextCard" aria-labelledby="mock-next-title">
       <div className="upNextBody">
-        <p className="eyebrow">{attempt ? 'Exam in progress' : 'Suggested next paper'}</p>
+        <p className="eyebrow">{attempt ? pausedAt(attempt) !== undefined ? 'Retest paused' : 'Exam in progress' : 'Suggested next paper'}</p>
         <h3 id="mock-next-title">{paper.title}</h3>
         {attempt ? (
           <div className="upNextProgress">
             <span className="dashboardProgressTrack" aria-hidden="true">
               <span style={{ width: `${(100 * answered) / count}%` }} />
             </span>
-            <span>{answered} / {count} answered · {formatTimer(mockRemainingSeconds(attempt, now, paper.minutes))} left</span>
+            <span>{answered} / {count} answered · {formatTimer(mockRemainingSeconds(attempt, now, paper.minutes)) + ' left'}</span>
           </div>
         ) : (
-          <p className="prepMuted">{reviewDateLabel(paper.date)} · {count} questions · {paper.minutes} minutes{!paper.classDate && ' · Sunday mock'}</p>
+          <p className="prepMuted">{reviewDateLabel(paper.date)} · {count} questions · {paper.minutes} minutes{!paper.classDate && ' · ' + practiceLabel(paper.id)}</p>
         )}
       </div>
       <div className="upNextActions">
@@ -318,6 +360,7 @@ type MockExamProps = {
   paper: PlannedPaper
   attempt: MockAttempt
   remainingSeconds: number
+  onPause: () => void
   onNavigate: (id: string) => void
   onFlag: (id: string) => void
   onAnswer: (question: MockQuestion, change: (value: string[] | undefined) => string[] | undefined) => void
@@ -328,7 +371,7 @@ function nextMatching(questions: MockQuestion[], index: number, matches: (questi
   return [...questions.slice(index + 1), ...questions.slice(0, index)].find(matches)
 }
 
-function MockExam({ paper, attempt, remainingSeconds, onNavigate, onFlag, onAnswer, onSubmit }: MockExamProps) {
+function MockExam({ paper, attempt, remainingSeconds, onPause, onNavigate, onFlag, onAnswer, onSubmit }: MockExamProps) {
   const [confirming, setConfirming] = useState(false)
   const questionHeading = useRef<HTMLHeadingElement>(null)
   const finishButton = useRef<HTMLButtonElement>(null)
@@ -377,11 +420,14 @@ function MockExam({ paper, attempt, remainingSeconds, onNavigate, onFlag, onAnsw
 
   return (
     <>
-      <header className="prepHero mockExamHeader">
+      <header className="prepHero mockExamHeader" data-retest={paper.id === 'dec-retest'}>
         <div>
           <h2>{paper.title}</h2>
           <p><strong>{answered} / {paper.questions.length}</strong> answered · {attempt.flagged.length} flagged</p>
         </div>
+        {paper.id === 'dec-retest' && <button type="button" className="secondaryAction compact" disabled={!pausesLeft(attempt)} onClick={onPause}>
+          {pausesLeft(attempt) ? 'Pause · ' + pausesLeft(attempt) + ' left' : 'No pauses left'}
+        </button>}
         <div className="mockTimer" data-low={remainingSeconds <= 300} role="timer" aria-label="Time remaining">
           <Clock3 aria-hidden="true" size={20} />
           <span><small>Time remaining</small><strong>{formatTimer(remainingSeconds)}</strong></span>
@@ -398,6 +444,7 @@ function MockExam({ paper, attempt, remainingSeconds, onNavigate, onFlag, onAnsw
           <a className="mobileMockMapLink" href="#mock-question-map">Jump to question map</a>
           {question.unscored && question.format !== 'written' ? <span className="prepMuted">Practice only · Unscored</span>
             : question.points && <span className="prepMuted">{question.points} {question.points === 1 ? 'point' : 'points'}</span>}
+          {question.retest && <p className="prepMuted">{question.retest.firstAnswer ? 'Second attempt' : 'New class question'} · {question.retest.year} Open · Q{question.retest.number}</p>}
           <ExamMarkdown markdown={question.promptMarkdown} />
           {question.format === 'true-false' && (
             <p className="prepNotice">
@@ -429,7 +476,7 @@ function MockExam({ paper, attempt, remainingSeconds, onNavigate, onFlag, onAnsw
                     onChange={() => choose(choice.id)}
                   />
                   <span className="prepChoiceLetter">{choice.label}</span>
-                  {choice.markdown && <ExamMarkdown className="prepChoiceText" markdown={choice.markdown} />}
+                  {choice.markdown && <ExamMarkdown className="prepChoiceText" markdown={optionMarkdown(choice.markdown)} />}
                 </label>
               ))}
             </fieldset>
@@ -572,13 +619,13 @@ function MockScorecard({ paper, attempt, guideHref, chapters, onRecord }: {
             data-incorrect={!question.unscored && (statement ? answer !== undefined && !earned : picked && !keyed)}>
             <span className="prepChoiceLetter">{choice.label}</span>
             <div className="prepChoiceText">
-              <MarkdownContent markdown={choice.markdown} />
+              <MarkdownContent markdown={optionMarkdown(choice.markdown)} />
               {statement && !question.unscored ? <small>
                 {answer === undefined ? 'Blank' : picked ? 'You marked true' : 'You marked false'}
                 {paper.id === 'semi-2025' ? <> · Suggested {keyed ? 'true' : 'false'}</> : <> · Key {keyed ? 'true' : 'false'}
                   {!question.pointsByCorrectCount && <> · {earned ? '0.25' : '0'} point</>}
                 </>}
-              </small> : <>{picked && <small>Your choice</small>}{!question.unscored && keyed && <small>{paper.id === 'semi-2025' || paper.id === '2021' || paper.id === '2024' ? 'Suggested' : 'Key'}</small>}</>}
+              </small> : <>{question.retest?.firstAnswer?.includes(choice.id) && <small>First attempt</small>}{picked && <small>Your choice</small>}{!question.unscored && keyed && <small>{paper.id === 'semi-2025' || paper.id === '2021' || paper.id === '2024' || question.retest?.year === '2024' ? 'Suggested' : 'Key'}</small>}</>}
             </div>
           </li>
         )

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="372" viewBox="0 0 660 372" font-family="Arial, sans-serif">
+<title>Recovery of sensitivity in darkness</title>
+<rect width="660" height="372" rx="8" fill="#fbfcfa"/>
+<text x="25" y="28" font-size="20" fill="#183d37" text-anchor="start">Recovery of sensitivity in darkness</text><text x="350" y="359" font-size="16" fill="#183d37" text-anchor="middle">Time in darkness (min)</text><g transform="translate(23,197) rotate(-90)"><text x="0" y="0" font-size="16" fill="#183d37" text-anchor="middle">Flash threshold (log units)</text></g>
+<path d="M85 302L625 302" stroke="#ccdbd8" /><text x="74" y="307" font-size="15" fill="#183d37" text-anchor="end">0</text>
+<path d="M85 267L625 267" stroke="#ccdbd8" /><text x="74" y="272" font-size="15" fill="#183d37" text-anchor="end">1</text>
+<path d="M85 232L625 232" stroke="#ccdbd8" /><text x="74" y="237" font-size="15" fill="#183d37" text-anchor="end">2</text>
+<path d="M85 197L625 197" stroke="#ccdbd8" /><text x="74" y="202" font-size="15" fill="#183d37" text-anchor="end">3</text>
+<path d="M85 162L625 162" stroke="#ccdbd8" /><text x="74" y="167" font-size="15" fill="#183d37" text-anchor="end">4</text>
+<path d="M85 127L625 127" stroke="#ccdbd8" /><text x="74" y="132" font-size="15" fill="#183d37" text-anchor="end">5</text>
+<path d="M85 92L625 92" stroke="#ccdbd8" /><text x="74" y="97" font-size="15" fill="#183d37" text-anchor="end">6</text>
+<path d="M85 302L85 309" stroke="#30524b" /><text x="85" y="327" font-size="15" fill="#183d37" text-anchor="middle">0</text>
+<path d="M162.1 302L162.1 309" stroke="#30524b" /><text x="162.1" y="327" font-size="15" fill="#183d37" text-anchor="middle">5</text>
+<path d="M239.3 302L239.3 309" stroke="#30524b" /><text x="239.3" y="327" font-size="15" fill="#183d37" text-anchor="middle">10</text>
+<path d="M316.4 302L316.4 309" stroke="#30524b" /><text x="316.4" y="327" font-size="15" fill="#183d37" text-anchor="middle">15</text>
+<path d="M393.6 302L393.6 309" stroke="#30524b" /><text x="393.6" y="327" font-size="15" fill="#183d37" text-anchor="middle">20</text>
+<path d="M470.7 302L470.7 309" stroke="#30524b" /><text x="470.7" y="327" font-size="15" fill="#183d37" text-anchor="middle">25</text>
+<path d="M547.9 302L547.9 309" stroke="#30524b" /><text x="547.9" y="327" font-size="15" fill="#183d37" text-anchor="middle">30</text>
+<path d="M625 302L625 309" stroke="#30524b" /><text x="625" y="327" font-size="15" fill="#183d37" text-anchor="middle">35</text>
+<path d="M85 92L85 302" stroke="#30524b" /><path d="M85 302L625 302" stroke="#30524b" />
+<path d="M85 59L112 59" stroke="#04685d" stroke-width="3"/><text x="119" y="64" font-size="15" fill="#04685d" text-anchor="start">X · cones</text><polyline points="85,113 93.3,132.8 101.6,148 109.9,159.5 118.2,168.4 126.5,175.1 134.8,180.3 143.2,184.2 151.5,187.3 159.8,189.6 168.1,191.3 176.4,192.7 184.7,193.7 193,194.5 201.3,195.1 209.6,195.5 217.9,195.9 226.2,196.1 234.5,196.3 242.8,196.5 251.2,196.6 259.5,196.7 267.8,196.8 276.1,196.8 284.4,196.9 292.7,196.9 301,196.9 309.3,196.9 317.6,197 325.9,197 334.2,197 342.5,197 350.8,197 359.2,197 367.5,197 375.8,197 384.1,197 392.4,197 400.7,197 409,197 417.3,197 425.6,197 433.9,197 442.2,197 450.5,197 458.8,197 467.2,197 475.5,197 483.8,197 492.1,197 500.4,197 508.7,197 517,197 525.3,197 533.6,197 541.9,197 550.2,197 558.5,197 566.8,197 575.2,197 583.5,197 591.8,197 600.1,197 608.4,197 616.7,197 625,197" stroke="#04685d" fill="none" stroke-width="3.5" stroke-linejoin="round"/>
+<path d="M355 59L382 59" stroke="#aa4021" stroke-width="3" stroke-dasharray="8 4"/><text x="389" y="64" font-size="15" fill="#aa4021" text-anchor="start">Y · rods</text><polyline points="85,99 93.3,107.4 101.6,115.5 109.9,123.2 118.2,130.6 126.5,137.7 134.8,144.4 143.2,150.9 151.5,157.1 159.8,163 168.1,168.6 176.4,174 184.7,179.1 193,184.1 201.3,188.8 209.6,193.3 217.9,197.6 226.2,201.7 234.5,205.7 242.8,209.4 251.2,213 259.5,216.5 267.8,219.8 276.1,222.9 284.4,225.9 292.7,228.8 301,231.6 309.3,234.2 317.6,236.7 325.9,239.1 334.2,241.4 342.5,243.6 350.8,245.7 359.2,247.7 367.5,249.6 375.8,251.5 384.1,253.2 392.4,254.9 400.7,256.5 409,258 417.3,259.5 425.6,260.9 433.9,262.3 442.2,263.5 450.5,264.8 458.8,265.9 467.2,267.1 475.5,268.1 483.8,269.2 492.1,270.1 500.4,271.1 508.7,272 517,272.8 525.3,273.7 533.6,274.4 541.9,275.2 550.2,275.9 558.5,276.6 566.8,277.2 575.2,277.9 583.5,278.5 591.8,279 600.1,279.6 608.4,280.1 616.7,280.6 625,281.1" stroke="#aa4021" fill="none" stroke-width="3.5" stroke-linejoin="round" stroke-dasharray="8 4"/>
+</svg>

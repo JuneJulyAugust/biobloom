@@ -2,6 +2,7 @@
 import { readFileSync } from 'node:fs'
 import { expect, it } from 'vitest'
 
+import { decemberRetest, retestResults, sourceOrder } from '@/lib/study/december-retest'
 import { originalClues } from '@/content/mocks/original-clues'
 import { classOrder2025 } from '@/content/mocks/open-class-order-2025'
 import { inClassOrder2025 } from '@/lib/study/class-order'
@@ -80,11 +81,11 @@ it('gives each Open a 30-minute plan and a specific method, trap and oral check 
     expect(plan.entries).toHaveLength(size)
     expect(plan.queue.reduce((n, item) => n + item.seconds, 0)).toBe(1800)
     for (const { lesson, question } of plan.entries) {
-      expect(lesson, year + ' Q' + question.number).toBeDefined()
+      if (!lesson) throw new Error(year + ' Q' + question.number)
       expect(lesson.steps.length).toBeGreaterThanOrEqual(2)
       for (const text of [lesson.aim, ...lesson.steps, lesson.trap, lesson.check, lesson.answer]) expect(text.trim()).toBeTruthy()
     }
-    expect(new Set(plan.entries.map(item => item.lesson.aim)).size).toBe(size)
+    expect(new Set(plan.entries.map(item => item.lesson!.aim)).size).toBe(size)
   }
 })
 
@@ -113,15 +114,58 @@ it('prioritizes unflagged misses and reversed prompts and keeps the timing fixed
   expect(isMockAttempt({ ...ask, review: { [first.id]: { transfer: [], retries: [], reflection: 'bad' } } })).toBe(false)
 })
 
+it('retests timed misses with stable shuffled options and scores new class questions separately', () => {
+  const papers = buildMockPlan(buildOpenMockPapers(loadStaticStudyAppData().chapters, [{ year: 2025, questions: bank }]))
+  const attempts: Record<string, MockAttempt> = {}
+  expect(decemberRetest(papers, attempts, 3)).toEqual([])
+  for (const id of ['2018', '2019', '2024', '2025']) {
+    const plan = papers.find(p => p.id === id)!
+    const questions = id === '2024' ? plan.questions : plan.previousQuestions ?? plan.questions
+    attempts[id] = { ...blank, edition: id === '2024' ? 'class' : undefined, answers: Object.fromEntries(questions.map(q =>
+      [q.id, [q.choices.find(c => !q.correctChoiceIds.includes(c.id))!.id]])) }
+  }
+  // Seven entirely new items plus five answers with no equivalent class option.
+  Object.assign(attempts['2025']!.answers, {
+    '2025-Q01': ['b'], '2025-Q05': ['e'], '2025-Q10': ['c'], '2025-Q18': ['a'], '2025-Q19': ['e'], '2025-Q50': ['b'],
+  })
+  const original = JSON.stringify(attempts)
+  const items = decemberRetest(papers, attempts, 3)
+  expect(new Set(items.map(q => q.id)).size).toBe(50 + 50 + 45 + 47 + 12)
+  expect(decemberRetest(papers, attempts, 4)).toEqual(items)
+  expect(sourceOrder(bank[0]!)).toBe(bank[0])
+  for (const [i, q] of items.entries()) {
+    expect(q.number).toBe(i + 1)
+    expect(q.promptMarkdown).not.toContain('Use “A” for True')
+    const source = sourceOrder(q)
+    for (const [j, choice] of q.choices.entries()) {
+      expect(choice.id).not.toBe(source.choices[j]!.id)
+      expect(choice.label).toBe(source.choices[j]!.label)
+      expect(q.retest!.retestLabels[choice.id]).toBe(choice.label)
+      expect(mockResult({ questions: [q] }, { ...blank, answers: { [q.id]: [choice.id] } }).points)
+        .toBe(Number(source.correctChoiceIds.includes(choice.id)))
+    }
+  }
+  const answers = Object.fromEntries(items.filter(q => q.retest!.firstAnswer).map(q => [q.id, [q.correctChoiceIds[0]!]]))
+  expect(retestResults(items, { ...blank, answers })).toEqual([
+    { group: '2018', total: 50, correct: 50 }, { group: '2019', total: 50, correct: 50 },
+    { group: '2024', total: 45, correct: 45 }, { group: '2025', total: 47, correct: 47 },
+    { group: 'new', total: 12, correct: 0 },
+  ])
+  expect(JSON.stringify(attempts)).toBe(original)
+  attempts['2025'] = { ...blank, edition: 'class', answers: {} }
+  expect(decemberRetest(papers, attempts, 3).some(q => q.retest?.year === '2025')).toBe(false)
+})
+
 it('explains every scored choice that could lose credit in classroom order', () => {
   const papers = buildMockPlan(buildOpenMockPapers(loadStaticStudyAppData().chapters, [
     { year: 2025, questions: bank }, { year: 2026, questions: readSingleChoiceBank(2026) },
   ]))
-  expect(papers.flatMap(paper => paper.questions)).toHaveLength(1323)
+  expect(papers.flatMap(paper => paper.questions)).toHaveLength(1923)
   for (const { id, questions } of papers) {
     const { entries } = openReviewPlan(id, questions, blank)
     for (const { question, lesson } of entries) {
-      if (question.lesson?.reasons) expect(originalClues[question.id], question.id).toBeTruthy()
+      if (['2020', '2021', '2022', '2023', '2026'].includes(id)) expect(lesson?.foundation, question.id).toBeTruthy()
+      if (/^original-[abc]-/.test(question.id)) expect(originalClues[question.id], question.id).toBeTruthy()
       if (!question.lesson) expect(lesson, question.id).toBeDefined()
       expect(choiceFeedback(question, undefined, lesson)).toEqual([])
       if (question.unscored) {

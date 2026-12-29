@@ -33,6 +33,33 @@ afterEach(() => {
   vi.unstubAllGlobals()
 })
 
+it('imports a paused retest with its last pause time and waits for active time to run out', async () => {
+  const paused = { ...blank, currentQuestionId: 'dec-retest-Q2018r1', pauseEvents: [blank.startedAt + 500] }
+  localStorage.setItem(key, JSON.stringify({ 'dec-retest': paused }))
+  fetchMock.mockResolvedValueOnce(Response.json([])).mockResolvedValueOnce(Response.json({ revision: 1 }))
+  await sync()
+  expect(JSON.parse(String(fetchMock.mock.calls[1][1]?.body))).toMatchObject({
+    paperKey: 'dec-retest', editedAt: paused.pauseEvents[0], attempt: paused,
+  })
+  vi.useFakeTimers()
+  try {
+    vi.setSystemTime(blank.startedAt + 500)
+    render(<MockReviewShelf studentId={student} />)
+    act(() => vi.advanceTimersByTime(120 * 60_000))
+    const link = () => screen.queryByRole('link', { name: /Review Open retest/ })
+    expect(link()).toBeNull()
+    act(() => {
+      updateMockAttempt(student, 'dec-retest', () => ({ ...paused, pauseEvents: [...paused.pauseEvents, Date.now()] }))
+    })
+    act(() => vi.advanceTimersByTime(110 * 60_000 - 501))
+    expect(link()).toBeNull()
+    act(() => vi.advanceTimersByTime(1))
+    expect(link()).toBeVisible()
+  } finally {
+    vi.useRealTimers()
+  }
+})
+
 it('uploads an old submitted attempt once on student login, preserving incompatible editions and other records', async () => {
   localStorage.setItem(key, JSON.stringify({ 2025: done, 'original-a': blank, 2019: blank, 2024: 'bad' }))
   expect(hasPendingMocks(student)).toBe(true)

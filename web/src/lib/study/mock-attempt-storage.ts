@@ -1,4 +1,4 @@
-import type { MockAttempt, MockAttempts } from './open-mock'
+import { validRetestPauses, type MockAttempt, type MockAttempts } from './open-mock'
 
 const changeEvent = 'biobloom-open-mock-change'
 const emptySnapshot = '{}'
@@ -40,7 +40,7 @@ export function parseMockAttempts(snapshot: string): MockAttempts {
     if (value && typeof value === 'object' && !Array.isArray(value)) {
       return Object.fromEntries(Object.entries(value).flatMap(([key, attempt]) => {
         const id = key.replace(/\.v2$/, '')
-        return key === attemptKey(id) && isMockAttempt(attempt) ? [[id, attempt]] : []
+        return key === attemptKey(id) && isMockAttempt(attempt) && (!attempt.pauseEvents || id === 'dec-retest') ? [[id, attempt]] : []
       }))
     }
   } catch {
@@ -54,7 +54,7 @@ export function isMockAttempt(value: unknown): value is MockAttempt {
   const attempt = value as Partial<MockAttempt>
   return typeof attempt.startedAt === 'number' &&
     (attempt.edition === undefined || attempt.edition === 'class') &&
-    Number.isFinite(attempt.startedAt) &&
+    Number.isFinite(attempt.startedAt) && validRetestPauses(attempt as MockAttempt, Infinity) &&
     (attempt.submittedAt === undefined || Number.isFinite(attempt.submittedAt)) &&
     typeof attempt.currentQuestionId === 'string' &&
     (attempt.review === undefined || (attempt.review && typeof attempt.review === 'object' && !Array.isArray(attempt.review) &&
@@ -71,7 +71,7 @@ export function isMockAttempt(value: unknown): value is MockAttempt {
 }
 
 export function canUndoMockStart(attempt: MockAttempt) {
-  return attempt.submittedAt === undefined && !attempt.flagged.length &&
+  return attempt.submittedAt === undefined && !attempt.pauseEvents?.length && !attempt.flagged.length &&
     !Object.keys(attempt.answers).length && !attempt.review
 }
 

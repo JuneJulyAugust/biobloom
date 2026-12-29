@@ -2,8 +2,8 @@ import { z } from 'zod'
 
 import { findMockSessionById } from '@/lib/auth/mock-session'
 import { attemptKey, isMockAttempt } from '@/lib/study/mock-attempt-storage'
-import { mockSchedule } from '@/lib/study/mock-schedule'
-import type { MockAttempt } from '@/lib/study/open-mock'
+import { mockCatalog } from '@/lib/study/mock-schedule'
+import { validRetestPauses, type MockAttempt } from '@/lib/study/open-mock'
 import { loadMockAttempts, saveMockAttempt } from '@/lib/study/postgres-mock-attempts'
 
 const responseHeaders = { 'Cache-Control': 'private, no-store' }
@@ -13,10 +13,11 @@ const mockWrite = z.strictObject({
   saveId: z.uuid(),
   editedAt: z.int().nonnegative(),
   attempt: z.custom<MockAttempt>(isMockAttempt).nullable(),
-}).refine(({ paperKey, attempt }) => {
-  const paper = mockSchedule.find(({ id }) => attemptKey(id) === paperKey)
+}).refine(({ paperKey, attempt, editedAt }) => {
+  const paper = mockCatalog.find(({ id }) => attemptKey(id) === paperKey)
   if (!paper) return false
   if (!attempt) return true
+  if (attempt.pauseEvents && (paperKey !== 'dec-retest' || !validRetestPauses(attempt, editedAt))) return false
   const ids = [attempt.currentQuestionId, ...attempt.flagged, ...Object.keys(attempt.answers), ...Object.keys(attempt.review ?? {})]
   return Number.isSafeInteger(attempt.startedAt) && attempt.startedAt > 0 &&
     (attempt.submittedAt === undefined || (Number.isSafeInteger(attempt.submittedAt) && attempt.submittedAt >= attempt.startedAt)) &&

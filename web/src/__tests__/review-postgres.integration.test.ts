@@ -146,6 +146,26 @@ describe.skipIf(!testDatabaseUrl)('review migrations and PostgreSQL persistence'
       expect((await save(classroom, 0, year)).status).toBe(200)
     }
 
+    const retestId = 'dec-retest-Q2025n7'
+    const retest = { ...empty, currentQuestionId: retestId }
+    const resumed = { ...retest, answers: { [retestId]: ['classC'] } }
+    const limit = startedAt + 110 * 60_000
+    expect((await save(retest, 0, 'dec-retest')).status).toBe(200)
+    expect((await save(resumed, 1, 'dec-retest', limit - 1)).status).toBe(200)
+    expect((await save(retest, 2, 'dec-retest', limit)).status).toBe(409)
+    const paused = { ...resumed, pauseEvents: [limit - 1] }
+    expect((await save(paused, 2, 'dec-retest', limit)).status).toBe(200)
+    expect((await save(resumed, 3, 'dec-retest', limit)).status).toBe(409)
+    expect((await save({ ...paused, answers: {} }, 3, 'dec-retest', limit)).status).toBe(409)
+    const twoBreaks = [limit - 1, limit + 5, limit + 5, limit + 10]
+    for (const pauseEvents of [[limit], [limit - 1, limit - 2], [...twoBreaks, limit + 11], [limit + 30], [null]]) {
+      expect((await save({ ...resumed, pauseEvents: pauseEvents as number[] }, 3, 'dec-retest', limit + 11)).status).toBe(400)
+    }
+    expect((await save({ ...resumed, pauseEvents: twoBreaks }, 3, 'dec-retest', limit + 10)).status).toBe(200)
+    expect((await save({ ...resumed, pauseEvents: twoBreaks, answers: {} }, 4, 'dec-retest', limit + 11)).status).toBe(409)
+    const latest = { ...empty, currentQuestionId: 'original-o-Q50' }
+    expect((await save(latest, 0, 'original-o.v2')).status).toBe(200)
+
     const id = 'semi-2023-Q01'
     const active = { ...empty, currentQuestionId: id }
     const paper = 'semi-2023'
