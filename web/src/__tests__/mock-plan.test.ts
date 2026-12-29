@@ -4,7 +4,7 @@ import { describe, expect, it } from 'vitest'
 
 import { investigations } from '@/content/mocks/practice-profiles'
 import { researchConnections } from '@/content/mocks/research-connections'
-import { openReviewPlan } from '@/lib/study/open-review'
+import { choiceFeedback, openReviewPlan } from '@/lib/study/open-review'
 import { buildMockPlan, paperForAttempt, timedResult } from '@/lib/study/mock-plan'
 import { needsReview, recordMockReview } from '@/lib/study/original-review'
 import { isOriginal, mockHref, mockSchedule } from '@/lib/study/mock-schedule'
@@ -174,8 +174,14 @@ describe('SpringLight preparation for the 2027 Open', () => {
         expect([question, choices[side], choices[1 - side], rationale]).toEqual(check)
         const key = q.choices.findIndex(choice => choice.id === q.correctChoiceIds[0])
         expect(q.choices[key]!.text).toBe(answer)
-        expect(q.choices.filter((_, i) => i !== key).map(choice => choice.text)).toEqual([b, c, d, e])
-        expect(q.lesson!.reasons!.filter((_, i) => i !== key)).toEqual(reasons)
+        expect(choiceFeedback(q, q.correctChoiceIds), q.id).toEqual([])
+        const distractors = q.choices.filter((_, i) => i !== key)
+        expect(distractors.map(choice => choice.text)).toEqual([b, c, d, e])
+        for (const [index, choice] of distractors.entries()) {
+          expect(choiceFeedback(q, [choice.id]), q.id).toEqual([
+            { label: choice.label, action: 'You chose', reason: reasons[index] },
+          ])
+        }
         const rows = prompt.split('\n').filter(line => line.startsWith('|'))
         if (rows.length === 0) continue
         expect(rows.length, q.id).toBeGreaterThanOrEqual(4)

@@ -58,7 +58,25 @@ Relative to `d0be3019`, each paper replaces ten questions. Five use a new data t
 | M23 | Identify the reaction releasing carbon dioxide | Measure flow through a metabolic intermediate | Pool C falls by 35 units while receiving 40. Its total output equals the 75 units gained by sugar. |
 | O50 | Identify metal-binding amino acids | Order nine residues using two sets of fragments | The terminal TV in one digest overlaps YKTV in the other, placing SFYK immediately before TV. |
 
-Across both rounds, 283 of 750 prompts differ from the bank at `12b7e078`. This count includes chart conversions and wording changes. All 750 worked solutions differ. The current bank contains 104 existing images, 64 labeled charts and 134 Markdown tables. The illustrated column above counts questions with images or charts. Tables are counted separately. Negative instructions include NOT, EXCEPT, INCORRECT and FALSE. [The tests](../../web/src/__tests__/mock-plan.test.ts) check the assembled papers, data table shapes, keys and the mapping of distractors to explanations. The [submission test](../../web/src/__tests__/open-mock.test.tsx) checks that the M30 table remains visible and the selected distractor is explained only after submission.
+Of the 750 assembled prompts, 283 do not appear anywhere in the bank at `12b7e078`. This comparison ignores changes in question order. This count includes chart conversions and wording changes. All 750 worked solutions differ. The current bank contains 104 existing images, 64 labeled charts and 134 Markdown tables. The illustrated column above counts questions with images or charts. Tables are counted separately. Negative instructions include NOT, EXCEPT, INCORRECT and FALSE. [The tests](../../web/src/__tests__/mock-plan.test.ts) check the assembled papers, data table shapes, keys and the mapping of distractors to explanations. The [submission test](../../web/src/__tests__/open-mock.test.tsx) checks that the M30 table remains visible and the selected distractor is explained only after submission.
+
+### Five passes on the 150 replacements
+
+M31 asks how much more a fungus changes phosphate uptake with coarse mesh than with fine mesh. In `e03319ef` both controls read 5 counts/min. A student could ignore them and get the right answer. Now the controls read 8 and 5. Subtracting the final readings gives 79 counts/min, which includes the preexisting difference of 3. Subtracting each control first gives an extra effect of 76 counts/min. A student choosing 79 sees exactly where those extra 3 came from.
+
+| Pass | Check | Example of a change |
+| --- | --- | --- |
+| 1. Biological model | Can the proposed mechanism explain the observations? | [K32](../../web/src/content/mocks/investigations-il.ts) changes the contacts beneath a root epidermal cell as the tissue develops. It no longer implies that a plant cell migrates through its neighbors. |
+| 2. Assessment design | Can a shortcut lead to the key? | [L10](../../web/src/content/mocks/investigations-il.ts) uses UUC. Reading its complementary triplet from the wrong end now changes the answer. The solution checks both direction and amino acid identity. |
+| 3. Timed reading | Does the prompt give away the reasoning? | [M46](../../web/src/content/mocks/investigations-mo.ts) presents ordered spores. The explanation after submission shows why a crossover involves two of four chromatids and why 30% of groups gives 15 map units. |
+| 4. Teaching | Does the review identify the decisive comparison? | [I11](../../web/src/content/mocks/investigations-il.ts) compares 84% killing with 3% after changing the MHC variant and 2% after changing the peptide. The follow-up gives a second clone that tolerates the MHC change. |
+| 5. Independent solving | Do the keys and explanations still match after assembly? | [E37](../../web/src/content/mocks/investigations-eh.ts) and [N47](../../web/src/content/mocks/investigations-mo.ts) had correct follow-up keys, but their explanations pointed to the wrong position. The explanations now identify the counts or treatment directly. |
+
+Three independent AI readers each solved 50 assembled questions and their follow-ups before seeing the keys. Their recorded choices agreed with all 150 main keys and 150 follow-up keys. This checks consistency. It cannot measure student difficulty or rule out a shared misconception.
+
+Compared with `e03319ef`, 145 prompts and 92 sets of choices changed, with at least one change in each of the 150 questions. All 150 reviews changed, including 128 worked solutions, 252 individual distractor explanations and 122 follow-ups. The 75 data tables remain. The other 600 assembled questions, the keyed letters and the subject assignments stayed the same.
+
+[The assembled paper test](../../web/src/__tests__/mock-plan.test.ts) checks all 600 incorrect choices against the intended feedback. In a separate local browser run at 360 pixels wide, each new question received one incorrect response. After submission, the displayed first step, solution, selected distractor explanation and follow-up matched the assembled content. E37 and N47 also received a wrong follow-up response to check the displayed answer and explanation.
 
 ### Review and earlier attempts
 
