@@ -80,8 +80,18 @@
 .openSolution { font-size: 16px; line-height: 1.5; }
 .openSolution .markdownContent, .openSolution .markdownContent p { font: inherit; }
 .openSolution strong { color: var(--pine); }
+.originalAnswer, .originalContrast {
+  padding: 8px 12px;
+  border-inline-start: 3px solid var(--accent);
+  background: var(--accent-soft);
+  font-size: 15px;
+}
+.openSolution .originalAnswer { margin-block: 6px; }
+.originalContrast { margin-top: 10px; background: var(--amber-soft); border-color: var(--amber-border); }
+.originalContrast b { color: #734013; }
+.originalContrast p { margin-top: 4px; }
+.originalAnswer b, .originalContrast b { margin-right: 8px; }
 .openTrap p + p { margin-top: 8px; }
-.openColumns:has(.originalRetry) .openStem :is(.prepChoicesReadOnly, .openCue) { display: none; }
 .openMethod .originalLesson { padding-top: 12px; border-top: 1px solid var(--border); }
 .openMethod .originalTransfer h4 { font-size: 16px; }
 .openMethod .originalTransfer p { font-size: 15px; }

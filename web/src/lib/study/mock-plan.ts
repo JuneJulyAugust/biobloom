@@ -1,3 +1,4 @@
+import { practiceProfile } from '@/content/mocks/practice-profiles'
 import { originalQuestions } from '@/content/mocks/originals'
 import { complete2019Open } from '@/content/mocks/open-2019'
 import { decemberClassQuestions } from '@/content/mocks/class-opens-december'
@@ -8,6 +9,7 @@ import { decemberRetestMinutes, isMockFinished, mockQuestionPoints, mockResult, 
 import { inClassOrder2025 } from './class-order'
 
 export type PlannedPaper = MockAssignment & {
+  profile?: '2025' | '2026'
   title: string
   questions: MockQuestion[]
   previousQuestions?: MockQuestion[]
@@ -25,6 +27,9 @@ export function timedResult(paper: PlannedPaper, attempt: MockAttempt) {
 
 export function paperForAttempt(paper: PlannedPaper, attempt: MockAttempt | undefined, now: number): PlannedPaper {
   if (!attempt || attempt.edition || !paper.previousQuestions) return paper
+  // An original revision can replace a question entirely. Keep its entire
+  // earlier paper for the attempt, including all answer and review screens.
+  if (isOriginal(paper.id)) return { ...paper, questions: paper.previousQuestions, previousQuestions: undefined, profile: undefined }
   if (!isMockFinished(attempt, now, paper.minutes)) {
     return { ...paper, questions: paper.previousQuestions }
   }
@@ -50,7 +55,7 @@ export function guidedMock(assignment: MockAssignment): PlannedPaper | undefined
   const { id } = assignment
   const paper = { ...assignment, title: mockTitle(id), playable: true }
   if (id === 'dec-retest') return { ...paper, questions: [], minutes: decemberRetestMinutes, playable: false }
-  if (isOriginal(id)) return { ...paper, minutes: openMockMinutes, questions: originalQuestions(id) }
+  if (isOriginal(id)) return { ...paper, minutes: openMockMinutes, ...practiceProfile(id, originalQuestions(id)) }
   if (isSemifinal(id)) return { ...paper, ...semifinals[id] }
 }
 

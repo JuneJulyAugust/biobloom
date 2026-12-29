@@ -3,6 +3,7 @@ import {
 } from 'lucide-react'
 import { memo, useEffect, useMemo, useRef, useState } from 'react'
 
+import { MockEvidence } from './mock-evidence'
 import { MarkdownContent } from '@/components/markdown-content'
 import { useStudyShortcuts } from '@/components/use-study-shortcuts'
 import { OpenStudyGuide } from './open-study-guide'
@@ -112,7 +113,7 @@ export function OpenMockWorkspace({ chapters, mockOnlyPapers, studentId, paperId
   function start() {
     if (!paper) return
     write((current, changedAt) => current ?? {
-      ...(paper.previousQuestions && { edition: 'class' as const }),
+      ...(paper.previousQuestions && { edition: paper.profile ? 'original-2027' as const : 'class' as const }),
       startedAt: changedAt,
       answers: {},
       flagged: [],
@@ -170,6 +171,9 @@ export function OpenMockWorkspace({ chapters, mockOnlyPapers, studentId, paperId
                   <span><ClipboardList aria-hidden="true" size={17} /> {paper.questions.length} questions</span>
                 </div>
                 <p className="prepMuted">{paper.date ? 'Practice on ' + reviewDateLabel(paper.date) : 'Archive'}{paper.classDate ? ` · Class on ${reviewDateLabel(paper.classDate)} · ${springLightClassTime(paper.classDate)}` : ' · ' + practiceLabel(paper.id)}</p>
+                {paper.profile && <p>{paper.profile === '2025'
+                  ? '2025-style practice. Subjects are grouped, so use the section to recall the relevant mechanism.'
+                  : '2026-style practice. Subjects are mixed. Check the axes, units and comparison group before reading a graph.'}</p>}
                 {paper.id === 'dec-retest' && <p>Redo {paper.questions.filter(q => q.retest?.firstAnswer).length} missed questions, then try {paper.questions.filter(q => !q.retest?.firstAnswer).length} new class questions. Choices have moved. Your original scores stay unchanged.</p>}
                 {paper.id === 'dec-retest' && <p><strong>You can pause twice.</strong> Pause before leaving or closing your laptop. The timer stops only when you press Pause.</p>}
                 {paper.notice && <p className="prepNotice">{paper.notice}</p>}
@@ -271,7 +275,6 @@ function MockLibrary({ papers, attempts, now, onOpen, onUndo, sync, offline }: {
           <p>{completed} of {playable.length} activities complete</p>
         </div>
       </header>
-      <button className="secondaryAction" type="button" onClick={() => onOpen('open-study')}>January study map <ArrowRight size={16} aria-hidden="true" /></button>
       {next && !offline && <MockNextStepCard paper={next} attempt={attempts[next.id]} now={now} onOpen={onOpen} />}
       <p className="mockScheduleNote">Practice dates come first. <a href={springLightScheduleUrl} target="_blank" rel="noreferrer">SpringLight class dates</a> appear below each paper. {sync ? 'Missing a past result? Open BioBloom once in the browser you used for that exam.' : 'Progress saves in this browser.'}</p>
       {groups.map(({ title, month }) => (
@@ -296,7 +299,7 @@ function MockLibrary({ papers, attempts, now, onOpen, onUndo, sync, offline }: {
                   </time>
                   <div className="mockPaperDetails">
                     <h4>{paper.title}</h4>
-                    <p>{paper.classDate ? `Class on ${reviewDateLabel(paper.classDate)} · ${springLightClassTime(paper.classDate)}` : practiceLabel(paper.id)}
+                    <p>{paper.classDate ? `Class on ${reviewDateLabel(paper.classDate)} · ${springLightClassTime(paper.classDate)}` : paper.profile ? paper.profile + '-style original' : practiceLabel(paper.id)}
                       {count > 0 && (paper.playable ? ` · ${count} questions · ${paper.minutes} minutes` : ` · ${count} of ${openMockQuestionCount} questions loaded`)}</p>
                     {paper.id === 'dec-retest' && !paper.playable && <p>Complete and sync the 2018, 2019, 2024 and 2025 Opens first.</p>}
                     {result && <strong className="mockCardScore">{result.points} / {result.maximumPoints} points{(paper.id === '2021' || paper.id === '2024' || paper.id === 'semi-2025' || paper.questions.some(q => q.retest?.year === '2024')) && ' · Provisional'}{pending > 0 && ' · ' + pending + ' to review'}</strong>}
@@ -446,6 +449,7 @@ function MockExam({ paper, attempt, remainingSeconds, onPause, onNavigate, onFla
             : question.points && <span className="prepMuted">{question.points} {question.points === 1 ? 'point' : 'points'}</span>}
           {question.retest && <p className="prepMuted">{question.retest.firstAnswer ? 'Second attempt' : 'New class question'} · {question.retest.year} Open · Q{question.retest.number}</p>}
           <ExamMarkdown markdown={question.promptMarkdown} />
+          {question.plot && <MockEvidence plot={question.plot} />}
           {question.format === 'true-false' && (
             <p className="prepNotice">
               {question.unscored ? '' : question.pointsByCorrectCount
@@ -603,8 +607,6 @@ function MockScorecard({ paper, attempt, guideHref, chapters, onRecord }: {
 
   const lesson = plan.entries[index]!.lesson
   const feedback = choiceFeedback(question, answer, lesson)
-  const retry = attempt.review?.[id]?.retries.at(-1)
-  const retryFeedback = choiceFeedback(question, retry === undefined ? undefined : [...retry], lesson)
   const choices = question.format === 'written' ? (
     <section aria-label="Written answer review">
       <h4>Your response</h4>
@@ -614,8 +616,9 @@ function MockScorecard({ paper, attempt, guideHref, chapters, onRecord }: {
     <ul className="prepChoicesReadOnly" aria-label="Exam choices">
       {question.choices.map((choice, i) => {
         const miss = feedback.find(item => item.label === choice.label)
-        const missedAgain = retryFeedback.some(item => item.label === choice.label)
         const reason = choiceReason(question, i, lesson)
+        // The original paper compares the timed miss directly with the key.
+        const compared = miss && question.lesson?.reasons
         const firstPick = question.retest?.firstAnswer?.includes(choice.id)
         const picked = answer?.includes(choice.id)
         const keyed = question.correctChoiceIds.includes(choice.id)
@@ -634,10 +637,9 @@ function MockScorecard({ paper, attempt, guideHref, chapters, onRecord }: {
                   {!question.pointsByCorrectCount && <> · {earned ? '0.25' : '0'} point</>}
                 </>}
               </small> : <>{firstPick && <small>First attempt</small>}{picked && <small>Your choice</small>}{!question.unscored && keyed && <small>{paper.id === 'semi-2025' || paper.id === '2021' || paper.id === '2024' || question.retest?.year === '2024' ? 'Suggested' : 'Key'}</small>}</>}
-              {reason && (miss || missedAgain || firstPick ? <div className="optionReason">
+              {!compared && reason && (miss || firstPick ? <div className="optionReason">
                 {firstPick && <b>{miss ? 'Same choice twice' : 'Why the first choice missed'}</b>}
                 {miss && !firstPick && <b>{statement ? choice.label + ' · ' + miss.action : miss.action + ' ' + choice.label}</b>}
-                {missedAgain && <b>{miss ? ' · Still missed on retry' : 'Check your retry'}</b>}
                 <p>{reason}</p>
               </div> : <details className="optionCompare" key={question.id}>
                 <summary>{statement ? `Why ${choice.label} is ${keyed ? 'true' : 'false'}` : `Check option ${choice.label}`}</summary>

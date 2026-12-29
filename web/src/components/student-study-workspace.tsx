@@ -667,12 +667,17 @@ export function StudentStudyWorkspace({
       showChapterDashboard()
       return
     }
-    setViewMode(area)
-    if (area === 'mock') showMock(mockId)
-    else router.replace('/?study=review')
+    if (area === 'review') {
+      setViewMode(area)
+      router.replace('/?study=review')
+      return
+    }
+    setViewMode('mock')
+    showMock(area === 'map' ? 'open-study' : mockId === 'open-study' ? null : mockId)
   }
 
-  const area = viewMode === 'mock' || viewMode === 'review' ? viewMode : 'chapters'
+  const area = viewMode === 'mock' ? (mockId === 'open-study' ? 'map' : 'mock')
+    : viewMode === 'review' ? 'review' : 'chapters'
 
   if (viewMode === 'dashboard' || viewMode === 'review' || viewMode === 'mock') {
     return (
