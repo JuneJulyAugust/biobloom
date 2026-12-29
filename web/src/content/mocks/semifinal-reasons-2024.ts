@@ -378,10 +378,10 @@ export const reasons2024: Record<string, Record<string, string>> = {
     E: 'Denaturation disrupts the association whose effect on mobility the answer hopes to measure.',
   },
   'semi-2024-Q64': {
-    A: 'The small subunit recognizes the message before the large subunit joins. This is a true statement.',
-    B: 'The initiator occupies the P site, but the relevant initiation factor uses GTP. ATP is used earlier in charging.',
+    A: 'In ordinary bacterial initiation, the 30S subunit binds the message first. The 50S subunit then joins, so this sequence passes the timing check.',
+    B: 'The P site is correct. The error is the energy source. Initiation factor IF2 uses GTP when the subunits join. ATP was spent earlier to charge tRNA.',
     C: 'The energy-dependent checkpoint helps discriminate mismatched tRNAs. Speed alone misses this proofreading function.',
-    D: 'The amino acid attaches to the terminal adenosine at the 3′ end, far from the anticodon.',
+    D: 'The amino acid attaches to the last adenosine at the 3′ end. The anticodon closer to the middle of the sequence reads the message.',
     E: 'The key assumes one enzyme for each amino acid. Some bacteria use indirect pathways, so this is a textbook simplification.',
   },
   'semi-2024-Q65': {
@@ -511,8 +511,8 @@ export const reasons2024: Record<string, Record<string, string>> = {
     A: 'Progesterone provides feedback, but the hypothalamus secretes GnRH. The anterior pituitary responds to it.',
     B: 'FSH acts on granulosa cells. LH stimulates theca cells to supply precursors for estradiol, so “alone” fails.',
     C: 'The chart generally places LH above FSH, especially near ovulation. Compare concentrations across the cycle.',
-    D: 'Estrogen promotes endometrial growth and progesterone supports its secretory state. Both prepare the lining.',
-    E: 'The LH surge triggers ovulation. Progesterone rises mainly after the follicle becomes the corpus luteum.',
+    D: 'Estrogen rebuilds the lining, then progesterone promotes secretion. Their roles differ in timing, but both prepare the uterus for pregnancy.',
+    E: 'High estrogen helps trigger an LH surge. LH triggers ovulation. The large rise in progesterone comes afterward, so it cannot be a joint trigger.',
   },
   'semi-2024-Q85': {
     A: 'Plasma water loss concentrates the remaining plasma proteins, increasing their osmotic pull.',
@@ -606,7 +606,7 @@ export const reasons2024: Record<string, Record<string, string>> = {
   'semi-2024-Q98': {
     A: 'The resemblance helps a predator approach prey, which is the defining advantage of aggressive mimicry.',
     B: 'A less defended spider gains protection from looking like an unpalatable ant. That fits Batesian mimicry.',
-    C: 'Müllerian mimics both advertise real defenses. The nymphs are described as defenseless, fitting Batesian mimicry.',
+    C: 'The word “defenseless” breaks the pairing. A harmless mimic borrows a warning signal in Batesian mimicry. Müllerian partners both have real defenses.',
     D: 'Chemical resemblance helps a guest live undetected among its hosts. That fits Wasmannian mimicry.',
     E: 'The defenseless nymph example supplies a mismatch because Müllerian participants must both have defenses.',
   },
@@ -701,9 +701,9 @@ export const reasons2024: Record<string, Record<string, string>> = {
   },
   'semi-2024-Q113': {
     A: 'The farmland indicator appears in recent sediments. Its distribution cannot date a significant human impact to 13,000 years ago.',
-    B: 'One fluctuating percentage cannot identify interacting predator and prey populations or the mechanism driving their cycles.',
+    B: 'A fluctuating percentage could change even if this species stayed constant and the others varied. It cannot by itself establish predator–prey cycling.',
     C: 'The key allows acidification, but nutrient enrichment alone cannot determine pH. The table gives no direct acidity measurement.',
-    D: 'Species 1 spans only 7.1–12.9 °C, the narrowest listed range. Its disappearance could therefore flag warming.',
+    D: 'Species 1 spans only 7.1–12.9 °C. That narrow range makes it a sensitive indicator of temperature change, although disappearance alone cannot tell you the direction.',
     E: 'The table links species 3 to farmland, making settlement a reasonable association. The data cannot establish cause.',
   },
   'semi-2024-Q114': {

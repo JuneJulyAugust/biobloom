@@ -27,10 +27,10 @@ export const coaching2018: Record<number, OpenCoaching> = {
     },
     aim: 'Find the motor that tightens the ring during animal cell division.',
     steps: [
-      'Actin filaments form a belt beneath the membrane.',
+      'The contractile ring sits under the membrane at the site where the cell pinches in two. Actin supplies the filaments that form this belt.',
       'Myosin uses ATP to slide those filaments past one another, narrowing the cleavage furrow.',
     ],
-    trap: 'Both proteins occur in the ring. Only one supplies the motor activity.',
+    trap: 'The question asks for a motor. Actin is the track, myosin generates force, and cyclin helps set the timing. All three roles matter, but only one fits that word.',
     check: 'What would the ring lose if its myosin could no longer use ATP?',
     answer: 'It would lose the motor activity that slides the filaments together.',
   },
@@ -65,7 +65,7 @@ export const coaching2018: Record<number, OpenCoaching> = {
     ],
     trap: 'ATP is the product. The question asks which molecule receives phosphate.',
     check: 'Which compound is reduced at the end of the chain?',
-    answer: 'Oxygen.',
+    answer: 'Oxygen. Accepting electrons and protons converts O₂ to water.',
   },
   5: {
     distractors: {
@@ -111,7 +111,7 @@ export const coaching2018: Record<number, OpenCoaching> = {
     ],
     trap: 'Carrying electrons does not make every carrier a heme protein.',
     check: 'Which mobile carrier between complexes III and IV contains heme?',
-    answer: 'Cytochrome c.',
+    answer: 'Cytochrome c. Its heme iron accepts one electron at a time from complex III.',
   },
   8: {
     distractors: {
@@ -124,7 +124,7 @@ export const coaching2018: Record<number, OpenCoaching> = {
     ],
     trap: 'Reaching III later differs from entering directly at III. One false clause makes the whole claim false.',
     check: 'Which carrier links II to III?',
-    answer: 'Ubiquinone.',
+    answer: 'Ubiquinone. It picks up electrons at complex II and diffuses within the membrane to complex III.',
   },
   9: {
     distractors: {
@@ -137,7 +137,7 @@ export const coaching2018: Record<number, OpenCoaching> = {
     ],
     trap: 'The letters are names, not a sequence of electron transfer.',
     check: 'Which molecule ultimately receives the electrons?',
-    answer: 'Oxygen.',
+    answer: 'Oxygen accepts the electrons at complex IV, where it is reduced to water.',
     caution: 'For redox carriers, reduction potential is the more precise term.',
   },
   10: {
@@ -151,7 +151,7 @@ export const coaching2018: Record<number, OpenCoaching> = {
     ],
     trap: 'Cytochrome c is mobile, while b remains part of III.',
     check: 'Does c deliver electrons to complex II or IV?',
-    answer: 'Complex IV.',
+    answer: 'Complex IV. Trace the final handoff from cytochrome c toward oxygen.',
   },
   11: {
     distractors: {
@@ -240,8 +240,8 @@ export const coaching2018: Record<number, OpenCoaching> = {
   16: {
     distractors: {
       A: 'Histone acetyltransferases and DNA methyltransferases are protein enzymes. This statement fits both marks.',
-      C: 'After replication the parental strand can guide maintenance methylation on the new strand.',
-      D: 'A covalent mark can still be removed enzymatically. Plants have active DNA demethylation pathways.',
+      C: 'After DNA replication, a methylated parental strand can guide methylation of the new strand. The ability to copy a pattern makes this statement plausible.',
+      D: 'A covalent mark can persist through cell division yet still be removed by an enzyme. Plant cells have enzymes that remove methylated bases.',
       E: 'Only B reverses the electrostatic effect. Enzyme action, copying of methylation patterns and reversibility are compatible.',
     },
     aim: 'Find the claim that reverses the electrical effect of acetylation.',
@@ -300,7 +300,7 @@ export const coaching2018: Record<number, OpenCoaching> = {
     ],
     trap: 'Carrots supply provitamin A. Being rich in one fat-soluble vitamin does not imply another.',
     check: 'Which vitamin is especially associated with citrus fruits?',
-    answer: 'Vitamin C.',
+    answer: 'Vitamin C. Its role in collagen formation differs from the vitamin D pathway for mineral absorption.',
     caution: 'Butter’s vitamin D content varies. This is a comparison among the listed choices.',
   },
   20: {
@@ -430,7 +430,7 @@ export const coaching2018: Record<number, OpenCoaching> = {
     ],
     trap: 'Low-density lipoprotein is better known for delivering cholesterol. Similar names conceal different cargo proportions.',
     check: 'Which particle carries newly absorbed dietary fat?',
-    answer: 'A chylomicron.',
+    answer: 'Intestinal cells package dietary triglycerides into chylomicrons, which enter lymph before reaching blood.',
   },
   28: {
     distractors: {
@@ -463,8 +463,8 @@ export const coaching2018: Record<number, OpenCoaching> = {
     ],
     trap: 'An organism’s dietary requirements also limit which synthetic pathways it possesses.',
     check: 'Which amino acid directly corresponds to α-ketoglutarate?',
-    answer: 'Glutamate.',
-    caution: 'The key selects D. Ask in class why histidine was selected. Avoid memorizing that link.',
+    answer: 'Glutamate. Adding an amino group to the five-carbon skeleton of α-ketoglutarate preserves all five carbons.',
+    caution: 'The key lists histidine. Flies normally require dietary histidine. Low α-ketoglutarate alone cannot establish a new block in histidine synthesis.',
   },
   30: {
     distractors: {
@@ -480,7 +480,7 @@ export const coaching2018: Record<number, OpenCoaching> = {
     ],
     trap: 'Opposite structural properties can both destabilize a helix. Side-chain charge is a different issue.',
     check: 'Which residue imposes the more rigid angle?',
-    answer: 'Proline.',
+    answer: 'Proline. Its side chain loops back to the backbone nitrogen and restricts rotation.',
   },
   31: {
     distractors: {
@@ -496,7 +496,7 @@ export const coaching2018: Record<number, OpenCoaching> = {
     ],
     trap: 'The question excludes proximate causes even if they sound plausible.',
     check: 'Is learning a route through experience proximate or ultimate?',
-    answer: 'Proximate.',
+    answer: 'Proximate. Experience describes how the behavior develops in one individual.',
   },
   32: {
     distractors: {
@@ -594,7 +594,7 @@ export const coaching2018: Record<number, OpenCoaching> = {
     ],
     trap: 'A promoter can lose its repressor and still have low transcription because activation is weak.',
     check: 'Which sugar lowers cyclic AMP in the textbook model?',
-    answer: 'Glucose.',
+    answer: 'Glucose. When it is abundant, less cyclic AMP is available to activate the regulatory protein.',
     caution: 'C uses “repressed” narrowly. Glucose can still cause catabolite repression.',
   },
   38: {
@@ -611,7 +611,7 @@ export const coaching2018: Record<number, OpenCoaching> = {
     ],
     trap: 'There may be more opportunities to change amino acids. The ratio already corrects for site counts.',
     check: 'What value suggests neutral evolution?',
-    answer: 'Approximately one.',
+    answer: 'About one. Equal rates per available site can still give different raw counts because there are different numbers of sites.',
     caution: 'The opening sentence reverses the order. Follow the explicit dN/dS formula.',
   },
   39: {
@@ -645,7 +645,7 @@ export const coaching2018: Record<number, OpenCoaching> = {
     ],
     trap: 'A father passes his Y to sons. His eye color cannot supply their X allele.',
     check: 'Who supplies every daughter’s second X?',
-    answer: 'Her father.',
+    answer: 'Her father. He has only one X, so every daughter receives that copy.',
   },
   41: {
     distractors: {
@@ -693,7 +693,7 @@ export const coaching2018: Record<number, OpenCoaching> = {
     ],
     trap: 'Count double crossovers in both intervals.',
     check: 'How many double crossovers are there?',
-    answer: 'Eight.',
+    answer: 'Eight. Add the two rare reciprocal classes, 3 + 5, before computing either interval.',
     focus: true,
   },
   44: {

@@ -7,7 +7,7 @@ import { MarkdownContent } from '@/components/markdown-content'
 import { useStudyShortcuts } from '@/components/use-study-shortcuts'
 import { OpenStudyGuide } from './open-study-guide'
 import { OpenResultReview } from './open-result-review'
-import { openReviewPlan } from '@/lib/study/open-review'
+import { choiceFeedback, choiceReason, openReviewPlan } from '@/lib/study/open-review'
 import { useMockAttempts } from './use-mock-attempts'
 import { needsReview, recordMockReview } from '@/lib/study/original-review'
 import { reviewDateInEasternTime, reviewDateLabel } from '@/lib/review/december-inputs'
@@ -601,6 +601,10 @@ function MockScorecard({ paper, attempt, guideHref, chapters, onRecord }: {
       .map((choice) => choice.label).join(question.format === 'single' ? ' or ' : ', ') || 'No true statements'
   const answerLabel = answer === undefined ? 'Unanswered' : answer.length === 0 ? 'All false' : formatChoices(answer)
 
+  const lesson = plan.entries[index]!.lesson
+  const feedback = choiceFeedback(question, answer, lesson)
+  const retry = attempt.review?.[id]?.retries.at(-1)
+  const retryFeedback = choiceFeedback(question, retry === undefined ? undefined : [...retry], lesson)
   const choices = question.format === 'written' ? (
     <section aria-label="Written answer review">
       <h4>Your response</h4>
@@ -608,7 +612,11 @@ function MockScorecard({ paper, attempt, guideHref, chapters, onRecord }: {
     </section>
   ) : (
     <ul className="prepChoicesReadOnly" aria-label="Exam choices">
-      {question.choices.map(choice => {
+      {question.choices.map((choice, i) => {
+        const miss = feedback.find(item => item.label === choice.label)
+        const missedAgain = retryFeedback.some(item => item.label === choice.label)
+        const reason = choiceReason(question, i, lesson)
+        const firstPick = question.retest?.firstAnswer?.includes(choice.id)
         const picked = answer?.includes(choice.id)
         const keyed = question.correctChoiceIds.includes(choice.id)
         const statement = question.format === 'true-false'
@@ -625,7 +633,16 @@ function MockScorecard({ paper, attempt, guideHref, chapters, onRecord }: {
                 {paper.id === 'semi-2025' ? <> · Suggested {keyed ? 'true' : 'false'}</> : <> · Key {keyed ? 'true' : 'false'}
                   {!question.pointsByCorrectCount && <> · {earned ? '0.25' : '0'} point</>}
                 </>}
-              </small> : <>{question.retest?.firstAnswer?.includes(choice.id) && <small>First attempt</small>}{picked && <small>Your choice</small>}{!question.unscored && keyed && <small>{paper.id === 'semi-2025' || paper.id === '2021' || paper.id === '2024' || question.retest?.year === '2024' ? 'Suggested' : 'Key'}</small>}</>}
+              </small> : <>{firstPick && <small>First attempt</small>}{picked && <small>Your choice</small>}{!question.unscored && keyed && <small>{paper.id === 'semi-2025' || paper.id === '2021' || paper.id === '2024' || question.retest?.year === '2024' ? 'Suggested' : 'Key'}</small>}</>}
+              {reason && (miss || missedAgain || firstPick ? <div className="optionReason">
+                {firstPick && <b>{miss ? 'Same choice twice' : 'Why the first choice missed'}</b>}
+                {miss && !firstPick && <b>{statement ? choice.label + ' · ' + miss.action : miss.action + ' ' + choice.label}</b>}
+                {missedAgain && <b>{miss ? ' · Still missed on retry' : 'Check your retry'}</b>}
+                <p>{reason}</p>
+              </div> : <details className="optionCompare" key={question.id}>
+                <summary>{statement ? `Why ${choice.label} is ${keyed ? 'true' : 'false'}` : `Check option ${choice.label}`}</summary>
+                <p>{reason}</p>
+              </details>)}
             </div>
           </li>
         )

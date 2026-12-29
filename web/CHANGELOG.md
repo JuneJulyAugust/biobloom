@@ -5,16 +5,18 @@
 ### Added
 
 - The December retest combines missed answers from four Opens with new 2025 classroom questions. It shuffles choices, counts 110 minutes of active work and allows two saved pauses. Results separate corrections from new answers.
-- Twelve more BioBloom papers (D–O) each include 50 questions, three original figures and 50 optional follow-ups.
+- Twelve more BioBloom papers (D–O) each include 50 questions, six original figures and 50 optional follow-ups.
 - The January study map connects comparable results to textbook pages, bounded Webster clips and short recall exercises.
 
 ### Changed
 
 - The 2026 Open moves to January 3. Keep the December 29 class and the January 9 and 16 Open sessions. Retire the other semifinal assignments while preserving saved attempts.
+- The results page shows the reasoning behind a student’s own missed choices and flags repeated selection of the same option after shuffling. Each original includes a research example with a source link in its review.
 - The remaining Open reviews explain the core concept before the reasoning steps. All fifteen BioBloom papers connect the concept to evidence and explain each distractor.
 
 ### Fixed
 
+- Negative instructions in the sentence before a question now count toward exception review. Earlier 2025 answer choices use the explanations for their own edition.
 - The retest keeps answer identities through a shuffle and restores source lettering for explanations. Review never changes the original timed scores.
 
 ## v1.9.0 - 2026-12-27

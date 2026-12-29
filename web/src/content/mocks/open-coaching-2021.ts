@@ -155,7 +155,7 @@ export const coaching2021: Record<number, OpenCoaching> = {
     ],
     trap: 'An electron carrier gains electrons when reduced.',
     check: 'What comes immediately beyond cytochrome c?',
-    answer: 'Complex IV.',
+    answer: 'Complex IV. Cytochrome c carries one electron at a time to the complex that reduces oxygen.',
   },
   10: {
     foundation: 'In a branched pathway, a shared early reaction supplies several destinations. An interruption after a fork can spare the other destination. Trace a continuous path to each required endpoint.',
@@ -225,7 +225,7 @@ export const coaching2021: Record<number, OpenCoaching> = {
     ],
     trap: 'Removing A only where B acts leaves the outer sepal intact.',
     check: 'What organ forms with B and C together?',
-    answer: 'A stamen.',
+    answer: 'A stamen. In the floral ABC model, B alone cannot specify a stamen because B also acts in petals.',
   },
   14: {
     foundation: 'A short-day plant responds to a long uninterrupted night. Red and far-red pulses favor different phytochrome forms. Follow their order to determine whether darkness was effectively interrupted.',
@@ -363,15 +363,15 @@ export const coaching2021: Record<number, OpenCoaching> = {
     ],
     trap: 'The adrenal medulla produces catecholamines. It cannot account for a loss of aldosterone.',
     check: 'Which hormone acts directly on kidney sodium recovery?',
-    answer: 'Aldosterone.',
+    answer: 'Aldosterone increases sodium reabsorption in the late distal nephron.',
   },
   22: {
     foundation: 'Renal clearance is the volume of plasma cleared of a substance per unit time. Find mass excreted per minute first. Dividing that rate by plasma concentration should leave volume per minute.',
     distractors: {
-      A: 'Filtration delivers 420 mg each minute, exceeding the 375 mg the kidney can reclaim.',
-      B: 'Plasma glucose is only 3 mg/mL. Excreted glucose ends up in a much smaller fluid volume.',
+      A: 'The kidney can reclaim only 375 of the 420 mg filtered each minute. The excess 45 mg/min must appear in the urine, ruling out zero.',
+      B: 'The plasma value of 3 mg/mL supplies the filtered load. To obtain urine concentration, divide the 45 mg left each minute by only 1.25 mL of urine.',
       C: 'At 1.25 mL/min, even 30 mg/mL would carry only 37.5 mg/min of the 45 remaining.',
-      E: 'The 45 is mg per minute. Dividing by 1.25 mL per minute gives a smaller concentration.',
+      E: 'The number 45 is a rate in mg/min. Divide by the urine flow of 1.25 mL/min. Minutes cancel, leaving 36 mg/mL.',
     },
     focus: true,
     aim: 'Convert every rate to minutes before dividing.',
@@ -381,7 +381,7 @@ export const coaching2021: Record<number, OpenCoaching> = {
     ],
     trap: 'The excreted rate still needs a volume denominator.',
     check: 'If urine flow doubled at unchanged excretion, what concentration would result?',
-    answer: '18 mg/mL.',
+    answer: 'The same 45 mg now leaves in 2.5 mL each minute. Dividing gives 18 mg/mL.',
   },
   23: {
     foundation: 'Bone is both a structural tissue and a mineral reservoir. When resorption exceeds deposition, follow the released ions into extracellular fluid and ask which regulated variable changes.',
@@ -415,7 +415,7 @@ export const coaching2021: Record<number, OpenCoaching> = {
     ],
     trap: 'Crocodilians are an exception among living nonavian reptiles. They have four chambers.',
     check: 'How many ventricles does the toad have?',
-    answer: 'One.',
+    answer: 'One. The toad has two atria, but they both empty into a single ventricle.',
   },
   25: {
     foundation: 'The equilibrium potential balances a concentration gradient against electrical force. For a negatively charged ion, the voltage that opposes diffusion has the opposite polarity from that for a cation.',
@@ -433,7 +433,7 @@ export const coaching2021: Record<number, OpenCoaching> = {
     ],
     trap: 'Net flux depends on the difference between membrane voltage and equilibrium potential. The resting voltage is unspecified.',
     check: 'At what voltage is net chloride flux zero here?',
-    answer: '−40 mV.',
+    answer: 'At −40 mV the electrical and chemical drives balance. Open channels still permit individual chloride ions to move in either direction.',
   },
   26: {
     foundation: 'An observation can explain a symptom without demonstrating that a proposed action prevents it. First identify where fluid backs up, then ask which conclusion the data actually tested.',
@@ -450,7 +450,7 @@ export const coaching2021: Record<number, OpenCoaching> = {
     ],
     trap: 'A medicine used for another cardiovascular condition need not improve heart failure outcomes.',
     check: 'Which test can show ventricular motion and pumping function?',
-    answer: 'Echocardiography.',
+    answer: 'Echocardiography. Ultrasound images show the moving heart walls and changing chamber volume.',
   },
   27: {
     foundation: 'Digestion changes the amount of intact substrate remaining. The steepest fall indicates the region of rapid breakdown. Locate the first drop before considering where digestion finishes.',
@@ -473,8 +473,8 @@ export const coaching2021: Record<number, OpenCoaching> = {
     foundation: 'Class I and class II MHC present peptides to different T-cell subsets. Identify the source of the peptide, then the presenting molecule, then the responding cell. Check all three parts.',
     distractors: {
       A: 'Dendritic cells carry antigens to lymph nodes, where they can activate antigen-specific T cells.',
-      B: 'Natural killer cells can induce apoptosis before the antigen-specific response has expanded.',
-      C: 'Activated B cells give rise to antibody-secreting plasma cells and can switch from IgM to IgG.',
+      B: 'Rapid killing can occur before T cells expand. Natural killer cells belong to innate immunity, so their early response fits.',
+      C: 'Antigen-activated B cells can become plasma cells. An initial IgM response followed by class switching to IgG is compatible with this sequence.',
       E: 'Type I interferons alert neighboring cells and induce antiviral defenses.',
     },
     aim: 'Find the incorrect pairing of T cell and display molecule.',
@@ -518,7 +518,7 @@ export const coaching2021: Record<number, OpenCoaching> = {
     ],
     trap: 'A long effort arm gives a force advantage. A long load arm favors speed and range.',
     check: 'What sits in the middle of a second-class lever?',
-    answer: 'The load.',
+    answer: 'The load. In a wheelbarrow, the cargo sits between the wheel and the handles where you apply force.',
   },
   31: {
     foundation: 'Inclusive fitness includes offspring produced directly and effects on reproduction of relatives weighted by relatedness. Ask whether the helper benefits even when the other individuals are unrelated.',
@@ -606,7 +606,7 @@ export const coaching2021: Record<number, OpenCoaching> = {
     ],
     trap: 'The reverse complement is identical, so counting both strands doubles the same sites.',
     check: 'How likely is one specified A?',
-    answer: '0.1.',
+    answer: 'The remaining 20% is shared equally by A and T in this model, giving 0.10 for A.',
   },
   36: {
     foundation: 'A new rare allele usually occurs in heterozygotes. Whether selection can favor it immediately depends on the heterozygote’s phenotype and reproductive success in the stated environment.',
@@ -671,12 +671,12 @@ export const coaching2021: Record<number, OpenCoaching> = {
     focus: true,
     aim: 'Place the outermost pair on a number line.',
     steps: [
-      'Set C at 0 and D at 23. B lies 17 units from C, leaving 6 to D.',
-      'A is 11 units from D, placing it at 12. The order C–A–B–D gives AB = 5.',
+      'Treat these short intervals as approximately additive. Start by testing the widest pair as the endpoints. Set C at 0 and D at 23. B must then be at 17.',
+      'Place A at 23 − 11 = 12. Read the coordinates in order, C–A–B–D. Check the unused clue last. The gap from 12 to 17 gives exactly the required AB = 5.',
     ],
     trap: 'Check every supplied distance before accepting a map.',
     check: 'What is the predicted AC distance?',
-    answer: 'About 12 map units.',
+    answer: 'About 12 map units. For longer intervals, double crossovers can hide exchanges, so observed recombination percentages need not add exactly.',
   },
   40: {
     foundation: 'New DNA in a body cell is usually absent from offspring. Look for both a mechanism that increases copy number and a route by which the changed chromosome enters a gamete.',
@@ -727,7 +727,7 @@ export const coaching2021: Record<number, OpenCoaching> = {
     ],
     trap: 'The number of affected sons alone can be misleading.',
     check: 'Who supplies the daughter’s paternal X?',
-    answer: 'Her father.',
+    answer: 'Her father supplies his only X. In the ordinary recessive model an unaffected father gives her a functional copy.',
   },
   43: {
     foundation: 'With multiple alleles at one locus, several genotypes may share a phenotype. Look for a phenotype that isolates a homozygote and another that excludes an entire allele class.',
@@ -779,7 +779,7 @@ export const coaching2021: Record<number, OpenCoaching> = {
     ],
     trap: 'Daytime photosynthesis alone cannot predict the dissolved oxygen level a month later.',
     check: 'What process continues to consume oxygen at night?',
-    answer: 'Respiration.',
+    answer: 'Respiration continues after dark. Without photosynthetic oxygen production to offset it, oxygen levels fall.',
   },
   46: {
     foundation: 'Species richness counts the species present. Evenness describes how similar their relative abundances are. Removing individuals from an abundant species can have a different effect from losing the last member of a rare one.',
@@ -814,7 +814,7 @@ export const coaching2021: Record<number, OpenCoaching> = {
     ],
     trap: 'Reproducing once concerns reproductive timing. It does not specify survival by age.',
     check: 'Which curve features heavy juvenile mortality?',
-    answer: 'Type III.',
+    answer: 'Type III. A steep early drop means few newborns survive to reach later ages.',
   },
   48: {
     foundation: 'Surface area controls much of the exchange of heat with the environment. Volume scales with body mass. Infer thermal conditions from their ratio before considering the independent evidence about oxygen availability.',
@@ -849,7 +849,7 @@ export const coaching2021: Record<number, OpenCoaching> = {
     ],
     trap: 'The closest pair is A and B together. Neither alone determines C.',
     check: 'Which species alone has trait III under this reconstruction?',
-    answer: 'D.',
+    answer: 'Only species D. One gain on the branch leading to D explains the pattern without requiring any losses.',
   },
   50: {
     foundation: 'Deuterostomes are a major animal lineage that includes echinoderms and chordates. Adult symmetry can be misleading, so identify each specimen’s phylum before applying the developmental classification.',
@@ -866,6 +866,6 @@ export const coaching2021: Record<number, OpenCoaching> = {
     ],
     trap: 'Radial symmetry in the adult does not make a sea urchin a jellyfish.',
     check: 'What symmetry do typical sea urchin larvae have?',
-    answer: 'Bilateral symmetry.',
+    answer: 'Bilateral symmetry. The five-part radial organization develops later during metamorphosis.',
   },
 }

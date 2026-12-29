@@ -118,7 +118,7 @@ export const coaching2020: Record<number, OpenCoaching> = {
     ],
     trap: 'Export eventually uses the cell surface, but production happens internally.',
     check: 'Which membrane expands in antibody-producing plasma cells?',
-    answer: 'Rough endoplasmic reticulum.',
+    answer: 'Rough endoplasmic reticulum. Its ribosomes make the antibody chains, which enter its lumen before moving through the Golgi to the cell surface.',
   },
   8: {
     foundation: 'At near-neutral pH, lysine and arginine usually contribute positive side-chain charges, while aspartate and glutamate contribute negative ones. Count contributions across the entire binding region.',
@@ -152,7 +152,7 @@ export const coaching2020: Record<number, OpenCoaching> = {
     ],
     trap: 'Reduced ATP synthesis follows the mechanical defect.',
     check: 'What drives catalytic shape changes?',
-    answer: 'Rotation of the shaft relative to the head.',
+    answer: 'The shaft must rotate relative to the head. If they spin together, each catalytic site keeps facing the same part of the shaft.',
   },
   10: {
     foundation: 'An ion exchanger is named for the ions it binds. Its fixed charges therefore have the opposite sign. Determine the protein’s net charge before predicting whether it is retained.',
@@ -169,7 +169,7 @@ export const coaching2020: Record<number, OpenCoaching> = {
     ],
     trap: 'The word cation names the captured ion, not the resin’s charge.',
     check: 'What happens as the pH rises toward the protein’s isoelectric point?',
-    answer: 'Its net positive charge decreases.',
+    answer: 'The protein loses net positive charge. Near its isoelectric point it binds a negatively charged resin less strongly, provided the resin itself stays ionized.',
   },
   11: {
     foundation: 'Interlocked DNA circles can remain connected without sharing covalent bonds. Ask whether the change separates whole rings or cuts each ring into smaller pieces. Their movement gives different clues.',
@@ -203,7 +203,7 @@ export const coaching2020: Record<number, OpenCoaching> = {
     ],
     trap: 'Material already in the symplast has crossed a membrane earlier.',
     check: 'Where do lateral roots arise?',
-    answer: 'In the pericycle.',
+    answer: 'The pericycle. Lateral roots grow from inside the parent root and emerge through the endodermis and cortex.',
   },
   13: {
     foundation: 'The embryo sac contains several specialized cells. Receiving the pollen tube, fusing with sperm and nourishing the developing embryo are distinct tasks. Place them in time before assigning a cell.',
@@ -238,7 +238,7 @@ export const coaching2020: Record<number, OpenCoaching> = {
     ],
     trap: 'Callus responses depend on the balance of hormones.',
     check: 'When does stored starch supply sugars?',
-    answer: 'During germination.',
+    answer: 'During germination. The young seedling can use these sugars before its leaves supply enough through photosynthesis.',
     caution: 'The key assumes cytokinin alone has no effect here. That is context dependent.',
   },
   15: {
@@ -290,7 +290,7 @@ export const coaching2020: Record<number, OpenCoaching> = {
     ],
     trap: 'Magnesium is a plant macronutrient.',
     check: 'Which nutrient best fits the stated contrast?',
-    answer: 'Boron alone.',
+    answer: 'Boron alone. The mammalian enzyme requirement rules out molybdenum even though plants also need it.',
     caution: 'The key includes molybdenum. No listed combination cleanly satisfies the question.',
   },
   18: {
@@ -331,9 +331,9 @@ export const coaching2020: Record<number, OpenCoaching> = {
   20: {
     foundation: 'The A band covers the full length of the thick filaments, including any overlap. Distinguish a protein that can occur in the overlap from one confined to a sarcomere boundary.',
     distractors: {
-      A: 'Tropomyosin follows thin filaments into regions overlapping the thick filaments.',
+      A: 'The A band spans the thick filaments, including the overlap with thin ones. Tropomyosin follows actin into that overlap, so it can occur in the A band.',
       B: 'Myomesin links thick filaments at the central M line inside the A band.',
-      C: 'Titin reaches from a Z disc toward the M line, crossing into the A band.',
+      C: 'Titin spans the distance from the Z disc toward the M line. A protein anchored outside the A band can still cross into it.',
       E: 'Nebulin extends along thin filaments, including the part overlapping thick filaments.',
     },
     aim: 'Which protein sits outside the region spanned by the thick filament?',
@@ -429,7 +429,7 @@ export const coaching2020: Record<number, OpenCoaching> = {
     ],
     trap: 'A regular rhythm alone is insufficient.',
     check: 'Which event produces the T wave?',
-    answer: 'Ventricular repolarization.',
+    answer: 'Ventricular repolarization. The T wave follows the QRS complex as ventricular cells recover electrically.',
   },
   26: {
     foundation: 'A circulating cell count is a stock, whereas formation is a rate. At steady state, a longer-lived cell can build a much larger stock even with a similar rate of production.',
@@ -480,7 +480,7 @@ export const coaching2020: Record<number, OpenCoaching> = {
     ],
     trap: 'A protein found in skin need not occur in both layers.',
     check: 'What supports a red cell’s flexible membrane?',
-    answer: 'A spectrin network.',
+    answer: 'A spectrin network runs beneath the membrane and lets a red cell deform as it passes through narrow capillaries.',
   },
   29: {
     foundation: 'Complement can mark a target for phagocytosis, recruit immune cells or directly disrupt a membrane. Decide whether the observed outcome requires a second cell or a pore in the target itself.',
@@ -686,7 +686,7 @@ export const coaching2020: Record<number, OpenCoaching> = {
     ],
     trap: 'Having both gene sets does not guarantee simultaneous activity.',
     check: 'Which process needs protection from oxygen?',
-    answer: 'Nitrogen fixation.',
+    answer: 'Nitrogen fixation. Oxygen can inactivate nitrogenase even when nitrogen gas is abundant.',
   },
   41: {
     foundation: 'Frequency-dependent fitness changes with how common a phenotype is. Imagine increasing the number of harmless mimics while keeping the number of defended models fixed. A predator’s experience then changes.',
@@ -703,7 +703,7 @@ export const coaching2020: Record<number, OpenCoaching> = {
     ],
     trap: 'A trait spreading rapidly need not enjoy a rarity advantage.',
     check: 'Which example fits directly?',
-    answer: 'Batesian mimicry.',
+    answer: 'Batesian mimicry. Each extra edible mimic makes the warning pattern a less reliable predictor of danger.',
     caution: 'The key lists B, but D shows the advantage of rarity directly. The outbreak in B gives no evidence of frequency dependence.',
   },
   42: {

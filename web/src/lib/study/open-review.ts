@@ -7,6 +7,7 @@ import { coaching2023 } from '@/content/mocks/open-coaching-2023'
 import { classCoaching2024 } from '@/content/mocks/class-coaching-2024'
 import { coaching2025 } from '@/content/mocks/open-coaching-2025'
 import { coaching2026 } from '@/content/mocks/open-coaching-2026'
+import { timedReasons2019Q49, timedReasons2025 } from '@/content/mocks/timed-open-reasons'
 import { semifinalReasons } from '@/content/mocks/semifinal-reasons'
 import type { OpenCoaching } from '@/content/mocks/open-coaching'
 import type { MockAttempt, MockQuestion } from './open-mock'
@@ -35,7 +36,7 @@ function direction(question: MockQuestion) {
   const task = stem.match(/[^.?!]+\?/g)?.at(-1) ?? stem
   // A negation inside a premise ("a parent who does not have the trait") is not an instruction.
   if (/\bbut NOT\b/.test(task)) return 'Contrast'
-  if (/\bEXCEPT\b|\bexcept\s*[:?]/.test(task)) return 'EXCEPT'
+  if (/\bEXCEPT\b/.test(stem) || /\bexcept\s*[:?]/.test(task)) return 'EXCEPT'
   const mismatch = task.match(/\bincorrect(?:ly)?\b/i)
   if (mismatch) return mismatch[0].toUpperCase()
   const explicit = task.match(/\b(?:NOT|TRUE|FALSE)\b/)?.[0]
@@ -46,6 +47,20 @@ function direction(question: MockQuestion) {
   if (/\b(?:is|are) true\b/.test(task)) return 'TRUE'
 }
 
+// One reason per visible option. For a key with multiple answers, a
+// correct statement can also need explaining when the student omitted it.
+export function choiceReason(question: MockQuestion, index: number, lesson?: OpenCoaching) {
+  if (question.unscored) return
+  const { label, id } = question.choices[index]!
+  if (question.format === 'single' && question.correctChoiceIds.includes(id)) return
+  const source = question.retest
+  if (source && !source.classItem) {
+    if (source.year === '2025') return timedReasons2025[source.number]?.[label]
+    if (source.year === '2019' && source.number === 49) return timedReasons2019Q49[label]
+  }
+  return question.lesson?.reasons?.[index] ?? lesson?.distractors?.[label] ?? semifinalReasons[question.id]?.[label]
+}
+
 // An answer ID follows the original option even if its printed letter has changed.
 export function choiceFeedback(question: MockQuestion, answer: string[] | undefined, lesson?: OpenCoaching) {
   if (!answer || question.newForClass || question.unscored || fullCredit(question, answer)) return []
@@ -53,7 +68,7 @@ export function choiceFeedback(question: MockQuestion, answer: string[] | undefi
     const picked = answer.includes(id)
     const keyed = question.correctChoiceIds.includes(id)
     if (picked === keyed || (question.format === 'single' && !picked)) return []
-    const reason = question.lesson?.reasons?.[index] ?? lesson?.distractors?.[label] ?? semifinalReasons[question.id]?.[label]
+    const reason = choiceReason(question, index, lesson)
     const action = question.format === 'true-false'
       ? picked ? 'You marked true' : 'You marked false'
       : picked ? 'You chose' : 'You left out'

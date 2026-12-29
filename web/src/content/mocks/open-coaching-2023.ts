@@ -34,7 +34,7 @@ export const coaching2023: Record<number, OpenCoaching> = {
     ],
     trap: 'Equal numbers of formula units need not give equal particle counts.',
     check: 'Which way would water move across a membrane permeable only to water?',
-    answer: 'Toward CaCl₂.',
+    answer: 'Toward CaCl₂. At equal formula concentrations and pressure, its extra dissolved particles lower water potential.',
   },
   3: {
     foundation: 'Innate defenses use preexisting recognition mechanisms. Adaptive responses expand particular lymphocyte clones after recognition. Classify the mechanism carefully because a broad cell family can include exceptions.',
@@ -50,8 +50,8 @@ export const coaching2023: Record<number, OpenCoaching> = {
       'The key uses “lymphocytes” to mean adaptive B and T cells, which recognize specific antigens.',
     ],
     trap: 'Natural killer cells are themselves lymphocytes. The broad label overlaps both branches.',
-    check: 'Is every lymphocyte adaptive?',
-    answer: 'No. Natural killer cells provide a counterexample.',
+    check: 'A cell is a lymphocyte but kills without prior antigen-specific priming. Must it be adaptive?',
+    answer: 'No. A natural killer cell fits both clues. Lymphocyte names a cell family, whereas innate and adaptive describe how cells recognize and respond to threats.',
   },
   4: {
     foundation: 'An enzyme can lose its active shape when heat disrupts the interactions holding it together. Look for both the correct biochemical activity and evidence of stability under the conditions described.',
@@ -85,15 +85,15 @@ export const coaching2023: Record<number, OpenCoaching> = {
     ],
     trap: 'The final product can have a different name from the accepting molecule.',
     check: 'What does acetaldehyde become?',
-    answer: 'Ethanol.',
+    answer: 'Ethanol. Reducing acetaldehyde oxidizes NADH back to NAD⁺, allowing glycolysis to continue.',
   },
   6: {
     foundation: 'Substrate-level phosphorylation transfers a phosphate directly to a nucleotide. Track the identity of that nucleotide at the named reaction before counting ATP equivalents in the larger pathway.',
     distractors: {
-      B: 'Follow the two oxidative decarboxylations. Each removes a carbon as carbon dioxide.',
+      B: 'Isocitrate loses one carbon and α-ketoglutarate loses another. Each carbon leaves immediately as CO₂, satisfying “directly formed.”',
       C: 'Three dehydrogenase reactions per turn transfer electrons to NAD⁺ and generate NADH.',
-      D: 'Succinate oxidation reduces the enzyme’s bound FAD as fumarate forms.',
-      E: 'Citrate synthase releases free coenzyme A when the acetyl group joins oxaloacetate.',
+      D: 'Succinate dehydrogenase reduces its bound FAD to FADH₂. The carrier remains on the enzyme, but the reduction still occurs in this step.',
+      E: 'Citrate synthase transfers the acetyl group to oxaloacetate. Free CoA appears as the acetyl group leaves, so CoA counts as a direct product.',
     },
     aim: 'Which nucleotide forms only in a later reaction if this cycle makes GTP?',
     steps: [
@@ -103,7 +103,7 @@ export const coaching2023: Record<number, OpenCoaching> = {
     trap: 'A transferable energy equivalent and a molecule of ATP are different things.',
     caution: 'The class key assumes GTP formation. Some tissues express an ATP-forming isoenzyme.',
     check: 'Which compound delivers the entering acetyl group?',
-    answer: 'Acetyl-CoA.',
+    answer: 'Acetyl-CoA delivers an acetyl group to oxaloacetate. Coenzyme A is released, so free CoA is a direct product even though it entered as part of a larger molecule.',
   },
   7: {
     foundation: 'An alpha helix is held together by hydrogen bonds along the peptide backbone. Distinguish the donor N–H from the acceptor carbonyl before deciding which way to count.',
@@ -120,7 +120,7 @@ export const coaching2023: Record<number, OpenCoaching> = {
     ],
     trap: 'Helix ends can lack partners, so “each” is too strong.',
     check: 'Which donor pairs with carbonyl 8?',
-    answer: 'Residue 12.',
+    answer: 'Residue 12. In an α helix, the backbone carbonyl at position i accepts a hydrogen bond from the NH at i + 4.',
   },
   8: {
     foundation: 'The sequence of a polypeptide contains information about its fold. In a crowded cell, exposed hydrophobic regions can also bind other chains. A folding helper limits those competing contacts.',
@@ -212,8 +212,8 @@ export const coaching2023: Record<number, OpenCoaching> = {
     foundation: 'Vascular plants divide transport between xylem and phloem. Within a tissue, the conducting cell and the living cell that supports it can perform different jobs.',
     distractors: {
       A: 'Mesophyll cells contain chloroplasts and perform much of a leaf’s carbon fixation.',
-      B: 'Guard-cell turgor changes stomatal aperture and thereby regulates water-vapor loss.',
-      C: 'Sieve tube members form the conducting pathway for sugar-rich phloem sap.',
+      B: 'Changing guard-cell turgor changes pore width. A wider pore lets more vapor diffuse out under the same conditions, so this pairing fits.',
+      C: 'Sieve-tube elements carry the sugar-rich sap. Their living companion cells support that transport. Neither cell type produces secondary wood.',
       D: 'Hollow vessel elements connect into xylem conduits that conduct water.',
     },
     aim: 'Find the function assigned to the wrong cell.',
@@ -292,7 +292,7 @@ export const coaching2023: Record<number, OpenCoaching> = {
     ],
     trap: 'The strip is a barrier. It supplies no transport energy.',
     check: 'What is the blocked wall route called?',
-    answer: 'The apoplast.',
+    answer: 'The apoplast includes cell walls and extracellular spaces. The Casparian strip interrupts this route.',
   },
   18: {
     foundation: 'Root pressure is positive pressure generated when water enters the xylem osmotically. At equal starting pressure, water tends to move toward the solution containing more effective solute particles.',
@@ -430,7 +430,7 @@ export const coaching2023: Record<number, OpenCoaching> = {
     trap: 'A recent infection does not make IgM the dominant class in mucus.',
     caution: 'The two-site answer assumes a monomer. The usual secretory IgA dimer has no exact option.',
     check: 'Which class crosses the placenta?',
-    answer: 'IgG.',
+    answer: 'IgG. Placental receptors transport this antibody from maternal blood to the fetus.',
   },
   26: {
     foundation: 'Countercurrent exchange requires adjacent streams moving in opposite directions. Parallel geometry alone is insufficient. Put arrowheads on both streams and ask what heat or solute moves between them.',
@@ -633,11 +633,11 @@ export const coaching2023: Record<number, OpenCoaching> = {
     aim: 'Which pair of parents cannot provide two affected X copies?',
     steps: [
       'The exam assumes both X chromosomes in an affected XXY child carry the recessive allele. In I, the mother has no affected X to provide.',
-      'In II and III, maternal nondisjunction can supply two altered copies. A normal X can pass to another son.',
+      'In II and III, the mother carries one altered X. If its sister chromatids fail to separate in meiosis II, an egg can receive two altered copies. A Y-bearing sperm gives XXY. A separate normal egg can supply an unaffected X to the other son.',
     ],
     trap: 'The extra X need not come from the father.',
     check: 'Which pairing is impossible under this model?',
-    answer: 'Only I.',
+    answer: 'Only I. The father could supply his affected X together with a Y, but the mother could supply only a normal X. That leaves just one affected copy in XXY.',
   },
   38: {
     foundation: 'Under Hardy–Weinberg assumptions, recessive phenotype frequency is a genotype frequency. Take its square root to recover the allele frequency before estimating the heterozygote frequency.',
@@ -778,7 +778,7 @@ export const coaching2023: Record<number, OpenCoaching> = {
     ],
     trap: 'Fossil fuels drive the long-term increase. Seasonal energy use alone misses the major biological cycle.',
     check: 'Which season has stronger plant uptake in Washington?',
-    answer: 'Summer.',
+    answer: 'Summer. Longer days and active leaf growth allow plants to remove more CO₂ from the air.',
   },
   46: {
     foundation: 'An interaction depends on both variables if changing one alters the effect of the other. Compare rows that share temperature before comparing rows that share humidity.',

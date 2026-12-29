@@ -50,7 +50,7 @@ export const coaching2026: Record<number, OpenCoaching> = {
     ],
     trap: 'Taking √0.35 would assume the very equilibrium you need to test.',
     check: 'What if the percentages came from a small sample?',
-    answer: 'Sampling variation could explain small discrepancies.',
+    answer: 'With only 100 plants, 50 pink instead of 48 could be sampling noise. Here the stem calls the proportions exact, so the mismatch matters.',
     focus: true,
   },
   4: {
@@ -85,7 +85,7 @@ export const coaching2026: Record<number, OpenCoaching> = {
     ],
     trap: 'A deletion can remove many genes while leaving the total chromosome count unchanged.',
     check: 'Which syndrome would an extra chromosome 18 suggest?',
-    answer: 'Edwards syndrome.',
+    answer: 'Edwards syndrome results from trisomy 18. Count three copies of chromosome 18 to test that possibility.',
   },
   6: {
     foundation: 'The adrenal cortex supplies both cortisol and aldosterone. Losing cortisol releases pituitary feedback inhibition. Losing aldosterone changes kidney transport. Check whether both clues point to the same site.',
@@ -134,11 +134,11 @@ export const coaching2026: Record<number, OpenCoaching> = {
     aim: 'Read the small voltage changes immediately before a spike.',
     steps: [
       'A depolarization can linger as the next input arrives. Their effects add and bring the membrane closer to threshold.',
-      'The intended reading is temporal summation, with inputs close together in time triggering a spike.',
+      'The small changes before threshold are graded postsynaptic potentials. Overlap from repeated inputs at one synapse would be temporal summation. Each large spike is a separate action potential.',
     ],
     trap: 'The dip below resting voltage follows the spike. It cannot explain the earlier buildup.',
     check: 'What if each input decayed completely before the next?',
-    answer: 'They would no longer add across time.',
+    answer: 'The membrane would reset between inputs. Even several weak signals could then fail to reach threshold.',
     caution: 'Voltage alone cannot establish whether the inputs came from one synapse or several.',
   },
   9: {
@@ -161,8 +161,8 @@ export const coaching2026: Record<number, OpenCoaching> = {
   10: {
     foundation: 'Amplification means one activated molecule generates or activates many downstream molecules. Count outputs per input at each arrow. Passing the message onward once is a separate event.',
     distractors: {
-      A: 'One active enzyme can convert many ATP molecules into cAMP.',
-      B: 'Kinases can phosphorylate many targets. The wording skips an intermediate, but the step represents catalytic amplification.',
+      A: 'One active cyclase can produce many cAMP molecules. That one-to-many step is amplification, so it cannot be the exception.',
+      B: 'The usual sequence is protein kinase A, phosphorylase kinase, then glycogen phosphorylase. The option skips the middle enzyme, but each active kinase can modify many targets.',
       C: 'One enzyme can release many glucose-1-phosphate molecules from glycogen.',
       D: 'One occupied receptor can activate a succession of G proteins before the signal ends.',
     },
@@ -225,7 +225,7 @@ export const coaching2026: Record<number, OpenCoaching> = {
     ],
     trap: 'Salt movement does not guarantee that water follows. Water must have a permeable route across the epithelium.',
     check: 'Which limb concentrates the filtrate as water leaves?',
-    answer: 'The descending limb.',
+    answer: 'The descending limb. Salt in the surrounding tissue draws water out through its water-permeable wall, leaving a more concentrated filtrate.',
   },
   14: {
     foundation: 'A reducing sugar needs a free anomeric center that permits the ring to open. Follow the bond joining the two sugars and mark which anomeric carbons participate.',
@@ -267,9 +267,9 @@ export const coaching2026: Record<number, OpenCoaching> = {
     foundation: 'The sarcomere is the contractile unit between two Z discs. Distinguish the anchors of each filament from the regions where the filaments overlap before assessing the proposed labels.',
     distractors: {
       A: 'The A band does span myosin from end to end. Thin filaments overlap part of that same region.',
-      B: 'Thick filaments stop before the I band. Its thin-only definition is correct.',
+      B: 'Start at the Z line and move toward the center until the first myosin heads appear. The thin-only region you crossed is the I band, so the label fits.',
       C: 'A Z line does anchor actin and forms a shared boundary. Cross-links at the center involve a different filament.',
-      E: 'As actin slides inward, the thick-only region narrows. That correctly describes the H zone.',
+      E: 'During contraction actin covers more myosin. The uncovered H zone narrows even though the entire A band keeps the same width.',
     },
     aim: 'Find the incorrect match by locating the center and edges of a sarcomere.',
     steps: [
@@ -295,7 +295,7 @@ export const coaching2026: Record<number, OpenCoaching> = {
     ],
     trap: 'A phosphatase removes a phosphate by hydrolysis. Seeing phosphate in a name does not tell you which direction it moves.',
     check: 'Does this step earn or spend ATP?',
-    answer: 'It spends one ATP per glucose.',
+    answer: 'It spends one ATP per glucose. A glucose molecule now carries a phosphate that can help keep it inside the cell.',
   },
   18: {
     foundation: 'A double crossover switches the middle marker relative to the two outside markers. Each event contributes once to each interval, even when the outside markers look parental.',
@@ -312,7 +312,7 @@ export const coaching2026: Record<number, OpenCoaching> = {
     ],
     trap: 'Each of the 14 + 16 double crossovers counts once in each interval.',
     check: 'Do double crossovers separate the two outer markers?',
-    answer: 'No. They restore the parental outer pairing.',
+    answer: 'No. Two exchanges restore the outer pairing. Counting only the outer markers would miss 30 double crossovers, masking 60 interval exchanges per 1,000 offspring.',
     focus: true,
   },
   19: {
@@ -347,7 +347,7 @@ export const coaching2026: Record<number, OpenCoaching> = {
     ],
     trap: 'Integrins also occur in hemidesmosomes, where they connect to intermediate filaments. The word “focal” matters.',
     check: 'Which junction in the question directly links two neighboring cells?',
-    answer: 'The desmosome.',
+    answer: 'A desmosome grips a neighboring cell through cadherins. At a focal adhesion, integrins grip the surrounding matrix instead.',
   },
   21: {
     foundation: 'An evolutionary explanation connects a heritable trait to reproductive output. A molecule can affect several organisms. Follow how each effect ultimately changes seed or pollen success.',
@@ -367,22 +367,22 @@ export const coaching2026: Record<number, OpenCoaching> = {
     answer: 'No. Deterring feeding can also protect leaves.',
   },
   22: {
-    foundation: 'An unaffected child provides evidence about the parents. For each possible paternal genotype, ask how likely that observation would have been, then renormalize the weighted possibilities.',
+    foundation: 'An unaffected first child gives a clue about Bob’s unknown genotype. Imagine 12 couples with the same initial odds. How many would still fit the family history after one unaffected birth?',
     distractors: {
-      B: 'Bob’s initial carrier probability is ⅔ because an affected sibling establishes both parents as carriers. Update it using the healthy first child.',
+      B: 'A risk of 1/8 would require a carrier probability of 1/2 for Bob. His two possible genotypes are unequally likely because two of three unaffected outcomes are carriers before the first birth.',
       C: '⅔ × ¼ is the risk before the first birth. A healthy child makes the carrier hypothesis slightly less likely.',
       D: 'A ¼ risk assumes both parents are known carriers. Bob is still uncertain.',
-      E: 'Alice definitely carries the allele from her father. Only Bob’s carrier probability needs updating.',
+      E: 'A risk of 1/12 would require only one carrier father in three. Among families with an unaffected first child, six carrier fathers remain for every four noncarriers.',
     },
     aim: 'Update Bob’s carrier probability using the first child.',
     steps: [
-      'Alice is a carrier because her father is affected. Bob’s parents are both carriers. For their unaffected son, carrier odds start at 2 to 1.',
-      'An unaffected child has probability ¾ with a carrier father and 1 otherwise. Updated odds are (2 × ¾) to 1, or 3 to 2.',
-      'Bob’s carrier probability is now 3/5. Multiply by 1/4 for two carriers to have an affected child, giving 3/20.',
+      'Alice inherited a recessive allele from her affected father. Bob is unaffected and his parents are carriers. Among their unaffected children, Aa, aA and AA are equally likely. Two of the three carry the allele.',
+      'Of 12 such Bobs, expect 8 carriers and 4 noncarriers. An unaffected first child is expected for ¾ of the 8 carriers and all 4 noncarriers. Keep 6 + 4 = 10 families.',
+      'In these 10 families, the father is a carrier in 6. Only those couples can have an affected child, so the next risk is (6/10) × (1/4) = 3/20.',
     ],
-    trap: 'Births are independent given parental genotypes. Bob’s genotype is uncertain.',
+    trap: 'The first child changes what you know about Bob. It does not change which allele either parent passes next.',
     check: 'What if Bob were confirmed as a carrier?',
-    answer: 'Risk would be 1/4.',
+    answer: 'With two known carriers, each birth has a 1/4 risk regardless of the previous child’s outcome.',
     caution: 'The stem contradicts itself about relatedness. This calculation uses the explicit family histories.',
     focus: true,
   },
@@ -401,7 +401,7 @@ export const coaching2026: Record<number, OpenCoaching> = {
     ],
     trap: 'Disease status alone cannot tell which marker traveled with the disease allele.',
     check: 'With the A/C mother, who supplied C in A/C?',
-    answer: 'Mom, so Dad supplied A.',
+    answer: 'The father lacks C, so the mother supplied C. That leaves A as the only possible paternal allele. With two A/B parents an A/B child has no such unique assignment.',
     focus: true,
   },
   24: {
@@ -487,7 +487,7 @@ export const coaching2026: Record<number, OpenCoaching> = {
     ],
     trap: 'Older leaves can show several different deficiencies first. Leaf age alone cannot separate these choices.',
     check: 'Which alternative fits older leaves with yellow areas between green veins?',
-    answer: 'Magnesium deficiency.',
+    answer: 'Magnesium deficiency. Magnesium can move into younger tissue, so a shortage often shows up first as yellowing between the veins of older leaves.',
     caution: 'Purple coloration is suggestive. Other stresses can also cause it.',
   },
   29: {
@@ -578,19 +578,19 @@ export const coaching2026: Record<number, OpenCoaching> = {
   34: {
     foundation: 'The Michaelis constant is the substrate concentration at half-maximal rate. At a smaller fraction of maximum, predict a concentration below that constant before rearranging the rate equation.',
     distractors: {
-      A: 'Substitute ¼ into x/(1 + x). You get ¼ ÷ 1¼ = 1/5 of the maximum rate.',
+      A: 'If [S] is one quarter of Kₘ, measure in quarters. The denominator contains four quarters from Kₘ and one from [S]. The rate fraction is 1/5.',
       B: 'At twice Kₘ the rate is 2/(1 + 2) = 2/3. It must be below half here.',
       C: 'Four times Kₘ gives 4/5 of maximum. Increasing substrate pushes the enzyme toward saturation.',
       E: 'Kₘ is the substrate concentration at half speed. One-third speed requires less substrate.',
     },
     aim: 'Solve for the substrate concentration giving one-third of maximum speed.',
     steps: [
-      'Divide by maximum speed to get 1/3 = [S]/(Kₘ + [S]).',
-      'Cross-multiply to obtain Kₘ + [S] = 3[S]. Subtract [S] from both sides, leaving [S] = Kₘ/2.',
+      'Divide the rate by the maximum to get 1/3 = [S]/(Kₘ + [S]). The numerator is one part, so the denominator must contain three such parts.',
+      'That gives Kₘ + [S] = 3[S]. Remove the one [S] already present on the left. Kₘ supplies the other two parts, so [S] = Kₘ/2.',
     ],
     trap: 'The rate does not scale linearly with substrate. At [S] = Kₘ, the enzyme is already at half its maximum rate.',
     check: 'What fraction of maximum occurs at [S] = 2Kₘ?',
-    answer: '2/(1 + 2) = 2/3.',
+    answer: 'With [S] = 2Kₘ, the denominator is 3Kₘ, giving 2/3. A rate above half fits a concentration above Kₘ.',
   },
   35: {
     foundation: 'Grass pollen typically has a single pore. Identify which crops share grass ancestry, then test the remaining crop. Being grown for edible seeds is a poor guide to ancestry.',
@@ -624,7 +624,7 @@ export const coaching2026: Record<number, OpenCoaching> = {
     ],
     trap: 'The nuclear envelope breaks down early. The question asks when it forms again.',
     check: 'Which event first sends sisters to opposite poles?',
-    answer: 'Anaphase, event III.',
+    answer: 'Anaphase, event III. Metaphase moves paired sisters to the center first. The direction of movement separates these two stages.',
   },
   37: {
     foundation: 'An amphipathic helix has polar and nonpolar faces. Residues about three or four positions apart can face the same side because each turn contains about 3.6 residues.',
@@ -660,7 +660,7 @@ export const coaching2026: Record<number, OpenCoaching> = {
     ],
     trap: 'Most mismatches need not mean the largest gap.',
     check: 'What gap does one substitution create?',
-    answer: 'Zero. Both distances are one.',
+    answer: 'Zero. One mismatch costs one edit by either rule. A gap can appear when inserting or deleting a base realigns a whole stretch.',
     focus: true,
   },
   39: {
@@ -734,10 +734,10 @@ export const coaching2026: Record<number, OpenCoaching> = {
   43: {
     foundation: 'Effective population size measures how strongly random sampling changes allele frequencies. When a small number of one sex contributes to every family, many offspring share parents.',
     distractors: {
-      A: 'Doubling the smaller count ignores the genetic contributions from the other 16 females.',
+      A: 'Twice the smaller group would give 16 if only eight females reproduced. All 24 females contribute here, so the estimate must be larger.',
       B: 'Twelve is the harmonic mean of the two sex counts. The effective size here is twice that mean.',
       C: 'Thirty-two is the census size. Equal paternal and maternal contributions come from very different numbers of parents.',
-      E: 'Weight the two parent groups using 4 × 8 × 24 divided by their sum, 32. The numerator is 768.',
+      E: 'Check the multiplication before rounding. Four times 8 times 24 is 768. A result of 20 would account for only 20 × 32 = 640.',
     },
     aim: 'Account for unequal numbers of breeding males and females.',
     steps: [
@@ -746,7 +746,7 @@ export const coaching2026: Record<number, OpenCoaching> = {
     ],
     trap: 'The census count ignores the imbalance between the two groups of parents.',
     check: 'What if 16 males and 16 females reproduced?',
-    answer: 'The estimate would rise to 32.',
+    answer: 'With 16 of each sex, 4 × 16 × 16 / 32 = 32. The census stays fixed, but two offspring are now less likely to share a father.',
   },
   44: {
     foundation: 'The same transmitter can serve different circuits. Match the reward pathway first, then check which hypothalamic signal normally restrains prolactin secretion from the anterior pituitary.',
@@ -779,16 +779,16 @@ export const coaching2026: Record<number, OpenCoaching> = {
       'Dove earns zero against Hawk and 3 against Dove, averaging 3(1 − p).',
       'Set 6 − 8p = 3 − 3p. Then 5p = 3 and p = 0.6.',
     ],
-    trap: 'The complementary 0.4 is the probability of Dove.',
+    trap: 'The opponent’s probability of playing Hawk is p in both calculations. At p = 0.6 both strategies earn 1.2. At 0.4 Hawk still pays more.',
     check: 'If all opponents played Dove, which strategy would pay more?',
-    answer: 'Hawk would earn 6 versus 3.',
+    answer: 'Hawk earns 6 against a Dove, double the 3 that two Doves each earn. This advantage prevents an all-Dove equilibrium.',
     focus: true,
   },
   46: {
     foundation: 'Abscisic acid coordinates responses to water shortage and seed dormancy. Translate each proposed effect into water conservation or growth promotion before looking for the exception.',
     distractors: {
-      A: 'Abscisic acid helps maintain dormancy by holding back germination. Look for the exception.',
-      C: 'During drought, abscisic acid drives guard cells to lose solutes and water, narrowing the pore.',
+      A: 'Abscisic acid helps keep a seed from germinating during a brief warm spell. That delay is dormancy, an established role of the hormone.',
+      C: 'Guard cells lose solutes in response to abscisic acid, then water leaves by osmosis. The resulting loss of turgor closes the pore and conserves water.',
       D: 'Ripening responses vary across fruits, making this a debatable alternative. Check which process is classically governed by shoot-tip auxin.',
       E: 'Stomatal closure can block microbial entry, one way abscisic acid participates in defense. Other immune effects vary.',
     },
@@ -817,7 +817,7 @@ export const coaching2026: Record<number, OpenCoaching> = {
     ],
     trap: 'Pancreatic amylase also acts in the intestine. The salivary form puts amylase first.',
     check: 'Which of these enzymes first digests protein?',
-    answer: 'Pepsin in the stomach.',
+    answer: 'Pepsin begins protein digestion in the stomach. The mouth comes earlier, but its salivary amylase targets starch.',
   },
   48: {
     foundation: 'Insulin normally restrains fat breakdown. When that restraint fails, acidic ketone bodies can accumulate. Link the change in blood pH to the respiratory response separately from the cause of water loss.',
@@ -853,6 +853,6 @@ export const coaching2026: Record<number, OpenCoaching> = {
     ],
     trap: 'Adjacent tips can look related even when their common ancestor has other descendants.',
     check: 'Would rotating a branch at its node change the group?',
-    answer: 'No. The branching connections stay the same.',
+    answer: 'No. The tips may move on the page, but a branch rotation preserves every descendant of the common ancestor.',
   },
 }

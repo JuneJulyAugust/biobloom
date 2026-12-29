@@ -95,10 +95,10 @@ export const reasons2025: Record<string, Record<string, string>> = {
     "E": "Swap 1 and 3. Loading creates the osmotic gradient for water entry."
   },
   "semi-2025-Q18": {
-    "A": "Active loading at a source is possible. The question seeks a false statement.",
-    "C": "Different solute levels change water entry and pressure. This is part of the driving mechanism.",
-    "D": "Consumption or storage maintains a sink. The definition is consistent with unloading.",
-    "E": "A growing shoot and a root can both act as sinks. Direction depends on demand."
+    "A": "A source can use a proton gradient to load sucrose against its concentration gradient. That local energy cost is compatible with passive bulk flow along the tube.",
+    "C": "Sugar loading lowers source water potential. Water enters and raises pressure there. Unloading at the sink helps maintain the pressure difference.",
+    "D": "A sink can consume sugar immediately or store it. Either process can maintain demand for incoming sugar.",
+    "E": "A root below a leaf and a growing shoot above it can both import sugar. Demand determines the sink, so height alone cannot rule one out."
   },
   "semi-2025-Q19": {
     "B": "This gives minerals half the dry mass. Most dry material is organic.",
@@ -283,9 +283,9 @@ export const reasons2025: Record<string, Record<string, string>> = {
   },
   "semi-2025-Q53": {
     "A": "Less conspicuous colors can reduce detection by a visual predator, making this a plausible response.",
-    "B": "Activity in darkness can reduce encounters with a predator that relies on sight.",
+    "B": "If the predator hunts by sight during daylight, nighttime activity can reduce exposure. The word “may” only requires a plausible benefit.",
     "D": "Reproducing at smaller size can reduce the risk of dying before the first brood.",
-    "E": "Greater escape speed can improve survival during a chase."
+    "E": "Faster swimmers may escape more chases. If speed is heritable, survivors can pass that advantage to later generations."
   },
   "semi-2025-Q55": {
     "A": "A harmful linked allele could pull this allele down, but the stem gives no linkage data.",

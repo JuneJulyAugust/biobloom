@@ -2,9 +2,9 @@ import type { Contrast } from './fresh-item'
 
 export const geneticsContrast: Contrast[][] = [
   [ // D
-    ["The two most frequent combinations preserve the parental linkage phase.", "The two reciprocal recombinants must carry different color alleles.", "This includes the abundant parental short red class.", "The reciprocal products must differ in height as well as color."],
+    ["The two most frequent combinations preserve the parental linkage phase.", "Reciprocal recombinant offspring should include one tall and one short phenotype.", "This includes the abundant parental short red class.", "The reciprocal products must differ in height as well as color."],
     ["One quarter describes an affected birth before conditioning on health.", "Among healthy siblings, carriers outnumber noncarriers two to one.", "This counts only one possible order of the siblings.", "Two thirds describes carrier status for just one healthy child."],
-    ["Wing transcription remains high when the proposed common promoter disappears.", "Removing a leg repressor should raise leg expression.", "Both deleted regions lie upstream of the coding sequence.", "Wing expression remains near the control value after removing Y."],
+    ["Wing transcription remains high when the proposed common promoter disappears.", "Removing a leg repressor should raise leg expression.", "Each deletion leaves one tissue near its normal transcription level.", "Wing expression remains near the control value after removing Y."],
     ["Twelve counts chromosomes in a diploid body cell.", "Each chromosome pair offers two alternatives, not six.", "Doubling seven times would require an additional chromosome pair.", "The two members of each pair cannot assort as independent units."],
     ["Equal survival and fertility supply no selective advantage.", "Reversible temperature responses can change appearance without changing allele frequencies.", "Arrival of differently colored beetles points to gene flow.", "A random excess in a small sample suggests sampling variation."],
     ["This sums the frequencies of all three homozygotes.", "This counts only the pair formed by the two commonest alleles.", "Three alleles allow heterozygosity above the two-allele maximum.", "Three alleles allow at most two thirds heterozygotes under random mating."],
@@ -47,10 +47,10 @@ export const geneticsContrast: Contrast[][] = [
   ],
   [ // H
     ["This is the probability both children are affected.", "This gives the risk for one child alone.", "Adding individual risks counts families with two affected children twice.", "This is the probability neither child is affected."],
-    ["Mitosis preserves both homologs in each normal daughter cell.", "The surviving female herself is a heterozygote.", "Paternal mitochondrial transmission cannot explain alternate expression of nuclear alleles.", "Repeated exchanges would not predict stable expression across entire clones."],
+    ["Mitosis preserves both homologs in each normal daughter cell.", "Both alleles remain detectable in the DNA of each patch.", "A fixed parental imprint should favor the same allele throughout.", "Repeated exchanges would not predict stable expression across entire clones."],
     ["One quarter is the probability of matching blood types.", "Four equally likely types leave three different possibilities after one draw.", "Reciprocal birth orders give distinct ways to obtain different types.", "Both differing from the firstborn would still allow matching each other."],
     ["This is the observed fraction of heterozygotes.", "This is the random-mating expectation before calculating the deficit.", "The major allele frequency alone cannot measure a genotype deficit.", "Subtracting observed heterozygosity directly gives the homozygote fraction."],
-    ["Equal degradation constants rule out faster fractional turnover.", "Lower translation would decrease enzyme abundance at the same turnover rate.", "Measured mature RNA counts already match between locations.", "Fewer completed proteins would reduce the steady upstream pool."],
+    ["Equal first-order degradation constants imply equal protein half-lives.", "Lower translation would decrease enzyme abundance at the same turnover rate.", "The measured transcript counts match despite the different protein amounts.", "Keeping RNA abundance constant leaves protein output unchanged at fixed translation efficiency."],
     ["Gametes have already fused successfully to form viable hybrids.", "The initial hybrids survive long enough to reproduce.", "The parents breed at overlapping times and produce offspring.", "Successful mating excludes a mechanical barrier as the cause of later losses."],
     ["This totals surviving homozygote weights before normalizing and counting alleles.", "Symmetric survival cannot push one allele below its equal starting share.", "This is the heterozygote fraction among survivors.", "This is total survival across all three genotypes."],
     ["Equal copy counts represent different fractions of the gene pools.", "More competing copies dilute the fixation chance in the larger population.", "Drift can also eliminate all ten starting copies.", "Both populations are diploid, leaving the tenfold size difference intact."],
@@ -60,7 +60,7 @@ export const geneticsContrast: Contrast[][] = [
     ["Transmission through sperm silences that copy in the child.", "Imprints reset during gamete formation and the mother contributes a separate copy.", "Sons also receive the silenced paternal copy.", "A daughter's sex cannot reactivate the paternal allele under this rule."],
     ["Five counts duplicated chromosomes without counting both sister DNA molecules.", "Twenty molecules occur before the first division is complete.", "Each duplicated chromosome has two chromatids rather than three.", "A second round of replication does not precede meiosis II."],
     ["The variant follows a paternal chromosome through both transmissions.", "A shared sperm precursor can account for both transmissions.", "Recessive variants remain physically present in carrier DNA.", "Uniform paternal carriage should also appear in the blood samples."],
-    ["Both endpoints show measurable linkage to the same intervening locus.", "Distinct recombinant combinations require separable marker positions.", "Half of the gametes retain their parental combinations.", "A single intervening marker can link both distant endpoints."],
+    ["Both endpoints show measurable linkage to the same third locus.", "Distinct recombinant combinations require separable marker positions.", "Half of the gametes retain their parental combinations.", "One marker on the shared chromosome can link both endpoints."],
     ["The second cross transmits the required dominant allele half the time.", "Only one parent supplies the dominant allele at the second locus.", "This counts all permissive backgrounds regardless of the variant.", "This incorrectly includes backgrounds carrying a dominant masking allele."],
     ["This copies the template bases instead of pairing complementary bases.", "This reverses an RNA already written in the synthesis direction.", "The two middle triplets incorrectly copy the template.", "This reverses the template sequence without complementing the bases."],
     ["The distant comparison marker lacks a similar loss of diversity.", "Independent assortment would rapidly dissolve the marker's association with selection.", "Restoring old haplotypes would increase the missing diversity.", "Changing the distant marker cannot explain loss beside the favored allele."],
@@ -68,7 +68,7 @@ export const geneticsContrast: Contrast[][] = [
     ["Wind direction can independently constrain orientation of unrelated nests.", "Different anatomical tools suggest separate solutions to similar challenges.", "Limited building materials can force unrelated species into similar designs.", "Absence among relatives would require repeated losses under ancestral inheritance."],
   ],
   [ // J
-    ["The rare recombinants would combine both dominant or both recessive traits.", "Equal classes would imply independent assortment despite the strong linkage.", "The tester supplies recessive alleles and reveals both parental haplotypes.", "That ratio requires two independently assorting dihybrid parents."],
+    ["The rare recombinants would combine both dominant or both recessive traits.", "Four equal classes suggest independent assortment rather than tight linkage.", "The tester supplies recessive alleles and reveals both parental haplotypes.", "That ratio requires two independently assorting dihybrid parents."],
     ["The embryonic root develops from the fertilized egg.", "The embryonic shoot receives nuclear contributions from both parents.", "Cotyledons are embryonic organs with the shared hybrid genotype.", "Fertilization already combined nuclear alleles from both parental lines."],
     ["The first marker stays paired with the second after both exchanges.", "The second marker would switch alone if it were central.", "The observed single crossovers separate the marker positions.", "Distinct rare reciprocal classes identify the marker that switches alone."],
     ["An earlier intermediate could not bypass the first mutant's accumulated compound.", "The most effective supplement must lie downstream of both rescued blocks.", "The proposed final intermediate rescues only one earlier block.", "Putting the broadest rescue compound first reverses its observed bypass ability."],
@@ -99,15 +99,15 @@ export const geneticsContrast: Contrast[][] = [
     ["Fewer transcripts alone cannot slow each remaining enzyme molecule.", "The enzyme amount matches the control despite slower turnover.", "The catalytic defect persists even when substrate is abundant.", "The observed binding affinity remains unchanged in the mutant."],
     ["The survival advantage alone ignores lower reproduction per survivor.", "This counts the fertility cost alone and ignores improved survival.", "A fifty percent fertility loss outweighs the relative survival gain.", "Halving reproductive output cannot double the survival advantage."],
     ["The island groups share a single recent ancestral source.", "Extinction alone cannot create several new feeding lineages.", "Specialization on different resources contradicts convergence on one diet.", "The descendants acquired distinct feeding strategies after colonization."],
-    ["Independent origins poorly explain matching ancient lineages across species.", "Sharing one polymorphism leaves other genomic regions free to differ.", "Alternative alleles occupy one locus rather than duplicated loci.", "Both descendants retain representatives of the ancestral variants."],
+    ["Independent origins poorly explain matching ancient lineages across species.", "The closest pair in each group comes from different species.", "Alternative alleles occupy one locus rather than duplicated loci.", "Both descendants retain representatives of the ancestral variants."],
   ],
   [ // M
-    ["A rare recombinant gamete introduces a dominant allele.", "Each parent supplies the required gamete with probability two fifths.", "One fifth is the total frequency of recombinant gametes.", "This counts the required gamete from only one parent."],
+    ["Squaring 0.20 uses the combined frequency of Ab and aB. Either gamete would give the offspring a dominant allele.", "Both parents must pass ab. Its frequency is 0.40 in each parent, so multiplying 0.40 by the recombinant fraction of 0.20 mixes up the gamete types.", "One fifth is the total frequency of recombinant gametes.", "This counts the required gamete from only one parent."],
     ["Each conception requires just one transmission from the heterozygous parent.", "Earlier siblings cannot increase the next child's transmission probability.", "Symptom-free children cannot deplete the parent's supply of variant alleles.", "The gene is autosomal, so either sex can inherit it."],
     ["Replication produces sisters still joined as one chromosome.", "Homolog pairing occurs in meiosis and joins separate chromosomes.", "Cell plate formation partitions cytoplasm after chromosomes have already separated.", "New nuclei form around chromosomes that have already moved apart."],
     ["This counts only codons translated into amino acids.", "The coding region plus stop still omits both untranslated ends.", "The stop signal occupies three additional nucleotides in the message.", "The initiation codon already belongs to the translated codons."],
     ["Each allele copy accounts for a full centimeter of difference.", "Five centimeters requires replacing half of all ten copies.", "Six centimeters would require six allele replacements rather than three.", "Seven centimeters is the remaining advantage over the shorter parent."],
-    ["Complete red dominance would hide the white product.", "Complete white dominance would hide the red product.", "The heterozygote displays the paternal product alongside the maternal one.", "Both pure lines survive and the observation concerns pigment expression."],
+    ["Complete red dominance would hide the white product.", "Complete white dominance would hide the red product.", "The heterozygote displays the paternal product alongside the maternal one.", "The overall pink appearance masks two separate protein products."],
     ["Tiny surviving groups make chance loss more likely.", "Losses across neutral loci fit a population bottleneck.", "A few carriers can easily be missed by chance.", "Isolation prevents replenishment without demonstrating differential survival."],
     ["Disruptive selection would enrich both tails relative to the center.", "Large individuals also lose representation among survivors.", "Small individuals also lose representation among survivors.", "Size-independent survival should preserve the relative distribution on average."],
     ["His daughter receives his X and cannot transmit his Y.", "His son gives a daughter his X chromosome.", "Neither female in this transmission path receives the paternal Y.", "A maternal uncle cannot descend directly from his nephew."],
@@ -132,7 +132,7 @@ export const geneticsContrast: Contrast[][] = [
     ["This requires all four children to be affected.", "This specifies one particular affected child and three unaffected siblings.", "This is the probability of no affected children.", "This counts families with exactly one affected child."],
     ["Three counts homozygotes alone, omitting the mixed pairs.", "Three alleles can form three different mixed pairs, not just one.", "There are only three pure and three mixed genotypes.", "This counts opposite parental orders of each mixed pair separately."],
     ["This combination follows crossing over within a paracentric inversion loop.", "Recombination within this loop duplicates some regions and deletes others.", "The centromere-containing segments remain on both recombinant products.", "The inverted chromosome already carries a rearranged gene order."],
-    ["Doubling ninety surviving homozygotes gives only 180 target copies.", "These homozygotes carry no copies of the target allele.", "The heterozygotes contribute sixty more copies than the dominant homozygotes.", "The recessive homozygote class contributes zero target copies."],
+    ["Doubling ninety surviving homozygotes gives only 180 target copies.", "These homozygotes carry no copies of the target allele.", "The 240 Aa survivors contribute 60 more A copies than the 90 AA survivors.", "The aa survivors contribute no A copies, while both other groups contribute some."],
     ["Fertilization can produce healthy offspring that still carry harmful copies.", "Unrelated parents cannot prevent future DNA copying errors.", "Immigration changes genotype frequencies without changing the allele's dominance relationship.", "Resident parents still contribute one nuclear chromosome set each."],
     ["Raw substitution counts ignore twice as many possible replacement sites.", "Twice as many possible sites further lowers the replacement rate.", "This places the synonymous rate in the numerator.", "Neutrality predicts similar per-site rates, unlike the observed fourfold difference."],
     ["Gene labels cannot override the history of both daughter copies.", "The two copies appeared within one species after the split.", "The duplication happened after the other species had already diverged.", "Only the two within-lineage copies meet first at a duplication."],
@@ -149,7 +149,7 @@ export const ecologyContrast: Contrast[][] = [
   ],
   [ // E
     ["This stores a quarter of ingestion before subtracting unabsorbed food.", "Assimilated energy still includes energy spent on metabolism.", "This is the consumed portion before digestive losses.", "Only a quarter of seaweed production enters grazer digestive tracts."],
-    ["Eutrophication involves nutrient enrichment and excess primary production.", "Competitive release follows a reduction in competing organisms.", "Nitrogen fixation converts atmospheric nitrogen into biologically available compounds.", "Density compensation concerns population abundance rather than tissue concentrations."],
+    ["Bioaccumulation describes buildup within one organism over time.", "Eutrophication involves nutrient enrichment and excess primary production.", "Biodegradation breaks down compounds rather than concentrating them in predators.", "Trophic dilution predicts lower concentrations at higher feeding levels."],
     ["Plants can compete for light during either type of succession.", "Grasses can colonize disturbed soil or newly developing substrates.", "Changing community composition characterizes both types of succession.", "Herbivores can arrive whenever suitable plant food becomes available."],
     ["This ignores the six additional species in the distinct stream.", "The distinct stream adds six new species rather than three.", "The identical pair shares all six species, not just three.", "This counts the same six species twice."],
     ["One item occupies only a third of the available minute.", "Six prey would require two minutes of handling.", "Twenty is the number of seconds needed per prey.", "This permits only one second of handling per prey."],
@@ -185,7 +185,7 @@ export const ecologyContrast: Contrast[][] = [
   [ // J
     ["Eighty kilojoules became new biomass after digestion and metabolic losses.", "This is absorbed energy left after production, excluding undigested material.", "This is the fraction absorbed by the animal.", "This includes all food consumed before accounting for digestion."],
     ["Road edges and interiors differ in several conditions besides noise.", "Sampling failures alone gives no comparison with successful nests.", "Species identity and breeding habitat both change between groups.", "A single road offers no independent variation in noise exposure."],
-    ["Fewer births per adult indicate negative density dependence.", "Increasing mortality reduces individual success as density rises.", "A constant mortality fraction shows density independence.", "Direct proportionality leaves births per individual unchanged."],
+    ["Fewer births per adult indicate negative density dependence.", "Unchanged participation and brood size keep births per adult constant.", "Root competition reduces the average number of offspring per plant.", "Direct proportionality leaves births per individual unchanged."],
     ["Nearly all losses occur immediately after hatching.", "The daily risk declines sharply after the first week.", "The later year removes only twelve percent of remaining individuals.", "One cohort omits new births and other age groups."],
     ["Forty-eight seeds at this rate yield four recruits per adult.", "Unchanged survival doubles recruitment when seed number doubles.", "This survival rate replaces only half the adults.", "This would produce eight recruits for each adult."],
   ],
@@ -206,7 +206,7 @@ export const ecologyContrast: Contrast[][] = [
   [ // M
     ["Extra recaptures enlarge the denominator and lower the estimate.", "Population closure cannot correct unequal chances of capture.", "Doubling recaptures halves the estimate with sample sizes fixed.", "Higher catchability does not guarantee every recaptured animal is marked."],
     ["The number of herbivores stays constant during the feeding change.", "The plant benefits without competing directly for the parasite's resources.", "The plant gains by losing less tissue to grazing.", "Reduced feeding preserves plant carbon without transfer from the parasite."],
-    ["Phosphate supplies phosphorus without bringing in organic carbon.", "Added light increases the potential for production inside the stream.", "Dissolved carbon dioxide enters the stream in inorganic form.", "Oxygen contains no carbon that could subsidize the food web."],
+    ["Attached algae fix dissolved inorganic carbon on the submerged stones.", "Aquatic plants produce these sugars while growing underwater.", "Streambed moss makes organic compounds at its site of growth.", "Suspended algae perform photosynthesis within the water column."],
     ["This counts the removal of inorganic nitrogen by microbes alone.", "This counts gross mineralization before microbial uptake.", "Adding opposing flows gives total movement rather than net release.", "More nitrogen enters the inorganic pool than leaves it."],
     ["The modeled population benefit is smaller despite five points of improvement.", "Changes in different survival rates have unequal effects on population growth.", "The model predicts a greater benefit from preventing adult deaths.", "High adult survival can still strongly influence lifetime reproductive output."],
   ],
@@ -228,7 +228,7 @@ export const ecologyContrast: Contrast[][] = [
 
 export const systematicsContrast: Contrast[][] = [
   [ // D
-    ["Lancelets have a true notochord extending toward the head.", "Clam worms have repeated segments bearing paired parapodia.", "A ribbon worm's eversible proboscis lacks the accompanying collar and stomochord.", "Sea cucumbers have a water vascular system and lack a stomochord."],
+    ["A lancelet retains a supporting notochord throughout adult life.", "A sea squirt has a notochord in its larval tail.", "Lampreys retain the notochord beneath a dorsal nerve cord.", "A hagfish retains a large flexible notochord for axial support."],
     ["Vascular tissue already occurs in the fern lineage.", "Pines produce cones and lack true flowers.", "Mosses and ferns already have swimming sperm.", "Mosses also retain multicellular embryos on the parent."],
   ],
   [ // E
@@ -237,10 +237,10 @@ export const systematicsContrast: Contrast[][] = [
   ],
   [ // F
     ["Diatoms have silica shells with overlapping halves.", "Ciliates typically move by coordinated beating of numerous cilia.", "Radiolarians typically extend slender projections through a mineral skeleton.", "Euglenids usually bear a protein-rich pellicle beneath the membrane."],
-    ["Red algae share the deeper plant lineage with pines.", "Mosses and pines both belong to the land plants.", "Cycads join pines within the gymnosperm branch.", "Green algae cluster with land plants before joining fungi."],
+    ["Red algae share the deeper plant lineage with pines.", "Mosses and pines both belong to the land plants.", "Cycads join pines within the gymnosperm branch.", "Green algae and land plants share a green plant ancestor."],
   ],
   [ // G
-    ["Jointed limbs identify arthropods rather than animals with tube feet.", "Stinging capsules characterize cnidarians despite their shared radial appearance.", "The mantle and its shell characterize molluscan development.", "Repeated ventral ganglia suit segmented protostomes rather than echinoderms."],
+    ["Adult arms radiate from the central disc.", "The water vascular system supplies pressure for moving tube feet.", "A circumoral nerve ring links the radial nerves.", "Calcite plates called ossicles support the adult body wall."],
     ["Excluding birds leaves out descendants of the group's common ancestor.", "The listed reptiles already fall within the vertebrates.", "Mammals and birds are amniotes missing from this group.", "The group retains its common ancestor while dropping one descendant lineage."],
   ],
   [ // H
@@ -248,7 +248,7 @@ export const systematicsContrast: Contrast[][] = [
     ["Club mosses diverged earlier on the separate lycophyte branch.", "Liverworts lack the true vascular tissues of ferns.", "Cycads belong to the seed plants among gymnosperms.", "Hornworts lack true roots and belong to the bryophytes."],
   ],
   [ // I
-    ["Comb jellies typically use adhesive cells to secure prey.", "Sea stars have three embryonic tissue layers and hydraulic tube feet.", "Glass sponges lack the described tentacles and gastrovascular cavity.", "Sea squirts are chordate filter feeders with pharyngeal slits."],
+    ["Comb jellies typically use adhesive cells to secure prey.", "Sea stars have three embryonic tissue layers and hydraulic tube feet.", "Glass sponges filter water using flagella and lack cnidocytes.", "Sea squirts are chordate filter feeders with pharyngeal slits."],
     ["Grasses arrange reduced flowers into spikelets.", "Mustard relatives typically develop elongated or shortened splitting fruits.", "Legumes usually bear seeds inside a pod.", "Orchids typically produce many tiny seeds within a capsule."],
   ],
   [ // J
@@ -260,7 +260,7 @@ export const systematicsContrast: Contrast[][] = [
     ["Leeches are annelids on the protostome side of the tree.", "Roundworms belong to the molting protostomes.", "Flatworms join mollusks within the spiralian branch of protostomes.", "Butterflies are arthropods that share protostome ancestry with squid."],
   ],
   [ // L
-    ["Flatworms lack the described fluid-filled cavity between gut and body wall.", "Annelids have a body cavity fully lined by mesoderm.", "Cnidarians lack a mesodermal lining and typically have one digestive opening.", "Sponges filter water through canals and lack a complete gut."],
+    ["Echinoderms have fluid-filled coelomic spaces around internal organs.", "An earthworm has mesoderm-lined compartments separated by partitions.", "Vertebrates have true coelomic cavities around organs such as the heart.", "Mollusks retain a reduced coelom around the heart."],
     ["Mosses and ferns disperse spores without producing seeds.", "Mosses lack true vascular tissue and its secondary growth machinery.", "Mosses have a dominant haploid gametophyte generation.", "Cycads produce exposed ovules without enclosing flowers."],
     ["An ascus encloses its sexual spores inside a sac.", "Basidia identify club fungi instead of sac fungi.", "Chytrid sporangia typically release motile spores into water.", "Asci are sac-fungus structures incompatible with the stated external attachment."],
   ],

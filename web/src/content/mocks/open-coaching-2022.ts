@@ -193,7 +193,7 @@ export const coaching2022: Record<number, OpenCoaching> = {
     distractors: {
       A: 'Cold can promote stomatal closure in many plants, although the response varies.',
       B: 'Prolonged drought can accelerate leaf loss and reduce the area available for transpiration.',
-      C: 'More humid air reduces the vapor gradient driving water out of the leaf.',
+      C: 'At fixed temperature and pore opening, more humid air means a smaller difference in water vapor across the pore. Less water then escapes per second.',
       E: 'Wind generally sweeps humid air away from the leaf, so E is also a defensible answer to a question asking for a false statement.',
     },
     aim: 'Which prediction fails if humidity and stomatal opening stay constant?',
@@ -203,15 +203,15 @@ export const coaching2022: Record<number, OpenCoaching> = {
     ],
     trap: 'Wind usually removes humid boundary air.',
     check: 'What effect does higher humidity have?',
-    answer: 'It reduces the gradient.',
+    answer: 'At fixed leaf temperature, more humid air reduces the vapor difference across an open pore. That slows outward diffusion.',
     caution: 'The class key chooses D. E also reverses the usual effect of wind on the humid air next to a leaf.',
   },
   13: {
     foundation: 'Heterospory means producing two kinds of spores that develop into different gametophytes. Label spore, gametophyte and gamete separately. A pollen grain represents a stage containing cells.',
     distractors: {
-      A: 'The visible tree is the sporophyte. Its pollen and female gametophytes are much smaller.',
+      A: 'Compare the entire pine tree with the pollen grain and the gametophyte inside the ovule. The tree is the sporophyte, so the size comparison holds.',
       B: 'Most gymnosperms conduct water through tracheids. The word “most” allows exceptions like gnetophytes.',
-      D: 'The female gametophyte develops inside an ovule supported by the parent plant.',
+      D: 'The female gametophyte grows inside the ovule on the sporophyte. Its dependence on that parent is consistent with its small, sheltered form.',
       E: 'Ginkgo produces exposed ovules without a surrounding ovary, placing it among gymnosperms.',
     },
     aim: 'Which statement conflicts with the two kinds of spores produced by gymnosperms?',
@@ -289,7 +289,7 @@ export const coaching2022: Record<number, OpenCoaching> = {
     ],
     trap: 'No choice starts at the xylem.',
     check: 'Which layer borders the pericycle externally?',
-    answer: 'The endodermis.',
+    answer: 'The endodermis surrounds the vascular cylinder, with the pericycle immediately inside it.',
     caution: 'No option gives the requested order. A, the class key, lists the layers from surface to center.',
   },
   18: {
@@ -342,7 +342,7 @@ export const coaching2022: Record<number, OpenCoaching> = {
     ],
     trap: 'Each atrium receives before its ventricle ejects.',
     check: 'What separates the two sides along this route?',
-    answer: 'Pulmonary circulation.',
+    answer: 'The pulmonary circuit takes blood from the right ventricle to the lungs and returns it to the left atrium.',
   },
   21: {
     foundation: 'An osmolyte helps cells maintain water balance. Some also help proteins remain folded under pressure. Read the atom labels before connecting a candidate molecule to its environmental role.',
@@ -428,7 +428,7 @@ export const coaching2022: Record<number, OpenCoaching> = {
     ],
     trap: 'Semicircular canals detect rotation.',
     check: 'Which organ best matches a sudden elevator start?',
-    answer: 'The saccule.',
+    answer: 'The saccule. Its sensory surface is oriented to detect vertical linear acceleration.',
   },
   26: {
     foundation: 'A marine bony fish has more dilute body fluids than seawater. Water and salt therefore pose opposite problems. Trace passive movement first, then infer how the organs compensate.',
@@ -462,7 +462,7 @@ export const coaching2022: Record<number, OpenCoaching> = {
     ],
     trap: 'Adaptive lymphocytes generally need more time to mount a new specific response.',
     check: 'What is the name for coating that improves uptake?',
-    answer: 'Opsonization.',
+    answer: 'Opsonization. Receptors on a phagocyte recognize the coating, improving attachment and uptake.',
   },
   28: {
     foundation: 'Antigen presentation gives a T cell two linked clues, a peptide and the host molecule holding it. Identify the cell displaying them and then the coreceptor on the cell doing the reading.',
@@ -479,7 +479,7 @@ export const coaching2022: Record<number, OpenCoaching> = {
     ],
     trap: 'Maturation in the thymus differs from later activation in a lymph node.',
     check: 'Which cell displays the peptide in this interaction?',
-    answer: 'The antigen-presenting cell.',
+    answer: 'The antigen-presenting cell displays peptide on class II MHC. The helper T cell supplies the receptor that recognizes that combination.',
   },
   29: {
     foundation: 'Osmolarity describes dissolved particles per liter. Vasopressin changes water permeability in collecting ducts. Track the effect of a solute load separately from any effect on renal water loss.',
@@ -542,7 +542,7 @@ export const coaching2022: Record<number, OpenCoaching> = {
     ],
     trap: 'Early memorization and later practice are already two stages.',
     check: 'Which bird can reopen song learning?',
-    answer: 'The canary.',
+    answer: 'The canary. Adults can revise their songs in later seasons, an example of open-ended learning.',
     caution: 'The word “music” is imprecise. The relevant model is an appropriate adult song.',
   },
   33: {
@@ -560,7 +560,7 @@ export const coaching2022: Record<number, OpenCoaching> = {
     ],
     trap: 'Light intensity and day length are different signals.',
     check: 'Does a higher tidal range imply a different tidal period?',
-    answer: 'No.',
+    answer: 'No. Range measures the height difference between tides. Period measures the time between successive high tides.',
     caution: 'The question gives insufficient evidence to rank these effects.',
   },
   34: {
@@ -595,7 +595,7 @@ export const coaching2022: Record<number, OpenCoaching> = {
     ],
     trap: 'Meiosis II normally separates sisters, which carry the same allele without crossing over.',
     check: 'Which parent contributed the Y?',
-    answer: 'The father.',
+    answer: 'The father supplied the Y, leaving the egg as the source of both X chromosomes in this model.',
   },
   36: {
     foundation: 'A lethal genotype can change the ratio among survivors without changing the probabilities at fertilization. Sketch the four zygote outcomes first, then remove any class absent at observation.',
@@ -612,7 +612,7 @@ export const coaching2022: Record<number, OpenCoaching> = {
     ],
     trap: 'Count surviving offspring separately from conceptions.',
     check: 'What might remove that class?',
-    answer: 'Homozygous lethality.',
+    answer: 'Homozygous lethality removes one quarter of the conceptions, leaving a 2-to-1 ratio among survivors.',
   },
   37: {
     foundation: 'For a double recessive offspring both gametes must carry both recessive alleles. Their frequencies multiply. Check whether those gametes are parental or recombinant before inferring linkage.',
@@ -680,7 +680,7 @@ export const coaching2022: Record<number, OpenCoaching> = {
     ],
     trap: 'The denominator changes after selection.',
     check: 'Can aabb be blue?',
-    answer: 'No.',
+    answer: 'No. Blue needs at least one dominant allele at each locus, and aabb lacks both.',
   },
   41: {
     foundation: 'Negative frequency-dependent selection favors a type when it is rare. In self-incompatibility, think of a pollen allele as a possible match that causes rejection. Count the potential compatible recipients.',
@@ -714,7 +714,7 @@ export const coaching2022: Record<number, OpenCoaching> = {
     ],
     trap: 'Similar bones in different species establish common ancestry more directly than a particular sequence of functions.',
     check: 'Which role came first here?',
-    answer: 'Thermoregulation.',
+    answer: 'Thermoregulation came first. The later use in flight is what makes this an example of exaptation.',
   },
   43: {
     foundation: 'Hardy–Weinberg proportions describe expected genotypes given allele frequencies. Determine which phenotype identifies a single genotype, then convert the requested frequency into a number of individuals only at the end.',
@@ -782,7 +782,7 @@ export const coaching2022: Record<number, OpenCoaching> = {
     ],
     trap: 'Body size matters through the scale of resource use.',
     check: 'Which animal encounters the sharper local contrast?',
-    answer: 'The aphid.',
+    answer: 'The aphid. Its feeding range is so small that a single patch can determine nearly its entire diet.',
   },
   47: {
     foundation: 'Selection within one generation and an inherited change across generations are distinct observations. The trait must predict reproductive success and have a transmissible component for a consistent response.',

@@ -53,7 +53,15 @@
 .openReview .markdownContent > p + p { margin-top: .7em; }
 .openStem .markdownContent, .openStem .markdownContent p, .openMethod { font-size: 16px; line-height: 1.5; }
 .openStem .prepChoice { padding: 8px 10px; display: flex; gap: 9px; align-items: center; }
-.openStem .prepChoiceText { padding: 0; }
+.openStem .prepChoiceText { padding: 0; min-width: 0; flex: 1; }
+.openStem .prepChoice:has(.optionReason) { align-items: flex-start; }
+.openCue { padding: 10px 14px; background: var(--accent-soft); border-radius: var(--radius); line-height: 1.45; }
+.openCue strong { color: var(--pine); font-size: 14px; }
+.optionCompare, .optionReason { margin-top: 4px; color: var(--review-text); }
+.optionCompare summary { font-size: 13px; font-weight: 600; color: var(--accent-strong); cursor: pointer; padding-block: 4px; }
+.openStem .optionCompare p, .openStem .optionReason p { font-size: 14px; line-height: 1.45; }
+.optionReason { padding-top: 6px; border-top: 1px solid var(--amber-border); }
+.optionReason b { font-size: 13px; color: #734013; }
 .openStem .prepChoiceText, .openStem .prepChoiceText p { font-size: 15px; line-height: 1.4; }
 .openStem .prepChoiceText small { display: inline-block; margin-right: 10px; font-size: 13px; font-weight: 700; color: inherit; }
 .openStem .prepChoiceText .markdownContent { font-size: inherit; }
@@ -73,7 +81,7 @@
 .openSolution .markdownContent, .openSolution .markdownContent p { font: inherit; }
 .openSolution strong { color: var(--pine); }
 .openTrap p + p { margin-top: 8px; }
-.openColumns:has(.originalRetry) .openStem .prepChoicesReadOnly { display: none; }
+.openColumns:has(.originalRetry) .openStem :is(.prepChoicesReadOnly, .openCue) { display: none; }
 .openMethod .originalLesson { padding-top: 12px; border-top: 1px solid var(--border); }
 .openMethod .originalTransfer h4 { font-size: 16px; }
 .openMethod .originalTransfer p { font-size: 15px; }

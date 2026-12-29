@@ -168,9 +168,9 @@ export const reasons2023: Record<string, Record<string, string>> = {
     E: 'Slowing gastric emptying gives the intestine more time to process incoming fat.',
   },
   'semi-2023-Q29': {
-    A: 'These receptors recognize conserved patterns without prior exposure.',
+    A: 'Toll-like receptors detect shared molecular patterns before a specific clone expands. That early recognition fits innate defense.',
     B: 'Complement can work with antibodies, but it also has pathways that act without them. That makes it part of innate defense.',
-    C: 'Physical barriers work before specific recognition.',
+    C: 'Intact skin blocks entry and mucus traps particles. Those defenses work without prior exposure, so both barriers belong on the innate side.',
     D: 'Cells can release interferons early in an infection, before a specific antibody response develops.',
   },
   'semi-2023-Q30': {
@@ -186,9 +186,9 @@ export const reasons2023: Record<string, Record<string, string>> = {
     E: 'An epithelial appearance is plausible but does not identify the central space.',
   },
   'semi-2023-Q32': {
-    A: 'Transitional cells permit the bladder to stretch.',
-    B: 'Large airways have ciliated cells with nuclei at varying heights.',
-    C: 'Lymphatic endothelium really is a single flat layer.',
+    A: 'As the bladder fills, the surface cells flatten while keeping urine contained. This ability to stretch identifies transitional epithelium.',
+    B: 'Bronchial nuclei sit at different heights, giving the appearance of layers. The cells share one basement membrane, which fits pseudostratified epithelium.',
+    C: 'The lining of a lymphatic vessel is endothelium. One layer of flat cells is precisely what simple squamous means.',
     D: 'Many kidney tubules have a single layer of cube-shaped cells for transport. This pairing fits.',
   },
   'semi-2023-Q33': {
@@ -744,9 +744,9 @@ export const reasons2023: Record<string, Record<string, string>> = {
     E: 'Nitrogen falls from 0 in N₂ to −3 in ammonia.',
   },
   'semi-2023-Q118': {
-    A: 'Gnetum is an exception among gymnosperms because it has vessel elements.',
-    B: 'Amborella conducts water through tracheids and lacks typical vessels.',
-    C: 'Oak wood contains vessels, so oak remains possible.',
+    A: 'Most gymnosperms lack vessels, but Gnetum has them. Its group name alone cannot exclude this specimen.',
+    B: 'Amborella is an unusual flowering plant with tracheids and no typical vessels. Seeing vessel elements therefore rules it out.',
+    C: 'The pores visible in oak wood are vessel openings. This specimen could be oak, so leave it out of the exclusion list.',
     D: 'Pine relies on tracheids for water conduction. The observed vessel elements exclude it.',
     E: 'Lily xylem includes vessels. Being a monocot does not exclude this feature.',
   },

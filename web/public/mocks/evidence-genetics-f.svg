@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="448" height="254" viewBox="0 0 448 254" role="img">
+<title>Band order on two homologs</title>
+<desc>One homolog has bands P–Q–R–S–T and the other has bands P–S–R–Q–T.</desc>
+<rect x="0" y="0" width="448" height="254" rx="10" fill="#f7faf8"/>
+<g font-family="Arial, sans-serif">
+<text x="224" y="29" text-anchor="middle" font-weight="700" font-size="19" fill="#173d40">Band order on two homologs</text>
+<text x="78" y="100" text-anchor="end" font-weight="400" font-size="16" fill="#173d40">Copy 1</text>
+<path d="M92 94h330" fill="none" stroke="#1d6863" stroke-width="3" stroke-linejoin="round"/>
+<rect x="98" y="73" width="45" height="42" rx="5" fill="#d8ede7"/>
+<text x="120" y="100" text-anchor="middle" font-weight="700" font-size="18" fill="#173d40">P</text>
+<rect x="167" y="73" width="45" height="42" rx="5" fill="#d8ede7"/>
+<text x="189" y="100" text-anchor="middle" font-weight="700" font-size="18" fill="#173d40">Q</text>
+<rect x="236" y="73" width="45" height="42" rx="5" fill="#d8ede7"/>
+<text x="258" y="100" text-anchor="middle" font-weight="700" font-size="18" fill="#173d40">R</text>
+<rect x="305" y="73" width="45" height="42" rx="5" fill="#d8ede7"/>
+<text x="327" y="100" text-anchor="middle" font-weight="700" font-size="18" fill="#173d40">S</text>
+<rect x="374" y="73" width="45" height="42" rx="5" fill="#d8ede7"/>
+<text x="396" y="100" text-anchor="middle" font-weight="700" font-size="18" fill="#173d40">T</text>
+<text x="78" y="192" text-anchor="end" font-weight="400" font-size="16" fill="#173d40">Copy 2</text>
+<path d="M92 186h330" fill="none" stroke="#1d6863" stroke-width="3" stroke-linejoin="round"/>
+<rect x="98" y="165" width="45" height="42" rx="5" fill="#d8ede7"/>
+<text x="120" y="192" text-anchor="middle" font-weight="700" font-size="18" fill="#173d40">P</text>
+<rect x="167" y="165" width="45" height="42" rx="5" fill="#d8ede7"/>
+<text x="189" y="192" text-anchor="middle" font-weight="700" font-size="18" fill="#173d40">S</text>
+<rect x="236" y="165" width="45" height="42" rx="5" fill="#d8ede7"/>
+<text x="258" y="192" text-anchor="middle" font-weight="700" font-size="18" fill="#173d40">R</text>
+<rect x="305" y="165" width="45" height="42" rx="5" fill="#d8ede7"/>
+<text x="327" y="192" text-anchor="middle" font-weight="700" font-size="18" fill="#173d40">Q</text>
+<rect x="374" y="165" width="45" height="42" rx="5" fill="#d8ede7"/>
+<text x="396" y="192" text-anchor="middle" font-weight="700" font-size="18" fill="#173d40">T</text>
+</g>
+</svg>

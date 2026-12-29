@@ -3,18 +3,18 @@ import type { FreshItem } from './fresh-item'
 export const genetics: FreshItem[][] = [
   [ // Form D
     [
-      "A tall plant with red fruit is crossed to a short plant with yellow fruit, recessive at both loci. Which trait combinations identify recombinant gametes from the tall parent?\n\n![Counts for tall plants are 57 red and 243 yellow. Short plants include 257 red and 43 yellow.](/mocks/fresh-genetics-d.svg)",
-      "Tall red and short yellow", "Tall yellow and short red", "All red and no yellow", "Tall red and short red", "Short red and short yellow",
+      "Tall stems and red fruit are dominant traits at two linked loci. A double heterozygote is crossed with a short, yellow-fruited tester. If all offspring survive equally, which phenotypes reveal recombinant gametes?\n\n![Counts for tall plants are 57 red and 243 yellow. Short plants include 257 red and 43 yellow.](/mocks/fresh-genetics-d.svg)",
+      "Tall red and short yellow", "Tall yellow and short red", "Tall red and tall yellow", "Tall red and short red", "Short red and short yellow",
       "The tester contributes only recessive alleles. The abundant tall yellow and short red classes reveal the original pairings. Tall red and short yellow combine alleles from opposite homologs.",
     ],
     [
-      "Two healthy parents have a daughter with a fully penetrant autosomal recessive disorder. Neither parent has the disorder. Given that their next two children are healthy, what is the probability that exactly one of those two is a carrier?",
+      "Two unaffected parents have a daughter with a fully penetrant autosomal recessive disorder. Assume ordinary Mendelian inheritance without new mutations. Given that their next two children are healthy, what is the probability that exactly one of those two is a carrier?",
       "4/9", "1/4", "1/2", "2/9", "2/3",
-      "Both parents must be carriers. Among healthy children the carrier chance is 2/3. Either child can be the carrier, so double (2/3)(1/3).",
+      "Both parents must be carriers. Among healthy children the carrier chance is 2/3. Either child can be the carrier. The two possible orders give 2 × (2/3) × (1/3) = 4/9.",
     ],
     [
-      "The wing stripe of a moth appears if gene S is active in a narrow band. Two deletions far upstream have these effects on S transcript abundance. What interpretation fits best?\n\n|Deletion|Wing band|Leg|\n|---|---|---|\n|Neither|90|60|\n|X|4|58|\n|Y|88|3|",
-      "X and Y promote expression in different tissues", "Y is the only promoter for S in both tissues", "X encodes a repressor specific to the leg", "Both deletions destroy the protein coding sequence", "Y is needed for expression in the wing band",
+      "A moth expresses the same pigment gene S in its legs and in a narrow wing band. Two upstream deletions change the amount of S transcript as shown in relative units. Measurement uncertainty is ±3 units. Which model best explains the results?\n\n|Deletion|Wing band|Leg|\n|---|---|---|\n|Neither|90|60|\n|X|4|58|\n|Y|88|3|",
+      "X and Y promote expression in different tissues", "Y is the only promoter for S in both tissues", "X encodes a repressor specific to the leg", "Both regions are required for transcription in every tissue", "Y is needed for expression in the wing band",
       "Losing X selectively reduces wing expression and losing Y reduces leg expression. Separate regulatory elements can drive one coding region in different places.",
     ],
     [
@@ -30,11 +30,11 @@ export const genetics: FreshItem[][] = [
     [
       "A diploid population is in Hardy–Weinberg equilibrium at an autosomal locus with three alleles at frequencies 0.5, 0.3 and 0.2. What fraction is heterozygous at this locus?",
       "0.62", "0.38", "0.30", "0.50", "0.76",
-      "The three homozygote frequencies sum to 0.25 + 0.09 + 0.04 = 0.38. All other genotypes are heterozygous, including pairs involving the rarest allele.",
+      "The three homozygote frequencies sum to 0.25 + 0.09 + 0.04 = 0.38. The remaining fraction, 1 − 0.38 = 0.62, includes all three heterozygous genotypes.",
     ],
     [
-      "A marsupial gene has four exons. An adult transcript contains exons 1, 2 and 4. A fetal transcript contains 1, 3 and 4. Which observation would most directly show that both come from the same primary transcript?",
-      "One precursor includes both alternative exons", "Exons 2 and 3 have different lengths", "The two proteins bind different substrates", "Both tissues have the same chromosome number", "The adult transcript has a longer poly(A) tail",
+      "A marsupial gene has four exons. An adult transcript contains exons 1, 2 and 4. A fetal transcript contains 1, 3 and 4. Which observation most directly supports the idea that the two messages arise by alternative splicing of the same type of precursor?",
+      "The same four-exon precursor occurs in both tissues", "Exons 2 and 3 have different lengths", "The two proteins bind different substrates", "Both tissues have the same chromosome number", "The adult transcript has a longer poly(A) tail",
       "A precursor containing both internal exons supplies the material for either splice pattern. Mature protein function alone cannot show how the RNAs arose.",
     ],
     [
@@ -50,7 +50,7 @@ export const genetics: FreshItem[][] = [
   ],
   [ // Form E
     [
-      "A dihybrid with alleles in trans (Ab/aB) produces 12% recombinant gametes. It is crossed to an ab/ab tester. Of 500 offspring, how many are expected to be recessive at both loci?",
+      "A dihybrid with alleles in trans (Ab/aB) produces 12% recombinant gametes. Each reciprocal class is equally frequent within its pair. It is crossed to an ab/ab tester. Of 500 offspring, how many are expected to be recessive at both loci?",
       "30", "60", "110", "220", "440",
       "In trans, ab is recombinant. It shares the 12% recombinant fraction equally with AB. The tester always supplies ab, so 0.06 × 500 = 30.",
     ],
@@ -60,12 +60,12 @@ export const genetics: FreshItem[][] = [
       "Sons get a Z from each parent. Daughters get their only Z from the father and a W from the mother. Inheritance of the allele need not produce white feathers.",
     ],
     [
-      "A dominant variant eliminates a visible pigment in 70% of heterozygotes. A heterozygote mates with an individual lacking the variant. If no other cause of pigment loss exists, what is the chance that their first two offspring both lack pigment?",
+      "A dominant variant eliminates a visible pigment in 70% of heterozygotes. A heterozygote mates with an individual lacking the variant. Assuming independent expression and no other cause of pigment loss, what is the chance that their first two offspring both lack pigment?",
       "12.25%", "24.5%", "35%", "49%", "70%",
       "An offspring must inherit the variant and express it. The probability is 0.5 × 0.7 = 0.35. For two independent offspring, square 0.35.",
     ],
     [
-      "An ancestral grass with seven chromosome pairs hybridizes with another grass with nine pairs. Each contributes a normal gamete. The sterile hybrid doubles its chromosome set once, restoring homologous pairing. How many bivalents should form in the fertile descendant if pairing occurs only between true homologs?",
+      "An ancestral grass with seven chromosome pairs hybridizes with another grass with nine pairs. Each contributes a normal gamete. The sterile hybrid doubles its chromosome set once, restoring homologous pairing. How many paired units, called bivalents, should form in the fertile descendant if pairing occurs only between true homologs?",
       "16", "8", "14", "18", "32",
       "The hybrid receives 7 + 9 single chromosomes. Doubling produces 32 chromosomes with 16 matching pairs. A bivalent counts as one pair.",
     ],
@@ -90,29 +90,29 @@ export const genetics: FreshItem[][] = [
       "The dd mother determines the F₁ phenotype. Every F₁ daughter is Dd and supplies the maternal factors for right-handed development to all her offspring, even dd offspring.",
     ],
     [
-      "A pale layer in a canyon contains a fossil below a volcanic ash dated at 34 million years and above an ash dated at 36 million years. With no disturbance or reworking, which inference is justified?",
+      "An undisturbed canyon exposes two dated volcanic ash layers. Assume no fossil material was moved from older deposits. Which inference is justified?\n\n![A fossil lies between ash dated to 34 million years above and 36 million years below.](/mocks/evidence-genetics-e.svg)",
       "The lineage existed between 34 and 36 million years ago", "The species originated exactly 35 million years ago", "The lineage first evolved after the younger ash fell", "The lineage went extinct before the older ash fell", "All layers below the fossil are younger than 34 million years",
       "The two ash layers bracket burial. One fossil establishes presence in that interval without pinpointing either origin or extinction.",
     ],
   ],
   [ // Form F
     [
-      "A breeder crosses two pure lines of squash. All F₁ fruit are oval. The F₂ have 98 long, 207 oval and 95 round fruits. Crossing oval F₁ plants to the long-fruited line should produce which distribution under the simplest one-locus model?",
+      "A breeder crosses long-fruited and round-fruited squash lines that breed true. All F₁ plants bear oval fruit. Among F₂ plants, 98 bear long fruit, 207 oval and 95 round. Crossing oval F₁ plants to the long-fruited line should produce which distribution under the simplest one-locus model?",
       "Equal numbers of oval and long", "Only oval", "Three oval to one long", "Two oval to one long to one round", "Equal numbers of long and round",
       "The F₂ ratio near 1:2:1 suggests incomplete dominance. A heterozygote crossed to one homozygote produces the intermediate and that parental phenotype equally.",
     ],
     [
-      "One chromosome in a meiotic tetrad carries bands P–Q–R–S–T. Its partner carries P–S–R–Q–T. Which structure permits pairing of corresponding segments during prophase I?",
+      "The diagram shows the same chromosome region on two homologs. Each letter marks a unique DNA segment. Which structure permits pairing of corresponding segments during prophase I?\n\n![One homolog has bands P–Q–R–S–T and the other has bands P–S–R–Q–T.](/mocks/evidence-genetics-f.svg)",
       "An inversion loop", "A chain linking all four homologous pairs", "A replication fork", "An unpaired terminal deletion", "An extra centromere between Q and R",
       "The central segment is present in reverse order. Looping it aligns homologous sequences. A deletion would leave missing material rather than an exact reversal.",
     ],
     [
       "Gametes in one population carry the alleles below. Under random fertilization, what proportion of zygotes are heterozygotes?\n\n|Gamete|A|a|\n|---|---|---|\n|Egg|20%|80%|\n|Sperm|80%|20%|",
       "0.68", "0.16", "0.32", "0.50", "0.64",
-      "An A egg can meet an a sperm with probability 0.2 × 0.2. The reverse pairing contributes 0.8 × 0.8. Pooling the sexes first would erase the difference.",
+      "For Aa, the egg can supply A and the sperm can supply a (0.2 × 0.2 = 0.04), or the egg can supply a and the sperm can supply A (0.8 × 0.8 = 0.64). Add the two probabilities to get 0.68.",
     ],
     [
-      "In a rare fully penetrant trait, two affected parents have an unaffected daughter. An affected father and an unaffected mother also have an affected son and an unaffected daughter. Which simple inheritance mode fits both families without new mutations?",
+      "A fully penetrant trait occurs in two unrelated families. In the first, two affected parents have an unaffected daughter. In the second, an affected father and an unaffected mother have an affected son and an unaffected daughter. Which simple inheritance mode fits both families without new mutations?",
       "Autosomal dominant", "Autosomal recessive", "X-linked dominant", "X-linked recessive", "Strict maternal mitochondrial inheritance",
       "Two heterozygous affected parents can produce an unaffected daughter. An affected father would transmit an X-linked dominant allele to every daughter. Two affected recessive parents cannot produce an unaffected daughter.",
     ],
@@ -129,7 +129,7 @@ export const genetics: FreshItem[][] = [
     [
       "Among 100 island birds, 40% are immigrants. The mainland source has a neutral allele at frequency 0.8 and the preexisting island residents at 0.3. What allele frequency is expected in the combined adult population?",
       "0.50", "0.20", "0.44", "0.55", "0.62",
-      "Weight each frequency by the corresponding population share. Immigrants contribute 0.4 × 0.8 and residents 0.6 × 0.3. A simple average assumes equal numbers.",
+      "Weight each frequency by the corresponding population share. Immigrants contribute 0.4 × 0.8 = 0.32 and residents contribute 0.6 × 0.3 = 0.18. Together they give 0.50.",
     ],
     [
       "In a fossil lineage, individuals with intermediate jaw depths leave fewer offspring than either extreme. Which additional feature would most directly promote divergence into two reproductively isolated groups?",
@@ -179,25 +179,25 @@ export const genetics: FreshItem[][] = [
       "Expressivity describes how strongly a phenotype appears among people who show it. Both siblings express the phenotype, so this comparison supplies no unaffected carrier of the causal genotype.",
     ],
     [
-      "A circular mitochondrial genome accumulates neutral substitutions at 0.5% of sites per million years per lineage. Two related species differ at 6% of sites. With equal constant rates, negligible repeated substitutions and no ancestral variation, when did they split?",
+      "The labels on the two branches give the neutral substitution rate per million years. Assume constant rates, negligible repeated substitutions and no ancestral variation. When did the species split?\n\n![Each branch accumulates 0.5% substitutions per million years. The species differ at 6% of sites.](/mocks/evidence-genetics-g.svg)",
       "6 million years ago", "3 million years ago", "12 million years ago", "1.5 million years ago", "24 million years ago",
       "Both descendant branches accumulate substitutions. Their combined rate is 1% per million years, so 6% corresponds to six million years of separation.",
     ],
     [
-      "During a prolonged drought, seeds become scarce and mostly hard. The mean beak depth of birds that survive rises, but their offspring reared under common conditions show no difference from the previous generation. What is the safest inference?",
+      "During a prolonged drought, seeds become scarce and mostly hard. Survivors had deeper beaks before the drought than birds that died. Yet offspring of the survivors and offspring of a random pre-drought sample have the same mean beak depth when raised together. What is the safest inference?",
       "Adult selection without a detectable offspring response", "A permanent shift in inherited beak size occurred during this drought", "A new dominant allele must have fixed", "The environment had no influence on beak development", "All beak differences are necessarily genetic",
       "A shift among survivors can show phenotypic selection. An evolutionary response requires transmission of relevant differences, which the offspring means do not establish here.",
     ],
   ],
   [ // Form H
     [
-      "Two unaffected full siblings each have one parent with an autosomal recessive condition and one parent homozygous for the usual allele. Each sibling has a child with an unrelated heterozygote. What is the probability exactly one of these two children has the condition?",
+      "Two siblings share one parent with a fully penetrant autosomal recessive condition and one homozygous for the usual allele. Each sibling has a child with an unrelated heterozygote. What is the probability exactly one of these two children has the condition?",
       "3/8", "1/16", "1/4", "1/2", "9/16",
-      "Both siblings must be heterozygotes. Each child has a 1/4 risk. Either child could be the affected one, so the chance is 2 × 1/4 × 3/4.",
+      "Both siblings must be heterozygotes. Each child has a 1/4 risk. Either child could be the affected one, so the chance is 2 × (1/4) × (3/4) = 3/8.",
     ],
     [
-      "A female mammal heterozygous for a coat-color locus has large patches of two colors. Separate skin patches contain the same two DNA alleles, but each expresses mainly one allele. Which mechanism best explains clone-sized patches?",
-      "Clonal inheritance of X inactivation", "Independent assortment at every mitosis", "A recessive lethal allele preventing all heterozygotes", "A mitochondrial variant passed only through sperm", "Crossing over between homologs at every cell division",
+      "A female mammal heterozygous for an X-linked coat-color locus has large patches of two colors. Separate skin patches contain the same two DNA alleles, but each expresses mainly one allele. Which mechanism best explains clone-sized patches?",
+      "Clonal inheritance of X inactivation", "Independent assortment at every mitosis", "Loss of the unexpressed chromosome from every cell in each patch", "Parent-of-origin silencing of the same allele throughout the animal", "Crossing over between homologs at every cell division",
       "Inactivating one X establishes different active alleles in different cells. Descendants preserve that choice, forming patches with matching DNA but distinct expression.",
     ],
     [
@@ -212,7 +212,7 @@ export const genetics: FreshItem[][] = [
     ],
     [
       "A researcher compares fish from upstream and downstream. The same-size enzyme is four times as abundant upstream, while mature RNA counts and first-order enzyme degradation rate constants are equal. At steady state which difference most directly explains the pattern?",
-      "Higher translation per mature RNA upstream", "More rapid enzyme loss upstream", "Lower translation per mature RNA upstream", "A larger total mature RNA pool upstream", "Fewer ribosomes completing the protein upstream",
+      "Higher translation per mature RNA upstream", "A shorter enzyme half-life upstream", "Lower translation per mature RNA upstream", "An upstream duplication that doubles the measured transcript count", "A fourfold increase in transcription offset by equally fast RNA decay alone",
       "At steady state equal degradation rate constants make abundance proportional to production rate. With equal RNA, the upstream fish must produce more protein per transcript.",
     ],
     [
@@ -221,7 +221,7 @@ export const genetics: FreshItem[][] = [
       "The initial hybrids are fertile. The cost appears in later generations as new combinations of parental alleles arise, the pattern called hybrid breakdown.",
     ],
     [
-      "A population starts with equal frequencies of A and a. Random mating is followed by survival of 60% of AA, 100% of Aa and 60% of aa. What is the frequency of A among survivors?",
+      "A large population starts with equal frequencies of A and a. Mating is random. Given the survival rates shown, what is the frequency of A among surviving adults?\n\n![Survival is 60% in AA, 100% in Aa and 60% in aa.](/mocks/evidence-genetics-h.svg)",
       "0.50", "0.30", "0.375", "0.625", "0.80",
       "Surviving genotype weights are 0.15, 0.50 and 0.15. The homozygotes decline equally and each heterozygote contributes both alleles. Genotype frequencies shift while the allele ratio stays equal.",
     ],
@@ -250,17 +250,17 @@ export const genetics: FreshItem[][] = [
     [
       "Two siblings carry the same rare variant, inherited on a paternal chromosome. The variant is undetectable in repeated blood samples from either parent. Which explanation best reconciles these findings without independent recurrences?",
       "Mosaicism involving paternal sperm precursors", "Strict mitochondrial inheritance", "The same allele must have arisen independently in both siblings", "A recessive allele is physically absent from heterozygous blood cells", "Every paternal cell carries the variant at the same frequency",
-      "A mutation after fertilization can reach some descendant lineages and miss others. A blood sample cannot represent every cell lineage contributing to sperm.",
+      "A change early in the father's development could reach a lineage that produces sperm without reaching his blood cells. Both siblings could then inherit the same rare copy.",
     ],
     [
-      "Genes R and S show 50% recombination. An additional marker T shows 28% recombination with R and 32% with S. Assume precise estimates and no segregation bias. Which interpretation is strongest?",
+      "Three marker pairs give the recombination frequencies shown. The connecting lines identify comparisons, not physical distances. Assuming precise estimates and ordinary Mendelian segregation, which interpretation is strongest?\n\n![Recombination frequencies are 28% for R and T, 32% for T and S, and 50% for R and S.](/mocks/evidence-genetics-i.svg)",
       "R and S can lie far apart on the chromosome containing T", "R and S must be on different chromosomes", "The three genes must occupy a single locus", "A recombination frequency of 50% means every gamete is recombinant", "T must occur independently on two chromosomes",
       "Each gene is linked to T. Multiple crossovers over a long span can make the endpoints behave as if independent, so the R–S result alone cannot establish separate chromosomes.",
     ],
     [
-      "A protein variant affects a trait only in aa individuals at a second, independent locus. Mating AaBb to Aabb, where at least one B is required for the trait along with aa, produces what expected fraction showing it?",
+      "A beetle makes pigment only if it inherits B. A separate gene produces an inhibitor whenever A is present. The loci assort independently. What fraction of offspring from AaBb × Aabb should make pigment?",
       "1/8", "1/16", "3/16", "1/4", "3/8",
-      "The A locus gives aa with probability 1/4. At the B locus a heterozygote crossed to bb passes B half the time. Independent probabilities multiply.",
+      "The A locus gives aa with probability 1/4. The Bb parent passes B half the time. Both events must happen for pigment to appear, giving (1/4) × (1/2) = 1/8.",
     ],
     [
       "In an RNA-coding region, the transcribed strand of DNA reads 3′-TAC GGA CTT ATT-5′. Which RNA sequence is made from that strand?",
@@ -287,12 +287,12 @@ export const genetics: FreshItem[][] = [
     [
       "A cross of two pure lines gives the following offspring. Assuming complete dominance at both loci, which F₁ testcross outcome most strongly supports tight linkage?\n\n|Group|Fur|Ears|\n|---|---|---|\n|Parent 1|Black|Short|\n|Parent 2|White|Long|\n|F₁|Black|Long|",
       "Black short and white long together make up 96%", "Black long and white short together make up 96%", "All four phenotypes are equally frequent", "Only the double dominant phenotype occurs", "Every phenotype occurs in a 9:3:3:1 ratio",
-      "Tight linkage preserves the original parental combinations. Dominant traits appear together in the F₁ because they occupy opposite homologs, so black long is recombinant.",
+      "Each pure parent supplies a different dominant allele. These alleles occupy opposite homologs in the F₁. Only recombination can put both on a single gamete, so in a testcross the black, long-eared class should be rare.",
     ],
     [
-      "Seeds from a yellow plant pollinated by a red plant are all yellow, while the reciprocal cross produces red seeds. In both crosses embryos are genetically identical at the color locus. Which tissue could explain the difference through its own nuclear genotype alone?",
+      "In a crop with red and yellow seed lines, seed color always matches the plant that bore the seeds. Reversing which line supplies pollen reverses the color. In both crosses embryos are genetically identical at the color locus. Which tissue could explain the difference through its own nuclear genotype alone?",
       "The seed coat", "The embryonic root", "The embryonic shoot", "The cotyledons", "The zygote before its first division",
-      "The seed coat comes from maternal diploid tissue. The other choices are zygotic structures, so their shared nuclear genotype cannot by itself explain reciprocal color differences.",
+      "The maternal ovule's integuments become the seed coat. Their genotype changes when the seed parent changes. The embryo and its parts inherit the same allele pair in both directions.",
     ],
     [
       "A three-point testcross yields the following classes. Which gene lies between the other two, assuming double crossovers are the rarest class and viability is equal?\n\n![PQR 375, pqr 365, PQr 5, pqR 5, Pqr 60, pQR 65, PqR 60, pQr 65.](/mocks/fresh-genetics-j.svg)",
@@ -300,14 +300,14 @@ export const genetics: FreshItem[][] = [
       "Compare each double recombinant with the parental class that matches at two loci. Only R switches. The middle marker changes relative to both flanking markers in a double exchange.",
     ],
     [
-      "In a haploid organism a loss of function at any step of a single linear pathway prevents final pigment synthesis. Mutants i, j and k accumulate substances A, B and C, respectively. Adding B restores pigment in i only. Adding C restores it in i and j. What is the pathway order?",
+      "Each of three haploid mutants lacks one step of a linear pigment pathway. Each accumulates the substance just before its block. All three substances can enter the cells. Mutants i, j and k accumulate substances A, B and C, respectively. Adding B restores pigment in i only. Adding C restores it in i and j. What is the pathway order?",
       "A → B → C → pigment", "B → A → C → pigment", "C → B → A → pigment", "A → C → B → pigment", "C → A → B → pigment",
       "A compound rescues earlier blocks when all downstream steps remain intact. C bypasses two blocks and B only one, placing C after B and both after A.",
     ],
     [
       "A large population mates randomly at one locus. Each generation 1% of A copies become a, while 3% of a copies become A. Without selection or migration, what frequency of a makes forward and reverse changes balance?",
       "0.25", "0.01", "0.03", "0.50", "0.75",
-      "Let q be the frequency of a. New a copies occur at rate 0.01(1 − q) and losses at 0.03q. Equality gives 0.01 = 0.04q.",
+      "Let q be the frequency of a. New a copies occur at rate 0.01(1 − q) and losses at 0.03q. At balance, 0.01 = 0.04q, so q = 0.01/0.04 = 0.25.",
     ],
     [
       "A flowering plant population includes self-fertile heterozygotes Aa. If all plants start as Aa, all reproduce exclusively by selfing and every genotype has equal fertility and viability, what fraction is heterozygous after three generations?",
@@ -326,7 +326,7 @@ export const genetics: FreshItem[][] = [
     ],
     [
       "Which result most directly supports a maternal environmental effect on offspring mass rather than a difference in inherited DNA sequence?",
-      "Diet affects birth mass across genetically identical mother–offspring pairs", "Different lines produce offspring of different mass even after one generation on a common diet", "Siblings raised on different diets reach different adult masses", "A growth allele rises in frequency in a food-rich habitat", "Two species differ in egg size and genome size",
+      "Changing maternal diet shifts birth mass within one inbred line", "Different lines produce offspring of different mass even after one generation on a common diet", "Siblings raised on different diets reach different adult masses", "A growth allele rises in frequency in a food-rich habitat", "Two species differ in egg size and genome size",
       "Matching maternal and offspring genotypes while varying the mother's diet isolates a prenatal environmental effect. Different diets after birth address offspring environment instead.",
     ],
   ],
@@ -337,22 +337,22 @@ export const genetics: FreshItem[][] = [
       "Each locus has a one-half chance of homozygosity. There are four choices of the one heterozygous locus, so the probability is 4 × (1/2)⁴.",
     ],
     [
-      "A child has two copies of chromosome 15, both carrying distinct paternal centromere markers. Assume no exchange near the centromere and no postzygotic changes. Which gametes most directly explain this result?",
+      "A child has two copies of chromosome 15, both carrying distinct paternal centromere markers. Assume no exchange near the centromere and no postzygotic changes. A nullisomic egg lacks this chromosome. Which gametes most directly explain this result?",
       "Paternal meiosis I nondisjunction and a nullisomic egg", "A sperm with two identical sisters after a meiosis II error and a normal egg", "A normal sperm and an egg with both maternal homologs", "Two normal gametes followed by ordinary mitosis", "A sperm lacking chromosome 15 and an egg carrying two copies",
       "The two paternal markers distinguish homologs, which normally separate in meiosis I. Having only two copies overall also requires that the egg contributed none.",
     ],
     [
       "In a cross of two fungi differing at two markers, tetrads are distributed as shown. What fraction of all products are recombinant?\n\n|Tetrad class|Fraction of tetrads|\n|---|---|\n|Four parental products|1/2|\n|Two parental, two recombinant|1/4|\n|Four recombinant|1/4|",
       "3/8", "1/8", "1/4", "1/2", "3/4",
-      "Weight each class by its recombinant fraction. The mixed tetrads contribute 1/4 × 1/2 and the fully recombinant ones contribute 1/4 × 1.",
+      "Weight each class by its recombinant fraction. Mixed tetrads contribute (1/4) × (1/2) = 1/8 of all products as recombinants. Fully recombinant tetrads add 1/4, for a total of 3/8.",
     ],
     [
       "A normal allele produces a protein that functions as a dimer. A mutant allele makes an equal amount of stable protein, but any dimer containing a mutant subunit is inactive. With random pairing, what fraction of dimers in a heterozygote function?",
       "1/4", "1/2", "3/4", "1/8", "All",
-      "Both draws must select a normal subunit. Their joint probability is 1/2 × 1/2. A mixed dimer accounts for half the pool but is inactive.",
+      "Both draws must select a normal subunit. Their joint probability is (1/2) × (1/2) = 1/4. A mixed dimer accounts for half the pool but is inactive.",
     ],
     [
-      "A plant population has broad-sense heritability of 0.8 for a trait in a particular garden population. Which conclusion is justified by this estimate alone?",
+      "In a common garden, the broad-sense heritability of flowering time is 0.8. Which conclusion is justified by this estimate alone?",
       "Genetic variance is 80% of phenotypic variance in that setting", "Each individual gets 80% of its trait value from genes", "Environmental change can shift the mean by at most 20%", "The trait has the same heritability in every habitat", "Selection necessarily transmits 80% of the difference between chosen parents and the population",
       "Broad-sense heritability is a population variance ratio. It includes nonadditive genetic effects, so it need not equal the narrow-sense value used to predict selection response.",
     ],
@@ -372,7 +372,7 @@ export const genetics: FreshItem[][] = [
       "The outgroups support absence as ancestral. A single gain on the terminal X branch explains a derived character unique to X.",
     ],
     [
-      "A fish lineage colonizes several lakes. In each lake a benthic form and an open-water form evolve. Across many neutral loci the closest relatives are the two forms in each lake. Which history fits best in the absence of later gene flow?",
+      "A fish lineage colonizes several lakes. Every lake now contains a bottom-feeding form and an open-water form. Across many neutral loci the closest relatives are the two forms in each lake. Which history fits best in the absence of later gene flow?",
       "Similar feeding forms evolved independently in different lakes", "All benthic forms diverged from all open-water forms before lake colonization", "Each lake contains only one genetic lineage with no divergence", "Neutral loci must determine jaw shape", "The benthic forms from all lakes are one exclusive clade",
       "The neutral genealogy groups fish by lake. Repeated ecological divergence within lakes can produce similar feeding adaptations on separate branches.",
     ],
@@ -419,13 +419,13 @@ export const genetics: FreshItem[][] = [
       "Relative survival is 0.75/0.50 = 1.5. Multiplying by relative fertility of 0.5 gives 0.75. The survival gain alone overstates fitness.",
     ],
     [
-      "A bird species colonizes an archipelago and rapidly diversifies into seed eaters, insect hunters and nectar feeders. The island species are each other's closest relatives. Which process is most consistent?",
+      "A bird species colonizes an archipelago and rapidly diversifies into seed eaters, insect hunters and nectar feeders. The island species form one clade with a single mainland sister lineage. Which process is most consistent?",
       "Adaptive radiation", "Introgression from three unrelated mainland groups", "An extinction event without lineage splitting", "Stabilizing selection for one diet", "Parallel loss of all feeding differences",
       "A single ancestral lineage has split into multiple descendants occupying different niches. Independent mainland origins would predict different mainland relatives.",
     ],
     [
-      "Two species retain ancient alleles X and Y. At this locus an X from species one is closer to an X from species two than to Y from its own species. If hybridization and duplication are excluded, what history fits?",
-      "The X–Y split predates the species split", "Every allele arose independently after speciation", "Both species are necessarily genetically identical", "The two alleles are paralogs created by duplication", "All ancestral genetic variation vanished at speciation",
+      "Two species each carry variants X and Y at the same locus. The figure groups sampled DNA sequences by ancestry. If hybridization, duplication and recurrent origins are excluded, which history fits?\n\n![The X sequences from species 1 and 2 group together, as do both Y sequences. The root joins those two groups.](/mocks/evidence-genetics-l.svg)",
+      "The X–Y split predates the species split", "Every allele arose independently after speciation", "The two samples from each species must group together", "The two alleles are paralogs created by duplication", "All ancestral genetic variation vanished at speciation",
       "The older polymorphism can persist in both descendant species. A gene tree then groups alleles by ancient lineage rather than by species.",
     ],
   ],
@@ -433,7 +433,7 @@ export const genetics: FreshItem[][] = [
     [
       "Two heterozygotes with the same phase and gamete frequencies as the heterozygous parent in this testcross are crossed. What is the probability of an aabb offspring?\n\n|Gamete from heterozygote|Testcross count|\n|---|---|\n|AB|80|\n|Ab|20|\n|aB|20|\n|ab|80|",
       "0.16", "0.04", "0.08", "0.20", "0.40",
-      "The tester shows that ab gametes occur 80/200 = 0.4 of the time. Both heterozygotes must contribute ab independently, giving 0.4².",
+      "The tester shows that ab gametes occur 80/200 = 0.4 of the time. Both heterozygotes must contribute ab independently, giving 0.4 × 0.4 = 0.16.",
     ],
     [
       "An autosomal dominant disorder has full penetrance by age 50. An affected heterozygote and an unaffected noncarrier have two unaffected children younger than 10. What can be said about a third child's probability of inheriting the allele?",
@@ -446,7 +446,7 @@ export const genetics: FreshItem[][] = [
       "Once sister chromatids separate they count as individual chromosomes. Replication doubles DNA content while the sisters remain joined.",
     ],
     [
-      "A transcript initially has a 5′ untranslated region of 90 nucleotides, 300 translated codons, a stop codon and a 3′ untranslated region of 60 nucleotides. How many nucleotides does the mature RNA contain before adding the poly(A) tail?",
+      "A microRNA binds a site within the final 60 nucleotides of a spliced message. The message has a 5′ untranslated region of 90 nucleotides, 300 translated codons, a stop codon and a 3′ untranslated region of 60 nucleotides. How many nucleotides does the message contain, excluding the added 5′ cap and poly(A) tail?",
       "1,053", "900", "903", "1,050", "1,056",
       "The 300 translated codons occupy 900 nucleotides. Add three for the stop and 150 for both untranslated regions. The mature message includes all of them.",
     ],
@@ -456,12 +456,12 @@ export const genetics: FreshItem[][] = [
       "There are ten allele copies at five diploid loci. The parental difference is 1 cm per copy. Three substitutions therefore remove 3 cm.",
     ],
     [
-      "A cross between two pure-breeding beetle lines yields heterozygotes whose cuticle displays both distinct parental pigment proteins. Neither protein masks the other. What describes expression of the two proteins?",
-      "Codominance", "Complete dominance of red", "Complete dominance of white", "Maternal inheritance alone", "Recessive lethality",
+      "One pure beetle line produces only a red pigment protein and a second produces only a white variant at the same locus. Their offspring look pink. Chemical analysis detects separate red and white products in equal amounts. What describes expression of the two proteins?",
+      "Codominance", "Complete dominance of red", "Complete dominance of white", "Maternal inheritance alone", "Incomplete dominance of the protein pattern",
       "The heterozygote displays distinct products from both alleles. Complete dominance would fail to describe the coexistence of both detectable protein phenotypes.",
     ],
     [
-      "A rare neutral allele disappears simultaneously from three small populations after unrelated storms. Which observation would most weaken a purely random bottleneck explanation?",
+      "A rare marker allele thought to be neutral disappears from three small populations after separate storms. Which observation would most weaken a purely random bottleneck explanation?",
       "Genotype predicts storm survival across sites", "Each storm leaves fewer than ten survivors", "Different neutral alleles disappear at other loci", "The allele was initially present in only a few individuals", "The populations are isolated from immigration",
       "Repeated genotype-dependent survival indicates differential fitness. Random loss becomes quite plausible when the allele and the surviving sample are both scarce.",
     ],
@@ -493,7 +493,7 @@ export const genetics: FreshItem[][] = [
       "Every daughter receives the father's affected X. The mother passes a normal X to half, yielding heterozygotes. The others receive two affected alleles.",
     ],
     [
-      "The map gives gene order along one chromosome. Which pair is most likely to remain together after meiosis if crossover probability per map unit is uniform?\n\n![P, Q, R and S are at 0, 10, 13 and 28 map units.](/mocks/fresh-genetics-n.svg)",
+      "The map gives gene order along one chromosome. For which pair is a gamete most likely to retain the original combination of alleles? Assume ordinary crossing over without recombination hotspots.\n\n![P, Q, R and S are at 0, 10, 13 and 28 map units.](/mocks/fresh-genetics-n.svg)",
       "Q and R", "P and Q", "P and R", "R and S", "Q and S",
       "The shortest interval is between Q and R. A smaller map distance gives fewer opportunities for an exchange separating their alleles.",
     ],
@@ -503,12 +503,12 @@ export const genetics: FreshItem[][] = [
       "The genotype frequency is 0.1² = 0.01, yielding 100 homozygotes. Multiplying by penetrance gives 60 expressed cases.",
     ],
     [
-      "A gene's genomic sequence spans 4,000 bases from the first transcribed base through the last. Mature RNA contains 1,100 of these bases. With one transcription start and end and complete intron removal, what is the combined length of its introns?",
-      "2,900 bases", "1,100 bases", "3,300 bases", "4,000 bases", "5,100 bases",
+      "A primary transcript is 4,000 nucleotides long. Its mature RNA retains 1,100 of those nucleotides, including 699 in the coding region. If intron removal accounts for all discarded sequence, what is the combined intron length?",
+      "2,900 bases", "1,100 bases", "3,301 bases", "4,000 bases", "5,100 bases",
       "Splicing removes 4,000 − 1,100 bases. Untranslated exonic regions remain in the RNA and should not be counted as introns.",
     ],
     [
-      "A lizard's body temperature affects the color it develops. Under identical conditions, offspring of different families can still differ in color. What additional evidence most directly demonstrates phenotypic plasticity?",
+      "Lizards from warm habitats are often darker than those from cool habitats. When raised at the same temperature, offspring of different families still differ in color. What additional evidence most directly demonstrates phenotypic plasticity?",
       "Clones change color when reared at different temperatures", "Different genotypes always differ at one temperature", "Color frequencies differ between islands of unknown ancestry", "A rare color allele disappears by drift", "Crossing two color morphs yields identical offspring in one environment",
       "Holding genotype constant isolates an environmental response. Family differences in one common environment cannot alone reveal a genotype's response across temperatures.",
     ],
@@ -540,9 +540,9 @@ export const genetics: FreshItem[][] = [
       "The A cross yields two genotypes, the B cross three and the C cross two. Multiply 2 × 3 × 2. Counting phenotypes would collapse distinct genotypes.",
     ],
     [
-      "An allele linked to a dominant trait usually occurs with marker M. A parent has chromosomes DM/dm. With 8% recombination, what is the probability a gamete carries D given that it carries M?",
+      "A parent carries a dominant allele D and a nearby marker M in the phase DM/dm. If recombination is 8% and reciprocal products are equally frequent, what is the probability a gamete carries D given that it carries M?",
       "92%", "46%", "50%", "8%", "4%",
-      "DM gametes make up 46% of the total. Half of all gametes carry M. Among that half, 46/50 carry the linked D allele.",
+      "Of every 100 gametes, expect 92 parental and 8 recombinant. Half of each group carries M, giving 46 DM and 4 dM. Among gametes carrying M, the fraction carrying D is 46/50 = 92%.",
     ],
     [
       "In a pedigree, individuals with a maternally inherited mitochondrial variant show different symptom severity even within one family. Which finding would most directly support heteroplasmy as the explanation?",
@@ -552,10 +552,10 @@ export const genetics: FreshItem[][] = [
     [
       "A family has four children. The parents are both heterozygous for a fully penetrant autosomal recessive condition. What is the probability that at least one of the four children is affected?",
       "175/256", "1/256", "27/256", "81/256", "108/256",
-      "The chance of no affected children is (3/4)⁴ = 81/256. Subtract from one. Exactly one affected child would omit families with two or more.",
+      "The chance of no affected children is (3/4)⁴ = 81/256. All other families have at least one affected child, giving 1 − 81/256 = 175/256.",
     ],
     [
-      "A coloring gene has three alleles in a diploid animal. Every pair of unlike alleles yields a different phenotype from either homozygote and from all other genotypes. How many phenotypes are possible?",
+      "A population of diploid fish has three alleles for fin color at one locus. Each homozygote has a distinct color. Each heterozygote has a unique pattern displaying both colors, regardless of parental origin. How many phenotypes are possible?",
       "6", "3", "4", "8", "9",
       "There are three homozygotes and three distinct unordered heterozygotes. Reversing the parental origins of two alleles adds no genotype here.",
     ],
@@ -565,7 +565,7 @@ export const genetics: FreshItem[][] = [
       "An inversion including the centromere is pericentric. Its recombinant chromatids retain centromeres but carry dosage imbalances. Dicentric and acentric products characterize a paracentric inversion crossover.",
     ],
     [
-      "Selection changes survival as shown. Which genotype contributes the largest number of A copies among survivors?\n\n![Initially there are 300 individuals per genotype. Survivors include 90 AA, 240 Aa and 260 aa.](/mocks/fresh-genetics-o.svg)",
+      "After a severe winter, a population is counted at a diploid locus. Which genotype contributes the most copies of allele A to the surviving gene pool?\n\n![Initially there are 300 individuals per genotype. Survivors include 90 AA, 240 Aa and 260 aa.](/mocks/fresh-genetics-o.svg)",
       "Aa", "AA", "aa", "AA and Aa equally", "All three equally",
       "Multiply survivors by A copies per genotype. The 90 AA survivors contribute 180 copies, the 240 heterozygotes contribute 240, and aa contributes none.",
     ],
@@ -623,7 +623,7 @@ export const ecology: FreshItem[][] = [
     ],
     [
       "A toxin persists in fat and increases in concentration from zooplankton to small fish to birds. Within each age group, birds that eat more fish carry more toxin. Which term specifically describes the increase across trophic levels?",
-      "Biomagnification", "Eutrophication", "Competitive release", "Biological nitrogen fixation", "Density compensation",
+      "Biomagnification", "Bioaccumulation within individual birds", "Eutrophication", "Biodegradation", "Trophic dilution",
       "Biomagnification compares concentrations among successive trophic levels. Buildup within a single organism over time is bioaccumulation.",
     ],
     [
@@ -632,7 +632,7 @@ export const ecology: FreshItem[][] = [
       "Secondary succession begins with biological legacies such as soil and roots. Changes through time and competition occur during either kind of succession.",
     ],
     [
-      "Three streams each contain six fish species. One pair shares all six, while the third stream shares none with either. How many unique species occur across the entire drainage?",
+      "Three streams each contain six fish species. One pair shares all six, while the third stream shares none with either. How many distinct fish species occur across these three streams combined?",
       "12", "6", "9", "15", "18",
       "Count the identical pair only once. The isolated community adds six new species, giving regional richness of 12 despite a local richness of six.",
     ],
@@ -686,7 +686,7 @@ export const ecology: FreshItem[][] = [
       "Births minus deaths already account for the increase of 30. Net migration must therefore be zero. The 15 immigrants balance 15 emigrants.",
     ],
     [
-      "Two competing algae have equilibrium requirements of 2 and 5 micromolar phosphate, respectively. With phosphate as the sole limiting resource, which prediction follows if the first species can reduce phosphate to its own requirement?",
+      "Two competing algae have equilibrium requirements of 2 and 5 micromolar phosphate, respectively. Each species replaces its losses at its stated concentration and declines below it. With phosphate as the sole limiting resource, which prediction follows if the first species can reduce phosphate to its own requirement?",
       "The second declines below its minimum requirement", "The second excludes the first because it requires more phosphate", "Both maintain positive net growth at 2 micromolar", "The first dies whenever phosphate drops below 5 micromolar", "The second grows fastest when phosphate is exhausted",
       "At its minimum requirement the first species replaces its losses. The second needs at least 5 micromolar to do so, making persistence unlikely in this model.",
     ],
@@ -725,7 +725,7 @@ export const ecology: FreshItem[][] = [
   ],
   [ // Form I
     [
-      "A deer population grows by a factor of 1.2 each year. If the rate remains constant and the population begins at 250, how many deer are expected after three annual intervals?",
+      "A deer population grows by a factor of 1.2 each year. If this annual multiplier remains constant and the population begins at 250, how many deer are expected after three annual intervals?",
       "432", "400", "360", "450", "518",
       "Each year's increase applies to the new population. The trajectory is 250, 300, 360 and 432. Adding 50 each year would impose linear growth.",
     ],
@@ -745,7 +745,7 @@ export const ecology: FreshItem[][] = [
       "Denitrification can reduce nitrate to N₂ under low oxygen. Fixation runs in the opposite direction by transferring atmospheric nitrogen into biologically available compounds.",
     ],
     [
-      "A quadrat survey records species frequencies in a meadow. Which sampled area is most likely to overestimate mean plant density across the whole meadow?",
+      "An ecologist counts plants per square meter in a meadow with dense clusters and bare patches. Which sampling design is most likely to overestimate plant density across the whole meadow?",
       "Quadrats centered on sampled plants in dense clusters", "Quadrats with centers uniformly sampled over the whole area", "Equal-area grid cells all counted once", "Random locations stratified by habitat and weighted by habitat area", "Every square meter surveyed once during the same week",
       "Choosing plants as centers gives dense patches more chances to enter the sample. Empty patches cannot supply a center. Uniform area sampling avoids that preference.",
     ],
@@ -762,12 +762,12 @@ export const ecology: FreshItem[][] = [
       "Random playback varies sound while the control accounts for equipment. Roadside comparisons also change pollution, predators and habitat structure.",
     ],
     [
-      "Which population experiences the strongest positive density dependence at low density?",
-      "More neighbors improve per capita pollination and seed set", "Births per adult decline as nest sites fill", "Per capita mortality rises in dense populations with stronger resource competition", "Deaths occur at a constant fraction regardless of density", "Total births rise in direct proportion to adult abundance",
+      "At low population density, which observation is **NOT** consistent with reproductive output per adult staying constant or falling as density rises?",
+      "More neighbors improve per capita pollination and seed set", "Births per adult decline as nest sites fill", "The same fraction of adults reproduces and each produces two young", "Births per plant decline as neighboring roots compete for water", "Total births rise in direct proportion to adult abundance",
       "More neighbors improve each plant's chance of reproduction at low density. A proportional increase in total births leaves the rate per adult unchanged.",
     ],
     [
-      "A same-age cohort falls from 2,000 individuals at hatching to 100 after one week. Of those 100, 88 survive the next year. Which life-history pattern best fits these observations?",
+      "Researchers follow every individual from a single hatching. Which pattern best fits the change in survivors over the two unequal observation intervals?\n\n![Of 2,000 hatchlings, 100 remain after a week and 88 remain one year later.](/mocks/evidence-genetics-j.svg)",
       "Type III survivorship with high early loss", "Type I survivorship with mortality concentrated late in life", "Constant daily risk at both stages", "An increase in mortality risk after the first week", "A stable population size demonstrated by the cohort",
       "The first week removes 95% of the cohort. Only 12% of survivors die over the next year. Mortality is strongly concentrated at the beginning of life.",
     ],
@@ -789,7 +789,7 @@ export const ecology: FreshItem[][] = [
       "Fresh water is densest near 4°C. Cooling weakens stratification and wind can redistribute nutrient-rich bottom water and oxygenated surface water.",
     ],
     [
-      "A forest canopy intercepts 40% of incoming rain, of which half evaporates before reaching soil. All remaining rainfall reaches the soil. How much of an annual 1,500 mm of rainfall reaches the soil?",
+      "The figure tracks one year of precipitation. The two half shares refer to water intercepted by the canopy. How much rain reaches the soil if there are no other losses?\n\n![Annual precipitation is 1,500 mm. Canopy interception is 40%. Half of that evaporates and half drips to soil. The rest of the rain reaches soil directly.](/mocks/evidence-genetics-k.svg)",
       "1,200 mm", "300 mm", "600 mm", "750 mm", "900 mm",
       "Interception affects 600 mm, but only half of that water evaporates. Subtract 300 mm from total precipitation. The rest includes both direct rainfall and canopy drip.",
     ],
@@ -843,9 +843,9 @@ export const ecology: FreshItem[][] = [
       "The intermediary's behavior changes while its abundance stays fixed. Reduced feeding is enough to release the plant from some damage.",
     ],
     [
-      "Which addition to a stream would most directly increase the input of organic carbon produced outside the stream ecosystem?",
-      "Fallen leaves from riparian trees", "Dissolved phosphate from rocks", "More light reaching algae", "Atmospheric carbon dioxide dissolving in water", "Oxygen from turbulent flow",
-      "Leaves carry organic carbon fixed on land into the stream. Carbon dioxide contains carbon, but it enters in inorganic form.",
+      "Which source of organic carbon in a shaded stream was **NOT** produced by photosynthesis within the stream?",
+      "Fallen leaves from riparian trees", "Algal cells growing on submerged stones", "Sugars released by submerged aquatic plants", "Fragments of moss growing on the streambed", "Carbon incorporated by planktonic algae in the stream",
+      "Riparian trees grow along the bank. Their leaves bring organic matter fixed on land into the water, an external subsidy called allochthonous input. The other sources fix carbon within the stream.",
     ],
     [
       "A soil community converts 90 g of organic nitrogen to ammonium each month. Microbes incorporate 60 g of inorganic nitrogen into new organic matter in the same period. What is monthly net mineralization?",
@@ -853,9 +853,9 @@ export const ecology: FreshItem[][] = [
       "Mineralization releases inorganic nitrogen and immobilization removes it. The difference is 90 − 60 = 30 g, regardless of other processes outside this accounting.",
     ],
     [
-      "A seabird population has high adult survival and low annual fecundity. Modeling predicts that increasing adult survival by one percentage point raises population growth more than raising egg survival by five points. Which action best follows if costs are equal?",
+      "A seabird population has high adult survival and low annual fecundity. A model predicts the change in the annual population multiplier per percentage point of improved survival. Assuming linear responses and equal costs, which decision best increases population growth?\n\n|Stage|Change per point|\n|---|---|\n|Egg|0.001|\n|Adult|0.008|",
       "Prevent adult bycatch to gain one survival point", "Protect eggs to gain five survival points", "Choose egg protection because the percentage gain is larger", "Treat the two interventions as equivalent", "Ignore adult survival once it exceeds egg survival",
-      "Stage-specific changes have different effects on population growth. The larger egg survival change has a smaller predicted benefit than the specified adult intervention.",
+      "One extra point of adult survival adds 0.008 to the multiplier. Five points of egg survival add 5 × 0.001 = 0.005. Compare the effects on growth, not the change in survival on its own.",
     ],
   ],
   [ // Form N
@@ -892,7 +892,7 @@ export const ecology: FreshItem[][] = [
       "Net plant production is 400 kJ. Herbivores produce 60 kJ from that supply. The final 10% transfer leaves 6 kJ in new predator biomass.",
     ],
     [
-      "Two plots lose tree cover during a storm. One retains 90% of its original cover and takes eight years to recover. The other retains 50% and recovers in two years. Defining resilience by recovery time, how do they compare?",
+      "Researchers measured cover immediately after a storm and tracked each plot until it regained its original cover. Defining resilience by recovery time, how do the two plots compare?\n\n![Plot 1 retained 90% of its tree cover and took eight years to recover. Plot 2 retained 50% and recovered in two years.](/mocks/evidence-genetics-o.svg)",
       "The first is more resistant and the second more resilient", "The first is both more resistant and more resilient", "The second is both more resistant and more resilient", "The second is more resistant and the first more resilient", "They are equally resilient because both recover",
       "Resistance measures how little a system changes during disturbance. Resilience here measures return speed. The larger initial loss occurs in the faster-recovering plot.",
     ],
@@ -917,12 +917,12 @@ export const ecology: FreshItem[][] = [
 export const systematics: FreshItem[][] = [
   [ // Form D
     [
-      "A zoologist finds a marine animal with paired gill slits, a stomochord and a body divided into proboscis, collar and trunk. What is the best identification?",
-      "An acorn worm, Hemichordata", "A lancelet, Chordata", "A clam worm, Annelida", "A ribbon worm, Nemertea", "A sea cucumber, Echinodermata",
-      "Acorn worms combine a three-part body with pharyngeal slits. A lancelet also has slits but bears a true notochord and lacks the acorn worm body plan.",
+      "Among these marine animals with pharyngeal openings, which does **NOT** develop a true notochord at any stage?",
+      "An acorn worm, Hemichordata", "A lancelet, Cephalochordata", "A sea squirt, Tunicata", "A lamprey, Vertebrata", "A hagfish, Vertebrata",
+      "The acorn worm has a stomochord, an outgrowth of the foregut. It lacks the supporting rod characteristic of chordates. Pharyngeal openings alone do not establish chordate ancestry.",
     ],
     [
-      "A rooted tree joins fern with the clade containing pine and lily. Moss branches off first. Which feature arose most parsimoniously on the branch ancestral to pine and lily alone?",
+      "Which feature most likely arose on the branch leading to the common ancestor of pine and lily after its lineage separated from ferns?\n\n![Moss branches off first, then fern. Pine and lily are sister tips.](/mocks/evidence-genetics-d.svg)",
       "Pollen grains", "Vascular tissue", "Flowers", "Motile sperm", "Multicellular embryos",
       "Pine and lily are seed plants with pollen. Ferns already share vascular tissue with them, while flowers arose on the angiosperm branch.",
     ],
@@ -934,9 +934,9 @@ export const systematics: FreshItem[][] = [
       "Potatoes and tomatoes both belong to Solanaceae. A potato tuber is a modified stem. Sweet potatoes have storage roots and belong to the morning glory family.",
     ],
     [
-      "A larva bears a ciliated band and later forms a shell-secreting mantle and a muscular foot. Which related lineage is also known for a trochophore larval stage?",
+      "A snail larva uses a band of cilia to swim. A similar trochophore stage is absent from all the groups below **EXCEPT** which one?",
       "Annelids", "Echinoderms", "Arthropods", "Nematodes", "Cnidarians",
-      "The mantle and foot identify a mollusk. Many marine annelids also produce trochophore larvae. Arthropods and nematodes belong to a different protostome branch, Ecdysozoa.",
+      "Many marine annelids and mollusks have trochophore larvae. Their adult bodies look different, yet both belong to the larger spiralian lineage. A larva with cilia alone is insufficient to establish the same developmental pattern.",
     ],
   ],
   [ // Form F
@@ -946,16 +946,16 @@ export const systematics: FreshItem[][] = [
       "A transverse flagellum in a groove alongside a longitudinal flagellum typifies dinoflagellates. Diatoms have a silica wall, and ciliates bear many cilia.",
     ],
     [
-      "Which group contains an organism more closely related to a mushroom than a pine tree is to a mushroom?",
+      "Land plants trace their photosynthetic plastids to a cyanobacterial ancestor acquired by an early eukaryote. Which lineage does **NOT** fall within the resulting group, Archaeplastida?",
       "Animals", "Red algae", "Mosses", "Cycads", "Green algae",
-      "Animals and fungi share a more recent opisthokont ancestor. The remaining choices belong to the plant and algal branch of Archaeplastida.",
+      "The red algae and green plant lineages share ancestry within Archaeplastida. Animals instead share a more recent common ancestor with fungi in the opisthokont branch of eukaryotes.",
     ],
   ],
   [ // Form G
     [
-      "An adult animal has fivefold radial symmetry, internal calcite plates and hydraulic tube feet. Which developmental feature would be least surprising?",
-      "A bilaterally symmetrical larva", "A larva with jointed walking legs", "A larva with nematocysts", "An embryonic shell gland secreting a mantle shell", "A persistent ventral nerve cord with segmental ganglia",
-      "Tube feet and internal plates identify an echinoderm. Its adult radial symmetry develops from a bilateral larval body plan.",
+      "A student assumes that all stages in the life cycle of a sea star have the same basic symmetry as the adult. Which observation does **NOT** fit this assumption?",
+      "A bilaterally symmetrical larva", "A radial arrangement of arms", "Five radial canals supplying the tube feet", "A nerve ring with five radial branches", "Five repeating sectors of skeletal plates",
+      "A typical swimming sea star larva has left and right sides. During metamorphosis, the juvenile develops five radial sectors, each supplied by nerves and canals that serve its tube feet.",
     ],
     [
       "A museum group includes all descendants of the most recent common ancestor of crocodilians, turtles and lizards except birds. How should the group be classified?",
@@ -970,16 +970,16 @@ export const systematics: FreshItem[][] = [
       "Flies and nematodes belong to Ecdysozoa, the molting animals. Jointed appendages diagnose arthropods and would exclude nematodes.",
     ],
     [
-      "A botanist identifies a fern-like plant with vascular tissue, true roots and spores produced in clusters on the underside of fronds. Which specimen belongs to the same broad monilophyte lineage?",
+      "All these specimens lie outside the fern lineage (monilophytes) **EXCEPT** one. Which specimen belongs in that lineage?",
       "A horsetail", "A club moss", "A liverwort", "A cycad", "A hornwort",
       "Horsetails fall within the fern lineage. Club mosses are also seedless vascular plants, but they belong to the separate lycophyte branch.",
     ],
   ],
   [ // Form I
     [
-      "A radial aquatic animal has two main tissue layers, a gastrovascular cavity and a ring of tentacles bearing stinging capsules. Which other animal belongs to its phylum?",
-      "A reef-building coral", "A comb jelly", "A sea star", "A glass sponge", "A sea squirt",
-      "Stinging capsules are nematocysts of cnidarians, including corals. Comb jellies resemble some jellyfish but typically capture prey using adhesive cells.",
+      "A collector sorts animals by their ability to produce specialized stinging cells called cnidocytes. All the following lack those cells **EXCEPT** which one?",
+      "A reef-building coral", "A lobed comb jelly", "A five-armed sea star", "A deep-sea glass sponge", "A colonial sea squirt",
+      "A coral polyp is a cnidarian. Its tentacles contain cnidocytes that manufacture stinging capsules. Comb jellies usually use sticky prey-catching cells, even though the name “jelly” suggests a relationship.",
     ],
     [
       "A plant bears wind-dispersed fruits with a tuft of hairs. Each apparent flower is a head of many small florets sitting on one receptacle. Which family is the best match?",
@@ -989,7 +989,7 @@ export const systematics: FreshItem[][] = [
   ],
   [ // Form J
     [
-      "A biologist sorts four organisms into groups. Which pair belongs to the same domain but different eukaryotic kingdoms under the familiar plant, animal and fungal classification?",
+      "A biologist sorts field specimens by domain and kingdom. Which pair belongs to the same domain but different eukaryotic kingdoms under the familiar plant, animal and fungal classification?",
       "A kelp-eating sea otter and a yeast", "A cyanobacterium and a green alga", "A moss and a fern", "A tunicate and a sponge", "A methanogenic archaeon and a bacterium",
       "The otter and yeast are eukaryotes classified as animal and fungus. Moss and fern are both plants, while tunicate and sponge are both animals.",
     ],
@@ -1006,16 +1006,16 @@ export const systematics: FreshItem[][] = [
       "A nucleomorph is a remnant eukaryotic nucleus. A cyanobacterium lacks a nucleus, so its direct uptake alone cannot supply this structure.",
     ],
     [
-      "Which organism would be grouped with a sea cucumber before either is grouped with a squid on a conventional animal phylogeny?",
+      "A zoologist places a squid on the protostome branch of the animal tree. Which specimen does **NOT** belong on that branch?",
       "A salamander", "A leech", "A roundworm", "A flatworm", "A butterfly",
-      "Echinoderms and chordates lie within the traditional deuterostome grouping. The other four choices and the squid belong to protostome lineages.",
+      "The salamander is a vertebrate, so it falls on the deuterostome side of the conventional animal tree. Squid and leeches are spiralian protostomes. Roundworms and butterflies are molting protostomes.",
     ],
   ],
   [ // Form L
     [
-      "A worm has a complete digestive tract, a fluid cavity lined only partly by mesoderm and a flexible cuticle that is shed during growth. Which phylum best fits?",
-      "Nematoda", "Platyhelminthes", "Annelida", "Cnidaria", "Porifera",
-      "A pseudocoel and a molted cuticle identify a nematode. Annelids have a true coelom and typically a segmented body.",
+      "A student looks for a true coelom, a body cavity lined completely by mesoderm. Which phylum does **NOT** have this feature in its typical adult body plan?",
+      "Nematoda", "Echinodermata", "Annelida", "Chordata", "Mollusca",
+      "Nematodes have a pseudocoel, with mesoderm lining the body wall but not surrounding the gut. Mollusks retain a small true coelom even when a blood-filled space occupies most of the body.",
     ],
     [
       "A student places mosses, ferns, cycads and flowering plants in one group. Which feature unites all four relative to typical aquatic green algae?",
@@ -1030,7 +1030,7 @@ export const systematics: FreshItem[][] = [
   ],
   [ // Form M
     [
-      "Which pair of features would place a fossil closest to early amniotes rather than an amphibian lineage?",
+      "An exceptionally preserved fossil egg reveals embryonic tissues. Which pair of features would identify the embryo as an amniote rather than an amphibian?",
       "An amnion and an allantois", "Four limbs and a vertebral column", "A skull and paired limbs", "Lungs and internal nostrils", "A spinal cord and ribs",
       "The amnion and allantois are characteristic extraembryonic membranes of amniotes. Four limbs and lungs occur outside the group.",
     ],
@@ -1040,7 +1040,7 @@ export const systematics: FreshItem[][] = [
       "Silica frustules identify diatoms. Diatoms and brown algae are stramenopiles, despite the striking difference in body size.",
     ],
     [
-      "A tree is written as ((A,B),(C,(D,E))). Which pair is equally closely related to A when relatedness is measured by recency of the common ancestor?",
+      "Which listed pair contains two species equally closely related to A? Measure relatedness by the recency of the shared ancestor. Branch lengths are arbitrary.\n\n![One branch joins A and B. The other joins C to the sister pair D and E.](/mocks/evidence-genetics-m.svg)",
       "C and E", "B and C", "B and D", "B and E", "A and B",
       "Tracing A back to either C or E reaches the root of this tree. B shares a more recent node with A regardless of the number of branches on the other side.",
     ],
@@ -1052,19 +1052,19 @@ export const systematics: FreshItem[][] = [
       "Four cross-shaped petals and the four-long, two-short stamen arrangement point to Brassicaceae, which includes broccoli and mustard.",
     ],
     [
-      "Which feature is a mammalian innovation that is absent from living birds?",
+      "Mammals and living birds share all the following features **EXCEPT** which one?",
       "Hair at some point in development", "A four-chambered heart", "Endothermy", "An amnion around the embryo", "Parental care in at least some species",
       "Hair is a characteristic mammalian innovation, even when mostly lost in aquatic adults. Birds share endothermy, four heart chambers and amniotic development.",
     ],
     [
-      "A phylogeny groups three species as ((A,B),C), with D as an outgroup. A and C have an ornament absent in B and D. With absence ancestral and gains and losses equally weighted, what minimum number of changes explains this?",
+      "The ancestral species lacked the ornament. If gains and losses have equal cost, what minimum number of changes explains the observations?\n\n![A and B are sisters. C branches next and D is the outgroup. The ornament occurs in A and C only.](/mocks/evidence-genetics-n.svg)",
       "Two", "One", "Three", "Four", "Zero",
       "Two independent gains work. So does one gain in the ancestor of A, B and C followed by a loss in B. A single change cannot isolate A and C on this tree.",
     ],
   ],
   [ // Form O
     [
-      "A fungal relative of land fungi produces swimming reproductive cells with a single posterior flagellum. Which of these is the most likely identification?",
+      "A freshwater fungus releases swimming reproductive cells with a single posterior flagellum. Which of these is the most likely identification?",
       "A chytrid", "A puffball", "A morel", "A shelf fungus", "A rust fungus",
       "Motile zoospores are characteristic of chytrids. The listed sac and club fungi lack such a flagellated stage.",
     ],
@@ -1074,8 +1074,8 @@ export const systematics: FreshItem[][] = [
       "Living synapsids are mammals. Egg laying in monotremes and aquatic life in whales do not remove them from the mammalian lineage.",
     ],
     [
-      "A cladogram has four terminal taxa and no branch lengths. Two taxa share a more recent branching point than either does with a third. Which claim cannot be inferred from this topology alone?",
-      "The exact time in years since the closest pair diverged", "The closest pair share a common ancestor", "The common ancestor of all three predates the split of the closest pair", "The closest pair have more recent common ancestry with each other than with the third", "Rotating a node leaves the branching relationships unchanged",
+      "A rooted cladogram shows that X and Y are sisters and Z branches off earlier. Branch lengths have no time scale. Which information does this topology **NOT** provide?",
+      "The exact time in years since the closest pair diverged", "Whether X and Y have a common ancestor", "Which of the two ancestral splits occurred first", "Which species shares the most recent ancestor with X", "Whether rotating a branch changes relatedness",
       "Topology encodes nesting and the order of ancestral splits along a lineage. Absolute times require additional information such as dated calibrations.",
     ],
   ],

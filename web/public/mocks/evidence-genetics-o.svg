@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="448" height="254" viewBox="0 0 448 254" role="img">
+<title>Tree cover after the same storm</title>
+<desc>Plot 1 retained 90% of its tree cover and took eight years to recover. Plot 2 retained 50% and recovered in two years.</desc>
+<rect x="0" y="0" width="448" height="254" rx="10" fill="#f7faf8"/>
+<g font-family="Arial, sans-serif">
+<text x="224" y="29" text-anchor="middle" font-weight="700" font-size="19" fill="#173d40">Tree cover after the same storm</text>
+<text x="322" y="59" text-anchor="middle" font-weight="400" font-size="15" fill="#173d40">Years to recover</text>
+<text x="136" y="59" text-anchor="middle" font-weight="400" font-size="15" fill="#173d40">Cover retained (%)</text>
+<text x="22" y="109" text-anchor="start" font-weight="400" font-size="16" fill="#173d40">Plot 1</text>
+<rect x="82" y="87" width="120" height="28" rx="2" fill="#e1ecea"/>
+<rect x="82" y="87" width="108" height="28" rx="2" fill="#298478"/>
+<text x="207" y="108" text-anchor="start" font-weight="400" font-size="16" fill="#173d40">90%</text>
+<rect x="265" y="87" width="120" height="28" rx="2" fill="#e1ecea"/>
+<rect x="265" y="87" width="120" height="28" rx="2" fill="#987344"/>
+<text x="393" y="108" text-anchor="start" font-weight="400" font-size="16" fill="#173d40">8</text>
+<text x="22" y="183" text-anchor="start" font-weight="400" font-size="16" fill="#173d40">Plot 2</text>
+<rect x="82" y="161" width="120" height="28" rx="2" fill="#e1ecea"/>
+<rect x="82" y="161" width="60" height="28" rx="2" fill="#298478"/>
+<text x="207" y="182" text-anchor="start" font-weight="400" font-size="16" fill="#173d40">50%</text>
+<rect x="265" y="161" width="120" height="28" rx="2" fill="#e1ecea"/>
+<rect x="265" y="161" width="30" height="28" rx="2" fill="#987344"/>
+<text x="393" y="182" text-anchor="start" font-weight="400" font-size="16" fill="#173d40">2</text>
+</g>
+</svg>

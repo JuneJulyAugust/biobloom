@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="261" viewBox="0 0 480 261" font-family="Arial, sans-serif">
+<title>Spirometer measurements</title>
+<rect x="0" y="0" width="480" height="261" rx="9" fill="#f7faf9"/>
+<text x="240" y="28" text-anchor="middle" fill="#183e39" font-size="20" font-weight="bold">Spirometer measurements</text>
+<path d="M164 46V196" fill="none" stroke="#c8dad4" stroke-width="1.2" />
+<text x="164" y="218" text-anchor="middle" fill="#183e39" font-size="18">0</text>
+<path d="M212.2 46V196" fill="none" stroke="#c8dad4" stroke-width="1.2" />
+<text x="212.2" y="218" text-anchor="middle" fill="#183e39" font-size="18">0.5</text>
+<path d="M260.3 46V196" fill="none" stroke="#c8dad4" stroke-width="1.2" />
+<text x="260.3" y="218" text-anchor="middle" fill="#183e39" font-size="18">1</text>
+<path d="M308.5 46V196" fill="none" stroke="#c8dad4" stroke-width="1.2" />
+<text x="308.5" y="218" text-anchor="middle" fill="#183e39" font-size="18">1.5</text>
+<path d="M356.7 46V196" fill="none" stroke="#c8dad4" stroke-width="1.2" />
+<text x="356.7" y="218" text-anchor="middle" fill="#183e39" font-size="18">2</text>
+<path d="M404.8 46V196" fill="none" stroke="#c8dad4" stroke-width="1.2" />
+<text x="404.8" y="218" text-anchor="middle" fill="#183e39" font-size="18">2.5</text>
+<path d="M453 46V196" fill="none" stroke="#c8dad4" stroke-width="1.2" />
+<text x="453" y="218" text-anchor="middle" fill="#183e39" font-size="18">3</text>
+<text x="155" y="70" text-anchor="end" fill="#183e39" font-size="18">Inspiratory reserve</text>
+<rect x="164" y="48" width="269.7" height="32" rx="2" fill="#157065"/>
+<text x="425.7333333333333" y="70" text-anchor="end" fill="#fff" font-size="18" font-weight="bold">2.8</text>
+<text x="155" y="117" text-anchor="end" fill="#183e39" font-size="18">Tidal breath</text>
+<rect x="164" y="95" width="48.2" height="32" rx="2" fill="#356da1"/>
+<text x="204.16666666666666" y="117" text-anchor="end" fill="#fff" font-size="18" font-weight="bold">0.5</text>
+<text x="155" y="164" text-anchor="end" fill="#183e39" font-size="18">Expiratory reserve</text>
+<rect x="164" y="142" width="106" height="32" rx="2" fill="#157065"/>
+<text x="261.9666666666667" y="164" text-anchor="end" fill="#fff" font-size="18" font-weight="bold">1.1</text>
+<text x="240" y="245" text-anchor="middle" fill="#183e39" font-size="18">Air volume (L)</text>
+</svg>

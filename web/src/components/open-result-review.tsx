@@ -2,13 +2,14 @@ import { ArrowLeft, ArrowRight, Check, MessageCircleQuestion } from 'lucide-reac
 import { useState, type ReactNode, type Ref } from 'react'
 
 import { MarkdownContent } from '@/components/markdown-content'
+import { researchConnections } from '@/content/mocks/research-connections'
 import { originalClues } from '@/content/mocks/original-clues'
 import { retestResults } from '@/lib/study/december-retest'
 import { disputedMockKeys } from '@/lib/study/answer-key'
 import type { PlannedPaper } from '@/lib/study/mock-plan'
 import { mockQuestionPoints, type MockAttempt, type MockQuestion, type mockResult } from '@/lib/study/open-mock'
 import { MockLessonReview } from './original-mock-review'
-import { choiceFeedback, type openReviewPlan } from '@/lib/study/open-review'
+import type { openReviewPlan } from '@/lib/study/open-review'
 import './open-result-review.css'
 
 type Plan = ReturnType<typeof openReviewPlan>
@@ -47,11 +48,13 @@ export function OpenResultReview({ paper, attempt, plan, current, heading, navig
   const { id, number, printedNumber } = question
   const { pending, queue, forClass, session } = plan
   const selected = attempt.answers[id]
-  const feedback = choiceFeedback(question, selected, lesson)
+  const cue = lesson?.aim ?? originalClues[id] ?? (question.lesson?.reasons ? question.lesson.bridge : question.lesson?.concept ?? question.hints[0]?.body)
+  const connection = researchConnections[id]
   const points = mockQuestionPoints(question, selected)
   const maximum = question.points ?? 1
   const written = question.format === 'written'
-  const keySource = question.retest?.year === '2024' ? 'Suggested answer' : paper.id === 'semi-2025' ? 'BioBloom suggestion' : paper.id === '2025' ? 'Class key'
+  const keySource = question.retest?.year === '2025' && !question.retest.classItem ? 'BioBloom practice key'
+    : question.retest?.year === '2024' ? 'Suggested answer' : paper.id === 'semi-2025' ? 'BioBloom suggestion' : paper.id === '2025' ? 'Class key'
     : paper.id === '2021' || paper.id === '2024' ? 'Suggested answer'
     : question.correctChoiceIds.length > 1 && question.format === 'single' ? 'Accepted answers' : 'Answer key'
   const breakdown = paper.id === 'dec-retest' ? retestResults(paper.questions, attempt) : []
@@ -100,34 +103,28 @@ export function OpenResultReview({ paper, attempt, plan, current, heading, navig
         {question.originalCredit === null ? 'Your timed paper left this question unscored.' : question.originalCredit ? 'You earned credit on your timed paper.' : 'Your answer matches the class key. Your timed paper used a different key.'}
       </p>}
       {lesson ? <>
-        <h4>{lesson.aim}</h4>
+        <h4>Work from the evidence</h4>
         {lesson.foundation && <div className="openFoundation"><strong>Core concept</strong><p>{lesson.foundation}</p></div>}
         <ol>{lesson.steps.map(step => <li key={step}>{step}</li>)}</ol>
       </> : <>
         {question.lesson && <>
           <h4>Concept review · {question.lesson.area}</h4>
-          {originalClues[id] && <strong>{originalClues[id]}</strong>}
           {question.lesson.reasons ? <>
             <div className="openFoundation">
               <strong>Core concept</strong>
               {question.lesson.foundation && <p>{question.lesson.foundation}</p>}
               <p>{question.lesson.concept}</p>
             </div>
-            <div><strong>Work from the evidence</strong><p>{question.lesson.bridge}</p></div>
-          </> : <p>{question.lesson.concept}</p>}
+            {originalClues[id] && <div><strong>Work from the evidence</strong><p>{question.lesson.bridge}</p></div>}
+          </> : null}
         </>}
         <div className="openSolution">
           <strong>{question.unscored ? 'Compare your reasoning' : 'Worked solution'}</strong>
           <MarkdownContent markdown={question.explanation} />
         </div>
       </>}
-      {feedback.length > 0 && <div className="openTrap">
-        <strong>Check your choice</strong>
-        {feedback.map(({ label, action, reason }) =>
-          <p key={label}><b>{question.format === 'true-false' ? label + ' · ' + action : action + ' ' + label}</b> — {reason}</p>)}
-      </div>}
       {lesson && <>
-        {feedback.length === 0 && <div className="openTrap"><strong>Watch for this</strong><p>{lesson.trap}</p></div>}
+        {(!missed || !selected || lesson.focus) && <div className="openTrap"><strong>Watch for this</strong><p>{lesson.trap}</p></div>}
         {lesson.caution && <p className="openCaution"><strong>Key check</strong> · {lesson.caution}</p>}
         <div className="openCheck">
           <strong>Try it mentally</strong>
@@ -135,6 +132,11 @@ export function OpenResultReview({ paper, attempt, plan, current, heading, navig
           <p>{lesson.answer}</p>
         </div>
       </>}
+      {connection && <div className="openCheck">
+        <strong>Apply it to research</strong>
+        <p>{connection[1]}</p>
+        <a href={connection[0].url} target="_blank" rel="noreferrer">{connection[0].label} ↗</a>
+      </div>}
       {disputed && <p className="openCaution">Disputed answer. Your score uses the published key.</p>}
       {guide}
     </>
@@ -200,6 +202,7 @@ export function OpenResultReview({ paper, attempt, plan, current, heading, navig
         <div className="openColumns">
           <div className="openStem prepQuestion">
             <MarkdownContent markdown={question.promptMarkdown} />
+            {cue && <div className="openCue"><strong>First move</strong><p>{cue}</p></div>}
             {choices}
           </div>
 

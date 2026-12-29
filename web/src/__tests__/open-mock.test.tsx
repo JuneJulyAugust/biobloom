@@ -74,6 +74,7 @@ describe('USABO Open mocks', () => {
     mount()
     expect(await screen.findByLabelText('Retest comparison')).toHaveTextContent('New · 2025 class')
     expect(screen.getByText('First attempt')).toBeVisible()
+    expect(screen.getByText('Same choice twice')).toBeVisible()
     clock.mockRestore()
   })
 
@@ -568,6 +569,10 @@ describe('SpringLight mock workspace', () => {
     await user.click(screen.getByRole('radio', { name: /A new peptide bond/ }))
     await click('Check my answer')
     expect(screen.getByText(/Incorrect on retry/)).toHaveFocus()
+    const retryOption = screen.getByText('Check your retry').closest('li')!
+    expect(within(retryOption).getByText(/A new peptide bond/)).toBeVisible()
+    expect(within(retryOption).getByText(/Peptide bonds join backbone groups/)).toBeVisible()
+    expect(screen.getByText('You chose A')).toBeVisible()
     expect(screen.getByText(/50 left to review/)).toBeVisible()
     expect(screen.getByText(/Neither aspartate nor lysine supplies a thiol/)).toBeVisible()
     await click('Retry without the solution')
@@ -576,6 +581,7 @@ describe('SpringLight mock workspace', () => {
     await user.click(screen.getByRole('radio', { name: /An ionic attraction/ }))
     await click('Check my answer')
     expect(screen.getByText(/Correct on retry/)).toBeVisible()
+    expect(screen.queryByText('Check your retry')).toBeNull()
     expect(screen.getByText('Worked solution')).toBeVisible()
     expect(screen.getByText(/49 left to review/)).toBeVisible()
     const { review, ...unchanged } = read()

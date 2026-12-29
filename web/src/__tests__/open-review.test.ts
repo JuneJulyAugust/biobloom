@@ -10,7 +10,7 @@ import { isMockAttempt } from '@/lib/study/mock-attempt-storage'
 import { buildMockPlan, paperForAttempt, timedResult, type PlannedPaper } from '@/lib/study/mock-plan'
 import { buildOpenMockPapers, mockResult, openMockYears, type MockAttempt, type MockQuestion } from '@/lib/study/open-mock'
 import { loadStaticStudyAppData } from '@/lib/study/static-study-content'
-import { choiceFeedback, openReviewPlan } from '@/lib/study/open-review'
+import { choiceFeedback, choiceReason, openReviewPlan } from '@/lib/study/open-review'
 import { needsReview, recordMockReview } from '@/lib/study/original-review'
 
 const blank: MockAttempt = { startedAt: 1, submittedAt: 2, currentQuestionId: '2025-Q01', answers: {}, flagged: [] }
@@ -137,7 +137,16 @@ it('retests timed misses with stable shuffled options and scores new class quest
     expect(q.number).toBe(i + 1)
     expect(q.promptMarkdown).not.toContain('Use “A” for True')
     const source = sourceOrder(q)
+    const { lesson } = openReviewPlan('dec-retest', [source], blank).entries[0]!
     for (const [j, choice] of q.choices.entries()) {
+      const index = source.choices.findIndex(c => c.id === choice.id)
+      if (!source.correctChoiceIds.includes(choice.id)) {
+        const feedback = choiceFeedback(source, [choice.id], lesson)
+        const context = source.id + ' ' + choice.label
+        expect(feedback[0]?.label, context).toBe(source.choices[index]!.label)
+        expect(feedback[0]?.reason, context).toBeTruthy()
+        expect(feedback[0]?.reason, context).toBe(choiceReason(source, index, lesson))
+      }
       expect(choice.id).not.toBe(source.choices[j]!.id)
       expect(choice.label).toBe(source.choices[j]!.label)
       expect(q.retest!.retestLabels[choice.id]).toBe(choice.label)
@@ -187,6 +196,16 @@ it('explains every scored choice that could lose credit in classroom order', () 
       }
     }
   }
+})
+
+it('distinguishes a wrong recognition mechanism from the wrong MHC class in 2019 Q24', () => {
+  const paper = buildMockPlan(buildOpenMockPapers(loadStaticStudyAppData().chapters)).find(p => p.id === '2019')!
+  const { question, lesson } = openReviewPlan(paper.id, paper.questions, blank).entries[23]!
+  const why = (index: number) => choiceFeedback(question, [question.choices[index]!.id], lesson)
+  expect(why(1)[0]?.reason).toMatch(/antibody.*peptide–MHC/i)
+  expect(why(3)[0]?.reason).toMatch(/class II/)
+  expect(why(4)).toEqual([])
+  expect(lesson?.check).toContain('replace the peptide')
 })
 
 it('keeps semifinal rounds within 30 minutes and saves reflections after time expires', () => {

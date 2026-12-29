@@ -2,6 +2,8 @@
 import { readFileSync } from 'node:fs'
 import { describe, expect, it } from 'vitest'
 
+import { researchConnections } from '@/content/mocks/research-connections'
+import { openReviewPlan } from '@/lib/study/open-review'
 import { buildMockPlan } from '@/lib/study/mock-plan'
 import { needsReview, recordMockReview } from '@/lib/study/original-review'
 import { isOriginal, mockHref, mockSchedule } from '@/lib/study/mock-schedule'
@@ -134,7 +136,16 @@ describe('SpringLight preparation for the 2027 Open', () => {
         for (const label of 'abcde') expect(paper.questions.filter(q => q.correctChoiceIds[0] === label)).toHaveLength(10)
       }
       expect(new Set(paper.questions.map(q => q.lesson!.area)).size).toBe(7)
-      expect(paper.questions.filter(q => q.promptMarkdown.includes('![')).length).toBeGreaterThanOrEqual(3)
+      const examples = paper.questions.filter(q => researchConnections[q.id])
+      expect(examples).toHaveLength(1)
+      expect(researchConnections[examples[0]!.id]![0].url).toMatch(/^https:\/\//)
+      const { exceptions } = openReviewPlan(paper.id, paper.questions, {
+        ...empty, answers: Object.fromEntries(paper.questions.map(q => [q.id, ['a']])),
+      })
+      const reversed = paper.questions.filter(q => /\b(EXCEPT|FALSE|INCORRECT|NOT)\b/.test(q.promptMarkdown))
+      expect(reversed.length, paper.id).toBeGreaterThan(0)
+      expect(exceptions.map(item => item.question.id)).toEqual(expect.arrayContaining(reversed.map(q => q.id)))
+      expect(paper.questions.filter(q => q.promptMarkdown.includes('![')).length).toBeGreaterThanOrEqual(paper.id.slice(-1) >= 'd' ? 6 : 4)
       expect(paper.questions.filter(q => q.promptMarkdown.includes('|---')).length).toBeGreaterThanOrEqual(2)
       for (const [index, question] of paper.questions.entries()) {
         ids.add(question.id)
@@ -170,7 +181,7 @@ describe('SpringLight preparation for the 2027 Open', () => {
       expect(mockResult(paper, { ...empty, answers })).toEqual({ points: 50, maximumPoints: 50, fullyCorrect: 50, unanswered: 0 })
     }
     for (const values of [ids, prompts, concepts, transfers]) expect(values.size).toBe(750)
-    expect(figures.size).toBe(68)
+    expect(figures.size).toBe(104)
   })
 
   it('can clear every blank by applying its concept and answering again without adding timed points', () => {
