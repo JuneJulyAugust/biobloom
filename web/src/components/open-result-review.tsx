@@ -1,6 +1,7 @@
 import { ArrowLeft, ArrowRight, Check, MessageCircleQuestion } from 'lucide-react'
 import { useState, type ReactNode, type Ref } from 'react'
 
+import { MockEvidence } from './mock-evidence'
 import { MarkdownContent } from '@/components/markdown-content'
 import { researchConnections } from '@/content/mocks/research-connections'
 import { originalClues } from '@/content/mocks/original-clues'
@@ -48,7 +49,12 @@ export function OpenResultReview({ paper, attempt, plan, current, heading, navig
   const { id, number, printedNumber } = question
   const { pending, queue, forClass, session } = plan
   const selected = attempt.answers[id]
-  const cue = lesson?.aim ?? originalClues[id] ?? (question.lesson?.reasons ? question.lesson.bridge : question.lesson?.concept ?? question.hints[0]?.body)
+  const keyed = question.lesson?.reasons && question.choices.find(choice => question.correctChoiceIds.includes(choice.id))
+  const pick = keyed && missed ? question.choices.findIndex(choice => selected?.includes(choice.id)) : -1
+  const rejected = question.choices[pick]
+  const exception = instruction === 'NOT' || instruction === 'EXCEPT' || instruction === 'FALSE' || instruction === 'INCORRECT'
+  const firstMove = question.lesson?.reasons && question.lesson.foundation ? originalClues[id] : undefined
+  const cue = lesson?.aim ?? firstMove ?? (question.lesson?.reasons ? question.lesson.bridge : question.lesson?.concept ?? question.hints[0]?.body)
   const connection = researchConnections[id]
   const points = mockQuestionPoints(question, selected)
   const maximum = question.points ?? 1
@@ -115,12 +121,19 @@ export function OpenResultReview({ paper, attempt, plan, current, heading, navig
               {question.lesson.foundation && <p>{question.lesson.foundation}</p>}
               <p>{question.lesson.concept}</p>
             </div>
-            {originalClues[id] && <div><strong>Work from the evidence</strong><p>{question.lesson.bridge}</p></div>}
+            {firstMove && <div><strong>Work from the evidence</strong><p>{question.lesson.bridge}</p></div>}
           </> : null}
         </>}
         <div className="openSolution">
           <strong>{question.unscored ? 'Compare your reasoning' : 'Worked solution'}</strong>
+          {keyed && <p className="originalAnswer">
+            <b>{exception ? 'Exception' : 'Answer'} {keyed.label}</b> {keyed.text}
+          </p>}
           <MarkdownContent markdown={question.explanation} />
+          {rejected && <div className="originalContrast">
+            <b>You chose {rejected.label}</b> {rejected.text}
+            <p>{question.lesson!.reasons![pick]}</p>
+          </div>}
         </div>
       </>}
       {lesson && <>
@@ -202,16 +215,14 @@ export function OpenResultReview({ paper, attempt, plan, current, heading, navig
         <div className="openColumns">
           <div className="openStem prepQuestion">
             <MarkdownContent markdown={question.promptMarkdown} />
+            {question.plot && <MockEvidence plot={question.plot} />}
             {cue && <div className="openCue"><strong>First move</strong><p>{cue}</p></div>}
             {choices}
           </div>
 
           <section className="openMethod" aria-label="Answer explanation">
-            {question.lesson
-              ? <MockLessonReview key={id} question={question} attempt={attempt} onRecord={choice => onRecord(question, choice)}>
-                  {explanation}
-                </MockLessonReview>
-              : explanation}
+            {explanation}
+            {question.lesson && <MockLessonReview question={question} attempt={attempt} onRecord={choice => onRecord(question, choice)} />}
           </section>
         </div>
         <nav className="openActions" aria-label="Result question navigation">

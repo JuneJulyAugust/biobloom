@@ -1,3 +1,4 @@
+import type { EvidencePlot } from '@/content/mocks/profile-types'
 import { acceptsEitherChoice, isCorrectChoiceSet } from './answer-key'
 import type { ChapterDetail, Choice, Hint, StudyQuestion } from './types'
 
@@ -31,6 +32,7 @@ export type SemifinalLesson = {
 }
 
 export type MockQuestion = {
+  plot?: EvidencePlot
   retest?: {
     year: string
     number: number
@@ -70,7 +72,7 @@ export type MockPaper = {
   missingQuestionNumbers: number[]
 }
 
-// Each retry is a set of letters in printed order. The empty string records all false.
+// Retain earlier review history so already reviewed questions stay complete.
 export type MockReviewRecord = {
   transfer: number[]
   retries: string[]
@@ -81,7 +83,7 @@ export type MockReviewRecord = {
 export type MockAttempt = {
   // Retest-only pause/resume timestamps. An unmatched last timestamp freezes the clock.
   pauseEvents?: number[]
-  edition?: 'class'
+  edition?: 'class' | 'original-2027'
   review?: Record<string, MockReviewRecord>
   startedAt: number
   submittedAt?: number

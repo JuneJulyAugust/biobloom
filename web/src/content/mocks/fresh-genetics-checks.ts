@@ -5,11 +5,11 @@ export const geneticsChecks: FreshCheck[][] = [
     ["A testcross yields mostly Ab and aB. Which gamete is recombinant?", "AB", "aB", "The two frequent pairings are parental. AB combines markers from different parental haplotypes."],
     ["Two carriers of a fully penetrant recessive condition have an unaffected child. What is the chance this child is a noncarrier?", "1/3", "1/4", "Remove the affected genotype, leaving one noncarrier among three equally likely healthy outcomes."],
     ["A deletion stops transcription only in petals. Which site was most likely lost?", "Petal enhancer", "Sole core promoter", "Loss of the sole promoter would affect transcription in every tissue using it."],
-    ["Eight combinations occur by independent assortment alone. How many distinguishable homolog pairs does the parent have?", "Three", "Four", "Each independent pair doubles the combinations, and 2³ is eight."],
+    ["Eight combinations occur by independent assortment alone. How many distinguishable homolog pairs does the parent have?", "Three", "Four", "Each independent pair gives two possible origins. Three pairs give 2 × 2 × 2 = 8 combinations, while a fourth would double the count to 16."],
     ["A trait boosts survival but prevents reproduction. What is the direct fitness of its bearers?", "Zero", "Above average", "Survival contributes to direct fitness through the offspring an individual leaves."],
     ["Two alleles at equal frequency unite randomly. How many offspring are homozygous?", "Half", "One quarter", "Each homozygote occurs at one quarter, so both classes sum to half."],
     ["A 120-base internal exon is skipped. How much shorter is the mature message?", "120 nucleotides", "40 nucleotides", "The entire exon is omitted. Forty counts possible codons rather than bases."],
-    ["If mixed pairs produce especially fit offspring, does hybrid fitness favor stronger discrimination?", "No", "Yes", "Avoiding high-fitness hybrids carries no fitness gain from preventing low-quality offspring."],
+    ["If mixed pairs produce especially fit offspring, does hybrid fitness favor stronger discrimination?", "No", "Yes", "If mixed pairs produce especially fit offspring, rejecting those partners sacrifices a reproductive benefit."],
     ["Two unrelated proteins bind calcium. Does that alone establish common ancestry?", "No", "Yes", "Selection can independently favor similar chemistry in different proteins."],
   ],
   [ // Form E
@@ -39,7 +39,7 @@ export const geneticsChecks: FreshCheck[][] = [
     ["One coding base is inserted and four later bases deleted. Is the downstream frame restored?", "Yes", "No", "The net change is minus three bases, a complete codon."],
     ["A marker pair shows 12% recombinant gametes. If each meiosis has at most one exchange between them, what fraction of meioses had that exchange?", "24%", "6%", "An exchange involves two of four chromatids, so the recombinant fraction is half the fraction of meioses with an exchange."],
     ["Do equal chromosome counts alone establish fertility of a hybrid?", "No", "Yes", "Pairing depends on homologous regions and their arrangement in addition to number."],
-    ["If one strain wins at both sites, do both strains show a local advantage?", "No", "Yes", "A home advantage for each requires a reversal in which strain wins."],
+    ["If one strain wins at both sites, does each local strain outperform the visiting strain at home?", "No", "Yes", "A home advantage for each requires a reversal in which strain wins."],
     ["Which affects a harmonic mean more strongly, one very small generation or one equally extreme large generation?", "Small", "Large", "The harmonic mean uses reciprocals, enlarging the contribution of small values."],
     ["Some individuals with the causal genotype show no symptoms at all. What does this indicate?", "Incomplete penetrance", "Complete penetrance", "Penetrance asks whether the phenotype occurs among individuals carrying the genotype."],
     ["At 1% divergence per lineage per million years, 8% pairwise divergence suggests what split time?", "4 million years", "8 million years", "Two branches add divergence at a combined rate of 2% per million years."],
@@ -148,14 +148,14 @@ export const ecologyChecks: FreshCheck[][] = [
     ["Which island should have lower extinction at equal distance in the basic model?", "Large island", "Small island", "Large islands generally support larger populations less vulnerable to chance extinction."],
   ],
   [ // Form E
-    ["If assimilation doubles at fixed intake and production efficiency, what happens to production?", "It doubles", "It stays constant", "At a fixed conversion fraction, twice as much absorbed energy gives twice the new biomass."],
+    ["In another grazer, the fraction of ingested energy assimilated rises from 30% to 60%. If intake and production efficiency stay fixed, what happens to production?", "It doubles", "It stays constant", "For every 100 kJ eaten, the grazer now absorbs 60 kJ instead of 30 kJ. Storing the same share of that energy in tissue doubles production."],
     ["Toxin concentration rises within a single fish over time. What process is measured?", "Bioaccumulation", "Biomagnification", "The comparison follows one individual instead of different food-web levels."],
     ["A newly exposed rock surface lacks soil. Which succession begins there?", "Primary", "Secondary", "Primary succession starts on substrate without established soil."],
     ["Two streams have eight species each and share five. What is the combined richness?", "11", "16", "Subtract the five shared species once from the sum of local counts."],
     ["Handling drops from 20 to 10 seconds. How does maximum prey intake change?", "Doubles", "Halves", "When handling limits feeding, the maximum rate is reciprocal to handling time."],
   ],
   [ // Form F
-    ["Where is total growth fastest under the simple logistic model?", "K/2", "K", "At carrying capacity, per capita growth and total net growth both reach zero."],
+    ["In the simple logistic model with carrying capacity K, at what population size is total growth fastest?", "K/2", "K", "The product of population size and the fraction of unused capacity peaks at K/2. At K, no unused capacity remains and total growth reaches zero."],
     ["Would decomposition consume more or less oxygen if aerobic microbial activity fell?", "Less", "More", "Lower aerobic respiration reduces the demand for dissolved oxygen."],
     ["In a dry habitat the vine increases the host's lifetime seed production and gains support. Which interaction fits?", "Mutualism", "Competition", "Both partners now benefit compared with their performance alone."],
     ["Does a tracer detected in a predator establish that its entire diet came from one source?", "No", "Yes", "A small contribution can carry enough label for detection."],
@@ -176,7 +176,7 @@ export const ecologyChecks: FreshCheck[][] = [
     ["A grazer eats a shrub that shades a seedling. Shrub loss allows the seedling to grow faster. What is the grazer’s effect on the seedling?", "Indirect and positive", "Direct and positive", "The shrub mediates the benefit. The grazer consumes the competitor and thereby releases light for the seedling."],
   ],
   [ // Form I
-    ["An annual multiplier of 0.8 applies twice. What fraction remains?", "0.64", "0.60", "Multiplying by 0.8 in each interval gives 0.8 squared."],
+    ["An annual multiplier of 0.8 applies twice. What fraction remains?", "0.64", "0.60", "Start with 100 individuals. The first interval leaves 80. The second leaves 80% of 80, or 64. The loss shrinks as the starting group gets smaller."],
     ["Which niche incorporates the observed restrictions imposed by competitors?", "Realized", "Fundamental", "The realized niche reflects interactions in the occupied environment."],
     ["Removing a predator erases an indirect cost between two prey species. Which mechanism fits?", "Apparent competition", "Competition for shared seeds", "The indirect effect requires a common predator to connect the prey."],
     ["Which process makes ammonium from organic nitrogen?", "Ammonification", "Denitrification", "Decomposition releases organic nitrogen into an inorganic ammonium pool."],
@@ -237,7 +237,7 @@ export const systematicsChecks: FreshCheck[][] = [
   ],
   [ // Form F
     ["Which covering points toward a diatom?", "Silica frustule", "Cellulose plates and grooves", "Diatoms enclose their cells in overlapping silica shells."],
-    ["Which pair shares an opisthokont ancestor more recently?", "Yeast and whale", "Yeast and moss", "Animals and fungi share a branch distinct from the land plants."],
+    ["Which pair belongs to the opisthokont lineage?", "Yeast and whale", "Yeast and moss", "Animals and fungi share a branch distinct from the land plants."],
   ],
   [ // Form G
     ["What controls movement of many sea star tube feet?", "Water vascular system", "Jointed exoskeleton", "Echinoderms use fluid pressure in a water vascular system."],
@@ -262,7 +262,7 @@ export const systematicsChecks: FreshCheck[][] = [
   [ // Form L
     ["Which lineage has a true coelom lined by mesoderm?", "Annelids", "Nematodes", "Annelids have a true coelom while nematodes have a pseudocoel."],
     ["Which living plant has a dominant gametophyte?", "Moss", "Pine", "The conspicuous green moss plant is usually haploid."],
-    ["Sexual spores inside an ascus point to which group?", "Ascomycota", "Basidiomycota", "Ascomycetes produce sexual ascospores within sacs."],
+    ["Sexual spores inside an ascus point to which group?", "Ascomycota", "Basidiomycota", "An ascus encloses the developing sexual spores. Basidiomycetes typically form sexual spores on the outside of a basidium."],
   ],
   [ // Form M
     ["Which membrane surrounds an amniote embryo in fluid?", "Amnion", "Allantois", "The amnion encloses the fluid-filled compartment around the embryo."],

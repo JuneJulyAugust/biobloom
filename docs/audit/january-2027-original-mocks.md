@@ -1,5 +1,64 @@
 # January 2027 BioBloom originals
 
+## Current practice papers
+
+In G50, pale snails survive more often in each habitat. Across habitats, only 36 of 100 pale snails survive compared with 74 of 100 dark snails. The chart shows rates. The stem supplies the group sizes. A student who chooses C sees why averaging the two percentages gives a tiny group the same weight as a large one. The optional follow-up changes the group sizes. It asks whether the overall comparison would still reverse.
+
+[The practice profiles](../../web/src/content/mocks/practice-profiles.ts) divide 15 papers into seven grouped papers and eight mixed papers. Each row below describes one 50-question paper, with one primary subject per item. Grouping and subject assignments are training choices. Some real questions span subjects.
+
+| Practice model | Forms | Cell | Plant | Animal | Genetics and evolution | Behavior | Ecology | Systematics | Illustrated | Negative instructions |
+| --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 2025 grouped | A, D, F, H, J, L, N | 10 | 8 | 12 | 10 | 3 | 5 | 2 | 4–6 | 6 |
+| 2026 mixed | B, C, E, G, I, K, M, O | 15 | 6 | 10 | 11 | 2 | 3 | 3 | 16 | 5 |
+
+The 2025 model uses the subject counts of the earlier grouped practice form. The [2026 scan](../../raw/usabo-open-exam/markdown/2026/2026_OpenExam.md) supplies 49 questions. The extra animal physiology question fills the remaining practice slot. The classification below makes the estimate reproducible.
+
+| Primary subject | 2026 question numbers | Count |
+| --- | --- | ---: |
+| Cell biology | 10, 12, 14, 17, 20, 24, 25, 29, 31, 32, 34, 36, 37, 41, 42 | 15 |
+| Plant physiology | 1, 21, 28, 30, 39, 46 | 6 |
+| Animal physiology | 6, 8, 13, 16, 26, 40, 44, 47, 48 | 9 |
+| Genetics and evolution | 2, 3, 5, 7, 9, 11, 18, 22, 23, 38, 43 | 11 |
+| Behavior | 4, 45 | 2 |
+| Ecology | 15, 19, 27 | 3 |
+| Systematics | 33, 35, 49 | 3 |
+
+### What to prepare for in 2027
+
+I would prioritize three kinds of decisions. These are predictions about useful practice, with no claim about a future key or a particular paper. The [2025 classroom edition](../../web/src/lib/study/class-order.ts) uses different numbers from the older bank.
+
+| Possible test of reasoning | Examples from the Open | First check |
+| --- | --- | --- |
+| A membrane substitution must fit both a position and a chemical environment | 2025 Q3 and 2026 Q31, Q37 | Locate the residue on the helix before comparing charge and size. |
+| A downstream response survives an upstream defect | 2025 Q9, Q28 and 2026 Q10 | Trace the ordinary route. Identify which steps the second condition bypasses. |
+| Selecting a subgroup changes a probability | 2025 Q34 and 2026 Q18, Q22, Q23 | List the possible offspring. Apply the selection rule before totaling the denominator. |
+
+The biggest uncertainty is how much weight to put on figures. The classroom materials contain 8, 7, 5 and 16 illustrated questions in successive years from 2023 through 2026. One high year gives a reason to practice both formats. It does not establish a rising trend.
+
+### Five additional passes on the originals
+
+AI reviewers used different teaching and learner perspectives. Mechanical checks covered the complete assembled forms. Close reading focused on changed questions, exception wording, data interpretation, calculations and plausible alternative answers. The passes do not establish real-world difficulty or guarantee a unique biological interpretation for every item.
+
+| Pass | Scope | Evidence of the change |
+| --- | --- | --- |
+| 1. Subject coverage | Biology faculty, exam writer and teacher perspectives | Replaced 70 items to change the distribution. Each replacement includes a concept, a worked solution, four distractor explanations and a follow-up. |
+| 2. Scientific precision | A second reader checked the new material | Clarified 23 new prompts and checked that charts supplied the values needed to reason from the evidence. |
+| 3. Teaching clarity | Tutor, teacher and student perspectives | Reworked the other 680 solutions. The review puts the selected distractor and the condition it fails next to the solution. |
+| 4. Exam design | Compared stems and follow-ups for near repeats | Reframed 30 items to test exceptions. A31 now distinguishes 20 of 400 offspring from 20 of 200 retained plants. Converted 21 existing data questions to charts. |
+| 5. Independent checks | Three reviewers screened 250 items each and read the negative instructions | H31 controls for competing cues. O12 distinguishes a large fall from a one-unit drop. O36 removes an ambiguous alternative. |
+
+Compared with the parent revision, 133 of 750 prompt texts and all 750 worked solutions differ. The mean solution length rose from 26.6 to 46.5 whitespace-delimited words. This excludes the concept, first move, choice feedback and follow-up. The bank contains 104 existing images, 64 labeled charts and 59 Markdown tables. Count an illustrated question once when its prompt contains an image or it carries a chart. Negative instructions include NOT, EXCEPT, INCORRECT and FALSE. [The tests](../../web/src/__tests__/mock-plan.test.ts) check the assembled papers, individual keys and the mapping of 3,000 distractors to explanations.
+
+### Review and earlier attempts
+
+The [review page](../../web/src/components/open-result-review.tsx) always shows the submitted answer and solution together. A single optional, unscored follow-up can test the same idea under a different condition. The original question stays read-only. Got it and Ask in class update review progress. The separately scheduled December retest is its own paper.
+
+[Earlier attempts](../../web/src/content/mocks/previous-originals.ts) retain their timed prompts, option order and grading key. For example, a previous O12 answer still refers to the old option. Its explanation now clarifies that both readings fall. A comparison against the original 750 records found no differences in identifiers, formats, timed prompts, ordered options or keys for that edition.
+
+## Historical notes through version 1.10.0
+
+The following counts describe earlier drafts and the previous release. Use the first table above for new attempts.
+
 The [2025 Open](../../raw/usabo-open-exam/markdown/2025/2025_OpenExam.md) has figures in 4 of 50 questions. The [available 2026 Open](../../raw/usabo-open-exam/markdown/2026/2026_OpenExam.md) has figures in 16 of 49. For example, 2025 question 30 asks the reader to trace parallel vessels, while 2026 questions 16, 24 and 37 require reading a muscle image, a metabolic pathway and a helical wheel. Two papers give us useful models for practice. They cannot predict next year’s proportions.
 
 | Paper | Questions | Questions with a figure | Questions with a Markdown table |
@@ -18,7 +77,7 @@ The 2026 Open moves to January 3. The three original forms above now run on Janu
 
 Two questions from that fourth form replace overlapping topics in C. Question 7 asks why an epithelial cell responds to interferon. Its follow-up asks how a natural killer cell can be both a lymphocyte and an innate effector. Question 47 asks which carriers gain electrons along part of the citric acid cycle. Its follow-up moves the starting point to fumarate, so the student must decide which reaction was left out.
 
-## December 29 update
+### December 29 update
 
 In the classroom editions used by the app, 2025 Q20 asks for the exception among ectoderm derivatives. The 2023 Semifinal Q26 asks for a mesoderm derivative. A student can use the same tissue map for both, but the direction of the question changes.
 
@@ -35,7 +94,7 @@ There are close parallels. In the 2022 Semifinal Q54 and 2023 Open Q48, a second
 
 [Forms D through O](../../web/src/content/mocks/fresh-forms.ts) alternate grouped and mixed subjects. Each samples all seven subjects. D through K contain 10 cell, 7 plant, 13 animal, 4 behavior, 9 genetics and evolution, 5 ecology and 2 systematics items. L through O shift one plant and one behavior slot to genetics and systematics. Each uses six diagrams plus quantitative or experimental scenarios. The new forms give less figure practice than the 2026 scan. B and C remain the most figure-intensive originals. The [calendar](../../web/src/lib/study/mock-schedule.ts) places four mocks per week in the last two weeks of January.
 
-## Research connections
+### Research connections
 
 A structure model can place two charged groups next to each other. What evidence would show that their interaction stabilizes the protein? In A1 the decisive observation is how a pair of changes affects measured stability compared with either change alone. In B16 a student must read several side chains on the same face of a helix. The available 2026 paper also asks students to reason about membrane helices in Q31 and Q37. These tasks reward distinguishing a geometric prediction from a functional measurement. A recent example of the first kind of evidence is [AlphaFold 3’s prediction of molecular interactions](https://www.nature.com/articles/s41586-024-07487-w).
 
@@ -49,7 +108,7 @@ The [15 research examples](../../web/src/content/mocks/research-connections.ts) 
 | G44 | Separate the loss of immune restraint from the later metabolic effects of low insulin. Compare the signs in 2026 Q48. | The [2025 Nobel Prize in Physiology or Medicine](https://www.nobelprize.org/uploads/2025/10/press-medicineprize2025.pdf#page=1) recognized discoveries in peripheral immune tolerance. |
 | N5 | To find the fraction of R-positive cells also expressing S, count cells with both markers and divide by all R-positive cells. | A [2025 single-cell and spatial atlas](https://www.nature.com/articles/s41590-025-02267-8) illustrates the difference between a tissue and an individual cell. |
 
-## Five review passes
+### Earlier five review passes
 
 The reviewers were software agents using different perspectives. Checks ran over the full banks, with close reading of selected cases. They did not independently derive a new answer key for every paper. The [review test](../../web/src/__tests__/open-review.test.ts) exercises each option in the same order used by the result page. The [paper test](../../web/src/__tests__/mock-plan.test.ts) verifies all 15 forms and the transfer and retry flow.
 

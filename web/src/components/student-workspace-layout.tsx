@@ -1,9 +1,10 @@
-import { BookOpen, ClipboardList, ListChecks } from 'lucide-react'
+import { BookOpen, ClipboardList, ListChecks, Map } from 'lucide-react'
 import type { ReactNode } from 'react'
 
 const areas = [
   { id: 'chapters', title: 'Chapters', icon: BookOpen },
-  { id: 'review', title: 'Review', icon: ListChecks },
+  { id: 'review', title: 'December review', icon: ListChecks },
+  { id: 'map', title: 'January study map', icon: Map },
   { id: 'mock', title: 'Mock exams', icon: ClipboardList },
 ] as const
 

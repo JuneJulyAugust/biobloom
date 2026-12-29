@@ -4,7 +4,7 @@ import { describe, expect, it } from 'vitest'
 
 import { researchConnections } from '@/content/mocks/research-connections'
 import { openReviewPlan } from '@/lib/study/open-review'
-import { buildMockPlan } from '@/lib/study/mock-plan'
+import { buildMockPlan, paperForAttempt, timedResult } from '@/lib/study/mock-plan'
 import { needsReview, recordMockReview } from '@/lib/study/original-review'
 import { isOriginal, mockHref, mockSchedule } from '@/lib/study/mock-schedule'
 import { buildOpenMockPapers, mockQuestionPoints, mockResult, type MockAttempt } from '@/lib/study/open-mock'
@@ -123,6 +123,67 @@ describe('SpringLight preparation for the 2027 Open', () => {
     expect(mockQuestionPoints(short, ['b', 'c'])).toBe(0)
   })
 
+  it('matches the two Open subject profiles and uses a shared scale for every new graph', () => {
+    const forms = plan.filter(p => isOriginal(p.id))
+    expect(forms.filter(p => p.profile === '2025')).toHaveLength(7)
+    expect(forms.filter(p => p.profile === '2026')).toHaveLength(8)
+    const areas = ['Cell biology', 'Plant physiology', 'Animal physiology', 'Behavior', 'Genetics & evolution', 'Ecology', 'Systematics']
+    const plots = new Set<string>()
+    for (const { id, profile, questions } of forms) {
+      const subjects = questions.map(q => q.lesson!.area)
+      const counts = areas.map(area => subjects.filter(s => s === area).length)
+      if (profile === '2025') {
+        expect(counts, id).toEqual([10, 8, 12, 3, 10, 5, 2])
+        expect(subjects.filter((s, i) => s !== subjects[i - 1]), id).toHaveLength(7)
+      } else {
+        expect(counts, id).toEqual([15, 6, 10, 2, 11, 3, 3])
+        expect(new Set(subjects.slice(0, 10)).size, id).toBeGreaterThanOrEqual(3)
+        expect(questions.filter(q => q.plot || q.promptMarkdown.includes('![')), id).toHaveLength(16)
+      }
+      for (const { plot } of questions) {
+        if (!plot) continue
+        plots.add(JSON.stringify(plot))
+        expect(new Set(plot.categories).size).toBe(plot.categories.length)
+        expect(plot.series.length).toBeLessThanOrEqual(2)
+        expect(Math.max(...plot.series.flatMap(([, values]) => values))).toBeGreaterThan(0)
+        for (const [, values] of plot.series) {
+          expect(values.length).toBe(plot.categories.length)
+          expect(values.every(v => Number.isFinite(v) && v >= 0)).toBe(true)
+        }
+      }
+    }
+    expect(plots.size).toBe(64)
+  })
+
+  it('keeps historical wording with an earlier choice and explains the correction', () => {
+    const paper = plan.find(p => p.id === 'original-o')!
+    const active = paperForAttempt(paper, empty, 2).questions[11]!
+    expect(active.choices[1]!.text).toBe('Only the ligand-evoked response drops')
+    expect(active.explanation).toContain('Both values fall')
+    expect(active.plot).toBeUndefined()
+    const revised = paper.questions[11]!
+    expect(revised.choices[1]!.text).toBe('Only the ligand-evoked response drops sharply')
+    expect(revised.plot).toBeDefined()
+  })
+
+  it('keeps old original prompts, choices, checks and grades together through submission', () => {
+    for (const paper of plan.filter(p => isOriginal(p.id))) {
+      const earlier = paper.previousQuestions!
+      const answers = Object.fromEntries(earlier.map(q => [q.id, q.correctChoiceIds]))
+      for (const attempt of [{ ...empty, answers }, { ...empty, answers, submittedAt: 1 }]) {
+        const prior = paperForAttempt(paper, attempt, 2)
+        expect(prior.questions).toBe(earlier)
+        expect(prior.profile).toBeUndefined()
+        expect(prior.previousQuestions).toBeUndefined()
+        expect(timedResult(paper, attempt).points).toBe(50)
+        expect(timedResult(prior, attempt).points).toBe(50)
+        const current = { ...attempt, edition: 'original-2027' as const }
+        expect(paperForAttempt(paper, current, 2)).toBe(paper)
+        expect(timedResult(paper, current)).toEqual(mockResult(paper, current))
+      }
+    }
+  })
+
   it('pairs every original with a distinct concept, transfer and explanations for all choices', () => {
     const prompts = new Set<string>()
     const concepts = new Set<string>()
@@ -143,7 +204,7 @@ describe('SpringLight preparation for the 2027 Open', () => {
         ...empty, answers: Object.fromEntries(paper.questions.map(q => [q.id, ['a']])),
       })
       const reversed = paper.questions.filter(q => /\b(EXCEPT|FALSE|INCORRECT|NOT)\b/.test(q.promptMarkdown))
-      expect(reversed.length, paper.id).toBeGreaterThan(0)
+      expect(reversed, paper.id).toHaveLength(paper.profile === '2025' ? 6 : 5)
       expect(exceptions.map(item => item.question.id)).toEqual(expect.arrayContaining(reversed.map(q => q.id)))
       expect(paper.questions.filter(q => q.promptMarkdown.includes('![')).length).toBeGreaterThanOrEqual(paper.id.slice(-1) >= 'd' ? 6 : 4)
       expect(paper.questions.filter(q => q.promptMarkdown.includes('|---')).length).toBeGreaterThanOrEqual(2)
@@ -184,16 +245,16 @@ describe('SpringLight preparation for the 2027 Open', () => {
     expect(figures.size).toBe(104)
   })
 
-  it('can clear every blank by applying its concept and answering again without adding timed points', () => {
+  it('allows one optional check and reflection but never another exam answer', () => {
     for (const paper of plan.filter(p => isOriginal(p.id))) {
       let attempt: MockAttempt = { ...empty, submittedAt: 1 }
       for (const question of paper.questions) {
         const key = question.lesson!.transfer[2]
         attempt = recordMockReview(attempt, question, 1 - key, 2)
         expect(needsReview(question, attempt)).toBe(true)
-        attempt = recordMockReview(attempt, question, key, 3)
-        expect(needsReview(question, attempt)).toBe(true)
-        attempt = recordMockReview(attempt, question, question.correctChoiceIds[0]!, 4)
+        expect(recordMockReview(attempt, question, key, 3)).toBe(attempt)
+        expect(recordMockReview(attempt, question, question.correctChoiceIds[0]!, 4)).toBe(attempt)
+        attempt = recordMockReview(attempt, question, 'got-it', 5)
         expect(needsReview(question, attempt)).toBe(false)
       }
       expect(Object.keys(attempt.review!)).toHaveLength(50)
@@ -201,7 +262,7 @@ describe('SpringLight preparation for the 2027 Open', () => {
     }
   })
 
-  it('keeps flagged answers in review, requires transfer before retry and guards the timer boundary', () => {
+  it('keeps flagged answers in review, respects legacy progress and guards the timer boundary', () => {
     const item = plan.find(p => p.id === 'original-c')!.questions[0]!
     const answer = item.correctChoiceIds[0]!
     const transfer = item.lesson!.transfer[2]
@@ -215,7 +276,10 @@ describe('SpringLight preparation for the 2027 Open', () => {
     expect(recordMockReview(passed, item, transfer, end)).toBe(passed)
     expect(recordMockReview(passed, item, 'z', end)).toBe(passed)
     expect(needsReview(item, passed)).toBe(true)
-    expect(needsReview(item, recordMockReview(passed, item, answer, end))).toBe(false)
+    expect(recordMockReview(passed, item, answer, end)).toBe(passed)
+    const legacy = { ...passed, review: { [item.id]: { transfer: [1 - transfer, transfer], retries: [answer] } } }
+    expect(needsReview(item, legacy)).toBe(false)
+    expect(recordMockReview(legacy, item, answer, end)).toBe(legacy)
     const unflagged = { ...timed, flagged: [] }
     expect(needsReview(item, unflagged)).toBe(false)
     expect(needsReview(item, recordMockReview(unflagged, item, 1 - transfer, end))).toBe(true)

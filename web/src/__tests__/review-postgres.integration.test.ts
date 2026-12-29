@@ -164,7 +164,10 @@ describe.skipIf(!testDatabaseUrl)('review migrations and PostgreSQL persistence'
     expect((await save({ ...resumed, pauseEvents: twoBreaks }, 3, 'dec-retest', limit + 10)).status).toBe(200)
     expect((await save({ ...resumed, pauseEvents: twoBreaks, answers: {} }, 4, 'dec-retest', limit + 11)).status).toBe(409)
     const latest = { ...empty, currentQuestionId: 'original-o-Q50' }
-    expect((await save(latest, 0, 'original-o.v2')).status).toBe(200)
+    expect((await save({ ...empty, edition: 'original-2027' })).status).toBe(400)
+    expect((await save({ ...latest, edition: 'class' }, 0, 'original-o.v2')).status).toBe(400)
+    expect((await save({ ...latest, edition: 'original-2027' }, 0, 'original-o.v2')).status).toBe(200)
+    expect((await save(latest, 1, 'original-o.v2')).status).toBe(409)
 
     const id = 'semi-2023-Q01'
     const active = { ...empty, currentQuestionId: id }
@@ -175,10 +178,13 @@ describe.skipIf(!testDatabaseUrl)('review migrations and PostgreSQL persistence'
     expect(results.map(response => response.status).sort()).toEqual([200, 409])
     const deadline = startedAt + 120 * 60_000
     expect((await save(active, 2, paper, deadline)).status).toBe(409)
-    const review = { [id]: { retries: ['b'], transfer: [1, 0] } }
+    const review = { [id]: { retries: [], transfer: [1] } }
     expect((await save({ ...answered, review }, 2, paper, deadline)).status).toBe(200)
     expect((await save(answered, 3, paper, deadline)).status).toBe(409)
-    const reviewed = { [id]: { retries: ['b', 'a'], transfer: [1, 0] } }
+    for (const next of [{ retries: ['b'], transfer: [1] }, { retries: [], transfer: [1, 0] }, { retries: [], transfer: [0] }]) {
+      expect((await save({ ...answered, review: { [id]: next } }, 3, paper, deadline)).status).toBe(409)
+    }
+    const reviewed = { [id]: { ...review[id]!, reflection: 'got-it' as const } }
     expect((await save({ ...answered, review: reviewed }, 3, paper, deadline)).status).toBe(200)
   })
 
