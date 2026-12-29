@@ -574,6 +574,30 @@ describe('SpringLight mock workspace', () => {
     expect(screen.queryByText('You chose B')).toBeNull()
   })
 
+  it('keeps the dive table visible and explains the chosen distractor only after submission', async () => {
+    const user = userEvent.setup()
+    let stored: string | null = null
+    vi.stubGlobal('localStorage', {
+      getItem: () => stored, setItem: (_: string, value: string) => { stored = value },
+    })
+    render(<StudentStudyWorkspace chapters={mockChapters} studentId="read-table" initialStudyArea="mock" initialMockId="original-m" />)
+    await user.click(await screen.findByRole('button', { name: 'Start 50-minute mock' }))
+    await user.click(screen.getByRole('button', { name: 'Question 30, unanswered' }))
+    expect(screen.getByRole('columnheader', { name: 'Brain share of output' })).toBeVisible()
+    expect(screen.getByRole('cell', { name: '20%' })).toBeVisible()
+    await user.click(screen.getByRole('radio', { name: /It doubles to 800/ }))
+    expect(screen.queryByText(/Doubling the share would/)).toBeNull()
+    expect(screen.queryByText(/The brain receives 10%/)).toBeNull()
+    await user.click(screen.getByRole('button', { name: 'Finish exam' }))
+    await user.click(screen.getByRole('button', { name: 'Submit exam' }))
+    expect(screen.getByRole('cell', { name: '20%' })).toBeVisible()
+    expect(screen.getByText('You chose A')).toBeVisible()
+    expect(screen.getByText('Answer E')).toBeVisible()
+    expect(screen.getByText(/Doubling the share would/)).toBeVisible()
+    expect(screen.getByText(/The brain receives 10%/)).toBeVisible()
+    expect(screen.queryByRole('radio', { name: /It doubles to 800/ })).toBeNull()
+  })
+
   it('keeps the timed answer and solution visible after one practice choice and reload', async () => {
     const user = userEvent.setup()
     const saved = new Map<string, string>()

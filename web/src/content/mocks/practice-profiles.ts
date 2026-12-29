@@ -8,6 +8,10 @@ import { plants } from './profile-plant'
 import { evidence } from './profile-evidence'
 import { evolution } from './profile-evolution'
 import { mechanisms } from './profile-mechanisms'
+import { investigationsAD } from './investigations-ad'
+import { investigationsEH } from './investigations-eh'
+import { investigationsIL } from './investigations-il'
+import { investigationsMO } from './investigations-mo'
 import { cellContrasts } from './profile-cell-contrasts'
 import { physiologyContrasts } from './profile-physiology-contrasts'
 import { evolutionContrasts } from './profile-evolution-contrasts'
@@ -15,6 +19,7 @@ import { evolutionContrasts } from './profile-evolution-contrasts'
 // Subject changes refer to the previous edition. The second pass uses the
 // resulting printed numbers so a comparison stays with its intended topic.
 const subjects: Record<string, Replacement> = { ...cellFirst, ...cellLate, ...plants, ...evolution }
+export const investigations: Record<string, Replacement> = { ...investigationsAD, ...investigationsEH, ...investigationsIL, ...investigationsMO }
 const contrasts: Record<string, Replacement> = { ...cellContrasts, ...physiologyContrasts, ...evolutionContrasts, ...mechanisms }
 
 // Reuse the letter distribution and transfer sides, never the old reasons.
@@ -50,8 +55,8 @@ export function practiceProfile(id: OriginalId, previous: MockQuestion[]) {
   const questions = revised.map((item, index) => {
     const { id, number } = previous[index]!
     const question = item.id === id ? item : { ...item, id, number }
-    const contrast = contrasts[id]
-    if (contrast) return substitute(question, contrast)
+    const replacement = investigations[id] ?? contrasts[id]
+    if (replacement) return substitute(question, replacement)
     const observation = evidence[id]
     return observation ? { ...question, promptMarkdown: observation[0], plot: observation[1] } : question
   })

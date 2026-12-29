@@ -47,7 +47,18 @@ AI reviewers used different teaching and learner perspectives. Mechanical checks
 | 4. Exam design | Compared stems and follow-ups for near repeats | Reframed 30 items to test exceptions. A31 now distinguishes 20 of 400 offspring from 20 of 200 retained plants. Converted 21 existing data questions to charts. |
 | 5. Independent checks | Three reviewers screened 250 items each and read the negative instructions | H31 controls for competing cues. O12 distinguishes a large fall from a one-unit drop. O36 removes an ambiguous alternative. |
 
-Compared with the parent revision, 133 of 750 prompt texts and all 750 worked solutions differ. The mean solution length rose from 26.6 to 46.5 whitespace-delimited words. This excludes the concept, first move, choice feedback and follow-up. The bank contains 104 existing images, 64 labeled charts and 59 Markdown tables. Count an illustrated question once when its prompt contains an image or it carries a chart. Negative instructions include NOT, EXCEPT, INCORRECT and FALSE. [The tests](../../web/src/__tests__/mock-plan.test.ts) check the assembled papers, individual keys and the mapping of 3,000 distractors to explanations.
+### New questions in all 15 papers
+
+Relative to `d0be3019`, each paper replaces ten questions. Five use a new data table. The other five use new problems without tables. The [150 replacements](../../web/src/content/mocks/practice-profiles.ts) include new choices, worked solutions, four explanations of incorrect answers and one follow-up each. The correct letter at each position stays fixed. The answer text and feedback travel together when inserted at that position.
+
+| Item | Previous task | New task | Evidence needed |
+| --- | --- | --- | --- |
+| A05 | Predict cell volume from solute permeability | Explain when two cells adhere | Compare all three cadherin pairings with and without calcium. |
+| I11 | Identify the product of a thyroid follicle | Infer what a cytotoxic T cell recognizes | Killing reaches 84% with peptide P on X and stays near 2–3% if either component changes. |
+| M23 | Identify the reaction releasing carbon dioxide | Measure flow through a metabolic intermediate | Pool C falls by 35 units while receiving 40. Its total output equals the 75 units gained by sugar. |
+| O50 | Identify metal-binding amino acids | Order nine residues using two sets of fragments | The terminal TV in one digest overlaps YKTV in the other, placing SFYK immediately before TV. |
+
+Across both rounds, 283 of 750 prompts differ from the bank at `12b7e078`. This count includes chart conversions and wording changes. All 750 worked solutions differ. The current bank contains 104 existing images, 64 labeled charts and 134 Markdown tables. The illustrated column above counts questions with images or charts. Tables are counted separately. Negative instructions include NOT, EXCEPT, INCORRECT and FALSE. [The tests](../../web/src/__tests__/mock-plan.test.ts) check the assembled papers, data table shapes, keys and the mapping of distractors to explanations. The [submission test](../../web/src/__tests__/open-mock.test.tsx) checks that the M30 table remains visible and the selected distractor is explained only after submission.
 
 ### Review and earlier attempts
 

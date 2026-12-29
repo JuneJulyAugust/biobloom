@@ -2,6 +2,7 @@
 import { readFileSync } from 'node:fs'
 import { describe, expect, it } from 'vitest'
 
+import { investigations } from '@/content/mocks/practice-profiles'
 import { researchConnections } from '@/content/mocks/research-connections'
 import { openReviewPlan } from '@/lib/study/open-review'
 import { buildMockPlan, paperForAttempt, timedResult } from '@/lib/study/mock-plan'
@@ -153,6 +154,35 @@ describe('SpringLight preparation for the 2027 Open', () => {
       }
     }
     expect(plots.size).toBe(64)
+  })
+
+  it('includes ten new investigations per paper with intact tables, keys and feedback', () => {
+    const forms = plan.filter(p => isOriginal(p.id))
+    const previous = new Set(forms.flatMap(p => p.previousQuestions!.map(q => q.promptMarkdown)))
+    expect(Object.keys(investigations)).toHaveLength(150)
+    for (const { id, questions } of forms) {
+      const items = questions.filter(q => investigations[q.id])
+      expect(items, id).toHaveLength(10)
+      expect(items.filter(q => q.promptMarkdown.includes('|---')), id).toHaveLength(5)
+      for (const q of items) {
+        const [area, [prompt, answer, b, c, d, e, solution], check, [concept, bridge], reasons] = investigations[q.id]!
+        expect(previous.has(prompt), q.id).toBe(false)
+        expect(q.promptMarkdown).toBe(prompt)
+        expect(q.explanation).toBe(solution)
+        expect(q.lesson).toMatchObject({ area, concept, bridge })
+        const [question, choices, side, rationale] = q.lesson!.transfer
+        expect([question, choices[side], choices[1 - side], rationale]).toEqual(check)
+        const key = q.choices.findIndex(choice => choice.id === q.correctChoiceIds[0])
+        expect(q.choices[key]!.text).toBe(answer)
+        expect(q.choices.filter((_, i) => i !== key).map(choice => choice.text)).toEqual([b, c, d, e])
+        expect(q.lesson!.reasons!.filter((_, i) => i !== key)).toEqual(reasons)
+        const rows = prompt.split('\n').filter(line => line.startsWith('|'))
+        if (rows.length === 0) continue
+        expect(rows.length, q.id).toBeGreaterThanOrEqual(4)
+        expect(new Set(rows.map(row => row.split('|').length)).size, q.id).toBe(1)
+        expect(rows[1], q.id).toMatch(/^(\|---)+\|$/)
+      }
+    }
   })
 
   it('keeps historical wording with an earlier choice and explains the correction', () => {
