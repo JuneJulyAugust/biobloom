@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="314" viewBox="0 0 480 314" font-family="Arial, sans-serif">
+<title>Food delivered to two sites</title>
+<rect x="0" y="0" width="480" height="314" rx="9" fill="#f7faf9"/>
+<text x="240" y="28" text-anchor="middle" fill="#183e39" font-size="20" font-weight="bold">Food delivered to two sites</text>
+<path d="M78 246h356" fill="none" stroke="#c8dad4" stroke-width="1.2" />
+<text x="68" y="252" text-anchor="end" fill="#183e39" font-size="18">0</text>
+<path d="M78 198h356" fill="none" stroke="#c8dad4" stroke-width="1.2" />
+<text x="68" y="204" text-anchor="end" fill="#183e39" font-size="18">24</text>
+<path d="M78 150h356" fill="none" stroke="#c8dad4" stroke-width="1.2" />
+<text x="68" y="156" text-anchor="end" fill="#183e39" font-size="18">48</text>
+<path d="M78 102h356" fill="none" stroke="#c8dad4" stroke-width="1.2" />
+<text x="68" y="108" text-anchor="end" fill="#183e39" font-size="18">72</text>
+<path d="M78 54h356" fill="none" stroke="#c8dad4" stroke-width="1.2" />
+<text x="68" y="60" text-anchor="end" fill="#183e39" font-size="18">96</text>
+<path d="M78 246v-192" fill="none" stroke="#dbe7e3" stroke-width="1.2" />
+<text x="78" y="268" text-anchor="middle" fill="#183e39" font-size="18">0</text>
+<path d="M167 246v-192" fill="none" stroke="#dbe7e3" stroke-width="1.2" />
+<text x="167" y="268" text-anchor="middle" fill="#183e39" font-size="18">1</text>
+<path d="M256 246v-192" fill="none" stroke="#dbe7e3" stroke-width="1.2" />
+<text x="256" y="268" text-anchor="middle" fill="#183e39" font-size="18">2</text>
+<path d="M345 246v-192" fill="none" stroke="#dbe7e3" stroke-width="1.2" />
+<text x="345" y="268" text-anchor="middle" fill="#183e39" font-size="18">3</text>
+<path d="M434 246v-192" fill="none" stroke="#dbe7e3" stroke-width="1.2" />
+<text x="434" y="268" text-anchor="middle" fill="#183e39" font-size="18">4</text>
+<path d="M78 54V246h356" fill="none" stroke="#183e39" stroke-width="2" />
+<text x="234" y="294" text-anchor="middle" fill="#183e39" font-size="18">Time (min)</text>
+<g transform="translate(22 150) rotate(-90)"><text x="0" y="0" text-anchor="middle" fill="#183e39" font-size="18">Total food (units)</text>
+</g>
+<path d="M78 246L434 54" fill="none" stroke="#157065" stroke-width="4" />
+<path d="M78 246L434 150" fill="none" stroke="#356da1" stroke-width="4" />
+<circle cx="167" cy="198" r="4" stroke="#157065" stroke-width="3" fill="#fff"/>
+<rect x="162" y="217" width="10" height="10" rx="2" fill="#356da1"/>
+<circle cx="256" cy="150" r="4" stroke="#157065" stroke-width="3" fill="#fff"/>
+<rect x="251" y="193" width="10" height="10" rx="2" fill="#356da1"/>
+<circle cx="345" cy="102" r="4" stroke="#157065" stroke-width="3" fill="#fff"/>
+<rect x="340" y="169" width="10" height="10" rx="2" fill="#356da1"/>
+<circle cx="434" cy="54" r="4" stroke="#157065" stroke-width="3" fill="#fff"/>
+<rect x="429" y="145" width="10" height="10" rx="2" fill="#356da1"/>
+<text x="366" y="67" text-anchor="middle" fill="#157065" font-size="18" font-weight="bold">Site X</text>
+<text x="401" y="183" text-anchor="middle" fill="#356da1" font-size="18" font-weight="bold">Site Y</text>
+</svg>

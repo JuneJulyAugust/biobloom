@@ -1,7 +1,7 @@
 import { useState } from 'react'
 
 import { TRAP_LABELS, TRAP_TAGS, type GuidedLab, type ReviewCard } from '@/lib/review/content-schema'
-import { mockHref, mockSchedule, mockTitle } from '@/lib/study/mock-schedule'
+import { mockHref, mockSchedule, mockTitle, practiceLabel } from '@/lib/study/mock-schedule'
 import { reviewDateLabel } from '@/lib/review/december-inputs'
 import {
   decemberCalendarDays,
@@ -36,11 +36,11 @@ const patternAdvice: Record<keyof typeof TRAP_LABELS, string> = {
 const STATUS_ORDER = ['repair', 'reopened', 'learning', 'mastered', 'flagged'] as const satisfies readonly ReviewStateStatus[]
 
 const januaryWeeks = [
-  [1, 3, 'Compare the December attempts', 'Separate misses, guesses and blanks. Choose two recurring concepts to check against the first original mock.'],
+  [1, 3, 'Review the holiday tests', 'Separate misses, guesses and blanks. Check two recurring concepts before the 2026 Open.'],
   [4, 10, 'Prepare for class', 'For each flagged question, write down the choice you almost picked and the clue that ruled it out.'],
   [11, 17, 'Test what lasted', 'Retry four misses from last week without hints. Use the first step you cannot explain to choose a lab.'],
-  [18, 24, 'Mix topics', 'Read the units and axes before choosing an answer. For select-all questions, check each unchecked option once more.'],
-  [25, 31, 'Review the semifinals', 'Compare your work with the class key. Bring one calculation and one mechanism you still find difficult to each class.'],
+  [18, 24, 'Mix topics', 'Read the units and axes before choosing an answer. Explain why each tempting alternative fails.'],
+  [25, 31, 'Consolidate the Open papers', 'Use the time between mocks to revisit one calculation and one mechanism without notes.'],
 ] as const
 
 export function DecemberPlan({ selectedDate, states, events, cardsById, onSelectDate, savedSizes = {}, labs = [], labCompletionDates = {} }: {
@@ -97,7 +97,7 @@ export function DecemberPlan({ selectedDate, states, events, cardsById, onSelect
                       const day = Number(date.slice(-2))
                       return date.startsWith('2027-01') && start <= day && day <= end
                     })
-                      .map(({ id, date, classDate }) => <a key={id} href={mockHref(id)}>{reviewDateLabel(date)} · {mockTitle(id)}{classDate ? ' · Class ' + reviewDateLabel(classDate) : ' · Sunday mock'}</a>)}
+                      .map(({ id, date, classDate }) => <a key={id} href={mockHref(id)}>{reviewDateLabel(date)} · {mockTitle(id)}{classDate ? ' · Class ' + reviewDateLabel(classDate) : ' · ' + practiceLabel(id)}</a>)}
                   </div>
                 </div>
               </li>

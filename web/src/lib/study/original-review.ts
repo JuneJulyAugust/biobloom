@@ -1,4 +1,4 @@
-import { isMockFinished, mockQuestionPoints, type MockAttempt, type MockQuestion } from './open-mock'
+import { decemberRetestMinutes, isMockFinished, mockQuestionPoints, type MockAttempt, type MockQuestion } from './open-mock'
 
 export function fullCredit(question: MockQuestion, answer: string[] | undefined) {
   return mockQuestionPoints(question, answer) === (question.points ?? 1)
@@ -21,7 +21,7 @@ export function needsReview(question: MockQuestion, attempt: MockAttempt) {
 export function recordMockReview(attempt: MockAttempt, question: MockQuestion, choice: string | number, now: number): MockAttempt {
   const { id } = question
   const lesson = question.lesson
-  if (!isMockFinished(attempt, now, lesson?.minutes)) return attempt
+  if (!isMockFinished(attempt, now, question.retest ? decemberRetestMinutes : lesson?.minutes)) return attempt
   const previous = attempt.review?.[id] ?? { transfer: [], retries: [] }
   if (choice === 'got-it' || choice === 'ask') {
     if (previous.reflection === choice) return attempt

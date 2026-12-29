@@ -2,6 +2,7 @@ import type { OpenCoaching } from './open-coaching'
 
 export const coaching2022: Record<number, OpenCoaching> = {
   1: {
+    foundation: 'A binding site is the part of a molecule that contacts a partner. The wording identifies the recipient of a chemical change. Separate the molecule receiving the mark from the molecule that normally binds there.',
     distractors: {
       A: 'The stem specifies a chemical mark on RNA. It gives no evidence of an altered nucleotide sequence.',
       B: 'Efflux describes movement out of a cell. The observation concerns a molecular binding site.',
@@ -18,6 +19,7 @@ export const coaching2022: Record<number, OpenCoaching> = {
     answer: 'No. A chemical modification can leave the sequence unchanged.',
   },
   2: {
+    foundation: 'A bilayer has watery surfaces and a hydrocarbon interior. Look for a continuous run of residues compatible with that interior. One hydrophobic side chain in an otherwise charged stretch is weak evidence.',
     distractors: {
       A: 'The leucines fit the membrane, but arginine and glutamate introduce two charges.',
       B: 'Arginine and glutamate carry charge, and two prolines can disrupt a membrane-spanning helix.',
@@ -34,6 +36,7 @@ export const coaching2022: Record<number, OpenCoaching> = {
     answer: 'Aspartate and glutamate, abbreviated D and E.',
   },
   3: {
+    foundation: 'Graft terminology classifies the relationship between donor and recipient. Ask whether they are the same individual, genetically identical individuals, different members of one species, or members of different species.',
     distractors: {
       A: 'Integrating new DNA can disrupt an existing gene. That possibility makes mutation a valid concern.',
       B: 'Telomerase supports prolonged self-renewal. A particular number of divisions is an illustration, never a guarantee.',
@@ -50,6 +53,7 @@ export const coaching2022: Record<number, OpenCoaching> = {
     answer: 'No. Other immune differences can remain.',
   },
   4: {
+    foundation: 'A receptor relays information through a chain of interacting molecules. A useful way to reason about an excessive response is to draw each interaction as stimulating or inhibiting the next step.',
     distractors: {
       B: 'Genes downstream of the signal have other roles, and binding their DNA need not block signaling.',
       C: 'Keeping the pathway active sustains the very signal associated with excessive growth.',
@@ -66,6 +70,7 @@ export const coaching2022: Record<number, OpenCoaching> = {
     answer: 'It affects many unrelated cellular functions.',
   },
   5: {
+    foundation: 'A contact depends on both partners. Opposite charges attract, nonpolar surfaces can pack together and polar groups may form hydrogen bonds. Apply the same test at each position in sequence.',
     distractors: {
       A: 'Serine is polar beside valine, and histidine is less reliably positive than arginine near neutral pH.',
       B: 'Asparagine can hydrogen-bond but lacks the positive charge that would attract aspartate.',
@@ -82,6 +87,7 @@ export const coaching2022: Record<number, OpenCoaching> = {
     answer: 'Both usually carry negative charges at physiological pH.',
   },
   6: {
+    foundation: 'Regulation can respond to more than one signal. Make a small truth table for the possible nutrient states. Decide when the alternative product is actually needed before assigning each regulatory input.',
     distractors: {
       A: 'Both signals would increase AL-2 production even when the preferred product or enough AL-2 was available.',
       B: 'AL-2 feedback fits, but X would promote the alternative just when the preferred pathway becomes available.',
@@ -98,6 +104,7 @@ export const coaching2022: Record<number, OpenCoaching> = {
     answer: 'No. The choices provide only one pair of corepressors.',
   },
   7: {
+    foundation: 'A gap junction is a direct channel between neighboring cells. Compare the distance and the number of membranes crossed by a signal traveling directly with a signal released into extracellular space.',
     distractors: {
       A: 'A chemical synapse adds time for transmitter release, diffusion and receptor binding.',
       C: 'A phosphorylation cascade relays information inside a cell. It still needs a means of crossing between cells.',
@@ -114,6 +121,7 @@ export const coaching2022: Record<number, OpenCoaching> = {
     answer: 'Electrical coupling through gap junctions.',
   },
   8: {
+    foundation: 'An oligomer is an assembly of protein subunits. Under conditions that preserve an assembly, its apparent mass can reflect the number of subunits. Check which associations survive the measurement.',
     distractors: {
       A: 'Dimerization fits, but the larger complex usually travels less far and remains near the top.',
       B: 'The lower band likely contains monomers. Reduced ligand binding gives no direct evidence of unfolding.',
@@ -130,6 +138,7 @@ export const coaching2022: Record<number, OpenCoaching> = {
     answer: 'The unpaired receptor population.',
   },
   9: {
+    foundation: 'A constraint is a requirement that a candidate must satisfy. Apply the exclusion criterion first so an attractive value on a second measure cannot rescue an incompatible choice.',
     distractors: {
       A: 'In the exam table, 2 falls below the row’s resistance cutoff of 6.',
       C: 'Ten lies between the listed thresholds, so the table leaves sensitivity uncertain.',
@@ -146,6 +155,7 @@ export const coaching2022: Record<number, OpenCoaching> = {
     answer: 'No. Use the row-specific comparison.',
   },
   10: {
+    foundation: 'A substitution can leave the encoded residue unchanged, replace it with another amino acid or create a stop. Read the symbols on both sides of the position number before naming the event.',
     distractors: {
       A: 'A nonsense change introduces a stop. Glycine is an amino acid.',
       C: 'The amino acid changed from aspartate to glycine, ruling out a silent substitution.',
@@ -162,6 +172,7 @@ export const coaching2022: Record<number, OpenCoaching> = {
     answer: 'No. Frequency and molecular effect are separate properties.',
   },
   11: {
+    foundation: 'Leaf hairs alter the small layer of air and light at a leaf surface. Color is a clue to how much incident energy reaches the tissue underneath.',
     distractors: {
       B: 'Abaxial usually means the lower surface, which receives less direct sunlight on a horizontal leaf.',
       C: 'The side fits. A thicker boundary layer could form on either face, while silver suggests reflection.',
@@ -178,10 +189,11 @@ export const coaching2022: Record<number, OpenCoaching> = {
     answer: 'No. Leaf orientation and habitat matter.',
   },
   12: {
+    foundation: 'Transpiration is water loss as vapor. It depends on both the vapor gradient and the ease of movement through pores. Hold the stated conditions fixed before predicting a response.',
     distractors: {
       A: 'Cold can promote stomatal closure in many plants, although the response varies.',
       B: 'Prolonged drought can accelerate leaf loss and reduce the area available for transpiration.',
-      C: 'More humid air reduces the vapor gradient driving water out of the leaf.',
+      C: 'At fixed temperature and pore opening, more humid air means a smaller difference in water vapor across the pore. Less water then escapes per second.',
       E: 'Wind generally sweeps humid air away from the leaf, so E is also a defensible answer to a question asking for a false statement.',
     },
     aim: 'Which prediction fails if humidity and stomatal opening stay constant?',
@@ -191,14 +203,15 @@ export const coaching2022: Record<number, OpenCoaching> = {
     ],
     trap: 'Wind usually removes humid boundary air.',
     check: 'What effect does higher humidity have?',
-    answer: 'It reduces the gradient.',
+    answer: 'At fixed leaf temperature, more humid air reduces the vapor difference across an open pore. That slows outward diffusion.',
     caution: 'The class key chooses D. E also reverses the usual effect of wind on the humid air next to a leaf.',
   },
   13: {
+    foundation: 'Heterospory means producing two kinds of spores that develop into different gametophytes. Label spore, gametophyte and gamete separately. A pollen grain represents a stage containing cells.',
     distractors: {
-      A: 'The visible tree is the sporophyte. Its pollen and female gametophytes are much smaller.',
+      A: 'Compare the entire pine tree with the pollen grain and the gametophyte inside the ovule. The tree is the sporophyte, so the size comparison holds.',
       B: 'Most gymnosperms conduct water through tracheids. The word “most” allows exceptions like gnetophytes.',
-      D: 'The female gametophyte develops inside an ovule supported by the parent plant.',
+      D: 'The female gametophyte grows inside the ovule on the sporophyte. Its dependence on that parent is consistent with its small, sheltered form.',
       E: 'Ginkgo produces exposed ovules without a surrounding ovary, placing it among gymnosperms.',
     },
     aim: 'Which statement conflicts with the two kinds of spores produced by gymnosperms?',
@@ -211,6 +224,7 @@ export const coaching2022: Record<number, OpenCoaching> = {
     answer: 'Production of a single spore type.',
   },
   14: {
+    foundation: 'In a photoperiod experiment, the unbroken nights establish a baseline. The flashing treatment then tests whether the plant measures total darkness or the length of a continuous interval.',
     distractors: {
       A: 'The plant fails to flower under the longer, sixteen-hour day.',
       C: 'Switching day length changed flowering, contrary to the day-neutral prediction.',
@@ -227,6 +241,7 @@ export const coaching2022: Record<number, OpenCoaching> = {
     answer: 'The contrasting responses argue against it.',
   },
   15: {
+    foundation: 'Sugars can move from a photosynthetic source to a growing sink. Loading changes solute concentration, which changes water movement, which creates the pressure difference driving bulk flow.',
     distractors: {
       A: 'Water enters too early here. Loading solutes into sieve elements first creates the osmotic gradient.',
       C: 'Swap IV and I. Concentrating sugar lowers water potential and draws in water.',
@@ -243,6 +258,7 @@ export const coaching2022: Record<number, OpenCoaching> = {
     answer: 'No. A growing shoot can be a sink.',
   },
   16: {
+    foundation: 'A chloroplast has nested compartments. The stroma surrounds the thylakoids, while the lumen is inside each sac. Locate the membrane across which protons move before naming either side.',
     distractors: {
       A: 'Calvin-cycle enzymes operate in the stroma surrounding the thylakoids.',
       B: 'The envelope’s inner membrane and the photosystem-bearing thylakoid membrane are distinct structures.',
@@ -259,6 +275,7 @@ export const coaching2022: Record<number, OpenCoaching> = {
     answer: 'In the stroma.',
   },
   17: {
+    foundation: 'The stele is the root’s central vascular cylinder. The pericycle belongs to the stele, whereas the endodermis is the innermost layer of cortex. Direction matters when listing layers.',
     distractors: {
       B: 'The key also runs backward. Even going inward, the endodermis precedes the pericycle.',
       C: 'The cortex lies beneath the epidermis. The requested outward path should begin with xylem.',
@@ -272,10 +289,11 @@ export const coaching2022: Record<number, OpenCoaching> = {
     ],
     trap: 'No choice starts at the xylem.',
     check: 'Which layer borders the pericycle externally?',
-    answer: 'The endodermis.',
+    answer: 'The endodermis surrounds the vascular cylinder, with the pericycle immediately inside it.',
     caution: 'No option gives the requested order. A, the class key, lists the layers from surface to center.',
   },
   18: {
+    foundation: 'Phytochrome interconverts between two light-sensitive forms. Red and far-red light favor opposite transitions. Determine the state after the final pulse before inferring the effect on flowering.',
     distractors: {
       A: 'This omits IV, where the switch at dusk favors Pr just as in I.',
       B: 'I and IV both switch at dusk. Including only IV breaks the model’s symmetry.',
@@ -293,6 +311,7 @@ export const coaching2022: Record<number, OpenCoaching> = {
     caution: 'The class key includes III but excludes II. The 15-hour threshold alone cannot distinguish the two late switches.',
   },
   19: {
+    foundation: 'A mechanoreceptor converts physical deformation into an electrical response. Compare what bends the sensory hairs in each candidate organ, even if the resulting sensations have different names.',
     distractors: {
       B: 'A dorsal root ganglion contains sensory neuron cell bodies, with no fluid-driven hair bundles.',
       C: 'Pancreatic islets sense metabolic conditions and release hormones. They lack the rotating fluid mechanism.',
@@ -309,6 +328,7 @@ export const coaching2022: Record<number, OpenCoaching> = {
     answer: 'Angular acceleration of the head.',
   },
   20: {
+    foundation: 'An artery carries blood away from a ventricle, and a vein brings it toward an atrium. Oxygen content changes in capillary beds. Keep direction and oxygenation separate in the pulmonary circuit.',
     distractors: {
       A: 'Venous blood reaches the right atrium first. The lungs must intervene between the right and left pumps.',
       B: 'There is no normal direct passage between atria. Blood must pass through the right ventricle and lungs.',
@@ -322,9 +342,10 @@ export const coaching2022: Record<number, OpenCoaching> = {
     ],
     trap: 'Each atrium receives before its ventricle ejects.',
     check: 'What separates the two sides along this route?',
-    answer: 'Pulmonary circulation.',
+    answer: 'The pulmonary circuit takes blood from the right ventricle to the lungs and returns it to the left atrium.',
   },
   21: {
+    foundation: 'An osmolyte helps cells maintain water balance. Some also help proteins remain folded under pressure. Read the atom labels before connecting a candidate molecule to its environmental role.',
     distractors: {
       A: 'The nasal salt gland concentrates sodium chloride. The structure shown is an organic nitrogen compound.',
       B: 'The loop builds a gradient involving salt and urea. The drawing shows the compound that counteracts urea.',
@@ -341,6 +362,7 @@ export const coaching2022: Record<number, OpenCoaching> = {
     answer: 'Its blood.',
   },
   22: {
+    foundation: 'The neuromuscular junction converts a nerve impulse to a chemical signal and then to a muscle voltage change. Test each link in order and locate the first missing event.',
     distractors: {
       A: 'An upper motor neuron lesion typically increases reflexes after the acute phase. Here reflexes disappear.',
       B: 'Weakness and absent reflexes can mimic motor neuron injury. The defining defect is failure of synaptic transmission.',
@@ -357,6 +379,7 @@ export const coaching2022: Record<number, OpenCoaching> = {
     answer: 'The presynaptic motor nerve terminal.',
   },
   23: {
+    foundation: 'Sensory information is routed to specialized cortical areas. A problem interpreting input can arise beyond the receptor. Name the modality before matching the brain region.',
     distractors: {
       A: 'The prefrontal cortex supports planning. The visual field maps onto cortex farther back in the brain.',
       B: 'Broca’s area is associated with speech production, so damage would suggest a language deficit.',
@@ -373,6 +396,7 @@ export const coaching2022: Record<number, OpenCoaching> = {
     answer: 'The lateral geniculate nucleus.',
   },
   24: {
+    foundation: 'A mass-specific metabolic rate is energy per unit body mass per unit time. Multiplying by mass removes only the mass denominator. Check that the resulting time interval matches the question.',
     distractors: {
       A: 'Dividing 20 by 1.8 gives 11.11 but leaves two mass factors in the denominator.',
       B: 'This is the newborn’s original daily rate. The question gives a new mass of 8.16 kg.',
@@ -390,6 +414,7 @@ export const coaching2022: Record<number, OpenCoaching> = {
     caution: 'The key uses an approximation.',
   },
   25: {
+    foundation: 'The vestibular system distinguishes linear acceleration from rotation. Hair cells respond to displacement. Imagine which way a small weight would lag when the head begins to accelerate.',
     distractors: {
       A: 'The utricle favors horizontal acceleration with the head upright. Both activities emphasize vertical motion.',
       C: 'Canals detect angular acceleration, such as a head turn. Jumping emphasizes linear acceleration.',
@@ -403,9 +428,10 @@ export const coaching2022: Record<number, OpenCoaching> = {
     ],
     trap: 'Semicircular canals detect rotation.',
     check: 'Which organ best matches a sudden elevator start?',
-    answer: 'The saccule.',
+    answer: 'The saccule. Its sensory surface is oriented to detect vertical linear acceleration.',
   },
   26: {
+    foundation: 'A marine bony fish has more dilute body fluids than seawater. Water and salt therefore pose opposite problems. Trace passive movement first, then infer how the organs compensate.',
     distractors: {
       A: 'Seawater draws water out of a bony fish, so excess water is rarely its main problem.',
       C: 'I reverses the water gradient. Most excess sodium chloride leaves through the gills.',
@@ -422,6 +448,7 @@ export const coaching2022: Record<number, OpenCoaching> = {
     answer: 'Magnesium and calcium.',
   },
   27: {
+    foundation: 'Innate defenses include soluble molecules already present in plasma. An early response can involve activating existing proteins. Production of a new antigen-specific cell population takes longer.',
     distractors: {
       A: 'Most recruited leukocytes leave blood vessels near injury. Lymphatics carry fluid and cells toward nodes.',
       C: 'Neutrophils usually arrive early, before a newly activated adaptive response has developed.',
@@ -435,9 +462,10 @@ export const coaching2022: Record<number, OpenCoaching> = {
     ],
     trap: 'Adaptive lymphocytes generally need more time to mount a new specific response.',
     check: 'What is the name for coating that improves uptake?',
-    answer: 'Opsonization.',
+    answer: 'Opsonization. Receptors on a phagocyte recognize the coating, improving attachment and uptake.',
   },
   28: {
+    foundation: 'Antigen presentation gives a T cell two linked clues, a peptide and the host molecule holding it. Identify the cell displaying them and then the coreceptor on the cell doing the reading.',
     distractors: {
       A: 'The antigen-presenting cell displays peptide on MHC II. CD4 helps the T cell bind that display.',
       B: 'Lymph nodes are common activation sites. T cells mature in the thymus.',
@@ -451,9 +479,10 @@ export const coaching2022: Record<number, OpenCoaching> = {
     ],
     trap: 'Maturation in the thymus differs from later activation in a lymph node.',
     check: 'Which cell displays the peptide in this interaction?',
-    answer: 'The antigen-presenting cell.',
+    answer: 'The antigen-presenting cell displays peptide on class II MHC. The helper T cell supplies the receptor that recognizes that combination.',
   },
   29: {
+    foundation: 'Osmolarity describes dissolved particles per liter. Vasopressin changes water permeability in collecting ducts. Track the effect of a solute load separately from any effect on renal water loss.',
     distractors: {
       A: 'Drinking plain water lowers osmolarity and usually promotes urine production. Salt favors retention.',
       C: 'This reverses the osmotic signals. Concentrated salt raises water retention while plain water lowers it.',
@@ -470,6 +499,7 @@ export const coaching2022: Record<number, OpenCoaching> = {
     answer: 'No. Dose and habitual use matter.',
   },
   30: {
+    foundation: 'Arterial baroreceptors sense stretch. A decrease in pressure changes their firing and evokes a compensating reflex. Separate the first change caused by fluid loss from the reflex that follows.',
     distractors: {
       A: 'Dehydration raises the signal for antidiuretic hormone release, helping the kidneys conserve water.',
       B: 'Less circulating volume reduces atrial stretch and usually reduces natriuretic peptide release.',
@@ -486,6 +516,7 @@ export const coaching2022: Record<number, OpenCoaching> = {
     answer: 'No. Reduced kidney perfusion tends to increase it.',
   },
   31: {
+    foundation: 'A trail chemical can guide other individuals, while a reward changes the likelihood that one individual repeats an action. Identify whose behavior is being explained in each statement.',
     aim: 'Separate learning from the signal that organizes a trail.',
     steps: [
       'If an ant repeats a rewarded route, food reinforces its behavior. That fits operant conditioning.',
@@ -497,6 +528,7 @@ export const coaching2022: Record<number, OpenCoaching> = {
     caution: 'The key assumes reinforcement. The observed line also supports chemical communication.',
   },
   32: {
+    foundation: 'Song learning can combine an inherited bias toward certain sounds with learning during a sensitive period. Separate which tutor a bird attends to from how well it later copies a song.',
     distractors: {
       A: 'Hearing a song and practicing it later already constitute multiple learning stages in both species.',
       B: 'Interpreting “music” as an appropriate song model, missing early exposure can impair normal adult song.',
@@ -510,10 +542,11 @@ export const coaching2022: Record<number, OpenCoaching> = {
     ],
     trap: 'Early memorization and later practice are already two stages.',
     check: 'Which bird can reopen song learning?',
-    answer: 'The canary.',
+    answer: 'The canary. Adults can revise their songs in later seasons, an example of open-ended learning.',
     caution: 'The word “music” is imprecise. The relevant model is an appropriate adult song.',
   },
   33: {
+    foundation: 'An internal rhythm can be synchronized by an external cue. Compare the periodicity of the proposed cue with the biological cycle. A one-time event cannot provide repeated timing information.',
     distractors: {
       B: 'More direct sunlight changes intensity, which gives less information about tidal timing.',
       C: 'Salinity can influence survival and reproduction, but a concentration alone gives no recurring timing cue.',
@@ -527,10 +560,11 @@ export const coaching2022: Record<number, OpenCoaching> = {
     ],
     trap: 'Light intensity and day length are different signals.',
     check: 'Does a higher tidal range imply a different tidal period?',
-    answer: 'No.',
+    answer: 'No. Range measures the height difference between tides. Period measures the time between successive high tides.',
     caution: 'The question gives insufficient evidence to rank these effects.',
   },
   34: {
+    foundation: 'With equal additive effects, each extra contributing allele adds one step to the phenotype. Each diploid locus supplies two copies, so the number of increments differs from the number of loci.',
     distractors: {
       A: 'One additive locus gives three dosage classes, insufficient for seven distinct heights.',
       B: 'Two loci supply at most four increasing copies, giving five equal-step classes.',
@@ -547,6 +581,7 @@ export const coaching2022: Record<number, OpenCoaching> = {
     answer: 'One quarter cubed, or 1/64.',
   },
   35: {
+    foundation: 'An X-linked coat-color allele travels with its chromosome. Record both the sex chromosome complement and the parental origin of each color allele. A Y alone cannot provide an X-linked color.',
     distractors: {
       B: 'An XY sperm supplies Vern’s colorless X. The egg would still need both maternal colors.',
       C: 'Two copies of Vern’s X would still lack both color alleles. Two Y copies supply neither.',
@@ -560,9 +595,10 @@ export const coaching2022: Record<number, OpenCoaching> = {
     ],
     trap: 'Meiosis II normally separates sisters, which carry the same allele without crossing over.',
     check: 'Which parent contributed the Y?',
-    answer: 'The father.',
+    answer: 'The father supplied the Y, leaving the egg as the source of both X chromosomes in this model.',
   },
   36: {
+    foundation: 'A lethal genotype can change the ratio among survivors without changing the probabilities at fertilization. Sketch the four zygote outcomes first, then remove any class absent at observation.',
     distractors: {
       B: 'A mitochondrial trait would usually track the mother. These offspring split two to one despite sharing maternal color.',
       C: 'A Y-linked trait could not account for black mothers in the black-by-black crosses.',
@@ -576,9 +612,10 @@ export const coaching2022: Record<number, OpenCoaching> = {
     ],
     trap: 'Count surviving offspring separately from conceptions.',
     check: 'What might remove that class?',
-    answer: 'Homozygous lethality.',
+    answer: 'Homozygous lethality removes one quarter of the conceptions, leaving a 2-to-1 ratio among survivors.',
   },
   37: {
+    foundation: 'For a double recessive offspring both gametes must carry both recessive alleles. Their frequencies multiply. Check whether those gametes are parental or recombinant before inferring linkage.',
     distractors: {
       A: 'About 0.064 is the frequency of one recombinant gamete type. Both types count.',
       C: 'At 0.18 recombination, the predicted double-recessive share is 0.41², about 17% instead of 19%.',
@@ -595,6 +632,7 @@ export const coaching2022: Record<number, OpenCoaching> = {
     answer: 'Two independent gametes must match.',
   },
   38: {
+    foundation: 'Evolutionary mechanisms differ in what they change. A new allele is a new sequence variant. A new combination can contain only existing variants. Selection changes their representation among descendants.',
     distractors: {
       A: 'Viral reproduction depends on host machinery. Replication alone also leaves the origin of variation unexplained.',
       C: 'Host ribosomes remain necessary for translation. Sequence variation does not imply independent reproduction.',
@@ -611,6 +649,7 @@ export const coaching2022: Record<number, OpenCoaching> = {
     answer: 'No. They depend on host ribosomes.',
   },
   39: {
+    foundation: 'Patchy expression of an X-linked trait can follow random X inactivation in early cell lineages. Ask how many genetically distinct X copies are needed to produce two colors.',
     distractors: {
       A: 'A three-to-one ratio would imply a common male pattern, yet the required chromosome combinations are rare.',
       B: 'An XXY male is a counterexample to the assumption that every male has exactly one X.',
@@ -627,6 +666,7 @@ export const coaching2022: Record<number, OpenCoaching> = {
     answer: 'No. Switching active copies would preserve the color.',
   },
   40: {
+    foundation: 'A conditional probability uses only outcomes satisfying the condition as its denominator. If more than one genotype makes a flower white, include all those genotypes before counting the requested subset.',
     distractors: {
       A: 'One sixteenth uses all offspring as the denominator. Selection has already restricted the sample to white flowers.',
       B: 'Nine is the number of blue outcomes among sixteen. The selected flower belongs to the other seven.',
@@ -640,9 +680,10 @@ export const coaching2022: Record<number, OpenCoaching> = {
     ],
     trap: 'The denominator changes after selection.',
     check: 'Can aabb be blue?',
-    answer: 'No.',
+    answer: 'No. Blue needs at least one dominant allele at each locus, and aabb lacks both.',
   },
   41: {
+    foundation: 'Negative frequency-dependent selection favors a type when it is rare. In self-incompatibility, think of a pollen allele as a possible match that causes rejection. Count the potential compatible recipients.',
     distractors: {
       A: 'A coat can match snow whether rare or common. Background matching alone gives no rarity advantage.',
       B: 'Mate preference for a larger tail could operate even when large tails are common.',
@@ -659,6 +700,7 @@ export const coaching2022: Record<number, OpenCoaching> = {
     answer: 'Success changes with the allele’s prevalence.',
   },
   42: {
+    foundation: 'An exaptation is an existing trait recruited for a new use. Distinguish the function that may have favored the early form from a function it serves today.',
     distractors: {
       A: 'Shared bones support common ancestry. The comparison supplies no ancestral function followed by recruitment for a new role.',
       C: 'A rare trait spreading from two founders illustrates sampling effects in a small population.',
@@ -672,9 +714,10 @@ export const coaching2022: Record<number, OpenCoaching> = {
     ],
     trap: 'Similar bones in different species establish common ancestry more directly than a particular sequence of functions.',
     check: 'Which role came first here?',
-    answer: 'Thermoregulation.',
+    answer: 'Thermoregulation came first. The later use in flight is what makes this an example of exaptation.',
   },
   43: {
+    foundation: 'Hardy–Weinberg proportions describe expected genotypes given allele frequencies. Determine which phenotype identifies a single genotype, then convert the requested frequency into a number of individuals only at the end.',
     distractors: {
       A: 'This is 14% of the new population. The two possible parental orders each contribute 0.8 × 0.2 = 16%.',
       B: 'A 360 count implies 18% heterozygotes, but the recessive phenotype implies allele frequencies of 20% and 80%.',
@@ -691,6 +734,7 @@ export const coaching2022: Record<number, OpenCoaching> = {
     answer: 'Either parent can supply the recessive allele while the other supplies the dominant one.',
   },
   44: {
+    foundation: 'Water can leave the collecting duct only if there is a suitable osmotic gradient and the duct is permeable. Ask which anatomical feature helps build that gradient at depth.',
     distractors: {
       A: 'Changing gut contents gives no specific mechanism for conserving water during urine formation.',
       B: 'More exposed skin could increase evaporative loss, worsening water scarcity.',
@@ -707,6 +751,7 @@ export const coaching2022: Record<number, OpenCoaching> = {
     answer: 'The ascending limb.',
   },
   45: {
+    foundation: 'A shade leaf faces a limitation on photon capture. Separate the amount of light intercepted by the whole leaf from the rate of photosynthesis measured per unit area.',
     distractors: {
       A: 'Dense veins supply water and numerous chloroplasts help use intense light. Both can benefit sun leaves.',
       B: 'A steep blade angle can limit midday heating and light damage.',
@@ -723,6 +768,7 @@ export const coaching2022: Record<number, OpenCoaching> = {
     answer: 'The shade leaf.',
   },
   46: {
+    foundation: 'A habitat patch is meaningful relative to the area an organism samples. Estimate how many different patches each animal encounters during an ordinary feeding trip.',
     distractors: {
       B: 'A moose can feed across many 20-centimeter patches, reducing the influence of any single patch.',
       C: 'A host change within 20 centimeters can profoundly change an aphid’s access to food.',
@@ -736,9 +782,10 @@ export const coaching2022: Record<number, OpenCoaching> = {
     ],
     trap: 'Body size matters through the scale of resource use.',
     check: 'Which animal encounters the sharper local contrast?',
-    answer: 'The aphid.',
+    answer: 'The aphid. Its feeding range is so small that a single patch can determine nearly its entire diet.',
   },
   47: {
+    foundation: 'Selection within one generation and an inherited change across generations are distinct observations. The trait must predict reproductive success and have a transmissible component for a consistent response.',
     distractors: {
       A: 'Selection favors larger wings. No genetic differences support a shift toward smaller wings either.',
       C: 'Selecting one size cannot by itself generate new heritable variation.',
@@ -755,6 +802,7 @@ export const coaching2022: Record<number, OpenCoaching> = {
     answer: 'Yes, when the relevant variation is nonheritable.',
   },
   48: {
+    foundation: 'A life-history tradeoff follows from dividing a limited resource among competing uses. Compare energy per offspring only after establishing what the question assumes about the total available to each parent.',
     distractors: {
       A: 'Equal total investment can coexist with very different egg counts if energy per offspring differs.',
       C: 'Many more eggs with higher energy each would imply greater total expenditure by L.',
@@ -771,6 +819,7 @@ export const coaching2022: Record<number, OpenCoaching> = {
     answer: 'The mother’s cost of brooding.',
   },
   49: {
+    foundation: 'A true coelom is completely lined by mesoderm. Finding an internal space alone is insufficient. Follow the tissue next to the gut as well as the tissue along the body wall.',
     distractors: {
       B: 'Cnidarians have a digestive cavity and lack the three tissue layers that define this body-cavity comparison.',
       C: 'Annelids have a true coelom with a complete mesodermal lining.',
@@ -787,6 +836,7 @@ export const coaching2022: Record<number, OpenCoaching> = {
     answer: 'A complete mesodermal lining.',
   },
   50: {
+    foundation: 'A branching diagram groups organisms by shared ancestry. Anchor the recognizable specimens first and use characters inherited from a common ancestor to constrain the remaining placements.',
     distractors: {
       A: 'This pairs the trilobite with the fish at E and D. The skull belongs beside the fish.',
       B: 'This puts the fish beside the echinoderm at B and A, separating it from the skull.',

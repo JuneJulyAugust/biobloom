@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="318" viewBox="0 0 480 318" font-family="Arial, sans-serif">
+<title>Aortic pressure over one beat</title>
+<rect x="0" y="0" width="480" height="318" rx="9" fill="#f7faf9"/>
+<text x="240" y="28" text-anchor="middle" fill="#183e39" font-size="20" font-weight="bold">Aortic pressure over one beat</text>
+<path d="M87 251h352" fill="none" stroke="#c8dad4" stroke-width="1.2" />
+<text x="77" y="257" text-anchor="end" fill="#183e39" font-size="18">70</text>
+<path d="M87 216h352" fill="none" stroke="#c8dad4" stroke-width="1.2" />
+<text x="77" y="222" text-anchor="end" fill="#183e39" font-size="18">80</text>
+<path d="M87 181h352" fill="none" stroke="#c8dad4" stroke-width="1.2" />
+<text x="77" y="187" text-anchor="end" fill="#183e39" font-size="18">90</text>
+<path d="M87 146h352" fill="none" stroke="#c8dad4" stroke-width="1.2" />
+<text x="77" y="152" text-anchor="end" fill="#183e39" font-size="18">100</text>
+<path d="M87 111h352" fill="none" stroke="#c8dad4" stroke-width="1.2" />
+<text x="77" y="117" text-anchor="end" fill="#183e39" font-size="18">110</text>
+<path d="M87 76h352" fill="none" stroke="#c8dad4" stroke-width="1.2" />
+<text x="77" y="82" text-anchor="end" fill="#183e39" font-size="18">120</text>
+<path d="M87 41h352" fill="none" stroke="#c8dad4" stroke-width="1.2" />
+<text x="77" y="47" text-anchor="end" fill="#183e39" font-size="18">130</text>
+<path d="M87 251v-210" fill="none" stroke="#dbe7e3" stroke-width="1.2" />
+<text x="87" y="273" text-anchor="middle" fill="#183e39" font-size="18">0</text>
+<path d="M175 251v-210" fill="none" stroke="#dbe7e3" stroke-width="1.2" />
+<text x="175" y="273" text-anchor="middle" fill="#183e39" font-size="18">0.2</text>
+<path d="M263 251v-210" fill="none" stroke="#dbe7e3" stroke-width="1.2" />
+<text x="263" y="273" text-anchor="middle" fill="#183e39" font-size="18">0.4</text>
+<path d="M351 251v-210" fill="none" stroke="#dbe7e3" stroke-width="1.2" />
+<text x="351" y="273" text-anchor="middle" fill="#183e39" font-size="18">0.6</text>
+<path d="M439 251v-210" fill="none" stroke="#dbe7e3" stroke-width="1.2" />
+<text x="439" y="273" text-anchor="middle" fill="#183e39" font-size="18">0.8</text>
+<path d="M87 41V251h352" fill="none" stroke="#183e39" stroke-width="2" />
+<text x="236.5" y="299" text-anchor="middle" fill="#183e39" font-size="18">Time (s)</text>
+<g transform="translate(22 146) rotate(-90)"><text x="0" y="0" text-anchor="middle" fill="#183e39" font-size="18">Pressure (mmHg)</text>
+</g>
+<path d="M87 216C105 216 115 222 119 219C138 85 150 76 176 76Q208 76 249 143Q253 148 257 132Q261 124 274 140C320 184 368 199 439 216" fill="none" stroke="#157065" stroke-width="4" />
+<path d="M250 186V156M243 165L250 156L257 165" fill="none" stroke="#9b531c" stroke-width="2.5" />
+<text x="250" y="207" text-anchor="middle" fill="#9b531c" font-size="18" font-weight="bold">X</text>
+</svg>

@@ -2,6 +2,8 @@ import { acceptsEitherChoice, isCorrectChoiceSet } from './answer-key'
 import type { ChapterDetail, Choice, Hint, StudyQuestion } from './types'
 
 export const openMockMinutes = 50
+export const decemberRetestMinutes = 110
+export const retestPauseLimit = 2
 export function semifinalMinutes(year: number) {
   return year === 2020 ? 90 : 120
 }
@@ -11,6 +13,8 @@ export const openMockQuestionCount = 50
 export const openMockYears = [2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026] as const
 
 export type OriginalLesson = {
+  foundation?: string
+  bridge?: string
   concept: string
   transfer: [prompt: string, choices: [string, string], correctIndex: 0 | 1, explanation: string]
   // The worked solution explains the correct option. Each other option has its own reason.
@@ -21,11 +25,20 @@ export type SemifinalLesson = {
   area: string
   concept: string
   transfer: OriginalLesson['transfer']
+  bridge?: never
   reasons?: never
   minutes: number
 }
 
 export type MockQuestion = {
+  retest?: {
+    year: string
+    number: number
+    firstAnswer?: string[]
+    sourceChoices: Choice[]
+    retestLabels: Record<string, string>
+    classItem: boolean
+  }
   newForClass?: true
   originalCredit?: number | null
   lesson?: (OriginalLesson & { area: string; minutes?: never }) | SemifinalLesson
@@ -66,6 +79,8 @@ export type MockReviewRecord = {
 }
 
 export type MockAttempt = {
+  // Retest-only pause/resume timestamps. An unmatched last timestamp freezes the clock.
+  pauseEvents?: number[]
   edition?: 'class'
   review?: Record<string, MockReviewRecord>
   startedAt: number
@@ -138,16 +153,42 @@ function mockQuestionFromStudyQuestion(question: StudyQuestion, chapterId: strin
   }
 }
 
+export function pausedAt(attempt: MockAttempt) {
+  if (attempt.pauseEvents && attempt.pauseEvents.length % 2) return attempt.pauseEvents.at(-1)
+}
+
+export function pausesLeft(attempt: MockAttempt) {
+  return retestPauseLimit - Math.ceil((attempt.pauseEvents?.length ?? 0) / 2)
+}
+
+export function validRetestPauses(attempt: MockAttempt, editedAt: number) {
+  const events = attempt.pauseEvents
+  if (!events) return true
+  if (!Array.isArray(events) || events.length > 2 * retestPauseLimit) return false
+  if (pausedAt(attempt) !== undefined && (attempt.submittedAt !== undefined || attempt.review)) return false
+  let deadline = attempt.startedAt + decemberRetestMinutes * 60_000
+  return events.every((time, index) => {
+    const previous = events[index - 1] ?? attempt.startedAt
+    if (!Number.isSafeInteger(time) || time < previous || time > editedAt || time > (attempt.submittedAt ?? Infinity)) return false
+    if (index % 2) deadline += time - previous
+    else if (time >= deadline) return false
+    return true
+  })
+}
+
 export function mockDeadline(attempt: MockAttempt, minutes = openMockMinutes) {
-  return attempt.startedAt + minutes * 60_000
+  const events = attempt.pauseEvents ?? []
+  let deadline = attempt.startedAt + minutes * 60_000
+  for (let i = 1; i < events.length; i += 2) deadline += events[i]! - events[i - 1]!
+  return deadline
 }
 
 export function isMockFinished(attempt: MockAttempt, now: number, minutes = openMockMinutes) {
-  return attempt.submittedAt !== undefined || now >= mockDeadline(attempt, minutes)
+  return attempt.submittedAt !== undefined || (pausedAt(attempt) ?? now) >= mockDeadline(attempt, minutes)
 }
 
 export function mockRemainingSeconds(attempt: MockAttempt, now: number, minutes = openMockMinutes) {
-  return Math.max(0, Math.ceil((mockDeadline(attempt, minutes) - now) / 1_000))
+  return Math.max(0, Math.ceil((mockDeadline(attempt, minutes) - (pausedAt(attempt) ?? now)) / 1_000))
 }
 
 export function mockQuestionPoints(question: MockQuestion, answer: string[] | undefined) {

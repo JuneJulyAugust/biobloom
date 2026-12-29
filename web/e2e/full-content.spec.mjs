@@ -110,7 +110,7 @@ test('a completed 2025 Open from the old browser replaces a blank start and open
   await fresh.goto('/?study=mock')
   await signInAs(fresh, 'cindy')
   await expect(fresh.getByRole('button', { name: 'View results for 2025', exact: true })).toBeVisible()
-  await expect(fresh.getByText(/^1 of \d+ timed exams complete$/)).toBeVisible()
+  await expect(fresh.getByText(/^1 of \d+ activities complete$/)).toBeVisible()
   await fresh.getByRole('button', { name: 'View results for 2025' }).click()
   await fresh.getByRole('button', { name: 'Q30', exact: true }).click()
   await expect(fresh.getByRole('heading', { name: 'Question 30' })).toBeVisible()

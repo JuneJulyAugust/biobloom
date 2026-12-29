@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="448" height="254" viewBox="0 0 448 254" role="img">
+<title>Survival of one hatchling cohort</title>
+<desc>Of 2,000 hatchlings, 100 remain after a week and 88 remain one year later.</desc>
+<rect x="0" y="0" width="448" height="254" rx="10" fill="#f7faf8"/>
+<g font-family="Arial, sans-serif">
+<text x="224" y="29" text-anchor="middle" font-weight="700" font-size="19" fill="#173d40">Survival of one hatchling cohort</text>
+<text x="128" y="91" text-anchor="end" font-weight="400" font-size="17" fill="#173d40">Hatching</text>
+<rect x="140" y="70" width="222" height="27" rx="2" fill="#e1ecea"/>
+<rect x="140" y="70" width="222" height="27" rx="2" fill="#298478"/>
+<text x="373" y="91" text-anchor="start" font-weight="700" font-size="16" fill="#173d40">2,000</text>
+<text x="128" y="151" text-anchor="end" font-weight="400" font-size="17" fill="#173d40">1 week</text>
+<rect x="140" y="130" width="222" height="27" rx="2" fill="#e1ecea"/>
+<rect x="140" y="130" width="11.1" height="27" rx="2" fill="#298478"/>
+<text x="373" y="151" text-anchor="start" font-weight="700" font-size="16" fill="#173d40">100</text>
+<text x="128" y="211" text-anchor="end" font-weight="400" font-size="17" fill="#173d40">1 week + 1 yr</text>
+<rect x="140" y="190" width="222" height="27" rx="2" fill="#e1ecea"/>
+<rect x="140" y="190" width="9.768" height="27" rx="2" fill="#298478"/>
+<text x="373" y="211" text-anchor="start" font-weight="700" font-size="16" fill="#173d40">88</text>
+<text x="128" y="57" text-anchor="end" font-weight="400" font-size="15" fill="#173d40">Age</text>
+<text x="249" y="57" text-anchor="middle" font-weight="400" font-size="15" fill="#173d40">Survivors (count)</text>
+</g>
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="280" viewBox="0 0 480 280" font-family="Arial, sans-serif">
+<title>Forelimb in static balance</title>
+<rect x="0" y="0" width="480" height="280" rx="9" fill="#f7faf9"/>
+<text x="240" y="28" text-anchor="middle" fill="#183e39" font-size="20" font-weight="bold">Forelimb in static balance</text>
+<rect x="46" y="138" width="388" height="13" rx="6" fill="#93b4aa"/>
+<circle cx="57" cy="144" r="9" stroke="#183e39" stroke-width="3" fill="#fff"/>
+<path d="M93 135V57m-9 12l9 -12l9 12" fill="none" stroke="#157065" stroke-width="4" />
+<text x="115" y="83" text-anchor="start" fill="#157065" font-size="18" font-weight="bold">Tendon force</text>
+<path d="M417 155V230m-9 -12l9 12l9 -12" fill="none" stroke="#9b531c" stroke-width="4" />
+<text x="395" y="221" text-anchor="end" fill="#9b531c" font-size="18" font-weight="bold">12 N</text>
+<path d="M57 133V106M93 133V106M57 115H93" fill="none" stroke="#183e39" stroke-width="2" />
+<text x="66" y="96" text-anchor="middle" fill="#183e39" font-size="18">3 cm</text>
+<path d="M57 238V256M417 238V256M57 247H417" fill="none" stroke="#183e39" stroke-width="2" />
+<rect x="198" y="234" width="78" height="27" rx="2" fill="#f7faf9"/>
+<text x="237" y="253" text-anchor="middle" fill="#183e39" font-size="18">30 cm</text>
+<path d="M57 157V235M417 230V235" fill="none" stroke="#97afa8" stroke-width="1" stroke-dasharray="5 4"/>
+<text x="69" y="183" text-anchor="start" fill="#183e39" font-size="18">Elbow</text>
+</svg>

@@ -5,18 +5,19 @@ import { guidedMock } from '@/lib/study/mock-plan'
 import { reviewDateLabel } from '@/lib/review/december-inputs'
 import { useMockAttempts } from './use-mock-attempts'
 import { mockHref, mockSchedule, mockTitle } from '@/lib/study/mock-schedule'
-import { isMockFinished, mockDeadline, mockResult, type MockAttempt, type MockQuestion } from '@/lib/study/open-mock'
+import { decemberRetestMinutes, isMockFinished, mockDeadline, mockResult, openMockMinutes, pausedAt, type MockAttempt, type MockQuestion } from '@/lib/study/open-mock'
 import { fullCredit, needsReview } from '@/lib/study/original-review'
 
-const guidedPapers = mockSchedule.map(guidedMock).filter(paper => paper !== undefined)
+const guidedPapers = mockSchedule.filter(paper => paper.id !== 'dec-retest').map(guidedMock).filter(paper => paper !== undefined)
 
 export function MockReviewShelf({ studentId }: { studentId: string }) {
   const { attempts, notice, loading, offline } = useMockAttempts(studentId)
   const [now, setNow] = useState(() => Date.now())
   useEffect(() => {
-    const deadlines = guidedPapers.flatMap(({ id, minutes }) => {
+    const deadlines = mockSchedule.flatMap(({ id }) => {
+      const minutes = id === 'dec-retest' ? decemberRetestMinutes : guidedPapers.find(paper => paper.id === id)?.minutes ?? openMockMinutes
       const attempt = attempts[id]
-      return attempt && !isMockFinished(attempt, now, minutes) ? [mockDeadline(attempt, minutes)] : []
+      return attempt && pausedAt(attempt) === undefined && !isMockFinished(attempt, now, minutes) ? [mockDeadline(attempt, minutes)] : []
     })
     if (!deadlines.length) return
     const timer = window.setTimeout(() => setNow(Date.now()), Math.min(...deadlines) - Date.now())
@@ -26,13 +27,14 @@ export function MockReviewShelf({ studentId }: { studentId: string }) {
   if (loading || offline) return notice
   const opens = mockSchedule.filter(({ id }) => {
     const attempt = attempts[id]
-    return /^\d{4}$/.test(id) && attempt && isMockFinished(attempt, now)
+    return attempt && (id === 'dec-retest' ? isMockFinished(attempt, now, decemberRetestMinutes) : /^\d{4}$/.test(id) && isMockFinished(attempt, now))
   })
   return (
     <section className="prepSurface originalShelf">
       {notice}
       {opens.length > 0 && <>
         <h3>Open exams</h3>
+        <a className="secondaryAction compact" href={mockHref('open-study')}>January study map</a>
         <p>Spend 30 minutes per paper. Start with missed questions and save anything unclear for class.</p>
         {opens.map(({ id }) => (
           <article key={id}>

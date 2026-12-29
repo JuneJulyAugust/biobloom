@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="372" viewBox="0 0 660 372" font-family="Arial, sans-serif">
+<title>Oxygen uptake before, during and after exercise</title>
+<rect width="660" height="372" rx="8" fill="#fbfcfa"/>
+<text x="25" y="28" font-size="20" fill="#183d37" text-anchor="start">Oxygen uptake before, during and after exercise</text><text x="350" y="359" font-size="16" fill="#183d37" text-anchor="middle">Time (min)</text><g transform="translate(23,197) rotate(-90)"><text x="0" y="0" font-size="16" fill="#183d37" text-anchor="middle">Oxygen uptake (L/min)</text></g>
+<path d="M85 302L625 302" stroke="#ccdbd8" /><text x="74" y="307" font-size="15" fill="#183d37" text-anchor="end">0</text>
+<path d="M85 267L625 267" stroke="#ccdbd8" /><text x="74" y="272" font-size="15" fill="#183d37" text-anchor="end">0.5</text>
+<path d="M85 232L625 232" stroke="#ccdbd8" /><text x="74" y="237" font-size="15" fill="#183d37" text-anchor="end">1</text>
+<path d="M85 197L625 197" stroke="#ccdbd8" /><text x="74" y="202" font-size="15" fill="#183d37" text-anchor="end">1.5</text>
+<path d="M85 162L625 162" stroke="#ccdbd8" /><text x="74" y="167" font-size="15" fill="#183d37" text-anchor="end">2</text>
+<path d="M85 127L625 127" stroke="#ccdbd8" /><text x="74" y="132" font-size="15" fill="#183d37" text-anchor="end">2.5</text>
+<path d="M85 92L625 92" stroke="#ccdbd8" /><text x="74" y="97" font-size="15" fill="#183d37" text-anchor="end">3</text>
+<path d="M85 302L85 309" stroke="#30524b" /><text x="85" y="327" font-size="15" fill="#183d37" text-anchor="middle">0</text>
+<path d="M193 302L193 309" stroke="#30524b" /><text x="193" y="327" font-size="15" fill="#183d37" text-anchor="middle">2</text>
+<path d="M301 302L301 309" stroke="#30524b" /><text x="301" y="327" font-size="15" fill="#183d37" text-anchor="middle">4</text>
+<path d="M409 302L409 309" stroke="#30524b" /><text x="409" y="327" font-size="15" fill="#183d37" text-anchor="middle">6</text>
+<path d="M517 302L517 309" stroke="#30524b" /><text x="517" y="327" font-size="15" fill="#183d37" text-anchor="middle">8</text>
+<path d="M625 302L625 309" stroke="#30524b" /><text x="625" y="327" font-size="15" fill="#183d37" text-anchor="middle">10</text>
+<path d="M85 92L85 302" stroke="#30524b" /><path d="M85 302L625 302" stroke="#30524b" />
+<polygon points="193,127 193,267 220,214.5 247,172.5 274,148 301,134 355,127" fill="#f5ca8c"/><polygon points="409,267 409,127 427.9,169 463,214.5 490,239 517,253 571,263.5 625,267" fill="#f5ca8c"/><text x="219.5" y="166.9" font-size="15" fill="#183d37" text-anchor="middle">X</text><text x="436" y="241.8" font-size="15" fill="#183d37" text-anchor="middle">Y</text><text x="301" y="110.9" font-size="15" fill="#183d37" text-anchor="middle">Exercise</text><path d="M85 59L112 59" stroke="#04685d" stroke-width="3"/><text x="119" y="64" font-size="15" fill="#04685d" text-anchor="start">Measured uptake</text><polyline points="85,267 193,267 220,214.5 247,172.5 274,148 301,134 355,127 409,127 427.9,169 463,214.5 490,239 517,253 571,263.5 625,267" stroke="#04685d" fill="none" stroke-width="3.5" stroke-linejoin="round"/>
+<path d="M355 59L382 59" stroke="#aa4021" stroke-width="3" stroke-dasharray="7 5"/><text x="389" y="64" font-size="15" fill="#aa4021" text-anchor="start">Demand (oxygen equivalent)</text><polyline points="85,267 193,267 193,127 409,127 409,267 625,267" stroke="#aa4021" fill="none" stroke-width="3.5" stroke-linejoin="round" stroke-dasharray="7 5"/>
+</svg>

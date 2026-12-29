@@ -1,10 +1,10 @@
 import {
   attemptKey, canUndoMockStart, isMockAttempt, readMockRecords, storageKey, writeMockRecords,
 } from './mock-attempt-storage'
-import { mockSchedule } from './mock-schedule'
+import { mockCatalog } from './mock-schedule'
 import type { MockWrite, SavedMock } from './postgres-mock-attempts'
 
-const keys = mockSchedule.map(({ id }) => attemptKey(id))
+const keys = mockCatalog.map(({ id }) => attemptKey(id))
 
 function pendingKeys(studentId: string) {
   const records = readMockRecords(studentId)
@@ -63,7 +63,7 @@ async function sync(studentId: string, refresh: boolean) {
     let state = metadata[paperKey]
     // Browser-only attempts predate the sync metadata. Upload only current paper editions.
     if (!state && attempt) {
-      state = { revision: 0, pending: { id: crypto.randomUUID(), editedAt: attempt.submittedAt ?? attempt.startedAt } }
+      state = { revision: 0, pending: { id: crypto.randomUUID(), editedAt: attempt.submittedAt ?? attempt.pauseEvents?.at(-1) ?? attempt.startedAt } }
     }
     if (!state?.pending) continue
     const { id: saveId, editedAt } = state.pending

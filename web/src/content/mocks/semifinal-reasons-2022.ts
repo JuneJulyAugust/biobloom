@@ -109,9 +109,9 @@ export const reasons2022: Record<string, Record<string, string>> = {
   },
   'semi-2022-Q19': {
     A: 'Ginkgo makes exposed seeds and belongs to a surviving gymnosperm lineage.',
-    B: 'Pollen develops from microspores and the female gametophyte from a megaspore.',
-    C: 'The visible tree is the diploid sporophyte.',
-    D: 'Pollen carries the reduced male gametophyte.',
+    B: 'Microspores and megaspores lead to different gametophytes. Two spore types are exactly what heterospory describes.',
+    C: 'A pine tree is the long-lived diploid generation. Its tiny gametophytes depend on sporophyte tissue, so sporophyte dominance fits.',
+    D: 'The pollen grain contains the developing haploid male generation. The sperm are cells it produces, only part of that gametophyte.',
   },
   'semi-2022-Q20': {
     A: 'Chlorophyll contains nitrogen, so shortage can cause yellowing, especially in older leaves.',
@@ -120,9 +120,9 @@ export const reasons2022: Record<string, Record<string, string>> = {
     E: 'Nickel shortage disrupts urease activity and can cause chlorosis.',
   },
   'semi-2022-Q21': {
-    A: 'Unequal auxin distribution makes a shoot bend toward light.',
-    B: 'Gravity redistributes auxin and changes growth across an organ.',
-    C: 'Auxin can promote wall loosening and cell expansion.',
+    A: 'More auxin on the shaded side of a shoot promotes greater elongation there. That unequal growth bends the shoot toward light.',
+    B: 'A horizontal root accumulates more auxin on its lower side. Slower extension there makes the root bend downward.',
+    C: 'In shoots, auxin promotes proton export and wall loosening. A cell under turgor can then elongate.',
     D: 'Relative auxin and cytokinin signals help determine whether shoots or roots develop.',
   },
   'semi-2022-Q22': {
@@ -478,10 +478,10 @@ export const reasons2022: Record<string, Record<string, string>> = {
     E: 'Without D, ovules are lost. Without A, the middle whorls cannot be sepals.',
   },
   'semi-2022-Q79': {
-    A: 'Follow the male lineage from microsporangium to microspore to pollen.',
-    B: 'Three apertures are characteristic of many eudicot pollen grains.',
-    C: 'This is another plausible false statement. Some pollen already has two sperm and a tube cell at release.',
-    E: 'Wind can transport pollen without animal visitors.',
+    A: 'The anther contains microsporangia. Inside them, meiosis produces haploid microspores that develop into pollen grains.',
+    B: 'Many eudicot pollen grains have three grooves or pores. The qualifier “often” allows variation among species.',
+    C: 'This is a defensible second exception. Pollen can be shed with two cells or, if the generative cell has divided, a tube cell and two sperm.',
+    E: 'Grasses provide a counterexample to animal dependence. Wind moves their pollen between flowers, so the statement holds.',
   },
   'semi-2022-Q80': {
     A: 'Mature parenchyma often carries out metabolism and retains its nucleus.',
@@ -506,15 +506,15 @@ export const reasons2022: Record<string, Record<string, string>> = {
   },
   'semi-2022-Q83': {
     A: 'High auxin can promote ethylene synthesis. The question separates making the hormone from how strongly a leaf responds to it.',
-    C: 'Ethylene promotes cell separation at the base of a leaf.',
+    C: 'Ethylene promotes cell separation at the leaf base. This real effect does not imply that auxin acts in the same direction at that site.',
     D: 'Ethylene can participate in programmed cell death during development.',
-    E: 'Ethylene coordinates ripening in climacteric fruits such as bananas.',
+    E: 'A banana softens and changes color as ethylene coordinates ripening. The statement requires a role in fruit ripening, not the same response in every fruit.',
   },
   'semi-2022-Q84': {
     A: 'Pores connect the interior air spaces to the environment, providing a potential entry route.',
-    B: 'Losing K⁺ promotes water loss from guard cells. Lower turgor closes the pore.',
-    D: 'Blue light stimulates proton pumping, promoting guard-cell solute uptake.',
-    E: 'ATP powers the proton pumps that help drive opening.',
+    B: 'When potassium leaves, water follows. The guard cells lose turgor and the pore narrows, exactly the response expected during water shortage.',
+    D: 'Blue light stimulates proton export from guard cells. This favors potassium entry, water uptake and opening.',
+    E: 'The proton pump spends ATP to move H⁺ outward. Even though water enters passively, ATP helps create the conditions for opening.',
   },
   'semi-2022-Q85': {
     B: 'Transpiration can pull sap even where root pressure is negligible.',
@@ -623,9 +623,9 @@ export const reasons2022: Record<string, Record<string, string>> = {
   },
   'semi-2022-Q101': {
     A: 'Moving inward puts other sheep between the individual and a predator.',
-    B: 'A school can reduce each minnow’s exposure to an attacker.',
+    B: 'A minnow near the center has neighbors between it and a predator. The hiding benefit is plausible even though schooling has other functions.',
     D: 'Grouping during feeding could reduce exposure, although foraging alone cannot establish the motive.',
-    E: 'Entering together can reduce each bird’s chance of being the first target.',
+    E: 'Joining a group before entering the water can leave other swimmers closer to a predator. Merely traveling together does not establish this shielding effect.',
   },
   'semi-2022-Q102': {
     A: 'The key accepts both lifestyles. A tube contest measures dominance and cannot establish a relationship with humans.',
@@ -680,7 +680,7 @@ export const reasons2022: Record<string, Record<string, string>> = {
   },
   'semi-2022-Q110': {
     B: 'A distinctive anatomical trait can help place a species whose sequence is unavailable.',
-    C: 'Fossils often preserve structures long after DNA is lost.',
+    C: 'A fossil may retain a distinctive bone arrangement long after its DNA is lost. Shared derived anatomy can still place it on the tree.',
     D: 'Independent anatomical evidence can reveal a conflict with a proposed molecular grouping.',
     E: 'Mapping structures onto a tree can suggest how traits evolved in different environments.',
   },
@@ -697,11 +697,11 @@ export const reasons2022: Record<string, Record<string, string>> = {
     E: 'The stop probability alone is below the one-percent threshold even before accounting for earlier stops.',
   },
   'semi-2022-Q113': {
-    A: 'The key appears reversed. Moist vascular skin provides a short route for oxygen into blood.',
+    A: 'Moist, highly vascular skin shortens the path to blood for oxygen. This is helpful, so credit for it conflicts with the printed negative instruction.',
     B: 'Tolerance of accumulating nitrogen waste could help when water for excretion is scarce.',
     C: 'This fits the negative wording. Extra length adds useful area in water, but exposed filaments can stick together in air. The published key instead accepts three helpful traits.',
-    D: 'The key appears reversed. Tolerating low oxygen may help during periods of limited gas exchange.',
-    E: 'A lung supplies an air-breathing surface. Its inclusion suggests a reversal of the negative stem.',
+    D: 'Tolerating very low oxygen helps during poor gas exchange. The key credits this benefit even though the question asks for an unhelpful feature.',
+    E: 'A lung provides a surface for exchanging gases in air. It is helpful on land, so its inclusion in the key conflicts with “NOT helpful.”',
   },
   'semi-2022-Q114': {
     A: 'The figure separates populations by place. There are no mating dates to compare.',

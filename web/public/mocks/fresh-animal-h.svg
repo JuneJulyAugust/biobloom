@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="372" viewBox="0 0 660 372" font-family="Arial, sans-serif">
+<title>Blood volumes accumulated from the start of filling</title>
+<rect width="660" height="372" rx="8" fill="#fbfcfa"/>
+<text x="25" y="28" font-size="20" fill="#183d37" text-anchor="start">Blood volumes accumulated from the start of filling</text><text x="350" y="359" font-size="16" fill="#183d37" text-anchor="middle">Equal time intervals during one beat</text><g transform="translate(23,197) rotate(-90)"><text x="0" y="0" font-size="16" fill="#183d37" text-anchor="middle">Cumulative volume (mL)</text></g>
+<path d="M85 302L625 302" stroke="#ccdbd8" /><text x="74" y="307" font-size="15" fill="#183d37" text-anchor="end">0</text>
+<path d="M85 255.3L625 255.3" stroke="#ccdbd8" /><text x="74" y="260.3" font-size="15" fill="#183d37" text-anchor="end">20</text>
+<path d="M85 208.7L625 208.7" stroke="#ccdbd8" /><text x="74" y="213.7" font-size="15" fill="#183d37" text-anchor="end">40</text>
+<path d="M85 162L625 162" stroke="#ccdbd8" /><text x="74" y="167" font-size="15" fill="#183d37" text-anchor="end">60</text>
+<path d="M85 115.3L625 115.3" stroke="#ccdbd8" /><text x="74" y="120.3" font-size="15" fill="#183d37" text-anchor="end">80</text>
+<path d="M139 302L139 309" stroke="#30524b" /><text x="139" y="327" font-size="15" fill="#183d37" text-anchor="middle">I</text>
+<path d="M247 302L247 309" stroke="#30524b" /><text x="247" y="327" font-size="15" fill="#183d37" text-anchor="middle">II</text>
+<path d="M355 302L355 309" stroke="#30524b" /><text x="355" y="327" font-size="15" fill="#183d37" text-anchor="middle">III</text>
+<path d="M463 302L463 309" stroke="#30524b" /><text x="463" y="327" font-size="15" fill="#183d37" text-anchor="middle">IV</text>
+<path d="M571 302L571 309" stroke="#30524b" /><text x="571" y="327" font-size="15" fill="#183d37" text-anchor="middle">V</text>
+<path d="M85 92L85 302" stroke="#30524b" /><path d="M85 302L625 302" stroke="#30524b" />
+<path d="M193 92L193 302" stroke="#95a5a2" stroke-dasharray="4 4"/><path d="M301 92L301 302" stroke="#95a5a2" stroke-dasharray="4 4"/><path d="M409 92L409 302" stroke="#95a5a2" stroke-dasharray="4 4"/><path d="M517 92L517 302" stroke="#95a5a2" stroke-dasharray="4 4"/><path d="M85 59L112 59" stroke="#04685d" stroke-width="3"/><text x="119" y="64" font-size="15" fill="#04685d" text-anchor="start">Inflow</text><polyline points="85,302 193,185.3 301,138.7 409,138.7 517,138.7 625,138.7" stroke="#04685d" fill="none" stroke-width="3.5" stroke-linejoin="round"/>
+<path d="M355 59L382 59" stroke="#aa4021" stroke-width="3" stroke-dasharray="8 4"/><text x="389" y="64" font-size="15" fill="#aa4021" text-anchor="start">Outflow</text><polyline points="85,302 193,302 301,302 409,302 517,173.7 625,138.7" stroke="#aa4021" fill="none" stroke-width="3.5" stroke-linejoin="round" stroke-dasharray="8 4"/>
+</svg>

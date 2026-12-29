@@ -2,7 +2,7 @@ import { isDeepStrictEqual } from 'node:util'
 import pg from 'pg'
 
 import { canUndoMockStart } from './mock-attempt-storage'
-import { isMockFinished, semifinalMinutes, type MockAttempt } from './open-mock'
+import { decemberRetestMinutes, isMockFinished, pausedAt, semifinalMinutes, type MockAttempt } from './open-mock'
 
 export type SavedMock = {
   paperKey: string
@@ -38,9 +38,14 @@ function canSave(current: SavedMock, write: MockWrite) {
   if (!previous) return next !== null
   if (!next) return canUndoMockStart(previous)
   if (previous.startedAt !== next.startedAt) return false
-  const minutes = write.paperKey.startsWith('semi-') ? semifinalMinutes(Number(write.paperKey.slice(5))) : undefined
+  const minutes = write.paperKey === 'dec-retest' ? decemberRetestMinutes
+    : write.paperKey.startsWith('semi-') ? semifinalMinutes(Number(write.paperKey.slice(5))) : undefined
+  // A single offline save can contain a whole break. Only append to the clock history.
+  if (previous.pauseEvents?.some((t, i) => next.pauseEvents?.[i] !== t)) return false
+  if (pausedAt(previous) !== undefined && pausedAt(previous) === pausedAt(next) &&
+      previous.pauseEvents?.length === next.pauseEvents?.length) return isDeepStrictEqual(previous, next)
   // An offline answer can arrive after timeout. Use the edit time recorded with the answer.
-  if (!isMockFinished(previous, write.editedAt, minutes) && !previous.review) return true
+  if (!isMockFinished({ ...previous, pauseEvents: next.pauseEvents }, write.editedAt, minutes) && !previous.review) return true
   return isDeepStrictEqual({ ...previous, review: next.review }, next) &&
     Object.entries(previous.review ?? {}).every(([id, record]) => {
       const updated = next.review?.[id]

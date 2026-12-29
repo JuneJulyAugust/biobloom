@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="290" viewBox="0 0 480 290" font-family="Arial, sans-serif">
+<title>Flow in a model collecting duct</title>
+<rect x="0" y="0" width="480" height="290" rx="9" fill="#f7faf9"/>
+<text x="240" y="28" text-anchor="middle" fill="#183e39" font-size="20" font-weight="bold">Flow in a model collecting duct</text>
+<rect x="25" y="104" width="430" height="139" rx="6" fill="#d5ede9"/>
+<rect x="68" y="46" width="143" height="229" rx="1" fill="#e1eefa"/>
+<path d="M68 46V275M211 46V275" fill="none" stroke="#356da1" stroke-width="4" />
+<text x="139" y="70" text-anchor="middle" fill="#356da1" font-size="18" font-weight="bold">6 mL/min</text>
+<text x="139" y="94" text-anchor="middle" fill="#183e39" font-size="18">300 mOsm/L</text>
+<path d="M139 112V207" fill="none" stroke="#356da1" stroke-width="4" />
+<path d="M128 196L139 212L150 196" fill="none" stroke="#356da1" stroke-width="4" />
+<text x="139" y="256" text-anchor="middle" fill="#183e39" font-size="18">Outlet</text>
+<text x="327" y="155" text-anchor="middle" fill="#183e39" font-size="18">Surrounding fluid</text>
+<text x="327" y="184" text-anchor="middle" fill="#157065" font-size="18" font-weight="bold">900 mOsm/L</text>
+</svg>

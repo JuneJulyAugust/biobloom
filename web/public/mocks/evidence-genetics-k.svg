@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="448" height="254" viewBox="0 0 448 254" role="img">
+<title>Rainfall pathways through a forest</title>
+<desc>Annual precipitation is 1,500 mm. Canopy interception is 40%. Half of that evaporates and half drips to soil. The rest of the rain reaches soil directly.</desc>
+<rect x="0" y="0" width="448" height="254" rx="10" fill="#f7faf8"/>
+<g font-family="Arial, sans-serif">
+<text x="224" y="29" text-anchor="middle" font-weight="700" font-size="19" fill="#173d40">Rainfall pathways through a forest</text>
+<text x="224" y="70" text-anchor="middle" font-weight="700" font-size="18" fill="#173d40">Annual rain · 1,500 mm</text>
+<rect x="24" y="87" width="400" height="42" rx="0" fill="#a9c9e4"/>
+<rect x="24" y="87" width="160" height="42" rx="0" fill="#b0ddd0"/>
+<text x="104" y="114" text-anchor="middle" font-weight="400" font-size="17" fill="#173d40">Canopy 40%</text>
+<text x="304" y="114" text-anchor="middle" font-weight="400" font-size="17" fill="#173d40">Direct to soil</text>
+<path d="M104 130V158H67V184M104 158H220V184M334 130V184" fill="none" stroke="#1d6863" stroke-width="3" stroke-linejoin="round"/>
+<text x="67" y="208" text-anchor="middle" font-weight="400" font-size="16" fill="#173d40">½ evaporates</text>
+<text x="220" y="208" text-anchor="middle" font-weight="400" font-size="16" fill="#173d40">½ drips down</text>
+<text x="334" y="208" text-anchor="middle" font-weight="400" font-size="17" fill="#173d40">Soil</text>
+</g>
+</svg>

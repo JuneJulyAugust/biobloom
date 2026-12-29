@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="372" viewBox="0 0 660 372" font-family="Arial, sans-serif">
+<title>Arterial response to a postural change</title>
+<rect width="660" height="372" rx="8" fill="#fbfcfa"/>
+<text x="25" y="28" font-size="20" fill="#183d37" text-anchor="start">Arterial response to a postural change</text><text x="350" y="359" font-size="16" fill="#183d37" text-anchor="middle">Time from standing (s)</text><g transform="translate(23,197) rotate(-90)"><text x="0" y="0" font-size="16" fill="#183d37" text-anchor="middle">Mean arterial pressure (mmHg)</text></g>
+<path d="M85 302L625 302" stroke="#ccdbd8" /><text x="74" y="307" font-size="15" fill="#183d37" text-anchor="end">60</text>
+<path d="M85 260L625 260" stroke="#ccdbd8" /><text x="74" y="265" font-size="15" fill="#183d37" text-anchor="end">70</text>
+<path d="M85 218L625 218" stroke="#ccdbd8" /><text x="74" y="223" font-size="15" fill="#183d37" text-anchor="end">80</text>
+<path d="M85 176L625 176" stroke="#ccdbd8" /><text x="74" y="181" font-size="15" fill="#183d37" text-anchor="end">90</text>
+<path d="M85 134L625 134" stroke="#ccdbd8" /><text x="74" y="139" font-size="15" fill="#183d37" text-anchor="end">100</text>
+<path d="M85 92L625 92" stroke="#ccdbd8" /><text x="74" y="97" font-size="15" fill="#183d37" text-anchor="end">110</text>
+<path d="M85 302L85 309" stroke="#30524b" /><text x="85" y="327" font-size="15" fill="#183d37" text-anchor="middle">-5</text>
+<path d="M162.1 302L162.1 309" stroke="#30524b" /><text x="162.1" y="327" font-size="15" fill="#183d37" text-anchor="middle">0</text>
+<path d="M239.3 302L239.3 309" stroke="#30524b" /><text x="239.3" y="327" font-size="15" fill="#183d37" text-anchor="middle">5</text>
+<path d="M316.4 302L316.4 309" stroke="#30524b" /><text x="316.4" y="327" font-size="15" fill="#183d37" text-anchor="middle">10</text>
+<path d="M393.6 302L393.6 309" stroke="#30524b" /><text x="393.6" y="327" font-size="15" fill="#183d37" text-anchor="middle">15</text>
+<path d="M470.7 302L470.7 309" stroke="#30524b" /><text x="470.7" y="327" font-size="15" fill="#183d37" text-anchor="middle">20</text>
+<path d="M547.9 302L547.9 309" stroke="#30524b" /><text x="547.9" y="327" font-size="15" fill="#183d37" text-anchor="middle">25</text>
+<path d="M625 302L625 309" stroke="#30524b" /><text x="625" y="327" font-size="15" fill="#183d37" text-anchor="middle">30</text>
+<path d="M85 92L85 302" stroke="#30524b" /><path d="M85 302L625 302" stroke="#30524b" />
+<path d="M162.1 92L162.1 302" stroke="#707070" stroke-dasharray="4 4"/><text x="174.1" y="115" font-size="15" fill="#183d37" text-anchor="start">Stand</text><path d="M85 59L112 59" stroke="#04685d" stroke-width="3"/><text x="119" y="64" font-size="15" fill="#04685d" text-anchor="start">Mean arterial pressure</text><polyline points="85,155 162.1,155 177.6,205.4 193,243.2 208.4,260 223.9,255.8 239.3,239 270.1,201.2 301,176 331.9,159.2 378.1,150.8 424.4,150.8 470.7,155 625,155" stroke="#04685d" fill="none" stroke-width="3.5" stroke-linejoin="round"/>
+</svg>

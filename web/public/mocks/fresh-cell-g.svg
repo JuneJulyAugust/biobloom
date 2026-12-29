@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 280" width="560" height="280" role="img">
+<title>Labeled protein (relative units) and Time (min)</title>
+<rect width="560" height="280" rx="10" fill="#fafbf8"/>
+<g font-family="Arial, sans-serif" font-size="15">
+<text x="18" y="23" fill="#244441" text-anchor="start" font-weight="600">Labeled protein (relative units)</text>
+<text x="292" y="264" fill="#244441" text-anchor="middle" font-weight="600">Time (min)</text>
+<text x="55" y="221" fill="#244441" text-anchor="end" font-weight="400">0</text>
+<path d="M68 216 L518 216" fill="none" stroke="#dbe4df" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="55" y="156.38" fill="#244441" text-anchor="end" font-weight="400">50</text>
+<path d="M68 151.38 L518 151.38" fill="none" stroke="#dbe4df" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="55" y="91.77" fill="#244441" text-anchor="end" font-weight="400">100</text>
+<path d="M68 86.77 L518 86.77" fill="none" stroke="#dbe4df" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="68" y="238" fill="#244441" text-anchor="middle" font-weight="400">0</text>
+<path d="M68 216 L68 221" fill="none" stroke="#244441" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="108" y="238" fill="#244441" text-anchor="middle" font-weight="400">4</text>
+<path d="M108 216 L108 221" fill="none" stroke="#244441" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="188" y="238" fill="#244441" text-anchor="middle" font-weight="400">12</text>
+<path d="M188 216 L188 221" fill="none" stroke="#244441" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="228" y="238" fill="#244441" text-anchor="middle" font-weight="400">16</text>
+<path d="M228 216 L228 221" fill="none" stroke="#244441" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="308" y="238" fill="#244441" text-anchor="middle" font-weight="400">24</text>
+<path d="M308 216 L308 221" fill="none" stroke="#244441" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="368" y="238" fill="#244441" text-anchor="middle" font-weight="400">30</text>
+<path d="M368 216 L368 221" fill="none" stroke="#244441" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="428" y="238" fill="#244441" text-anchor="middle" font-weight="400">36</text>
+<path d="M428 216 L428 221" fill="none" stroke="#244441" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="518" y="238" fill="#244441" text-anchor="middle" font-weight="400">45</text>
+<path d="M518 216 L518 221" fill="none" stroke="#244441" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M68 41V216H524" fill="none" stroke="#244441" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M68 216L73 215.91L78 213.3L83 201.48L88 177.47L93 146.57L98 118.07L103 99.36L108 93.23L113 98.43L118 111.5L123 128.55L128 146.38L133 162.84L138 176.83L143 188.01L148 196.52L153 202.76L158 207.19L163 210.24L168 212.3L173 213.66L178 214.54L183 215.1L188 215.45L193 215.67L198 215.8L203 215.88L208 215.93L213 215.96L218 215.98L223 215.99L228 215.99L233 216L238 216L243 216L248 216L253 216L258 216L263 216L268 216L273 216L278 216L283 216L288 216L293 216L298 216L303 216L308 216L313 216L318 216L323 216L328 216L333 216L338 216L343 216L348 216L353 216L358 216L363 216L368 216L373 216L378 216L383 216L388 216L393 216L398 216L403 216L408 216L413 216L418 216L423 216L428 216L433 216L438 216L443 216L448 216L453 216L458 216L463 216L468 216L473 216L478 216L483 216L488 216L493 216L498 216L503 216L508 216L513 216L518 216" fill="none" stroke="#007568" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="108" y="84.23" fill="#007568" text-anchor="middle" font-weight="700">I</text>
+<path d="M68 216L73 216L78 216L83 215.99L88 215.93L93 215.78L98 215.46L103 214.86L108 213.9L113 212.47L118 210.49L123 207.91L128 204.69L133 200.85L138 196.4L143 191.42L148 185.99L153 180.2L158 174.18L163 168.05L168 161.92L173 155.92L178 150.15L183 144.73L188 139.72L193 135.21L198 131.25L203 127.89L208 125.14L213 123.02L218 121.53L223 120.65L228 120.37L233 120.64L238 121.44L243 122.71L248 124.42L253 126.51L258 128.94L263 131.65L268 134.6L273 137.74L278 141.03L283 144.42L288 147.88L293 151.38L298 154.87L303 158.35L308 161.77L313 165.12L318 168.38L323 171.54L328 174.59L333 177.51L338 180.31L343 182.96L348 185.49L353 187.87L358 190.11L363 192.22L368 194.19L373 196.04L378 197.76L383 199.35L388 200.83L393 202.2L398 203.46L403 204.62L408 205.69L413 206.67L418 207.57L423 208.39L428 209.14L433 209.82L438 210.44L443 211L448 211.52L453 211.98L458 212.4L463 212.78L468 213.12L473 213.43L478 213.7L483 213.95L488 214.18L493 214.38L498 214.56L503 214.72L508 214.86L513 214.99L518 215.1" fill="none" stroke="#a34221" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 3"/>
+<text x="228" y="111.37" fill="#a34221" text-anchor="middle" font-weight="700">II</text>
+<path d="M68 216L73 216L78 216L83 216L88 216L93 215.99L98 215.98L103 215.95L108 215.89L113 215.81L118 215.67L123 215.47L128 215.2L133 214.82L138 214.34L143 213.73L148 212.97L153 212.06L158 210.97L163 209.71L168 208.26L173 206.61L178 204.77L183 202.73L188 200.5L193 198.08L198 195.49L203 192.72L208 189.8L213 186.74L218 183.55L223 180.26L228 176.87L233 173.42L238 169.91L243 166.38L248 162.83L253 159.29L258 155.79L263 152.33L268 148.93L273 145.63L278 142.42L283 139.32L288 136.36L293 133.54L298 130.87L303 128.36L308 126.02L313 123.86L318 121.88L323 120.1L328 118.5L333 117.1L338 115.89L343 114.87L348 114.05L353 113.41L358 112.97L363 112.7L368 112.62L373 112.7L378 112.95L383 113.36L388 113.93L393 114.64L398 115.48L403 116.46L408 117.56L413 118.78L418 120.09L423 121.51L428 123.02L433 124.61L438 126.27L443 128L448 129.79L453 131.63L458 133.51L463 135.43L468 137.39L473 139.36L478 141.36L483 143.37L488 145.38L493 147.4L498 149.42L503 151.42L508 153.42L513 155.41L518 157.37" fill="none" stroke="#5d51b2" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="2 4"/>
+<text x="368" y="103.62" fill="#5d51b2" text-anchor="middle" font-weight="700">III</text>
+</g>
+</svg>
