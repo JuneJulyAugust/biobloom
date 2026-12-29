@@ -1,5 +1,22 @@
 # Changelog
 
+## v1.11.0 - 2026-12-29
+
+### Added
+
+- Each of the 15 BioBloom original papers includes ten new problems, five of them with data tables. The papers also include 64 new charts in total.
+- January study map and December review have separate navigation entries.
+
+### Changed
+
+- Seven papers group questions by subject following the 2025 practice model. Eight mix subjects following the 2026 model.
+- All 750 original questions have revised solutions. After submission, students can see why their own choice fails and answer one optional, unscored follow-up.
+
+### Fixed
+
+- Submitted mock questions stay read-only. Earlier attempts retain their original questions, choices and scoring keys.
+- Follow-up explanations identify the evidence directly so they still make sense when the choices change order.
+
 ## v1.10.0 - 2026-12-29
 
 ### Added
