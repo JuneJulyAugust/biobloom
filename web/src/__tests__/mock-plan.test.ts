@@ -32,17 +32,22 @@ describe('SpringLight preparation for the 2027 Open', () => {
       '2027-01-16': ['2022', '2020'],
     })
     const scheduled = plan.filter(p => p.date)
-    expect(scheduled.filter(p => !p.classDate).map(p => [p.date, p.id])).toEqual([
-      ['2026-12-29', 'dec-retest'], ['2026-12-30', 'original-d'], ['2026-12-31', 'original-e'],
-      ['2027-01-01', 'original-f'], ['2027-01-02', 'original-g'], ['2027-01-03', '2026'],
-      ['2027-01-10', 'original-b'], ['2027-01-11', 'original-h'], ['2027-01-17', 'original-a'],
-      ['2027-01-19', 'original-i'], ['2027-01-21', 'original-j'], ['2027-01-23', 'original-k'], ['2027-01-24', 'original-c'],
-      ['2027-01-26', 'original-l'], ['2027-01-28', 'original-m'], ['2027-01-30', 'original-n'], ['2027-01-31', 'original-o'],
-    ])
     expect(scheduled.map(p => p.date)).toEqual(scheduled.map(p => p.date).sort())
     expect(new Set(scheduled.map(p => mockHref(p.id))).size).toBe(26)
     expect(plan.filter(p => /^\d{4}$/.test(p.id)).map(p => p.id).sort())
       .toEqual(['2018', '2019', '2020', '2021', '2022', '2023', '2024', '2025', '2026'])
+  })
+
+  it('keeps the December retest and assigns one remaining Open a day before school', () => {
+    expect(mockSchedule.filter(p => p.date >= '2026-12-29' && p.date < '2027-01-04').map(p => [p.date, p.id])).toEqual([
+      ['2026-12-29', 'dec-retest'], ['2026-12-30', '2026'], ['2026-12-31', '2023'],
+      ['2027-01-01', '2021'], ['2027-01-02', '2022'], ['2027-01-03', '2020'],
+    ])
+    const january = mockSchedule.filter(p => p.date >= '2027-01-04')
+    expect(january.map(p => p.id)).toEqual([...'abcdefghijklmno'].map(letter => 'original-' + letter))
+    expect(january.map(p => p.date)).toEqual(
+      ['06', '08', '10', '11', '13', '15', '17', '19', '21', '23', '24', '26', '28', '30', '31'].map(day => '2027-01-' + day),
+    )
   })
 
   it('only allows a partial Open for the known 2026 scan gap', () => {

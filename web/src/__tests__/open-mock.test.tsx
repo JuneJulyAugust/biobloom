@@ -84,7 +84,7 @@ describe('USABO Open mocks', () => {
     const navigation = within(screen.getByRole('navigation', { name: 'Study sections' }))
     const map = navigation.getByRole('button', { name: 'January study map' })
     await user.click(map)
-    expect(await screen.findByText(/Finish a December Open/)).toBeVisible()
+    expect(await screen.findByText(/Finish an Open/)).toBeVisible()
     expect(map).toHaveAttribute('aria-current', 'page')
     expect(window.location.search).toBe('?study=mock&paper=open-study')
     await user.click(navigation.getByRole('button', { name: 'Mock exams' }))
@@ -123,6 +123,33 @@ describe('USABO Open mocks', () => {
         expect(screen.queryByTitle(label)).toBeNull()
       }
     }
+  })
+
+  it('prioritizes recurring misses by completed Open using the printed classroom numbers', () => {
+    const papers = buildMockPlan(buildOpenMockPapers([]))
+    const item = papers.find(p => p.id === 'original-a')!.questions[0]!
+    const makeQuestion = (number: number) => ({ ...item, id: 'q' + number, number, correctChoiceIds: ['a'] })
+    for (const paper of papers) {
+      if (paper.id === '2026') paper.questions = [1, 3, 31, 37].map(makeQuestion)
+      else if (paper.id === '2022') paper.questions = [{ ...makeQuestion(40), printedNumber: '39' }]
+      else if (['2021', 'original-a', 'dec-retest'].includes(paper.id)) paper.questions = [makeQuestion(1)]
+      else continue
+      paper.playable = true
+    }
+    const attempt = { startedAt: 1, submittedAt: 2, currentQuestionId: 'q1', flagged: [],
+      answers: { q1: ['a'], q3: ['b'], q31: ['b'], q37: ['b'], q40: ['b'] } }
+    render(<OpenStudyGuide papers={papers} attempts={{
+      2026: attempt, 2022: attempt, 2021: { ...attempt, submittedAt: undefined },
+      'original-a': attempt, 'dec-retest': attempt,
+    }} now={3} back={() => {}} />)
+    expect(screen.getByText('4 misses in 5 comparable answers')).toBeVisible()
+    expect(screen.getByText('Plant biology').parentElement).toHaveTextContent('0 / 1 missed')
+    expect(screen.getByText('Cell biology').parentElement).toHaveTextContent('2 / 2 missed')
+    // Two papers with one miss each take priority over two misses on one paper.
+    expect(screen.getByRole('button', { name: /Alleles and conditional probability/ })).toHaveAttribute('aria-pressed', 'true')
+    expect(screen.getByText(/2022 Q39 · B → A/)).toBeVisible()
+    expect(screen.getByText(/2026 Q3 · B → A/)).toBeVisible()
+    expect(screen.queryByText(/2023 Open Q48/)).toBeNull()
   })
 
   it('ends a choice before the next subject heading in older chapter imports', () => {
@@ -228,7 +255,9 @@ describe('USABO Open mocks', () => {
     await user.click(navigation.getByRole('button', { name: 'Mock exams' }))
     expect(navigation.getByRole('button', { name: 'Mock exams' })).toHaveAttribute('aria-current', 'page')
     expect(within(await screen.findByRole('region', { name: 'December 2026' })).getAllByRole('heading', { level: 4 }).map((heading) => heading.textContent))
-      .toEqual(['2025 USABO Open', '2019 USABO Open', '2024 USABO Open', '2018 USABO Open', '2023 Semifinal', 'Open retest · December papers', 'BioBloom original D', 'BioBloom original E'])
+      .toEqual(['2025 USABO Open', '2019 USABO Open', '2024 USABO Open', '2018 USABO Open', '2023 Semifinal', 'Open retest · December papers', '2026 USABO Open', '2023 USABO Open'])
+    expect(within(screen.getByRole('region', { name: 'January 2027' })).getAllByRole('heading', { level: 4 }).map(heading => heading.textContent))
+      .toEqual(['2021 USABO Open', '2022 USABO Open', '2020 USABO Open', ...[...'ABCDEFGHIJKLMNO'].map(letter => 'BioBloom original ' + letter)])
     await user.click(screen.getByRole('button', { name: 'Open paper for 2022' }))
     await user.click(screen.getByRole('button', { name: 'Start 50-minute mock' }))
     expect(screen.getByRole('timer')).toHaveTextContent('50:00')
@@ -265,7 +294,7 @@ describe('USABO Open mocks', () => {
       setItem: (key: string, value: string) => storage.set(key, value),
       removeItem: (key: string) => storage.delete(key),
     })
-    const start = new Date('2027-01-07T09:00:00-05:00').getTime()
+    const start = new Date('2027-01-01T09:00:00-05:00').getTime()
     const clock = vi.spyOn(Date, 'now').mockReturnValue(start)
     const user = userEvent.setup()
     const paperQuestions = (year: number) => Array.from({ length: 50 }, (_, index) =>
@@ -274,7 +303,7 @@ describe('USABO Open mocks', () => {
     const chapters = [{ ...mockChapters[0], officialQuestions: [...paperQuestions(2022), ...paperQuestions(2021)] }]
     render(<StudentStudyWorkspace chapters={chapters} initialStudyArea="mock" studentId="student-demo" />)
 
-    // The January 8 appointment precedes the January 13 paper.
+    // The January 1 appointment precedes the January 2 paper.
     const suggestion = await screen.findByRole('region', { name: '2021 USABO Open' })
     expect(within(suggestion).getByText('Suggested next paper')).toBeInTheDocument()
     await user.click(within(suggestion).getByRole('button', { name: 'Open paper' }))
@@ -353,6 +382,7 @@ describe('USABO Open mocks', () => {
   })
 
   it('runs the 49-question 2026 import without chapter membership and shows help after submission', async () => {
+    vi.spyOn(Date, 'now').mockReturnValue(Date.parse('2026-12-30T21:00:00-05:00'))
     const user = userEvent.setup()
     const questions = Array.from({ length: 49 }, (_, index): MockQuestion => ({
       id: `2026-Q${String(index + 1).padStart(2, '0')}`,
@@ -367,12 +397,15 @@ describe('USABO Open mocks', () => {
     render(<StudentStudyWorkspace
       chapters={mockChapters}
       initialStudyArea="mock"
-      initialMockId="2026"
       mockOnlyPapers={[{ year: 2026, questions }]}
       studentId="mock-import-test"
     />)
 
-    expect(await screen.findByText(/Question 50 missing/)).toBeInTheDocument()
+    const today = await screen.findByRole('region', { name: '2026 USABO Open' })
+    expect(within(today).getByText('Suggested next paper')).toBeVisible()
+    await user.click(within(today).getByRole('button', { name: 'Open paper' }))
+    expect(screen.getByText(/Practice on Dec 30/)).toBeVisible()
+    expect(screen.getByText(/Question 50 missing/)).toBeInTheDocument()
     await user.click(screen.getByRole('button', { name: 'Start 50-minute mock' }))
     expect(screen.getByText('A mock-only prompt')).toBeVisible()
     expect(screen.queryByText('A mock-only hint')).not.toBeInTheDocument()
