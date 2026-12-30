@@ -36,9 +36,9 @@ const patternAdvice: Record<keyof typeof TRAP_LABELS, string> = {
 const STATUS_ORDER = ['repair', 'reopened', 'learning', 'mastered', 'flagged'] as const satisfies readonly ReviewStateStatus[]
 
 const januaryWeeks = [
-  [1, 3, 'Review the holiday tests', 'Separate misses, guesses and blanks. Check two recurring concepts before the 2026 Open.'],
-  [4, 10, 'Prepare for class', 'For each flagged question, write down the choice you almost picked and the clue that ruled it out.'],
-  [11, 17, 'Test what lasted', 'Retry four misses from last week without hints. Use the first step you cannot explain to choose a lab.'],
+  [1, 3, 'Finish the Open papers', 'Take one Open each day. Mark questions you guessed so you can review them after the exam.'],
+  [4, 10, 'Prepare for the January 9 class', 'Use the January study map to find recurring mistakes. Bring questions from the 2023 and 2021 Opens to class.'],
+  [11, 17, 'Prepare for the January 16 class', 'Review flagged questions from the 2022 and 2020 Opens. Write down the first step you cannot explain.'],
   [18, 24, 'Mix topics', 'Read the units and axes before choosing an answer. Explain why each tempting alternative fails.'],
   [25, 31, 'Consolidate the Open papers', 'Use the time between mocks to revisit one calculation and one mechanism without notes.'],
 ] as const
@@ -138,6 +138,7 @@ export function DecemberPlan({ selectedDate, states, events, cardsById, onSelect
             </details>
           </>
         )}
+        {week === 'january' && <a href={mockHref('open-study')}>January study map</a>}
         <a href={mockHref(null)}>View all mock dates and SpringLight classes</a>
       </section>
       <div className="decemberPlanOverview">

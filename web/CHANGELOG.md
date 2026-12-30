@@ -1,5 +1,17 @@
 # Changelog
 
+## v1.11.1 - 2026-12-30
+
+### Changed
+
+- Schedule one Open per day before school starts. The 2026 Open is on Dec 30, followed by the 2023, 2021, 2022 and 2020 Opens through Jan 3.
+- Schedule BioBloom originals A–O in letter order from Jan 6 through Jan 31.
+- The January study map counts comparable answers from every completed Open and puts topics missed on more papers first.
+
+### Fixed
+
+- The study map uses the printed 2022 classroom numbers and the individual subjects of questions in the mixed 2026 Open.
+
 ## v1.11.0 - 2026-12-29
 
 ### Added
