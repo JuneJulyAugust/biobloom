@@ -39,10 +39,12 @@ function Lesson({ topic }: { topic: StudyTopic }) {
   </section>
 }
 
-const areas = [
-  ['Cell biology', 1, 10], ['Plant biology', 11, 18], ['Animal physiology', 19, 30],
-  ['Questions 31–40', 31, 40], ['Questions 41–50', 41, 50],
-] as const
+// The mixed 2026 paper follows the question classification in docs/audit/january-2027-original-mocks.md.
+const sections = [
+  { label: 'Cell biology', through: 10, mixed: [10, 12, 14, 17, 20, 24, 25, 29, 31, 32, 34, 36, 37, 41, 42] },
+  { label: 'Plant biology', through: 18, mixed: [1, 21, 28, 30, 39, 46] },
+  { label: 'Animal physiology', through: 30, mixed: [6, 8, 13, 16, 26, 40, 44, 47, 48] },
+]
 
 export function OpenStudyGuide({ papers, attempts, now, back }: {
   papers: PlannedPaper[]
@@ -50,16 +52,18 @@ export function OpenStudyGuide({ papers, attempts, now, back }: {
   now: number
   back: () => void
 }) {
-  const [topic, setTopic] = useState(topics[0]!)
+  const [selectedTopic, setTopic] = useState<StudyTopic>()
   const rows = papers.flatMap(paper => {
     const attempt = attempts[paper.id]
-    if (!['2018', '2019', '2024', '2025'].includes(paper.id) || !paper.playable || !attempt || !isMockFinished(attempt, now, paper.minutes)) return []
+    if (!/^\d{4}$/.test(paper.id) || !paper.playable || !attempt || !isMockFinished(attempt, now, paper.minutes)) return []
     return openReviewPlan(paper.id, paper.questions, attempt).entries.flatMap(({ question: q, instruction, missed }) => {
       const picked = attempt.answers[q.id]
-      if (q.newForClass || q.unscored || q.originalCredit !== undefined || !picked) return []
+      if (q.newForClass || q.unscored || q.originalCredit !== undefined || !picked?.length) return []
+      const n = Number(q.printedNumber ?? q.number)
+      const area = sections.find(s => paper.id === '2026' ? s.mixed.includes(n) : n <= s.through)?.label ?? 'Other topics'
       const labels = (ids: string[]) => q.choices.filter(c => ids.includes(c.id)).map(c => c.label).join('+')
       return [{
-        year: Number(paper.id), n: q.number, missed, flag: attempt.flagged.includes(q.id),
+        year: Number(paper.id), n, area, missed, flag: attempt.flagged.includes(q.id),
         exception: instruction && ['FALSE', 'NOT', 'EXCEPT', 'INCORRECT', 'INCORRECTLY'].includes(instruction),
         picked: labels(picked), key: labels(q.correctChoiceIds),
       }]
@@ -68,8 +72,13 @@ export function OpenStudyGuide({ papers, attempts, now, back }: {
   type Rows = typeof rows
   const misses = (set: Rows) => set.filter(row => row.missed).length
   const fraction = (set: Rows) => misses(set) + ' / ' + set.length
-  const matches = (item: StudyTopic) => rows.filter(row => item.questions[row.year]?.includes(row.n))
-  const focus = matches(topic)
+  const years = [...new Set(rows.map(row => row.year))]
+  const priorities = topics.map(item => {
+    const matches = rows.filter(row => item.questions[row.year]?.includes(row.n))
+    const missedPapers = new Set(matches.filter(row => row.missed).map(row => row.year)).size
+    return { item, matches, missedPapers }
+  }).sort((a, b) => b.missedPapers - a.missedPapers)
+  const { item: topic, matches: focus } = priorities.find(p => p.item === selectedTopic) ?? priorities[0]!
   const marked = rows.filter(row => row.flag)
   const exceptions = rows.filter(row => row.exception)
   const semi = papers.find(p => p.id === 'semi-2023')!
@@ -83,42 +92,43 @@ export function OpenStudyGuide({ papers, attempts, now, back }: {
   return <div className="studyMap">
     <button className="prepBack" type="button" onClick={back}><ArrowLeft size={16} aria-hidden="true" /> All mock exams</button>
     <header>
-      <span>December Opens · January practice</span>
+      <span>Open exams · January practice</span>
       <h2>January study map</h2>
       <p>Choose a topic. Try the question before opening a clip. Two days later explain the same rule with a different example.</p>
     </header>
     {rows.length > 0 ? <section className="mapSnapshot" aria-label="Open results">
       <h3>{misses(rows)} misses in {rows.length} comparable answers</h3>
+      <p>Opens included · {years.join(', ')}</p>
       <div className="mapStats">
-        {areas.map(([label, first, last]) => {
-          const set = rows.filter(row => row.n >= first && row.n <= last)
-          return <div key={label}><span>{label}</span><strong>{fraction(set)} missed</strong>
-            <progress max={set.length || 1} value={misses(set)} aria-label={label + ' misses'} />
+        {[...sections.map(section => section.label), 'Other topics'].map(label => {
+          const set = rows.filter(row => row.area === label)
+          return <div key={label}><span>{label}</span><strong>{set.length ? fraction(set) + ' missed' : 'No answers yet'}</strong>
+            {set.length > 0 && <progress max={set.length} value={misses(set)} aria-label={label + ' misses'} />}
           </div>
         })}
       </div>
-      <p>Classroom order, grouped by question range. Only finished December Opens count. This view excludes blanks, unscored items, key changes and new class questions. The retest uses every scored miss on the original timed papers. The 2024 key is provisional.</p>
+      <p>Only completed Opens count. We skip blanks, unscored items, changed grades and unmatched class questions. The 2021 and 2024 keys are provisional. Subject estimates use question ranges through 2025 and individual topics for the mixed 2026 paper.</p>
       <div className="mapHabits">
         <div><h4>Use flags on the second pass</h4>
           <p>You missed {fraction(marked)} flagged and {fraction(rows.filter(row => !row.flag))} unflagged. For each flag, name the one fact that would change your choice before switching.</p></div>
         <div><h4>Read the last line first</h4>
           <p>You missed {fraction(exceptions)} negative instructions and {fraction(rows.filter(row => !row.exception))} other prompts. For EXCEPT, mark each statement true or false first. A miss alone cannot tell us whether you overlooked the word.</p></div>
       </div>
-    </section> : <p className="prepNotice">Finish a December Open to see your results alongside the topics.</p>}
+    </section> : <p className="prepNotice">Finish an Open to see your results alongside the topics.</p>}
     <section className="mapPlan">
       <h3>January recall plan</h3>
       <p>Allow 25 minutes on a study day. Spend five recalling, ten on the relevant part of a clip and ten working two examples. On mock days, save the recall check for after the paper.</p>
       <ol>
-        <li><b>Jan 4–8</b> One a day in order. Immune recognition, charge, muscle, feedback, then flow. Switch the direction of one arrow and predict what changes.</li>
-        <li><b>Jan 11–17</b> Rehearse plant hormone pairs, germ layers and chromosome counts. Cover your notes and recall both the name and the function.</li>
+        <li><b>Jan 4–8</b> Work down the topic list, one per day. Compare two misses and name the clue that changes your answer. Save questions from the 2023 and 2021 Opens for class on Jan 9.</li>
+        <li><b>Jan 11–17</b> Revisit the 2022 and 2020 Opens before class on Jan 16. For each flagged question, explain why the closest alternative fails.</li>
         <li><b>Jan 18–31</b> On non-mock days, alternate allele counts, kidney transport and a missed topic. Repeat after two and seven days. Retire a topic after two correct explanations without notes.</li>
       </ol>
     </section>
     <div className="mapColumns">
       <div className="mapTopics">
         <h3>Topics <small>Missed / answered</small></h3>
-        {topics.map(item => {
-          const set = matches(item)
+        <small>Topics missed on more Open papers come first. Each paper counts once per topic. The totals below count individual questions.</small>
+        {priorities.map(({ item, matches: set }) => {
           return <button key={item.title} type="button" aria-pressed={topic === item}
             onClick={() => {
               setTopic(item)
@@ -131,7 +141,7 @@ export function OpenStudyGuide({ papers, attempts, now, back }: {
       <div id="topic-study">
         <Lesson topic={topic} key={topic.title} />
         {focus.length > 0 && <section className="mapEvidence">
-          <h4>Class questions · Your choice → key</h4>
+          <h4>Open questions · Your choice → key</h4>
           <div>{focus.map(row => <span key={row.year + '-' + row.n} data-missed={row.missed}>
             {row.year} Q{row.n} · {row.picked} → {row.key} {row.missed ? '×' : '✓'}
           </span>)}</div>
@@ -145,7 +155,8 @@ export function OpenStudyGuide({ papers, attempts, now, back }: {
     </section>}
     <section className="mapPlan">
       <h3>What carries over to the Open?</h3>
-      <p>Practice the method with changed data. The 2022 Semifinal Q103 and 2026 Open Q3 both use snapdragons, but the known quantities are different. Be careful with the semifinal key. In equilibrium, the frequency of a homozygote is the square of the allele frequency. The 2022 Semifinal Q54 and 2023 Open Q48 both use mark–recapture. Identify the sample, the marked group and the denominator each time.</p>
+      {years.includes(2026) && <p>Compare 2026 Open Q3 with 2022 Semifinal Q103. Both use snapdragons. Identify which quantities each problem gives you. Under Hardy–Weinberg equilibrium, the frequency of a homozygote is the square of the allele frequency.</p>}
+      {years.includes(2023) && <p>Compare 2023 Open Q48 with 2022 Semifinal Q54. Both use mark–recapture. Identify the sample, the marked group and the denominator each time.</p>}
       <p>Across 199 available Open questions from 2023–26 and earlier Semifinals from 2020 onward, we found no exact repeats of both the prompt and choices after normalizing punctuation and case. That comparison cannot rule out adaptations.</p>
     </section>
   </div>

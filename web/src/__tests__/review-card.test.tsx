@@ -886,10 +886,13 @@ describe('December review journeys', () => {
     ['2026-12-27', 'SpringLight USABO Test Prep', 'SpringLight class schedule', 'https://docs.google.com/document/d/18_5zJEWLf2NPDZbNBxXZY0UDKekpB_oMMRT5OS4Iplc'],
     ['2026-12-28', 'SpringLight USABO Test Prep', '2023 Semifinal', '/?study=mock&paper=semi-2023'],
     ['2026-12-27', 'SpringLight USABO Test Prep', '2018 USABO Open', '/?study=mock&year=2018'],
-    ['2027-01-15', 'SpringLight USABO Test Prep', '2020 USABO Open', '/?study=mock&year=2020'],
+    ['2027-01-15', 'Open exam practice', 'BioBloom original F', '/?study=mock&paper=original-f'],
+    ['2027-01-09', 'SpringLight USABO Test Prep', 'All mock exams', '/?study=mock'],
     ['2027-01-16', 'SpringLight USABO Test Prep', 'All mock exams', '/?study=mock'],
     ['2026-12-29', 'SpringLight USABO Test Prep', 'Open retest · December papers', '/?study=mock&paper=dec-retest'],
-    ['2027-01-03', 'Open exam practice', '2026 USABO Open', '/?study=mock&year=2026'],
+    ['2026-12-30', 'Open exam practice', '2026 USABO Open', '/?study=mock&year=2026'],
+    ['2026-12-31', 'SpringLight USABO Test Prep', '2023 USABO Open', '/?study=mock&year=2023'],
+    ['2027-01-03', 'SpringLight USABO Test Prep', '2020 USABO Open', '/?study=mock&year=2020'],
   ])('pauses the daily deck on %s', async (date, heading, label, href) => {
     vi.setSystemTime(new Date(date + 'T14:00:00Z'))
     try {
@@ -899,6 +902,7 @@ describe('December review journeys', () => {
       expect(await screen.findByRole('heading', { name: heading })).toBeVisible()
       expect(screen.getByRole('link', { name: label })).toHaveAttribute('href', href)
       if (date === '2026-12-28') expect(screen.getByText('In class today · 10 AM–12:30 PM Pacific · 2024 USABO Open and 2018 USABO Open')).toBeVisible()
+      if (date === '2027-01-09') expect(screen.getByText('In class today · 12:30–3 PM Pacific · 2023 USABO Open and 2021 USABO Open')).toBeVisible()
       if (date === '2027-01-16') expect(screen.getByText('In class today · 12:30–3 PM Pacific · 2022 USABO Open and 2020 USABO Open')).toBeVisible()
       expect(screen.queryByRole('progressbar')).toBeNull()
       expect(fetchReviewSnapshot).toHaveBeenCalledWith('release-review-test', date)
