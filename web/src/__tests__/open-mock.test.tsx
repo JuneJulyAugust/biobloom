@@ -9,7 +9,7 @@ import { buildMockPlan } from '@/lib/study/mock-plan'
 import { topics } from '@/content/mocks/open-study-topics'
 import { StudentStudyWorkspace } from '@/components/student-study-workspace'
 import { ch05AuthoredQuestions } from '@/lib/study/generated-question-fixtures'
-import { parseMockAttempts, updateMockAttempt } from '@/lib/study/mock-attempt-storage'
+import { attemptKey, parseMockAttempts, updateMockAttempt } from '@/lib/study/mock-attempt-storage'
 import { mockChapters } from '@/lib/study/mock-data'
 import { buildOpenMockPapers, mockQuestionPoints, mockResult, openMockDurationMs, type MockQuestion } from '@/lib/study/open-mock'
 import type { StudyQuestion } from '@/lib/study/types'
@@ -25,6 +25,68 @@ function question(id: string, overrides: Partial<StudyQuestion> = {}): StudyQues
 }
 
 describe('USABO Open mocks', () => {
+  it('validates pauses against each paper’s actual timer and keeps the saved break on a bad update', () => {
+    for (const { id, minutes } of buildMockPlan(buildOpenMockPapers([]))) {
+      const key = attemptKey(id)
+      const deadline = 1 + minutes * 60_000
+      const read = (pauseEvents: number[]) => parseMockAttempts(JSON.stringify({
+        [key]: { startedAt: 1, currentQuestionId: id + '-Q01', answers: {}, flagged: [], pauseEvents },
+      }))[id]
+      expect(read([deadline - 1])).toBeDefined()
+      expect(read([deadline])).toBeUndefined()
+      expect(Boolean(read([1, 2, 3]))).toBe(id === 'dec-retest')
+    }
+    const paused = { startedAt: 1, currentQuestionId: '2026-Q01', answers: {}, flagged: [], pauseEvents: [2] }
+    updateMockAttempt('break-limit', 2026, () => paused)
+    expect(() => updateMockAttempt('break-limit', 2026, () => ({ ...paused, pauseEvents: [2, 3, 4] }))).toThrow('Invalid mock pause history')
+    updateMockAttempt('break-limit', 2026, current => {
+      expect(current).toEqual(paused)
+      return current
+    })
+  })
+
+  it('freezes a single Open break across reloads and submits after 50 active minutes', async () => {
+    const user = userEvent.setup()
+    const chapters = [{
+      ...mockChapters[0],
+      officialQuestions: Array.from({ length: 50 }, (_, i) => question('2023-Q' + String(i + 1).padStart(2, '0'))),
+    }]
+    const mount = () => render(<StudentStudyWorkspace chapters={chapters} studentId="open-break" initialStudyArea="mock" initialMockId="2023" />)
+    const start = Date.now()
+    const clock = vi.spyOn(Date, 'now').mockReturnValue(start)
+    const view = mount()
+    await user.click(await screen.findByRole('button', { name: 'Start 50-minute mock' }))
+    await user.click(screen.getByRole('button', { name: 'Next' }))
+    await user.click(screen.getByRole('button', { name: 'Flag question' }))
+    await user.keyboard('a')
+    clock.mockReturnValue(start + 90_000)
+    await user.click(screen.getByRole('button', { name: 'Pause · 1 left' }))
+    expect(screen.queryByRole('radio')).toBeNull()
+    expect(screen.queryByRole('button', { name: 'Finish exam' })).toBeNull()
+    await user.keyboard('b{ArrowRight}')
+    view.unmount()
+    const breakMs = 60 * 60_000
+    clock.mockReturnValue(start + 90_000 + breakMs)
+    mount()
+    expect(await screen.findByText(/48:30 remaining/)).toBeVisible()
+    await user.click(screen.getByRole('button', { name: 'All mock exams' }))
+    expect(screen.getByText('Exam paused')).toBeVisible()
+    await user.click(screen.getByRole('button', { name: 'Resume exam for 2023' }))
+    await user.click(screen.getByRole('button', { name: 'Resume exam' }))
+    expect(screen.getByRole('timer')).toHaveTextContent('48:30')
+    expect(screen.getByRole('heading', { name: 'Question 2' })).toBeVisible()
+    expect(screen.getAllByRole('radio')[0]).toBeChecked()
+    expect(screen.getByRole('button', { name: 'Flag question' })).toHaveAttribute('aria-pressed', 'true')
+    expect(screen.getByRole('button', { name: 'No pauses left' })).toBeDisabled()
+    clock.mockReturnValue(start + openMockDurationMs + breakMs - 1)
+    act(() => fireEvent(window, new Event('focus')))
+    expect(screen.getByRole('timer')).toHaveTextContent('00:01')
+    clock.mockReturnValue(start + openMockDurationMs + breakMs)
+    act(() => fireEvent(window, new Event('focus')))
+    expect(screen.getByText('Time expired')).toBeVisible()
+    expect(screen.queryByRole('button', { name: /pause/i })).toBeNull()
+  })
+
   it('keeps a 110-minute retest across reloads and reports shuffled choices in source order', async () => {
     const user = userEvent.setup()
     const id = 'retest-demo'

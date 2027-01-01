@@ -146,6 +146,25 @@ describe.skipIf(!testDatabaseUrl)('review migrations and PostgreSQL persistence'
       expect((await save(classroom, 0, year)).status).toBe(200)
     }
 
+    for (const [key, minutes] of [['2019.v2', 50], ['original-g.v2', 50], ['semi-2020', 90], ['semi-2025', 120]] as const) {
+      const id = key.replace(/\.v2$/, '') + '-Q01'
+      const deadline = startedAt + minutes * 60_000
+      const pause = deadline - 1000
+      const resume = pause + 300_000
+      const active = { ...empty, currentQuestionId: id, answers: { [id]: ['a'] } }
+      const paused = { ...active, pauseEvents: [pause] }
+      expect((await save({ ...active, pauseEvents: [deadline] }, 0, key, deadline)).status).toBe(400)
+      expect((await save(paused, 0, key, pause)).status).toBe(200)
+      expect((await save({ ...paused, answers: {} }, 1, key, pause + 1)).status).toBe(409)
+      expect((await save({ ...paused, submittedAt: resume }, 1, key, resume)).status).toBe(400)
+      const resumed = { ...active, pauseEvents: [pause, resume] }
+      expect((await save(resumed, 1, key, resume)).status).toBe(200)
+      expect((await save(active, 2, key, resume)).status).toBe(409)
+      expect((await save({ ...active, pauseEvents: [pause, resume, resume + 1] }, 2, key, resume + 1)).status).toBe(400)
+      expect((await save({ ...resumed, answers: {} }, 2, key, resume + 999)).status).toBe(200)
+      expect((await save(resumed, 3, key, resume + 1000)).status).toBe(409)
+    }
+
     const retestId = 'dec-retest-Q2025n7'
     const retest = { ...empty, currentQuestionId: retestId }
     const resumed = { ...retest, answers: { [retestId]: ['classC'] } }

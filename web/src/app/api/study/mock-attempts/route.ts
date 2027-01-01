@@ -3,7 +3,7 @@ import { z } from 'zod'
 import { findMockSessionById } from '@/lib/auth/mock-session'
 import { attemptKey, isMockAttempt } from '@/lib/study/mock-attempt-storage'
 import { isOriginal, mockCatalog } from '@/lib/study/mock-schedule'
-import { validRetestPauses, type MockAttempt } from '@/lib/study/open-mock'
+import { validMockPauses, type MockAttempt } from '@/lib/study/open-mock'
 import { loadMockAttempts, saveMockAttempt } from '@/lib/study/postgres-mock-attempts'
 
 const responseHeaders = { 'Cache-Control': 'private, no-store' }
@@ -18,7 +18,7 @@ const mockWrite = z.strictObject({
   if (!paper) return false
   if (!attempt) return true
   if (attempt.edition && isOriginal(paper.id) !== (attempt.edition === 'original-2027')) return false
-  if (attempt.pauseEvents && (paperKey !== 'dec-retest' || !validRetestPauses(attempt, editedAt))) return false
+  if (!validMockPauses(attempt, paperKey, editedAt)) return false
   const ids = [attempt.currentQuestionId, ...attempt.flagged, ...Object.keys(attempt.answers), ...Object.keys(attempt.review ?? {})]
   return Number.isSafeInteger(attempt.startedAt) && attempt.startedAt > 0 &&
     (attempt.submittedAt === undefined || (Number.isSafeInteger(attempt.submittedAt) && attempt.submittedAt >= attempt.startedAt)) &&

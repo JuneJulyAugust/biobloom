@@ -4,9 +4,18 @@ import type { ChapterDetail, Choice, Hint, StudyQuestion } from './types'
 
 export const openMockMinutes = 50
 export const decemberRetestMinutes = 110
-export const retestPauseLimit = 2
 export function semifinalMinutes(year: number) {
   return year === 2020 ? 90 : 120
+}
+
+export function mockMinutes(paperKey: string) {
+  if (paperKey === 'dec-retest') return decemberRetestMinutes
+  if (paperKey.startsWith('semi-')) return semifinalMinutes(Number(paperKey.slice(5)))
+  return openMockMinutes
+}
+
+export function mockPauseLimit(paperKey: string) {
+  return paperKey === 'dec-retest' ? 2 : 1
 }
 
 export const openMockDurationMs = openMockMinutes * 60_000
@@ -81,7 +90,7 @@ export type MockReviewRecord = {
 }
 
 export type MockAttempt = {
-  // Retest-only pause/resume timestamps. An unmatched last timestamp freezes the clock.
+  // Alternating pause and resume timestamps. An unmatched pause freezes the clock.
   pauseEvents?: number[]
   edition?: 'class' | 'original-2027'
   review?: Record<string, MockReviewRecord>
@@ -159,19 +168,19 @@ export function pausedAt(attempt: MockAttempt) {
   if (attempt.pauseEvents && attempt.pauseEvents.length % 2) return attempt.pauseEvents.at(-1)
 }
 
-export function pausesLeft(attempt: MockAttempt) {
-  return retestPauseLimit - Math.ceil((attempt.pauseEvents?.length ?? 0) / 2)
+export function pausesLeft(attempt: MockAttempt, paperKey: string) {
+  return mockPauseLimit(paperKey) - Math.ceil((attempt.pauseEvents?.length ?? 0) / 2)
 }
 
-export function validRetestPauses(attempt: MockAttempt, editedAt: number) {
+export function validMockPauses(attempt: MockAttempt, paperKey: string, editedAt = Infinity) {
   const events = attempt.pauseEvents
   if (!events) return true
-  if (!Array.isArray(events) || events.length > 2 * retestPauseLimit) return false
+  if (pausesLeft(attempt, paperKey) < 0) return false
   if (pausedAt(attempt) !== undefined && (attempt.submittedAt !== undefined || attempt.review)) return false
-  let deadline = attempt.startedAt + decemberRetestMinutes * 60_000
+  let deadline = attempt.startedAt + mockMinutes(paperKey) * 60_000
   return events.every((time, index) => {
     const previous = events[index - 1] ?? attempt.startedAt
-    if (!Number.isSafeInteger(time) || time < previous || time > editedAt || time > (attempt.submittedAt ?? Infinity)) return false
+    if (time < previous || time > editedAt || time > (attempt.submittedAt ?? Infinity)) return false
     if (index % 2) deadline += time - previous
     else if (time >= deadline) return false
     return true

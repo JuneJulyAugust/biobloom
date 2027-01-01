@@ -1,5 +1,5 @@
 import {
-  ArrowLeft, ArrowRight, ClipboardList, Clock3, Flag, LockKeyhole, Play,
+  ArrowLeft, ArrowRight, ClipboardList, Clock3, Flag, LockKeyhole, Pause, Play,
 } from 'lucide-react'
 import { memo, useEffect, useMemo, useRef, useState } from 'react'
 
@@ -20,6 +20,7 @@ import { canUndoMockStart, updateMockAttempt } from '@/lib/study/mock-attempt-st
 import {
   buildOpenMockPapers,
   isMockFinished,
+  mockPauseLimit,
   pausedAt,
   pausesLeft,
   mockQuestionPoints,
@@ -92,10 +93,11 @@ export function OpenMockWorkspace({ chapters, mockOnlyPapers, studentId, paperId
   const workspace = useRef<HTMLElement>(null)
   const started = !!attempt
   const finished = paper && attempt ? isMockFinished(attempt, now, paper.minutes) : false
+  const paused = !!attempt && pausedAt(attempt) !== undefined
   useEffect(() => {
     if (paperId) workspace.current?.scrollIntoView?.({ block: 'start' })
     else document.documentElement.scrollTo?.(0, 0)
-  }, [paperId, started, finished])
+  }, [paperId, started, finished, paused])
   const unscoredCount = paper?.questions.filter((question) => question.unscored).length ?? 0
   const writtenCount = paper?.questions.filter(question => question.format === 'written').length ?? 0
 
@@ -129,10 +131,10 @@ export function OpenMockWorkspace({ chapters, mockOnlyPapers, studentId, paperId
   }
 
   function changePause(resume: boolean) {
-    if (paper?.id !== 'dec-retest') return
+    if (!paper) return
     write((current, time) => {
       if (!current || isMockFinished(current, time, paper.minutes)) return current
-      if ((pausedAt(current) !== undefined) !== resume || (!resume && !pausesLeft(current))) return current
+      if ((pausedAt(current) !== undefined) !== resume || (!resume && pausesLeft(current, paper.id) <= 0)) return current
       return { ...current, pauseEvents: [...(current.pauseEvents ?? []), time] }
     })
   }
@@ -175,7 +177,7 @@ export function OpenMockWorkspace({ chapters, mockOnlyPapers, studentId, paperId
                   ? '2025-style practice. Subjects are grouped, so use the section to recall the relevant mechanism.'
                   : '2026-style practice. Subjects are mixed. Check the axes, units and comparison group before reading a graph.'}</p>}
                 {paper.id === 'dec-retest' && <p>Redo {paper.questions.filter(q => q.retest?.firstAnswer).length} missed questions, then try {paper.questions.filter(q => !q.retest?.firstAnswer).length} new class questions. Choices have moved. Your original scores stay unchanged.</p>}
-                {paper.id === 'dec-retest' && <p><strong>You can pause twice.</strong> Pause before leaving or closing your laptop. The timer stops only when you press Pause.</p>}
+                <p><strong>You can pause {mockPauseLimit(paper.id) === 1 ? 'once' : 'twice'}.</strong> Press Pause before stepping away. Closing your laptop or leaving the page keeps the timer running.</p>
                 {paper.notice && <p className="prepNotice">{paper.notice}</p>}
                 {paper.questions[0]?.lesson && <p>After the exam, see the reasoning and your choices together. Extra practice is optional. Your timed score stays the same.</p>}
                 {paper.sourceGap && <p className="prepNotice">{paper.sourceGap} missing from the source paper. The score uses the {paper.questions.length} available questions.</p>}
@@ -188,9 +190,7 @@ export function OpenMockWorkspace({ chapters, mockOnlyPapers, studentId, paperId
                   {writtenCount > 0 && <li>Reserve time for {writtenCount} written questions. Type your answers and check them after submission. They are self-graded.</li>}
                   <li>Jump between questions and flag any you want to revisit.</li>
                   <li>{enabled ? 'Wait for “Synced to account” before switching devices.' : 'Your answers save in this browser.'}</li>
-                  {paper.id === 'dec-retest'
-                    ? <li>Questions stay hidden during a pause. Your saved answers become final after {paper.minutes} minutes of active work.</li>
-                    : <li>The timer keeps running if you leave or reload. When time runs out, your saved answers become final.</li>}
+                  <li>Questions stay hidden during a pause. Your saved answers become final after {paper.minutes} minutes of active work.</li>
                 </ul>
                 <div className="mockKeyboardHelp">
                   <h3>Keyboard</h3>
@@ -206,12 +206,15 @@ export function OpenMockWorkspace({ chapters, mockOnlyPapers, studentId, paperId
             <MockScorecard paper={paper} attempt={attempt} guideHref={guideHref} chapters={chapters}
               key={paper.id} onRecord={(question, choice) => write((current, changedAt) =>
                 current && recordMockReview(current, question, choice, changedAt))} />
-          ) : pausedAt(attempt) !== undefined ? (
+          ) : paused ? (
             <section className="prepSurface">
-              <h2>Retest paused</h2>
-              <p>{formatTimer(mockRemainingSeconds(attempt, now, paper.minutes))} remaining · {pausesLeft(attempt) ? '1 pause left' : 'No pauses left'}</p>
-              <p>Your timer is stopped. Resume when you are ready to continue.</p>
-              <button type="button" className="primaryAction" onClick={() => changePause(true)}>Resume retest</button>
+              <p className="eyebrow">{paper.title}</p>
+              <h2>{paper.id === 'dec-retest' ? 'Retest paused' : 'Exam paused'}</h2>
+              <p>{formatTimer(mockRemainingSeconds(attempt, now, paper.minutes))} remaining · {pausesLeft(attempt, paper.id) ? '1 pause left' : 'No pauses left'}</p>
+              <p>The timer is stopped. You’ll return to the same question when you resume.</p>
+              <button type="button" className="primaryAction" onClick={() => changePause(true)}>
+                <Play aria-hidden="true" size={16} /> {paper.id === 'dec-retest' ? 'Resume retest' : 'Resume exam'}
+              </button>
             </section>
           ) : (
             <MockExam
@@ -337,7 +340,7 @@ function MockNextStepCard({ paper, attempt, now, onOpen }: {
   return (
     <section className="upNextCard" aria-labelledby="mock-next-title">
       <div className="upNextBody">
-        <p className="eyebrow">{attempt ? pausedAt(attempt) !== undefined ? 'Retest paused' : 'Exam in progress' : 'Suggested next paper'}</p>
+        <p className="eyebrow">{attempt ? pausedAt(attempt) !== undefined ? 'Exam paused' : 'Exam in progress' : 'Suggested next paper'}</p>
         <h3 id="mock-next-title">{paper.title}</h3>
         {attempt ? (
           <div className="upNextProgress">
@@ -382,6 +385,7 @@ function MockExam({ paper, attempt, remainingSeconds, onPause, onNavigate, onFla
   const question = paper.questions[index]!
   const answer = attempt.answers[question.id]
   const answered = answeredCount(paper, attempt)
+  const remainingPauses = pausesLeft(attempt, paper.id)
   const unanswered = paper.questions.length - answered
   const flagged = !question.newForClass && attempt.flagged.includes(question.id)
   const blank = nextMatching(paper.questions, index, q => attempt.answers[q.id] === undefined)
@@ -423,14 +427,14 @@ function MockExam({ paper, attempt, remainingSeconds, onPause, onNavigate, onFla
 
   return (
     <>
-      <header className="prepHero mockExamHeader" data-retest={paper.id === 'dec-retest'}>
+      <header className="prepHero mockExamHeader">
         <div>
           <h2>{paper.title}</h2>
           <p><strong>{answered} / {paper.questions.length}</strong> answered · {attempt.flagged.length} flagged</p>
         </div>
-        {paper.id === 'dec-retest' && <button type="button" className="secondaryAction compact" disabled={!pausesLeft(attempt)} onClick={onPause}>
-          {pausesLeft(attempt) ? 'Pause · ' + pausesLeft(attempt) + ' left' : 'No pauses left'}
-        </button>}
+        <button type="button" className="secondaryAction compact" disabled={!remainingPauses} onClick={onPause}>
+          <Pause aria-hidden="true" size={16} /> {remainingPauses ? 'Pause · ' + remainingPauses + ' left' : 'No pauses left'}
+        </button>
         <div className="mockTimer" data-low={remainingSeconds <= 300} role="timer" aria-label="Time remaining">
           <Clock3 aria-hidden="true" size={20} />
           <span><small>Time remaining</small><strong>{formatTimer(remainingSeconds)}</strong></span>
