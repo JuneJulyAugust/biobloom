@@ -1,4 +1,4 @@
-import { validRetestPauses, type MockAttempt, type MockAttempts } from './open-mock'
+import { validMockPauses, type MockAttempt, type MockAttempts } from './open-mock'
 
 const changeEvent = 'biobloom-open-mock-change'
 const emptySnapshot = '{}'
@@ -40,7 +40,7 @@ export function parseMockAttempts(snapshot: string): MockAttempts {
     if (value && typeof value === 'object' && !Array.isArray(value)) {
       return Object.fromEntries(Object.entries(value).flatMap(([key, attempt]) => {
         const id = key.replace(/\.v2$/, '')
-        return key === attemptKey(id) && isMockAttempt(attempt) && (!attempt.pauseEvents || id === 'dec-retest') ? [[id, attempt]] : []
+        return key === attemptKey(id) && isMockAttempt(attempt) && validMockPauses(attempt, key) ? [[id, attempt]] : []
       }))
     }
   } catch {
@@ -54,7 +54,8 @@ export function isMockAttempt(value: unknown): value is MockAttempt {
   const attempt = value as Partial<MockAttempt>
   return typeof attempt.startedAt === 'number' &&
     (attempt.edition === undefined || attempt.edition === 'class' || attempt.edition === 'original-2027') &&
-    Number.isFinite(attempt.startedAt) && validRetestPauses(attempt as MockAttempt, Infinity) &&
+    Number.isFinite(attempt.startedAt) &&
+    (attempt.pauseEvents === undefined || (Array.isArray(attempt.pauseEvents) && attempt.pauseEvents.every(Number.isSafeInteger))) &&
     (attempt.submittedAt === undefined || Number.isFinite(attempt.submittedAt)) &&
     typeof attempt.currentQuestionId === 'string' &&
     (attempt.review === undefined || (attempt.review && typeof attempt.review === 'object' && !Array.isArray(attempt.review) &&
@@ -100,12 +101,13 @@ export function updateMockAttempt(
   const stored = readMockRecords(studentId)
   const recordKey = attemptKey(String(paperId))
   const current = stored[recordKey]
-  if (current !== undefined && !isMockAttempt(current)) throw new Error('Invalid saved mock exam')
+  if (current !== undefined && (!isMockAttempt(current) || !validMockPauses(current, recordKey))) throw new Error('Invalid saved mock exam')
   const changedAt = Date.now()
   const next = update(current, changedAt)
   // Only an explicit undo can remove a record. Recheck the latest saved work before writing.
   if (next === null && (!current || !canUndoMockStart(current))) return changedAt
   if (next !== undefined && next !== current) {
+    if (next && !validMockPauses(next, recordKey, changedAt)) throw new Error('Invalid mock pause history')
     if (sync) {
       const state = stored._sync ??= {}
       // A review started offline must not make the last timed answer look late.
