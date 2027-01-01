@@ -4,7 +4,7 @@ import { guidedMock, paperForAttempt } from '@/lib/study/mock-plan'
 import { reviewDateLabel } from '@/lib/review/december-inputs'
 import { useMockAttempts } from './use-mock-attempts'
 import { mockHref, mockSchedule, mockTitle } from '@/lib/study/mock-schedule'
-import { decemberRetestMinutes, isMockFinished, mockDeadline, mockResult, openMockMinutes, pausedAt, type MockAttempt, type MockQuestion } from '@/lib/study/open-mock'
+import { isMockFinished, mockDeadline, mockMinutes, mockResult, pausedAt, type MockAttempt, type MockQuestion } from '@/lib/study/open-mock'
 import { needsReview } from '@/lib/study/original-review'
 
 const guidedPapers = mockSchedule.filter(paper => paper.id !== 'dec-retest').map(guidedMock).filter(paper => paper !== undefined)
@@ -14,7 +14,7 @@ export function MockReviewShelf({ studentId }: { studentId: string }) {
   const [now, setNow] = useState(() => Date.now())
   useEffect(() => {
     const deadlines = mockSchedule.flatMap(({ id }) => {
-      const minutes = id === 'dec-retest' ? decemberRetestMinutes : guidedPapers.find(paper => paper.id === id)?.minutes ?? openMockMinutes
+      const minutes = mockMinutes(id)
       const attempt = attempts[id]
       return attempt && pausedAt(attempt) === undefined && !isMockFinished(attempt, now, minutes) ? [mockDeadline(attempt, minutes)] : []
     })
@@ -26,7 +26,7 @@ export function MockReviewShelf({ studentId }: { studentId: string }) {
   if (loading || offline) return notice
   const opens = mockSchedule.filter(({ id }) => {
     const attempt = attempts[id]
-    return attempt && (id === 'dec-retest' ? isMockFinished(attempt, now, decemberRetestMinutes) : /^\d{4}$/.test(id) && isMockFinished(attempt, now))
+    return attempt && (id === 'dec-retest' || /^\d{4}$/.test(id)) && isMockFinished(attempt, now, mockMinutes(id))
   })
   return (
     <section className="prepSurface originalShelf">
@@ -59,7 +59,7 @@ export function MockReviewShelf({ studentId }: { studentId: string }) {
               {score ? <>
                 <p>{id === 'semi-2025' ? 'Provisional score' : 'Timed score'} {score.points} / {score.maximumPoints} · <strong>{pending.length} left to review</strong></p>
                 {areas.size > 0 && <p>{[...areas].join(' · ')}</p>}
-              </> : <p>{attempt ? 'In progress' : minutes + ' minutes'}</p>}
+              </> : <p>{attempt ? pausedAt(attempt) !== undefined ? 'Paused' : 'In progress' : minutes + ' minutes'}</p>}
             </div>
             <a className="secondaryAction compact" href={mockHref(id)} aria-label={action + ' for ' + title}>{action}</a>
           </article>

@@ -3293,6 +3293,10 @@ kbd {
   z-index: 3;
 }
 
+.mockExamHeader > div:first-child {
+  flex: 1;
+}
+
 .mockSplit {
   grid-template-columns: minmax(0, 1fr) minmax(204px, 240px);
 }
@@ -3545,18 +3549,18 @@ kbd {
     font-size: 14px;
   }
 
-  .mockExamHeader[data-retest="true"] {
+  .mockExamHeader {
     display: grid;
     grid-template-columns: 1fr auto;
     gap: 8px;
     padding: 10px 12px;
   }
 
-  .mockExamHeader[data-retest="true"] > div:first-child { grid-column: 1 / -1; }
-  .mockExamHeader[data-retest="true"] .mockTimer { padding: 5px 10px; }
-  .mockExamHeader[data-retest="true"] .mockTimer small { display: none; }
-  .mockExamHeader[data-retest="true"] .mockTimer strong { font-size: 22px; }
-  .mockExamHeader[data-retest="true"] + .mockSplit .prepQuestionHeader h3 { scroll-margin-top: 150px; }
+  .mockExamHeader > div:first-child { grid-column: 1 / -1; }
+  .mockExamHeader .mockTimer { padding: 5px 10px; }
+  .mockExamHeader .mockTimer small { display: none; }
+  .mockExamHeader .mockTimer strong { font-size: 22px; }
+  .mockExamHeader + .mockSplit .prepQuestionHeader h3 { scroll-margin-top: 150px; }
 
   .mockExamHeader h2 {
     font-size: 20px;
