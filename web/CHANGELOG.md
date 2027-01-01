@@ -1,5 +1,12 @@
 # Changelog
 
+## v1.12.0 - 2027-01-01
+
+### Added
+
+- Students can pause each Open, Semifinal and BioBloom original mock exam once. The 110-minute December retest still allows two pauses.
+- Pause stops the timer and hides the questions. Resume exam returns to the same question with the remaining time, answers and flags intact, even after a reload or a switch to another synced browser.
+
 ## v1.11.1 - 2026-12-30
 
 ### Changed
