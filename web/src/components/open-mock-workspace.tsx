@@ -207,14 +207,20 @@ export function OpenMockWorkspace({ chapters, mockOnlyPapers, studentId, paperId
               key={paper.id} onRecord={(question, choice) => write((current, changedAt) =>
                 current && recordMockReview(current, question, choice, changedAt))} />
           ) : paused ? (
-            <section className="prepSurface">
-              <p className="eyebrow">{paper.title}</p>
-              <h2>{paper.id === 'dec-retest' ? 'Retest paused' : 'Exam paused'}</h2>
-              <p>{formatTimer(mockRemainingSeconds(attempt, now, paper.minutes))} remaining · {pausesLeft(attempt, paper.id) ? '1 pause left' : 'No pauses left'}</p>
-              <p>The timer is stopped. You’ll return to the same question when you resume.</p>
-              <button type="button" className="primaryAction" onClick={() => changePause(true)}>
-                <Play aria-hidden="true" size={16} /> {paper.id === 'dec-retest' ? 'Resume retest' : 'Resume exam'}
-              </button>
+            <section className="prepSurface mockIntro" aria-labelledby="mock-paused-title">
+              <div className="mockIntroMain">
+                <div>
+                  <p className="eyebrow">{paper.title}</p>
+                  <h2 id="mock-paused-title">{paper.id === 'dec-retest' ? 'Retest paused' : 'Exam paused'}</h2>
+                </div>
+                <div className="prepFacts">
+                  <span><Clock3 aria-hidden="true" size={17} /> {formatTimer(mockRemainingSeconds(attempt, now, paper.minutes))} remaining · {pausesLeft(attempt, paper.id) ? '1 pause left' : 'No pauses left'}</span>
+                </div>
+                <div>The timer is stopped. You’ll return to the same question when you resume.</div>
+                <button type="button" className="primaryAction" onClick={() => changePause(true)}>
+                  <Play aria-hidden="true" size={16} /> {paper.id === 'dec-retest' ? 'Resume retest' : 'Resume exam'}
+                </button>
+              </div>
             </section>
           ) : (
             <MockExam

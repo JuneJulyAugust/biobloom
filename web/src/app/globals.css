@@ -3293,6 +3293,10 @@ kbd {
   z-index: 3;
 }
 
+.mockExamHeader > div:first-child {
+  flex: 1;
+}
+
 .mockSplit {
   grid-template-columns: minmax(0, 1fr) minmax(204px, 240px);
 }
